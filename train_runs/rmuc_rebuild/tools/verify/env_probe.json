@@ -1,0 +1,24 @@
+{
+  "python": "3.12.16 (main, Nov 11 2026, 00:20:04) [MSC v.1944 64 bit (AMD64)]",
+  "executable": "D:\\robomaster project\\jumper-main\\jumper-main\\.venv-sim\\Scripts\\python.exe",
+  "numpy": {
+    "ok": true,
+    "version": "2.5.5"
+  },
+  "mujoco": {
+    "ok": true,
+    "version": "3.11.0"
+  },
+  "PIL": {
+    "ok": true,
+    "version": "13.0.0"
+  },
+  "renderer": {
+    "ok": true,
+    "shape": [
+      64,
+      64,
+      3
+    ]
+  }
+}

@@ -1,0 +1,230 @@
+{
+  "module": "d_light",
+  "module_path": "D:\\robomaster project\\train_runs\\rmuc_rebuild\\modules_staging\\d_light\\module_d_light.py",
+  "modules_used": [
+    "central_high",
+    "field_skeleton",
+    "ground_paint",
+    "structures",
+    "trap_road",
+    "d_light"
+  ],
+  "n_geom_total": 80,
+  "n_geom_existing": 74,
+  "n_new_geoms": 6,
+  "new_geom_names": [
+    "dlight_dart_blue_lamp",
+    "dlight_dart_red_lamp",
+    "dlight_north_blue",
+    "dlight_north_red",
+    "dlight_south_blue",
+    "dlight_south_red"
+  ],
+  "n_lights": 7,
+  "declarations_file": null,
+  "checks": {
+    "C9_existing_field_untouched": {
+      "pass": true,
+      "changed": []
+    },
+    "C7_naming": {
+      "pass": true,
+      "required_prefix": "dlight_",
+      "bad_names": [],
+      "n_new_geoms": 6
+    },
+    "C1_collision": {
+      "pass": true,
+      "bad": [],
+      "snapshot": {
+        "dlight_dart_blue_lamp": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ]
+        },
+        "dlight_dart_red_lamp": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ]
+        },
+        "dlight_north_blue": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ]
+        },
+        "dlight_north_red": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ]
+        },
+        "dlight_south_blue": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ]
+        },
+        "dlight_south_red": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ]
+        }
+      }
+    },
+    "C2_envelope": {
+      "pass": true,
+      "envelope": {
+        "x": 14.17,
+        "y": 7.67,
+        "zmax": 4.0
+      },
+      "bad": []
+    },
+    "C3_support": {
+      "pass": true,
+      "floating": []
+    },
+    "C4_keep_clear": {
+      "pass": true,
+      "zones": [
+        {
+          "name": "Z1_north_corridor",
+          "lo": [
+            -12.2,
+            6.55,
+            0.0
+          ],
+          "hi": [
+            12.2,
+            7.45,
+            0.6
+          ]
+        },
+        {
+          "name": "Z2_south_corridor",
+          "lo": [
+            -12.2,
+            -7.45,
+            0.0
+          ],
+          "hi": [
+            12.2,
+            -6.55,
+            0.6
+          ]
+        }
+      ],
+      "hits": []
+    },
+    "C5_no_overlap": {
+      "pass": true,
+      "overlaps": [],
+      "declared_surface_mounts": []
+    },
+    "C6_narrow_gap": {
+      "pass": true,
+      "fail_pairs": [],
+      "warn_pairs": [],
+      "note": "warn_pairs must each be justified in the module report"
+    },
+    "C8_meshes": {
+      "pass": true,
+      "meshes": []
+    }
+  },
+  "verdict": "PASS"
+}

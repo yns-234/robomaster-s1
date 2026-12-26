@@ -1,0 +1,245 @@
+{
+  "_meta": {
+    "module": "d_fence（Wave-3 A1 围挡结构件增量细化）",
+    "note": "本模块只在既有四面围挡（fence_north/south/east/west）与 6 段灯带（lightstrip_*）外侧/贴装增量，不重建既有模块；所有数值标 official / assumption / derived + 出处。",
+    "coordinate": "原点=战场中心，+x=蓝方，-x=红方，+y=宽边，z 向上，地面 z=0，单位米。"
+  },
+  "field_len_x": {
+    "value": 28.0,
+    "unit": "m",
+    "source": "official",
+    "ref": "spec/field_spec.json field.len_x（RMUC 2025 规则手册 V2.1.0 §4.1：战场长 28 m；spec/field_spec_official.json 同值）",
+    "note": "内表面 x=±14.000 的依据"
+  },
+  "field_wid_y": {
+    "value": 15.0,
+    "unit": "m",
+    "source": "official",
+    "ref": "spec/field_spec.json field.wid_y（RMUC 2025 §4.1：战场宽 15 m；spec/field_spec_official.json 同值）",
+    "note": "内表面 y=±7.500 的依据"
+  },
+  "fence_h": {
+    "value": 2.4,
+    "unit": "m",
+    "source": "official",
+    "ref": "spec/field_spec.json field.fence_h；reports/01_rules_params.md §围挡高度：2.4 m（围挡上边沿距战场地面，M25 §4.1 / M26 §4.1）",
+    "note": "既有围挡顶高 z=2.400；本模块立柱通高与之相同"
+  },
+  "fence_t": {
+    "value": 0.05,
+    "unit": "m",
+    "source": "assumption",
+    "ref": "spec/field_spec.json field.fence_t；reports/01_rules_params.md：手册未给围挡壁厚，0.05 m 为 provisional 借用值",
+    "note": "既有围挡壁厚；外墙表面 x=±14.050 / y=±7.550 的依据"
+  },
+  "half_x": {
+    "value": 14.0,
+    "unit": "m",
+    "source": "derived",
+    "ref": "field_len_x / 2 = 28.0 / 2",
+    "note": "内表面 x 半宽"
+  },
+  "half_y": {
+    "value": 7.5,
+    "unit": "m",
+    "source": "derived",
+    "ref": "field_wid_y / 2 = 15.0 / 2",
+    "note": "内表面 y 半宽"
+  },
+  "outer_face_x": {
+    "value": 14.05,
+    "unit": "m",
+    "source": "derived",
+    "ref": "half_x + fence_t = 14.000 + 0.050",
+    "note": "东/西墙外墙表面位置"
+  },
+  "outer_face_y": {
+    "value": 7.55,
+    "unit": "m",
+    "source": "derived",
+    "ref": "half_y + fence_t = 7.500 + 0.050",
+    "note": "南/北墙外墙表面位置"
+  },
+  "exterior_env_x": {
+    "value": 14.17,
+    "unit": "m",
+    "source": "derived",
+    "ref": "WAVE3_CONTRACT §1.6 包络 |x|≤14.17（detail_check.py ENV_X）",
+    "note": "外侧可用带深度 = 14.17 − 14.05 = 0.12 m"
+  },
+  "exterior_env_y": {
+    "value": 7.67,
+    "unit": "m",
+    "source": "derived",
+    "ref": "WAVE3_CONTRACT §1.6 包络 |y|≤7.67（detail_check.py ENV_Y）",
+    "note": "外侧可用带深度 = 7.67 − 7.55 = 0.12 m"
+  },
+  "post_section": {
+    "value": 0.06,
+    "unit": "m",
+    "source": "assumption",
+    "ref": "手册图 4-1~4-5 在本环境为 AESV2 加密流无法导出（见 WAVE3_CONTRACT §4），无官方立柱截面；按黑色钢围栏常见方管 60×60 mm 取值",
+    "note": "立柱方截面 0.06×0.06，贴装在既有围挡外表面，不向净空凸出"
+  },
+  "post_height": {
+    "value": 2.4,
+    "unit": "m",
+    "source": "derived",
+    "ref": "= fence_h（立柱通高与既有围挡一致）",
+    "note": "立柱 z∈[0, 2.400]，落地"
+  },
+  "post_spacing": {
+    "value": 2.0,
+    "unit": "m",
+    "source": "assumption",
+    "ref": "手册图纸不可得；按装配式钢围栏常规立柱间距 ≤2.0 m 等距布置（沿墙轴线网格 ±12,±10,…,±2,0；端墙 ±6,±4,±2,0）",
+    "note": "间距选择理由：2.0 m 小于机器人包络 0.30×0.24 m 的 6 倍以上，相邻立柱净距约 1.94 m，不会形成可卡入机器人的窄缝"
+  },
+  "rail_depth": {
+    "value": 0.05,
+    "unit": "m",
+    "source": "assumption",
+    "ref": "手册未给横梁截面；按 50 mm 进深方管取值",
+    "note": "上/下横梁位于立柱外侧层（外推一层），与立柱外表面贴合，不侵入净空"
+  },
+  "rail_height": {
+    "value": 0.08,
+    "unit": "m",
+    "source": "assumption",
+    "ref": "手册未给；横梁竖向高度 80 mm 取值",
+    "note": "上横梁、下横梁同截面"
+  },
+  "rail_top_z": {
+    "value": [2.26, 2.34],
+    "unit": "m",
+    "source": "assumption",
+    "ref": "手册未给；上横梁贴顶布置，避让既有灯带 z∈[2.34,2.40]（spec field.light_strip.height=0.06）",
+    "note": "上横梁 z 区间，顶面 2.340 与灯带底面共面贴合"
+  },
+  "rail_bottom_z": {
+    "value": [0.12, 0.20],
+    "unit": "m",
+    "source": "assumption",
+    "ref": "手册未给；下横梁离地 0.12 m 取值，底面与踢脚板顶面 z=0.120 共面贴合，不与踢脚板重叠",
+    "note": "下横梁 z 区间"
+  },
+  "kick_depth": {
+    "value": 0.02,
+    "unit": "m",
+    "source": "assumption",
+    "ref": "手册未给；踢脚板 20 mm 厚钢板取值，贴既有围挡外表面",
+    "note": "贴墙面层，沿立柱间距分段，端部贴立柱侧面"
+  },
+  "kick_height": {
+    "value": 0.12,
+    "unit": "m",
+    "source": "assumption",
+    "ref": "手册未给；踢脚板高 120 mm 取值（低于机器人底盘下沿，防止杂物/车轮蹭墙）",
+    "note": "踢脚板 z∈[0, 0.120]，落地；分段嵌于相邻立柱之间，顶面与下横梁底面共面"
+  },
+  "connector_size": {
+    "value": 0.1,
+    "unit": "m",
+    "source": "assumption",
+    "ref": "手册未给；四角角部连接件 100×100 mm 钢角块取值",
+    "note": "贴装在战场外角，同时贴合两面围挡外表面"
+  },
+  "connector_height": {
+    "value": 0.12,
+    "unit": "m",
+    "source": "assumption",
+    "ref": "手册未给；角块高 120 mm 取值",
+    "note": "连接件 z∈[0, 0.120]，落地"
+  },
+  "bracket_width": {
+    "value": 0.06,
+    "unit": "m",
+    "source": "assumption",
+    "ref": "手册未给；灯带支架沿墙宽 60 mm，与立柱同宽",
+    "note": "支架托住既有灯带底面，贴装在围挡内表面"
+  },
+  "bracket_depth": {
+    "value": 0.05,
+    "unit": "m",
+    "source": "assumption",
+    "ref": "手册未给；支架（外挑固定耳片）进深 50 mm，与横梁同层、贴立柱外表面；全部位于墙体外侧带 |x|∈[14.05,14.17] / |y|∈[7.55,7.67]，不向净空凸出",
+    "note": "若做在内表面会与外侧立柱形成跨墙 0.05 m 窄缝（C6 判失败），故置于外侧层"
+  },
+  "bracket_height": {
+    "value": 0.06,
+    "unit": "m",
+    "source": "assumption",
+    "ref": "手册未给；耳片竖向高 60 mm",
+    "note": "支架沿立柱轴线同网布置，兼作灯带分段固定点"
+  },
+  "bracket_z": {
+    "value": [2.16, 2.24],
+    "unit": "m",
+    "source": "assumption",
+    "ref": "手册未给；位于上横梁（z 2.26–2.34）下方 0.02 m 处，与上横梁不接触、不重叠",
+    "note": "耳片 z 区间，顶面 2.240 与上横梁底面 2.260 留 0.02 m 间隙"
+  },
+  "bracket_spacing": {
+    "value": 2.0,
+    "unit": "m",
+    "source": "derived",
+    "ref": "= post_spacing：支架与立柱同轴线网格布置，兼作灯带分段支座（灯带细分由支架间距表达）",
+    "note": "不在既有灯带体积内嵌入分隔条，避免与既有 lightstrip geom 重叠 >1 mm"
+  },
+  "exclusion_radar_red": {
+    "value": {"axis": "x", "interval": [-14.19, -12.09], "wall": "north"},
+    "unit": "m",
+    "source": "derived",
+    "ref": "tools/integrate/compose_report.json radar_red_column AABB x[-14.51,-12.09] y[5.19,7.61]；北向/西向细节在该柱体 AABB 外扩 0.10 m 内避让",
+    "note": "既有雷达柱（红方 NW 角）占用区域，本模块细节不进入"
+  },
+  "exclusion_radar_blue": {
+    "value": {"axis": "x", "interval": [12.09, 14.19], "wall": "south"},
+    "unit": "m",
+    "source": "derived",
+    "ref": "tools/integrate/compose_report.json radar_blue_column AABB x[12.09,14.51] y[-7.61,-5.19]；南向/东向细节避让",
+    "note": "既有雷达柱（蓝方 SE 角）占用区域"
+  },
+  "contact_friction": {
+    "value": [0.5, 0.005, 0.0001],
+    "unit": "friction[滑动,滚动,扭转]",
+    "source": "assumption",
+    "ref": "tools/phys_params/contact_params.json surfaces.building_shell.friction 与 surfaces.steel_fence.friction（同值 0.5 0.005 0.0001）；既有四面围挡亦取此值",
+    "note": "喷涂钢板/复合外壳对橡胶滑动 μ≈0.5；官方手册无摩擦系数"
+  },
+  "contact_solref": {
+    "value": [0.008, 1.0],
+    "unit": "s, 无量纲",
+    "source": "assumption",
+    "ref": "tools/phys_params/contact_params.json P_static_C6（microtest_results.json C6_stiff_margin0）",
+    "note": "timeconst 0.008 ≥ 2·dt=0.004，临界阻尼硬接触"
+  },
+  "contact_solimp": {
+    "value": [0.95, 0.99, 0.001, 0.5, 2],
+    "unit": "无量纲",
+    "source": "assumption",
+    "ref": "tools/phys_params/contact_params.json P_static_C6",
+    "note": "高阻抗 d_w=0.99，防车体嵌入围挡"
+  },
+  "contact_margin": {
+    "value": 0.0,
+    "unit": "m",
+    "source": "assumption",
+    "ref": "tools/phys_params/contact_params.json margin=0（C3/C7 实测 margin>0 导致贴墙外推悬空）",
+    "note": "全部新增 geom margin=0"
+  },
+  "contact_condim": {
+    "value": 3,
+    "unit": "维",
+    "source": "assumption",
+    "ref": "tools/phys_params/contact_params.json condim=3",
+    "note": "法向 + 两切向摩擦"
+  },
+  "fence_rgba": {
+    "value": [0.1, 0.1, 0.11, 1.0],
+    "unit": "rgba(0~1)",
+    "source": "assumption",
+    "ref": "spec/field_spec.json field.fence_rgba（黑色钢制围挡）",
+    "note": "立柱/横梁/踢脚板/连接件用围挡近黑色；支架同色"
+  }
+}

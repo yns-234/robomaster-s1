@@ -1,0 +1,64 @@
+{
+  "rounds": [
+    {
+      "round": 1,
+      "beta": 1.0,
+      "buffer": 720,
+      "mse": 0.03163
+    },
+    {
+      "round": 2,
+      "beta": 0.86,
+      "buffer": 1440,
+      "mse": 0.0133
+    },
+    {
+      "round": 3,
+      "beta": 0.71,
+      "buffer": 2160,
+      "mse": 0.00901
+    },
+    {
+      "round": 4,
+      "beta": 0.57,
+      "buffer": 2880,
+      "mse": 0.0076
+    },
+    {
+      "round": 5,
+      "beta": 0.43,
+      "buffer": 3600,
+      "mse": 0.00784
+    },
+    {
+      "round": 6,
+      "beta": 0.29,
+      "buffer": 4320,
+      "mse": 0.00774
+    },
+    {
+      "round": 7,
+      "beta": 0.14,
+      "buffer": 5040,
+      "mse": 0.00736
+    },
+    {
+      "round": 8,
+      "beta": 0.0,
+      "buffer": 5760,
+      "mse": 0.00749
+    }
+  ],
+  "eval": {
+    "num_envs": 12,
+    "steps": 180,
+    "progress_mean_m": 1.235,
+    "progress_min_m": 0.001,
+    "err_mean_deg": 17.315,
+    "err_median_deg": 15.712,
+    "err_p95_deg": 31.479,
+    "worst_env_err_deg": 25.501,
+    "wall_hit_steps": 947,
+    "tip_events": 0
+  }
+}

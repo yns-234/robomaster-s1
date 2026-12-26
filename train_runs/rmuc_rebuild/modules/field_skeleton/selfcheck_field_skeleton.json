@@ -1,0 +1,955 @@
+{
+  "module": "field_skeleton",
+  "checks": [
+    {
+      "name": "compile_headless",
+      "pass": true,
+      "error": "",
+      "note": "MjModel.from_xml_string + mj_forward，无桌面窗口、无 GPU 渲染"
+    },
+    {
+      "name": "geom_count",
+      "expect": 10,
+      "actual": 10,
+      "pass": true,
+      "note": "4 面围挡 + 6 段灯带（2 端墙整段 + 4 长边半段）"
+    },
+    {
+      "name": "fence_bounds_fence_west",
+      "pass": true,
+      "bounds": {
+        "x": {
+          "min": -14.05,
+          "max": -14.0,
+          "expect_min": -14.05,
+          "expect_max": -14.0,
+          "pass": true
+        },
+        "y": {
+          "min": -7.55,
+          "max": 7.55,
+          "expect_min": -7.55,
+          "expect_max": 7.55,
+          "pass": true
+        },
+        "z": {
+          "min": 0.0,
+          "max": 2.4,
+          "expect_min": 0.0,
+          "expect_max": 2.4,
+          "pass": true
+        }
+      }
+    },
+    {
+      "name": "fence_bounds_fence_east",
+      "pass": true,
+      "bounds": {
+        "x": {
+          "min": 14.0,
+          "max": 14.05,
+          "expect_min": 14.0,
+          "expect_max": 14.05,
+          "pass": true
+        },
+        "y": {
+          "min": -7.55,
+          "max": 7.55,
+          "expect_min": -7.55,
+          "expect_max": 7.55,
+          "pass": true
+        },
+        "z": {
+          "min": 0.0,
+          "max": 2.4,
+          "expect_min": 0.0,
+          "expect_max": 2.4,
+          "pass": true
+        }
+      }
+    },
+    {
+      "name": "fence_bounds_fence_south",
+      "pass": true,
+      "bounds": {
+        "x": {
+          "min": -14.05,
+          "max": 14.05,
+          "expect_min": -14.05,
+          "expect_max": 14.05,
+          "pass": true
+        },
+        "y": {
+          "min": -7.55,
+          "max": -7.5,
+          "expect_min": -7.55,
+          "expect_max": -7.5,
+          "pass": true
+        },
+        "z": {
+          "min": 0.0,
+          "max": 2.4,
+          "expect_min": 0.0,
+          "expect_max": 2.4,
+          "pass": true
+        }
+      }
+    },
+    {
+      "name": "fence_bounds_fence_north",
+      "pass": true,
+      "bounds": {
+        "x": {
+          "min": -14.05,
+          "max": 14.05,
+          "expect_min": -14.05,
+          "expect_max": 14.05,
+          "pass": true
+        },
+        "y": {
+          "min": 7.5,
+          "max": 7.55,
+          "expect_min": 7.5,
+          "expect_max": 7.55,
+          "pass": true
+        },
+        "z": {
+          "min": 0.0,
+          "max": 2.4,
+          "expect_min": 0.0,
+          "expect_max": 2.4,
+          "pass": true
+        }
+      }
+    },
+    {
+      "name": "fence_inner_face_fence_west",
+      "axis": "x",
+      "side": "max",
+      "expect": -14.0,
+      "actual": -14.0,
+      "pass": true
+    },
+    {
+      "name": "fence_inner_face_fence_east",
+      "axis": "x",
+      "side": "min",
+      "expect": 14.0,
+      "actual": 14.0,
+      "pass": true
+    },
+    {
+      "name": "fence_inner_face_fence_south",
+      "axis": "y",
+      "side": "max",
+      "expect": -7.5,
+      "actual": -7.5,
+      "pass": true
+    },
+    {
+      "name": "fence_inner_face_fence_north",
+      "axis": "y",
+      "side": "min",
+      "expect": 7.5,
+      "actual": 7.5,
+      "pass": true
+    },
+    {
+      "name": "fence_grounded_fence_west",
+      "expect_z_min": 0.0,
+      "expect_z_max": 2.4,
+      "actual_z_min": 0.0,
+      "actual_z_max": 2.4,
+      "pass": true
+    },
+    {
+      "name": "fence_grounded_fence_east",
+      "expect_z_min": 0.0,
+      "expect_z_max": 2.4,
+      "actual_z_min": 0.0,
+      "actual_z_max": 2.4,
+      "pass": true
+    },
+    {
+      "name": "fence_grounded_fence_south",
+      "expect_z_min": 0.0,
+      "expect_z_max": 2.4,
+      "actual_z_min": 0.0,
+      "actual_z_max": 2.4,
+      "pass": true
+    },
+    {
+      "name": "fence_grounded_fence_north",
+      "expect_z_min": 0.0,
+      "expect_z_max": 2.4,
+      "actual_z_min": 0.0,
+      "actual_z_max": 2.4,
+      "pass": true
+    },
+    {
+      "name": "strip_bounds_lightstrip_west_red",
+      "pass": true,
+      "bounds": {
+        "x": {
+          "min": -14.02,
+          "max": -14.0,
+          "expect": [
+            -14.02,
+            -14.0
+          ],
+          "pass": true
+        },
+        "y": {
+          "min": -7.55,
+          "max": 7.55,
+          "expect": [
+            -7.55,
+            7.55
+          ],
+          "pass": true
+        },
+        "z": {
+          "min": 2.34,
+          "max": 2.4,
+          "expect": [
+            2.34,
+            2.4
+          ],
+          "pass": true
+        }
+      }
+    },
+    {
+      "name": "strip_bounds_lightstrip_east_blue",
+      "pass": true,
+      "bounds": {
+        "x": {
+          "min": 14.0,
+          "max": 14.02,
+          "expect": [
+            14.0,
+            14.02
+          ],
+          "pass": true
+        },
+        "y": {
+          "min": -7.55,
+          "max": 7.55,
+          "expect": [
+            -7.55,
+            7.55
+          ],
+          "pass": true
+        },
+        "z": {
+          "min": 2.34,
+          "max": 2.4,
+          "expect": [
+            2.34,
+            2.4
+          ],
+          "pass": true
+        }
+      }
+    },
+    {
+      "name": "strip_bounds_lightstrip_north_red",
+      "pass": true,
+      "bounds": {
+        "x": {
+          "min": -14.0,
+          "max": 0.0,
+          "expect": [
+            -14.0,
+            0.0
+          ],
+          "pass": true
+        },
+        "y": {
+          "min": 7.5,
+          "max": 7.52,
+          "expect": [
+            7.5,
+            7.52
+          ],
+          "pass": true
+        },
+        "z": {
+          "min": 2.34,
+          "max": 2.4,
+          "expect": [
+            2.34,
+            2.4
+          ],
+          "pass": true
+        }
+      }
+    },
+    {
+      "name": "strip_bounds_lightstrip_north_blue",
+      "pass": true,
+      "bounds": {
+        "x": {
+          "min": 0.0,
+          "max": 14.0,
+          "expect": [
+            0.0,
+            14.0
+          ],
+          "pass": true
+        },
+        "y": {
+          "min": 7.5,
+          "max": 7.52,
+          "expect": [
+            7.5,
+            7.52
+          ],
+          "pass": true
+        },
+        "z": {
+          "min": 2.34,
+          "max": 2.4,
+          "expect": [
+            2.34,
+            2.4
+          ],
+          "pass": true
+        }
+      }
+    },
+    {
+      "name": "strip_bounds_lightstrip_south_red",
+      "pass": true,
+      "bounds": {
+        "x": {
+          "min": -14.0,
+          "max": 0.0,
+          "expect": [
+            -14.0,
+            0.0
+          ],
+          "pass": true
+        },
+        "y": {
+          "min": -7.52,
+          "max": -7.5,
+          "expect": [
+            -7.52,
+            -7.5
+          ],
+          "pass": true
+        },
+        "z": {
+          "min": 2.34,
+          "max": 2.4,
+          "expect": [
+            2.34,
+            2.4
+          ],
+          "pass": true
+        }
+      }
+    },
+    {
+      "name": "strip_bounds_lightstrip_south_blue",
+      "pass": true,
+      "bounds": {
+        "x": {
+          "min": 0.0,
+          "max": 14.0,
+          "expect": [
+            0.0,
+            14.0
+          ],
+          "pass": true
+        },
+        "y": {
+          "min": -7.52,
+          "max": -7.5,
+          "expect": [
+            -7.52,
+            -7.5
+          ],
+          "pass": true
+        },
+        "z": {
+          "min": 2.34,
+          "max": 2.4,
+          "expect": [
+            2.34,
+            2.4
+          ],
+          "pass": true
+        }
+      }
+    },
+    {
+      "name": "strip_rgba_lightstrip_west_red",
+      "actual": [
+        0.95,
+        0.35,
+        0.1,
+        1.0
+      ],
+      "expect": [
+        0.95,
+        0.35,
+        0.1,
+        1.0
+      ],
+      "pass": true
+    },
+    {
+      "name": "strip_rgba_lightstrip_east_blue",
+      "actual": [
+        0.1,
+        0.75,
+        0.85,
+        1.0
+      ],
+      "expect": [
+        0.1,
+        0.75,
+        0.85,
+        1.0
+      ],
+      "pass": true
+    },
+    {
+      "name": "strip_rgba_lightstrip_north_red",
+      "actual": [
+        0.95,
+        0.35,
+        0.1,
+        1.0
+      ],
+      "expect": [
+        0.95,
+        0.35,
+        0.1,
+        1.0
+      ],
+      "pass": true
+    },
+    {
+      "name": "strip_rgba_lightstrip_north_blue",
+      "actual": [
+        0.1,
+        0.75,
+        0.85,
+        1.0
+      ],
+      "expect": [
+        0.1,
+        0.75,
+        0.85,
+        1.0
+      ],
+      "pass": true
+    },
+    {
+      "name": "strip_rgba_lightstrip_south_red",
+      "actual": [
+        0.95,
+        0.35,
+        0.1,
+        1.0
+      ],
+      "expect": [
+        0.95,
+        0.35,
+        0.1,
+        1.0
+      ],
+      "pass": true
+    },
+    {
+      "name": "strip_rgba_lightstrip_south_blue",
+      "actual": [
+        0.1,
+        0.75,
+        0.85,
+        1.0
+      ],
+      "expect": [
+        0.1,
+        0.75,
+        0.85,
+        1.0
+      ],
+      "pass": true
+    },
+    {
+      "name": "collision_attr_fence_west",
+      "contype": 1,
+      "conaffinity": 1,
+      "margin": 0.0,
+      "pass": true
+    },
+    {
+      "name": "collision_attr_fence_east",
+      "contype": 1,
+      "conaffinity": 1,
+      "margin": 0.0,
+      "pass": true
+    },
+    {
+      "name": "collision_attr_fence_south",
+      "contype": 1,
+      "conaffinity": 1,
+      "margin": 0.0,
+      "pass": true
+    },
+    {
+      "name": "collision_attr_fence_north",
+      "contype": 1,
+      "conaffinity": 1,
+      "margin": 0.0,
+      "pass": true
+    },
+    {
+      "name": "collision_attr_lightstrip_west_red",
+      "contype": 1,
+      "conaffinity": 1,
+      "margin": 0.0,
+      "pass": true
+    },
+    {
+      "name": "collision_attr_lightstrip_east_blue",
+      "contype": 1,
+      "conaffinity": 1,
+      "margin": 0.0,
+      "pass": true
+    },
+    {
+      "name": "collision_attr_lightstrip_north_red",
+      "contype": 1,
+      "conaffinity": 1,
+      "margin": 0.0,
+      "pass": true
+    },
+    {
+      "name": "collision_attr_lightstrip_north_blue",
+      "contype": 1,
+      "conaffinity": 1,
+      "margin": 0.0,
+      "pass": true
+    },
+    {
+      "name": "collision_attr_lightstrip_south_red",
+      "contype": 1,
+      "conaffinity": 1,
+      "margin": 0.0,
+      "pass": true
+    },
+    {
+      "name": "collision_attr_lightstrip_south_blue",
+      "contype": 1,
+      "conaffinity": 1,
+      "margin": 0.0,
+      "pass": true
+    },
+    {
+      "name": "no_floating_fence_west",
+      "z_min": 0.0,
+      "grounded": true,
+      "touches_other": true,
+      "pass": true
+    },
+    {
+      "name": "no_floating_fence_east",
+      "z_min": 0.0,
+      "grounded": true,
+      "touches_other": true,
+      "pass": true
+    },
+    {
+      "name": "no_floating_fence_south",
+      "z_min": 0.0,
+      "grounded": true,
+      "touches_other": true,
+      "pass": true
+    },
+    {
+      "name": "no_floating_fence_north",
+      "z_min": 0.0,
+      "grounded": true,
+      "touches_other": true,
+      "pass": true
+    },
+    {
+      "name": "no_floating_lightstrip_west_red",
+      "z_min": 2.34,
+      "grounded": false,
+      "touches_other": true,
+      "pass": true
+    },
+    {
+      "name": "no_floating_lightstrip_east_blue",
+      "z_min": 2.34,
+      "grounded": false,
+      "touches_other": true,
+      "pass": true
+    },
+    {
+      "name": "no_floating_lightstrip_north_red",
+      "z_min": 2.34,
+      "grounded": false,
+      "touches_other": true,
+      "pass": true
+    },
+    {
+      "name": "no_floating_lightstrip_north_blue",
+      "z_min": 2.34,
+      "grounded": false,
+      "touches_other": true,
+      "pass": true
+    },
+    {
+      "name": "no_floating_lightstrip_south_red",
+      "z_min": 2.34,
+      "grounded": false,
+      "touches_other": true,
+      "pass": true
+    },
+    {
+      "name": "no_floating_lightstrip_south_blue",
+      "z_min": 2.34,
+      "grounded": false,
+      "touches_other": true,
+      "pass": true
+    },
+    {
+      "name": "interior_clearance_fence_west",
+      "aabb_min": [
+        -14.05,
+        -7.55,
+        0.0
+      ],
+      "aabb_max": [
+        -14.0,
+        7.55,
+        2.4
+      ],
+      "intrudes_interior": false,
+      "pass": true
+    },
+    {
+      "name": "interior_clearance_fence_east",
+      "aabb_min": [
+        14.0,
+        -7.55,
+        0.0
+      ],
+      "aabb_max": [
+        14.05,
+        7.55,
+        2.4
+      ],
+      "intrudes_interior": false,
+      "pass": true
+    },
+    {
+      "name": "interior_clearance_fence_south",
+      "aabb_min": [
+        -14.05,
+        -7.55,
+        0.0
+      ],
+      "aabb_max": [
+        14.05,
+        -7.5,
+        2.4
+      ],
+      "intrudes_interior": false,
+      "pass": true
+    },
+    {
+      "name": "interior_clearance_fence_north",
+      "aabb_min": [
+        -14.05,
+        7.5,
+        0.0
+      ],
+      "aabb_max": [
+        14.05,
+        7.55,
+        2.4
+      ],
+      "intrudes_interior": false,
+      "pass": true
+    },
+    {
+      "name": "interior_clearance_lightstrip_west_red",
+      "aabb_min": [
+        -14.02,
+        -7.55,
+        2.34
+      ],
+      "aabb_max": [
+        -14.0,
+        7.55,
+        2.4
+      ],
+      "intrudes_interior": false,
+      "pass": true
+    },
+    {
+      "name": "interior_clearance_lightstrip_east_blue",
+      "aabb_min": [
+        14.0,
+        -7.55,
+        2.34
+      ],
+      "aabb_max": [
+        14.02,
+        7.55,
+        2.4
+      ],
+      "intrudes_interior": false,
+      "pass": true
+    },
+    {
+      "name": "interior_clearance_lightstrip_north_red",
+      "aabb_min": [
+        -14.0,
+        7.5,
+        2.34
+      ],
+      "aabb_max": [
+        0.0,
+        7.52,
+        2.4
+      ],
+      "intrudes_interior": false,
+      "pass": true
+    },
+    {
+      "name": "interior_clearance_lightstrip_north_blue",
+      "aabb_min": [
+        0.0,
+        7.5,
+        2.34
+      ],
+      "aabb_max": [
+        14.0,
+        7.52,
+        2.4
+      ],
+      "intrudes_interior": false,
+      "pass": true
+    },
+    {
+      "name": "interior_clearance_lightstrip_south_red",
+      "aabb_min": [
+        -14.0,
+        -7.52,
+        2.34
+      ],
+      "aabb_max": [
+        0.0,
+        -7.5,
+        2.4
+      ],
+      "intrudes_interior": false,
+      "pass": true
+    },
+    {
+      "name": "interior_clearance_lightstrip_south_blue",
+      "aabb_min": [
+        0.0,
+        -7.52,
+        2.34
+      ],
+      "aabb_max": [
+        14.0,
+        -7.5,
+        2.4
+      ],
+      "intrudes_interior": false,
+      "pass": true
+    },
+    {
+      "name": "lights_only_light_tag",
+      "count": 3,
+      "pass": true,
+      "note": "氛围光仅 MuJoCo <light>，不参与碰撞；无发光几何体冒充灯光"
+    },
+    {
+      "name": "start_zone_paint_only",
+      "emitted_geoms": 0,
+      "pass": true,
+      "note": "start_zone_red/blue paint_only=true；框线由 ground_paint 模块地面贴图提供"
+    }
+  ],
+  "geoms": [
+    {
+      "name": "fence_west",
+      "contype": 1,
+      "conaffinity": 1,
+      "margin": 0.0,
+      "aabb_min": [
+        -14.05,
+        -7.55,
+        0.0
+      ],
+      "aabb_max": [
+        -14.0,
+        7.55,
+        2.4
+      ]
+    },
+    {
+      "name": "fence_east",
+      "contype": 1,
+      "conaffinity": 1,
+      "margin": 0.0,
+      "aabb_min": [
+        14.0,
+        -7.55,
+        0.0
+      ],
+      "aabb_max": [
+        14.05,
+        7.55,
+        2.4
+      ]
+    },
+    {
+      "name": "fence_south",
+      "contype": 1,
+      "conaffinity": 1,
+      "margin": 0.0,
+      "aabb_min": [
+        -14.05,
+        -7.55,
+        0.0
+      ],
+      "aabb_max": [
+        14.05,
+        -7.5,
+        2.4
+      ]
+    },
+    {
+      "name": "fence_north",
+      "contype": 1,
+      "conaffinity": 1,
+      "margin": 0.0,
+      "aabb_min": [
+        -14.05,
+        7.5,
+        0.0
+      ],
+      "aabb_max": [
+        14.05,
+        7.55,
+        2.4
+      ]
+    },
+    {
+      "name": "lightstrip_west_red",
+      "contype": 1,
+      "conaffinity": 1,
+      "margin": 0.0,
+      "aabb_min": [
+        -14.02,
+        -7.55,
+        2.34
+      ],
+      "aabb_max": [
+        -14.0,
+        7.55,
+        2.4
+      ]
+    },
+    {
+      "name": "lightstrip_east_blue",
+      "contype": 1,
+      "conaffinity": 1,
+      "margin": 0.0,
+      "aabb_min": [
+        14.0,
+        -7.55,
+        2.34
+      ],
+      "aabb_max": [
+        14.02,
+        7.55,
+        2.4
+      ]
+    },
+    {
+      "name": "lightstrip_north_red",
+      "contype": 1,
+      "conaffinity": 1,
+      "margin": 0.0,
+      "aabb_min": [
+        -14.0,
+        7.5,
+        2.34
+      ],
+      "aabb_max": [
+        0.0,
+        7.52,
+        2.4
+      ]
+    },
+    {
+      "name": "lightstrip_north_blue",
+      "contype": 1,
+      "conaffinity": 1,
+      "margin": 0.0,
+      "aabb_min": [
+        0.0,
+        7.5,
+        2.34
+      ],
+      "aabb_max": [
+        14.0,
+        7.52,
+        2.4
+      ]
+    },
+    {
+      "name": "lightstrip_south_red",
+      "contype": 1,
+      "conaffinity": 1,
+      "margin": 0.0,
+      "aabb_min": [
+        -14.0,
+        -7.52,
+        2.34
+      ],
+      "aabb_max": [
+        0.0,
+        -7.5,
+        2.4
+      ]
+    },
+    {
+      "name": "lightstrip_south_blue",
+      "contype": 1,
+      "conaffinity": 1,
+      "margin": 0.0,
+      "aabb_min": [
+        0.0,
+        -7.52,
+        2.34
+      ],
+      "aabb_max": [
+        14.0,
+        -7.5,
+        2.4
+      ]
+    }
+  ],
+  "lights": [
+    "    <light name=\"skeleton_light_main\" pos=\"0 0 12\" dir=\"0 0 -1\" diffuse=\"0.85 0.85 0.85\" specular=\"0.1 0.1 0.1\"/>",
+    "    <light name=\"skeleton_light_red\" pos=\"-12 0 5\" dir=\"1 0 -0.4\" diffuse=\"0.55 0.18 0.12\" specular=\"0.1 0.1 0.1\"/>",
+    "    <light name=\"skeleton_light_blue\" pos=\"12 0 5\" dir=\"-1 0 -0.4\" diffuse=\"0.12 0.45 0.55\" specular=\"0.1 0.1 0.1\"/>"
+  ],
+  "ngeom_entity": 10,
+  "pass": true
+}

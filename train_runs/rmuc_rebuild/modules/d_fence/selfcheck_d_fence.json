@@ -1,0 +1,2949 @@
+{
+  "module": "d_fence",
+  "module_path": "D:\\robomaster project\\train_runs\\rmuc_rebuild\\modules\\d_fence\\module_d_fence.py",
+  "modules_used": [
+    "central_high",
+    "field_skeleton",
+    "ground_paint",
+    "structures",
+    "trap_road",
+    "d_light",
+    "d_structures",
+    "d_fence"
+  ],
+  "n_geom_total": 234,
+  "n_geom_existing": 122,
+  "n_new_geoms": 112,
+  "new_geom_names": [
+    "dfence_post_east_00_s0",
+    "dfence_post_east_00_s1",
+    "dfence_post_east_01_s0",
+    "dfence_post_east_01_s1",
+    "dfence_post_east_02_s0",
+    "dfence_post_east_02_s1",
+    "dfence_post_east_03_s0",
+    "dfence_post_east_03_s1",
+    "dfence_post_north_00_s0",
+    "dfence_post_north_00_s1",
+    "dfence_post_north_00_s2",
+    "dfence_post_north_01_s0",
+    "dfence_post_north_01_s1",
+    "dfence_post_north_01_s2",
+    "dfence_post_north_02_s0",
+    "dfence_post_north_02_s1",
+    "dfence_post_north_02_s2",
+    "dfence_post_north_03_s0",
+    "dfence_post_north_03_s1",
+    "dfence_post_north_03_s2",
+    "dfence_post_north_04_s0",
+    "dfence_post_north_04_s1",
+    "dfence_post_north_04_s2",
+    "dfence_post_north_05_s0",
+    "dfence_post_north_05_s1",
+    "dfence_post_north_05_s2",
+    "dfence_post_north_06_s0",
+    "dfence_post_north_06_s1",
+    "dfence_post_north_06_s2",
+    "dfence_post_north_07_s0",
+    "dfence_post_north_07_s1",
+    "dfence_post_north_07_s2",
+    "dfence_post_north_08_s0",
+    "dfence_post_north_08_s1",
+    "dfence_post_north_08_s2",
+    "dfence_post_north_09_s0",
+    "dfence_post_north_09_s1",
+    "dfence_post_north_09_s2",
+    "dfence_post_north_10_s0",
+    "dfence_post_north_10_s1",
+    "dfence_post_north_10_s2",
+    "dfence_post_north_11_s0",
+    "dfence_post_north_11_s1",
+    "dfence_post_north_11_s2",
+    "dfence_post_north_12_s0",
+    "dfence_post_north_12_s1",
+    "dfence_post_north_12_s2",
+    "dfence_post_north_13_s0",
+    "dfence_post_north_13_s1",
+    "dfence_post_north_13_s2",
+    "dfence_post_south_00_s0",
+    "dfence_post_south_00_s1",
+    "dfence_post_south_00_s2",
+    "dfence_post_south_01_s0",
+    "dfence_post_south_01_s1",
+    "dfence_post_south_01_s2",
+    "dfence_post_south_02_s0",
+    "dfence_post_south_02_s1",
+    "dfence_post_south_02_s2",
+    "dfence_post_south_03_s0",
+    "dfence_post_south_03_s1",
+    "dfence_post_south_03_s2",
+    "dfence_post_south_04_s0",
+    "dfence_post_south_04_s1",
+    "dfence_post_south_04_s2",
+    "dfence_post_south_05_s0",
+    "dfence_post_south_05_s1",
+    "dfence_post_south_05_s2",
+    "dfence_post_south_06_s0",
+    "dfence_post_south_06_s1",
+    "dfence_post_south_06_s2",
+    "dfence_post_south_07_s0",
+    "dfence_post_south_07_s1",
+    "dfence_post_south_07_s2",
+    "dfence_post_south_08_s0",
+    "dfence_post_south_08_s1",
+    "dfence_post_south_08_s2",
+    "dfence_post_south_09_s0",
+    "dfence_post_south_09_s1",
+    "dfence_post_south_09_s2",
+    "dfence_post_south_10_s0",
+    "dfence_post_south_10_s1",
+    "dfence_post_south_10_s2",
+    "dfence_post_south_11_s0",
+    "dfence_post_south_11_s1",
+    "dfence_post_south_11_s2",
+    "dfence_post_south_12_s0",
+    "dfence_post_south_12_s1",
+    "dfence_post_south_12_s2",
+    "dfence_post_south_13_s0",
+    "dfence_post_south_13_s1",
+    "dfence_post_south_13_s2",
+    "dfence_post_west_00_s0",
+    "dfence_post_west_00_s1",
+    "dfence_post_west_01_s0",
+    "dfence_post_west_01_s1",
+    "dfence_post_west_02_s0",
+    "dfence_post_west_02_s1",
+    "dfence_post_west_03_s0",
+    "dfence_post_west_03_s1",
+    "dfence_rail_bot_east_00",
+    "dfence_rail_bot_east_01",
+    "dfence_rail_bot_north_00",
+    "dfence_rail_bot_south_00",
+    "dfence_rail_bot_west_00",
+    "dfence_rail_bot_west_01",
+    "dfence_rail_mid_east_00",
+    "dfence_rail_mid_east_01",
+    "dfence_rail_mid_north_00",
+    "dfence_rail_mid_south_00",
+    "dfence_rail_mid_west_00",
+    "dfence_rail_mid_west_01"
+  ],
+  "n_lights": 7,
+  "declarations_file": null,
+  "checks": {
+    "C9_existing_field_untouched": {
+      "pass": true,
+      "changed": []
+    },
+    "C7_naming": {
+      "pass": true,
+      "required_prefix": "dfence_",
+      "bad_names": [],
+      "n_new_geoms": 112
+    },
+    "C1_collision": {
+      "pass": true,
+      "bad": [],
+      "snapshot": {
+        "dfence_post_east_00_s0": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ]
+        },
+        "dfence_post_east_00_s1": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ]
+        },
+        "dfence_post_east_01_s0": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ]
+        },
+        "dfence_post_east_01_s1": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ]
+        },
+        "dfence_post_east_02_s0": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ]
+        },
+        "dfence_post_east_02_s1": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ]
+        },
+        "dfence_post_east_03_s0": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ]
+        },
+        "dfence_post_east_03_s1": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ]
+        },
+        "dfence_post_north_00_s0": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ]
+        },
+        "dfence_post_north_00_s1": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ]
+        },
+        "dfence_post_north_00_s2": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ]
+        },
+        "dfence_post_north_01_s0": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ]
+        },
+        "dfence_post_north_01_s1": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ]
+        },
+        "dfence_post_north_01_s2": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ]
+        },
+        "dfence_post_north_02_s0": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ]
+        },
+        "dfence_post_north_02_s1": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ]
+        },
+        "dfence_post_north_02_s2": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ]
+        },
+        "dfence_post_north_03_s0": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ]
+        },
+        "dfence_post_north_03_s1": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ]
+        },
+        "dfence_post_north_03_s2": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ]
+        },
+        "dfence_post_north_04_s0": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ]
+        },
+        "dfence_post_north_04_s1": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ]
+        },
+        "dfence_post_north_04_s2": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ]
+        },
+        "dfence_post_north_05_s0": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ]
+        },
+        "dfence_post_north_05_s1": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ]
+        },
+        "dfence_post_north_05_s2": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ]
+        },
+        "dfence_post_north_06_s0": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ]
+        },
+        "dfence_post_north_06_s1": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ]
+        },
+        "dfence_post_north_06_s2": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ]
+        },
+        "dfence_post_north_07_s0": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ]
+        },
+        "dfence_post_north_07_s1": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ]
+        },
+        "dfence_post_north_07_s2": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ]
+        },
+        "dfence_post_north_08_s0": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ]
+        },
+        "dfence_post_north_08_s1": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ]
+        },
+        "dfence_post_north_08_s2": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ]
+        },
+        "dfence_post_north_09_s0": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ]
+        },
+        "dfence_post_north_09_s1": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ]
+        },
+        "dfence_post_north_09_s2": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ]
+        },
+        "dfence_post_north_10_s0": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ]
+        },
+        "dfence_post_north_10_s1": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ]
+        },
+        "dfence_post_north_10_s2": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ]
+        },
+        "dfence_post_north_11_s0": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ]
+        },
+        "dfence_post_north_11_s1": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ]
+        },
+        "dfence_post_north_11_s2": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ]
+        },
+        "dfence_post_north_12_s0": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ]
+        },
+        "dfence_post_north_12_s1": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ]
+        },
+        "dfence_post_north_12_s2": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ]
+        },
+        "dfence_post_north_13_s0": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ]
+        },
+        "dfence_post_north_13_s1": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ]
+        },
+        "dfence_post_north_13_s2": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ]
+        },
+        "dfence_post_south_00_s0": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ]
+        },
+        "dfence_post_south_00_s1": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ]
+        },
+        "dfence_post_south_00_s2": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ]
+        },
+        "dfence_post_south_01_s0": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ]
+        },
+        "dfence_post_south_01_s1": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ]
+        },
+        "dfence_post_south_01_s2": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ]
+        },
+        "dfence_post_south_02_s0": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ]
+        },
+        "dfence_post_south_02_s1": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ]
+        },
+        "dfence_post_south_02_s2": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ]
+        },
+        "dfence_post_south_03_s0": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ]
+        },
+        "dfence_post_south_03_s1": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ]
+        },
+        "dfence_post_south_03_s2": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ]
+        },
+        "dfence_post_south_04_s0": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ]
+        },
+        "dfence_post_south_04_s1": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ]
+        },
+        "dfence_post_south_04_s2": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ]
+        },
+        "dfence_post_south_05_s0": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ]
+        },
+        "dfence_post_south_05_s1": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ]
+        },
+        "dfence_post_south_05_s2": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ]
+        },
+        "dfence_post_south_06_s0": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ]
+        },
+        "dfence_post_south_06_s1": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ]
+        },
+        "dfence_post_south_06_s2": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ]
+        },
+        "dfence_post_south_07_s0": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ]
+        },
+        "dfence_post_south_07_s1": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ]
+        },
+        "dfence_post_south_07_s2": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ]
+        },
+        "dfence_post_south_08_s0": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ]
+        },
+        "dfence_post_south_08_s1": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ]
+        },
+        "dfence_post_south_08_s2": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ]
+        },
+        "dfence_post_south_09_s0": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ]
+        },
+        "dfence_post_south_09_s1": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ]
+        },
+        "dfence_post_south_09_s2": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ]
+        },
+        "dfence_post_south_10_s0": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ]
+        },
+        "dfence_post_south_10_s1": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ]
+        },
+        "dfence_post_south_10_s2": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ]
+        },
+        "dfence_post_south_11_s0": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ]
+        },
+        "dfence_post_south_11_s1": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ]
+        },
+        "dfence_post_south_11_s2": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ]
+        },
+        "dfence_post_south_12_s0": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ]
+        },
+        "dfence_post_south_12_s1": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ]
+        },
+        "dfence_post_south_12_s2": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ]
+        },
+        "dfence_post_south_13_s0": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ]
+        },
+        "dfence_post_south_13_s1": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ]
+        },
+        "dfence_post_south_13_s2": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ]
+        },
+        "dfence_post_west_00_s0": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ]
+        },
+        "dfence_post_west_00_s1": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ]
+        },
+        "dfence_post_west_01_s0": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ]
+        },
+        "dfence_post_west_01_s1": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ]
+        },
+        "dfence_post_west_02_s0": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ]
+        },
+        "dfence_post_west_02_s1": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ]
+        },
+        "dfence_post_west_03_s0": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ]
+        },
+        "dfence_post_west_03_s1": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ]
+        },
+        "dfence_rail_bot_east_00": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ]
+        },
+        "dfence_rail_bot_east_01": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ]
+        },
+        "dfence_rail_bot_north_00": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ]
+        },
+        "dfence_rail_bot_south_00": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ]
+        },
+        "dfence_rail_bot_west_00": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ]
+        },
+        "dfence_rail_bot_west_01": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ]
+        },
+        "dfence_rail_mid_east_00": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ]
+        },
+        "dfence_rail_mid_east_01": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ]
+        },
+        "dfence_rail_mid_north_00": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ]
+        },
+        "dfence_rail_mid_south_00": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ]
+        },
+        "dfence_rail_mid_west_00": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ]
+        },
+        "dfence_rail_mid_west_01": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ]
+        }
+      }
+    },
+    "C2_envelope": {
+      "pass": true,
+      "envelope": {
+        "x": 14.17,
+        "y": 7.67,
+        "zmax": 4.0
+      },
+      "bad": []
+    },
+    "C3_support": {
+      "pass": true,
+      "floating": []
+    },
+    "C4_keep_clear": {
+      "pass": true,
+      "zones": [
+        {
+          "name": "Z1_north_corridor",
+          "lo": [
+            -12.2,
+            6.55,
+            0.0
+          ],
+          "hi": [
+            12.2,
+            7.45,
+            0.6
+          ]
+        },
+        {
+          "name": "Z2_south_corridor",
+          "lo": [
+            -12.2,
+            -7.45,
+            0.0
+          ],
+          "hi": [
+            12.2,
+            -6.55,
+            0.6
+          ]
+        }
+      ],
+      "hits": []
+    },
+    "C5_no_overlap": {
+      "pass": true,
+      "overlaps": [],
+      "declared_surface_mounts": []
+    },
+    "C6_narrow_gap": {
+      "pass": true,
+      "fail_pairs": [],
+      "warn_pairs": [
+        {
+          "a": "dfence_post_east_00_s0",
+          "b": "dfence_post_east_00_s1",
+          "gap_m": 0.08,
+          "approximate": false
+        },
+        {
+          "a": "dfence_post_east_01_s0",
+          "b": "dfence_post_east_01_s1",
+          "gap_m": 0.08,
+          "approximate": false
+        },
+        {
+          "a": "dfence_post_east_02_s0",
+          "b": "dfence_post_east_02_s1",
+          "gap_m": 0.08,
+          "approximate": false
+        },
+        {
+          "a": "dfence_post_east_03_s0",
+          "b": "dfence_post_east_03_s1",
+          "gap_m": 0.08,
+          "approximate": false
+        },
+        {
+          "a": "dfence_post_north_00_s0",
+          "b": "dfence_post_north_00_s1",
+          "gap_m": 0.06,
+          "approximate": false
+        },
+        {
+          "a": "dfence_post_north_00_s1",
+          "b": "dfence_post_north_00_s2",
+          "gap_m": 0.08,
+          "approximate": false
+        },
+        {
+          "a": "dfence_post_north_01_s0",
+          "b": "dfence_post_north_01_s1",
+          "gap_m": 0.06,
+          "approximate": false
+        },
+        {
+          "a": "dfence_post_north_01_s1",
+          "b": "dfence_post_north_01_s2",
+          "gap_m": 0.08,
+          "approximate": false
+        },
+        {
+          "a": "dfence_post_north_02_s0",
+          "b": "dfence_post_north_02_s1",
+          "gap_m": 0.06,
+          "approximate": false
+        },
+        {
+          "a": "dfence_post_north_02_s1",
+          "b": "dfence_post_north_02_s2",
+          "gap_m": 0.08,
+          "approximate": false
+        },
+        {
+          "a": "dfence_post_north_03_s0",
+          "b": "dfence_post_north_03_s1",
+          "gap_m": 0.06,
+          "approximate": false
+        },
+        {
+          "a": "dfence_post_north_03_s1",
+          "b": "dfence_post_north_03_s2",
+          "gap_m": 0.08,
+          "approximate": false
+        },
+        {
+          "a": "dfence_post_north_04_s0",
+          "b": "dfence_post_north_04_s1",
+          "gap_m": 0.06,
+          "approximate": false
+        },
+        {
+          "a": "dfence_post_north_04_s1",
+          "b": "dfence_post_north_04_s2",
+          "gap_m": 0.08,
+          "approximate": false
+        },
+        {
+          "a": "dfence_post_north_05_s0",
+          "b": "dfence_post_north_05_s1",
+          "gap_m": 0.06,
+          "approximate": false
+        },
+        {
+          "a": "dfence_post_north_05_s1",
+          "b": "dfence_post_north_05_s2",
+          "gap_m": 0.08,
+          "approximate": false
+        },
+        {
+          "a": "dfence_post_north_06_s0",
+          "b": "dfence_post_north_06_s1",
+          "gap_m": 0.06,
+          "approximate": false
+        },
+        {
+          "a": "dfence_post_north_06_s1",
+          "b": "dfence_post_north_06_s2",
+          "gap_m": 0.08,
+          "approximate": false
+        },
+        {
+          "a": "dfence_post_north_07_s0",
+          "b": "dfence_post_north_07_s1",
+          "gap_m": 0.06,
+          "approximate": false
+        },
+        {
+          "a": "dfence_post_north_07_s1",
+          "b": "dfence_post_north_07_s2",
+          "gap_m": 0.08,
+          "approximate": false
+        },
+        {
+          "a": "dfence_post_north_08_s0",
+          "b": "dfence_post_north_08_s1",
+          "gap_m": 0.06,
+          "approximate": false
+        },
+        {
+          "a": "dfence_post_north_08_s1",
+          "b": "dfence_post_north_08_s2",
+          "gap_m": 0.08,
+          "approximate": false
+        },
+        {
+          "a": "dfence_post_north_09_s0",
+          "b": "dfence_post_north_09_s1",
+          "gap_m": 0.06,
+          "approximate": false
+        },
+        {
+          "a": "dfence_post_north_09_s1",
+          "b": "dfence_post_north_09_s2",
+          "gap_m": 0.08,
+          "approximate": false
+        },
+        {
+          "a": "dfence_post_north_10_s0",
+          "b": "dfence_post_north_10_s1",
+          "gap_m": 0.06,
+          "approximate": false
+        },
+        {
+          "a": "dfence_post_north_10_s1",
+          "b": "dfence_post_north_10_s2",
+          "gap_m": 0.08,
+          "approximate": false
+        },
+        {
+          "a": "dfence_post_north_11_s0",
+          "b": "dfence_post_north_11_s1",
+          "gap_m": 0.06,
+          "approximate": false
+        },
+        {
+          "a": "dfence_post_north_11_s1",
+          "b": "dfence_post_north_11_s2",
+          "gap_m": 0.08,
+          "approximate": false
+        },
+        {
+          "a": "dfence_post_north_12_s0",
+          "b": "dfence_post_north_12_s1",
+          "gap_m": 0.06,
+          "approximate": false
+        },
+        {
+          "a": "dfence_post_north_12_s1",
+          "b": "dfence_post_north_12_s2",
+          "gap_m": 0.08,
+          "approximate": false
+        },
+        {
+          "a": "dfence_post_north_13_s0",
+          "b": "dfence_post_north_13_s1",
+          "gap_m": 0.06,
+          "approximate": false
+        },
+        {
+          "a": "dfence_post_north_13_s1",
+          "b": "dfence_post_north_13_s2",
+          "gap_m": 0.08,
+          "approximate": false
+        },
+        {
+          "a": "dfence_post_south_00_s0",
+          "b": "dfence_post_south_00_s1",
+          "gap_m": 0.06,
+          "approximate": false
+        },
+        {
+          "a": "dfence_post_south_00_s1",
+          "b": "dfence_post_south_00_s2",
+          "gap_m": 0.08,
+          "approximate": false
+        },
+        {
+          "a": "dfence_post_south_01_s0",
+          "b": "dfence_post_south_01_s1",
+          "gap_m": 0.06,
+          "approximate": false
+        },
+        {
+          "a": "dfence_post_south_01_s1",
+          "b": "dfence_post_south_01_s2",
+          "gap_m": 0.08,
+          "approximate": false
+        },
+        {
+          "a": "dfence_post_south_02_s0",
+          "b": "dfence_post_south_02_s1",
+          "gap_m": 0.06,
+          "approximate": false
+        },
+        {
+          "a": "dfence_post_south_02_s1",
+          "b": "dfence_post_south_02_s2",
+          "gap_m": 0.08,
+          "approximate": false
+        },
+        {
+          "a": "dfence_post_south_03_s0",
+          "b": "dfence_post_south_03_s1",
+          "gap_m": 0.06,
+          "approximate": false
+        },
+        {
+          "a": "dfence_post_south_03_s1",
+          "b": "dfence_post_south_03_s2",
+          "gap_m": 0.08,
+          "approximate": false
+        },
+        {
+          "a": "dfence_post_south_04_s0",
+          "b": "dfence_post_south_04_s1",
+          "gap_m": 0.06,
+          "approximate": false
+        },
+        {
+          "a": "dfence_post_south_04_s1",
+          "b": "dfence_post_south_04_s2",
+          "gap_m": 0.08,
+          "approximate": false
+        },
+        {
+          "a": "dfence_post_south_05_s0",
+          "b": "dfence_post_south_05_s1",
+          "gap_m": 0.06,
+          "approximate": false
+        },
+        {
+          "a": "dfence_post_south_05_s1",
+          "b": "dfence_post_south_05_s2",
+          "gap_m": 0.08,
+          "approximate": false
+        },
+        {
+          "a": "dfence_post_south_06_s0",
+          "b": "dfence_post_south_06_s1",
+          "gap_m": 0.06,
+          "approximate": false
+        },
+        {
+          "a": "dfence_post_south_06_s1",
+          "b": "dfence_post_south_06_s2",
+          "gap_m": 0.08,
+          "approximate": false
+        },
+        {
+          "a": "dfence_post_south_07_s0",
+          "b": "dfence_post_south_07_s1",
+          "gap_m": 0.06,
+          "approximate": false
+        },
+        {
+          "a": "dfence_post_south_07_s1",
+          "b": "dfence_post_south_07_s2",
+          "gap_m": 0.08,
+          "approximate": false
+        },
+        {
+          "a": "dfence_post_south_08_s0",
+          "b": "dfence_post_south_08_s1",
+          "gap_m": 0.06,
+          "approximate": false
+        },
+        {
+          "a": "dfence_post_south_08_s1",
+          "b": "dfence_post_south_08_s2",
+          "gap_m": 0.08,
+          "approximate": false
+        },
+        {
+          "a": "dfence_post_south_09_s0",
+          "b": "dfence_post_south_09_s1",
+          "gap_m": 0.06,
+          "approximate": false
+        },
+        {
+          "a": "dfence_post_south_09_s1",
+          "b": "dfence_post_south_09_s2",
+          "gap_m": 0.08,
+          "approximate": false
+        },
+        {
+          "a": "dfence_post_south_10_s0",
+          "b": "dfence_post_south_10_s1",
+          "gap_m": 0.06,
+          "approximate": false
+        },
+        {
+          "a": "dfence_post_south_10_s1",
+          "b": "dfence_post_south_10_s2",
+          "gap_m": 0.08,
+          "approximate": false
+        },
+        {
+          "a": "dfence_post_south_11_s0",
+          "b": "dfence_post_south_11_s1",
+          "gap_m": 0.06,
+          "approximate": false
+        },
+        {
+          "a": "dfence_post_south_11_s1",
+          "b": "dfence_post_south_11_s2",
+          "gap_m": 0.08,
+          "approximate": false
+        },
+        {
+          "a": "dfence_post_south_12_s0",
+          "b": "dfence_post_south_12_s1",
+          "gap_m": 0.06,
+          "approximate": false
+        },
+        {
+          "a": "dfence_post_south_12_s1",
+          "b": "dfence_post_south_12_s2",
+          "gap_m": 0.08,
+          "approximate": false
+        },
+        {
+          "a": "dfence_post_south_13_s0",
+          "b": "dfence_post_south_13_s1",
+          "gap_m": 0.06,
+          "approximate": false
+        },
+        {
+          "a": "dfence_post_south_13_s1",
+          "b": "dfence_post_south_13_s2",
+          "gap_m": 0.08,
+          "approximate": false
+        },
+        {
+          "a": "dfence_post_west_00_s0",
+          "b": "dfence_post_west_00_s1",
+          "gap_m": 0.08,
+          "approximate": false
+        },
+        {
+          "a": "dfence_post_west_01_s0",
+          "b": "dfence_post_west_01_s1",
+          "gap_m": 0.08,
+          "approximate": false
+        },
+        {
+          "a": "dfence_post_west_02_s0",
+          "b": "dfence_post_west_02_s1",
+          "gap_m": 0.08,
+          "approximate": false
+        },
+        {
+          "a": "dfence_post_west_03_s0",
+          "b": "dfence_post_west_03_s1",
+          "gap_m": 0.08,
+          "approximate": false
+        }
+      ],
+      "note": "warn_pairs must each be justified in the module report"
+    },
+    "C8_meshes": {
+      "pass": true,
+      "meshes": []
+    }
+  },
+  "verdict": "PASS"
+}

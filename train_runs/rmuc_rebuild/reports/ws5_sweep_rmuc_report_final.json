@@ -1,0 +1,96 @@
+{
+  "generated": "2026-12-23T01:44:05",
+  "config": {
+    "student_ckpt": "train_runs/student_v9_latency/student_best.pt",
+    "encoder_ckpt": "D:\\robomaster project\\exports\\robomaster_world_track\\appearance_encoder\\encoder.pt",
+    "out_report": "train_runs/rmuc_rebuild/reports/ws5_sweep_rmuc_report_final.json",
+    "shot_dir": "train_runs/rmuc_rebuild/shots_final",
+    "scenes": [
+      101,
+      102,
+      103
+    ],
+    "num_envs": 8,
+    "steps": 300,
+    "seed": 2026,
+    "device": "cuda:0",
+    "motor_dr": true,
+    "camera_dr": true,
+    "visual_dr": true,
+    "sensor_dr": true,
+    "bg_dr": true,
+    "bg_mode": null
+  },
+  "scenes": {
+    "s101": {
+      "scene_id": 101,
+      "num_envs": 8,
+      "steps": 300,
+      "progress_mean_m": 5.29,
+      "progress_min_m": 4.789,
+      "err_mean_deg": 77.521,
+      "err_median_deg": 78.118,
+      "err_p95_deg": 127.186,
+      "worst_env_err_deg": 117.898,
+      "wall_hit_steps": 0,
+      "tip_events": 0,
+      "fail_events": 0,
+      "envs_failed": 0,
+      "first_fail_step_mean": null,
+      "shot": "train_runs\\rmuc_rebuild\\shots_final\\sweep_v2_s101.png"
+    },
+    "s102": {
+      "scene_id": 102,
+      "num_envs": 8,
+      "steps": 300,
+      "progress_mean_m": 0.988,
+      "progress_min_m": 0.553,
+      "err_mean_deg": 108.28,
+      "err_median_deg": 127.205,
+      "err_p95_deg": 127.26,
+      "worst_env_err_deg": 119.724,
+      "wall_hit_steps": 0,
+      "tip_events": 0,
+      "fail_events": 0,
+      "envs_failed": 0,
+      "first_fail_step_mean": null,
+      "shot": "train_runs\\rmuc_rebuild\\shots_final\\sweep_v2_s102.png"
+    },
+    "s103": {
+      "scene_id": 103,
+      "num_envs": 8,
+      "steps": 300,
+      "progress_mean_m": 4.464,
+      "progress_min_m": 4.03,
+      "err_mean_deg": 75.988,
+      "err_median_deg": 78.056,
+      "err_p95_deg": 127.18,
+      "worst_env_err_deg": 111.659,
+      "wall_hit_steps": 0,
+      "tip_events": 0,
+      "fail_events": 0,
+      "envs_failed": 0,
+      "first_fail_step_mean": null,
+      "shot": "train_runs\\rmuc_rebuild\\shots_final\\sweep_v2_s103.png"
+    }
+  },
+  "means_across_scenes": {
+    "progress_mean_m": 3.581,
+    "progress_min_m": 3.124,
+    "err_mean_deg": 87.263,
+    "err_median_deg": 94.46,
+    "err_p95_deg": 127.209,
+    "worst_env_err_deg": 116.427,
+    "wall_hit_steps": 0.0,
+    "tip_events": 0.0,
+    "fail_events": 0.0,
+    "envs_failed": 0.0
+  },
+  "worst_scene": {
+    "id": "s102",
+    "scene_id": 102,
+    "worst_env_err_deg": 119.724,
+    "err_mean_deg": 108.28,
+    "reason": "maximum worst_env_err_deg across swept scenes"
+  }
+}

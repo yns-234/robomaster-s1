@@ -1,0 +1,241 @@
+{
+  "_meta": {
+    "module": "central_high（中央高地 + 高地隧道 + 大资源岛）",
+    "season": "RMUC 2025（规则手册 V2.1.0）",
+    "coord": "原点=战场中心, +x=蓝方, -x=红方, +y=宽边, z上, 地面 z=0, 单位米",
+    "source_legend": "official = 手册正文/图纸给定；assumption = 手册未给数值，按参考图比例/工程经验设定，待官方断面图复核。"
+  },
+  "central_high/size_xy[0]": {
+    "value": 8.93,
+    "unit": "m",
+    "source": "official",
+    "ref": "2025 §4.3.2 图4-29 中央高地平面图：平台长向 8930 mm（2026 图4-29 为 9939 mm，本场地不采用）"
+  },
+  "central_high/size_xy[1]": {
+    "value": 7.74,
+    "unit": "m",
+    "source": "official",
+    "ref": "2025 图4-29：平台宽向 7740 mm（2026 图4-29 为 7700 mm）"
+  },
+  "central_high/height": {
+    "value": 0.4,
+    "unit": "m",
+    "source": "official",
+    "ref": "2025 图4-29 断面：平台高度 350–400 mm，取 400 mm"
+  },
+  "central_high/center[0]": {
+    "value": 0.0,
+    "unit": "m",
+    "source": "assumption",
+    "note": "手册为半场图纸，全场中心坐标按对称约定放置",
+    "ref": "spec/field_spec_sources.json modules/central_high/center[0]"
+  },
+  "central_high/center[1]": {
+    "value": 0.0,
+    "unit": "m",
+    "source": "assumption",
+    "note": "同上，坐标原点按 _meta.coord 约定",
+    "ref": "spec/field_spec_sources.json modules/central_high/center[1]"
+  },
+  "central_high/ramp_angle_deg": {
+    "value": 10.5,
+    "unit": "deg",
+    "source": "assumption",
+    "note": "spec 取 10.5°；手册断面坡角未在合并版 JSON 中逐条复刻，待图4-29 断面复核",
+    "ref": "spec/field_spec_sources.json modules/central_high/ramp_angle_deg"
+  },
+  "central_high/ramps[0]/width": {
+    "value": 1.6,
+    "unit": "m",
+    "source": "assumption",
+    "note": "坡道宽度手册未给定值，按隧道净宽与平台宽度比例取 1.600 m",
+    "ref": "spec/field_spec_sources.json modules/central_high/ramps[0]/width"
+  },
+  "central_high/ramps[1]/width": {
+    "value": 1.6,
+    "unit": "m",
+    "source": "assumption",
+    "note": "两侧坡道等宽",
+    "ref": "spec/field_spec_sources.json modules/central_high/ramps[1]/width"
+  },
+  "central_high/ramps[0]/side": {
+    "value": "-y",
+    "unit": "-",
+    "source": "assumption",
+    "note": "坡道通往公路区方向，按 spec 布局置于 ±y 两侧",
+    "ref": "spec/field_spec.json modules.central_high.ramps"
+  },
+  "central_high/ramps[1]/side": {
+    "value": "+y",
+    "unit": "-",
+    "source": "assumption",
+    "note": "坡道通往公路区方向，按 spec 布局置于 ±y 两侧",
+    "ref": "spec/field_spec.json modules.central_high.ramps"
+  },
+  "central_high/tunnel/enabled": {
+    "value": true,
+    "unit": "-",
+    "source": "official",
+    "ref": "2025 §4.3.2：中央高地两侧设高地隧道；2026 §4.3.2 已取消高地隧道",
+    "modeled": false,
+    "modeled_note": "2026-12-22 用户纠正后不建模"
+  },
+  "central_high/tunnel/width": {
+    "value": 1.6,
+    "unit": "m",
+    "source": "official",
+    "ref": "2025 图4-29 高地隧道宽 1600 mm",
+    "modeled": false,
+    "modeled_note": "2026-12-22 用户纠正后不建模"
+  },
+  "central_high/tunnel/height": {
+    "value": 1.079,
+    "unit": "m",
+    "source": "official",
+    "ref": "2025 图4-29 高地隧道高 1079 mm（另注 359 mm 隧道段尺寸）",
+    "modeled": false,
+    "modeled_note": "2026-12-22 用户纠正后不建模"
+  },
+  "central_high/tunnel/axis": {
+    "value": "x",
+    "unit": "-",
+    "source": "assumption",
+    "note": "spec 约定隧道沿 x 方向贯通高地；手册断面方向待图4-29 复核",
+    "ref": "spec/field_spec.json modules.central_high.tunnel",
+    "modeled": false,
+    "modeled_note": "2026-12-22 用户纠正后不建模"
+  },
+  "central_high/tunnel/centers_y[0]": {
+    "value": 2.2,
+    "unit": "m",
+    "source": "assumption",
+    "note": "隧道中心 y 坐标手册未给，按平台半宽 3.870 与走廊净宽 1.600 居中布置",
+    "ref": "spec/field_spec_sources.json modules/central_high/tunnel/centers_y[0]",
+    "modeled": false,
+    "modeled_note": "2026-12-22 用户纠正后不建模"
+  },
+  "central_high/tunnel/centers_y[1]": {
+    "value": -2.2,
+    "unit": "m",
+    "source": "assumption",
+    "note": "与 +y 侧镜像",
+    "ref": "spec/field_spec_sources.json modules/central_high/tunnel/centers_y[1]",
+    "modeled": false,
+    "modeled_note": "2026-12-22 用户纠正后不建模"
+  },
+  "central_high/tunnel/wall_thickness": {
+    "value": 0.15,
+    "unit": "m",
+    "source": "assumption",
+    "note": "隧道侧墙/顶板厚度手册未给，按静态墙体工程经验取 0.150 m；不影响走廊净宽/净高",
+    "modeled": false,
+    "modeled_note": "2026-12-22 用户纠正后不建模"
+  },
+  "central_high/tunnel/roof_thickness": {
+    "value": 0.15,
+    "unit": "m",
+    "source": "assumption",
+    "note": "顶板厚度同上，取 0.150 m；顶板由两道侧墙支撑",
+    "modeled": false,
+    "modeled_note": "2026-12-22 用户纠正后不建模"
+  },
+  "central_high/ramp_thickness": {
+    "value": 0.08,
+    "unit": "m",
+    "source": "assumption",
+    "note": "坡道板厚手册未给，取 0.080 m；坡道低沿落地 z≤0，高沿贴平台边缘 z=0.400"
+  },
+  "resource_island/size_xy[0]": {
+    "value": 2.775,
+    "unit": "m",
+    "source": "official",
+    "ref": "2025 §4.3.3 图4-31 大资源岛：底座长 2775 mm，宽 800 mm（内部 2060 mm）"
+  },
+  "resource_island/size_xy[1]": {
+    "value": 0.8,
+    "unit": "m",
+    "source": "official",
+    "ref": "2025 图4-31 大资源岛宽 800 mm"
+  },
+  "resource_island/height": {
+    "value": 0.53,
+    "unit": "m",
+    "source": "official",
+    "ref": "2025 图4-31：大资源岛高 530/290/300/350/250 mm，取最大高 530 mm"
+  },
+  "resource_island/ore_slot[0]": {
+    "value": 0.64,
+    "unit": "m",
+    "source": "official",
+    "ref": "2025 图4-31 大资源岛矿石槽 640×220 mm（108° 夹角）；注：field_spec_sources.json 暂标 assumption，以图4-31 读数为准"
+  },
+  "resource_island/ore_slot[1]": {
+    "value": 0.22,
+    "unit": "m",
+    "source": "official",
+    "ref": "2025 图4-31 大资源岛矿石槽 640×220 mm"
+  },
+  "resource_island/center[0]": {
+    "value": 0.0,
+    "unit": "m",
+    "source": "assumption",
+    "note": "资源岛位于中央高地平台上；中心坐标按对称约定估算",
+    "ref": "spec/field_spec_sources.json modules/resource_island/center[0]"
+  },
+  "resource_island/center[1]": {
+    "value": 0.0,
+    "unit": "m",
+    "source": "assumption",
+    "note": "同上",
+    "ref": "spec/field_spec_sources.json modules/resource_island/center[1]"
+  },
+  "resource_island/z_base": {
+    "value": 0.4,
+    "unit": "m",
+    "source": "assumption",
+    "note": "资源岛底座落在平台甲板顶面 z=0.400 上；spec 标注 z_base=0.40",
+    "ref": "spec/field_spec.json modules.resource_island.z_base"
+  },
+  "resource_island/slot_rim_height": {
+    "value": 0.08,
+    "unit": "m",
+    "source": "assumption",
+    "note": "矿石槽沿口高度手册未给，取 0.080 m；槽底即资源岛顶面"
+  },
+  "resource_island/slot_rim_thickness": {
+    "value": 0.03,
+    "unit": "m",
+    "source": "assumption",
+    "note": "矿石槽沿口壁厚手册未给，取 0.030 m"
+  },
+  "conflict_resolution/platform_height_vs_tunnel_height": {
+    "value": "隧道按地面层真实贯通走廊建模；0.400 m 甲板只铺在走廊外侧/中央条带；走廊上方由隧道顶板承担；顶板由两道落地侧墙支撑",
+    "unit": "-",
+    "source": "assumption",
+    "note": "官方平台高 0.400 m 与隧道净高 1.079 m 无法叠在同一 0.40 m 块体下；手册 PDF 为 AESV2 加密流未能解析图4-29 断面（见 reports/01_rules_params.md 第 6 节），本取舍为 assumption，待官方断面图复核。隧道始终为真实几何空腔，未用 contype=0 或贴图冒充。",
+    "modeled": false,
+    "modeled_note": "2026-12-22 用户纠正后不建模"
+  },
+  "contact_policy": {
+    "value": "high_ground=平台甲板; building_shell=隧道墙/顶板/资源岛; ramp_surface=坡道; 全部 contype=1 conaffinity=1 condim=3 margin=0",
+    "unit": "-",
+    "source": "official",
+    "ref": "tools/phys_params/contact_params.json 标定推荐策略 P_static_C6；margin 必须为 0"
+  },
+  "_corrections_20261222": {
+    "tunnel_removed": true,
+    "decision": "用户硬性纠正：不建隧道。中央高地=实心抬升平台（central_platform，8.930x7.740x0.400 m），删除全部 tunnel wall / roof slab / through-corridor 几何；通行一律从高地外侧地面绕行。",
+    "manual_text_conflict": "规则手册文字给出高地隧道宽 1.600 m、高 1.079 m（2025）；用户参考图未见隧道，按用户口径不建模。数值仅作记录保留。",
+    "geoms_after": [
+      "central_platform",
+      "central_ramp_pos",
+      "central_ramp_neg",
+      "resisland_body",
+      "resisland_slot_side_pos",
+      "resisland_slot_side_neg",
+      "resisland_slot_end_pos",
+      "resisland_slot_end_neg"
+    ],
+    "backup": "modules/central_high/module_central_high.py.bak_wave2_tunnel"
+  }
+}

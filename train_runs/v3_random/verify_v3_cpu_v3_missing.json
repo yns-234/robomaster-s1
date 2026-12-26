@@ -1,0 +1,19 @@
+{
+  "tool": "verify_v3_cpu.py",
+  "generated_at": "2026-12-22T18:32:12+08:00",
+  "scene_source": "v3",
+  "num_envs": 20,
+  "steps": 30,
+  "seed": 2026,
+  "cpu_only": true,
+  "render": false,
+  "window": false,
+  "gpu": false,
+  "status": "unverified_module_missing",
+  "exit_code": 3,
+  "scenes": [],
+  "notes": [
+    "未验证：模块缺失 — module file not found: phys_scenes_v3_random.py"
+  ],
+  "wall_s": 0.0
+}

@@ -1,0 +1,147 @@
+{
+  "field_len_x": {
+    "value": 28.0, "unit": "m", "source": "official",
+    "ref": "2025 §4.1 / 2026 §4.1: 战场长 28 m"
+  },
+  "field_wid_y": {
+    "value": 15.0, "unit": "m", "source": "official",
+    "ref": "2025 §4.1 / 2026 §4.1: 战场宽 15 m"
+  },
+  "floor_rgba": {
+    "value": [0.74, 0.77, 0.80, 1.0], "unit": "rgba(0~1)", "source": "assumption",
+    "note": "手册未给全场地胶色值，按参考图设定；待图4-5 复核"
+  },
+  "color_red": {
+    "value": [0.80, 0.16, 0.16], "unit": "rgb(0~1)", "source": "assumption",
+    "note": "红方分区/描边默认色；官方色值待手册确认"
+  },
+  "color_blue": {
+    "value": [0.12, 0.32, 0.80], "unit": "rgb(0~1)", "source": "assumption",
+    "note": "蓝方分区/描边默认色；官方色值待手册确认"
+  },
+  "color_white": {
+    "value": [0.95, 0.95, 0.95], "unit": "rgb(0~1)", "source": "assumption",
+    "note": "白色标线/启动区框默认色"
+  },
+  "color_yellow": {
+    "value": [0.95, 0.80, 0.10], "unit": "rgb(0~1)", "source": "assumption",
+    "note": "任务候选引导线黄色"
+  },
+  "color_neutral": {
+    "value": [0.35, 0.35, 0.37], "unit": "rgb(0~1)", "source": "assumption",
+    "note": "中立设施（中央高地/公路区/飞坡/资源岛）描边默认色"
+  },
+  "zone_alpha": {
+    "value": 0.18, "unit": "alpha", "source": "assumption",
+    "note": "半场淡底纹透明度；可调"
+  },
+  "side_fill_alpha": {
+    "value": 0.10, "unit": "alpha", "source": "assumption",
+    "note": "红/蓝方设施占地填充透明度；可调"
+  },
+  "neutral_fill_alpha": {
+    "value": 0.08, "unit": "alpha", "source": "assumption",
+    "note": "中立设施占地填充透明度；可调"
+  },
+  "outline_width_m": {
+    "value": 0.08, "unit": "m", "source": "assumption",
+    "note": "设施占地描边线宽；官方线宽待手册确认"
+  },
+  "perimeter_width_m": {
+    "value": 0.15, "unit": "m", "source": "assumption",
+    "note": "外围边界线宽；官方线宽待手册确认"
+  },
+  "centerline_width_m": {
+    "value": 0.10, "unit": "m", "source": "assumption",
+    "note": "中线线宽；官方线宽待手册确认"
+  },
+  "startzone_width_m": {
+    "value": 0.12, "unit": "m", "source": "assumption",
+    "note": "启动区框线宽；官方线宽待手册确认"
+  },
+  "taskline_width_m": {
+    "value": 0.10, "unit": "m", "source": "assumption",
+    "note": "任务候选引导线宽；最终任务线待 Organizer 确定"
+  },
+  "px_per_m": {
+    "value": 128, "unit": "px/m", "source": "assumption",
+    "note": "贴图分辨率参数；28 m × 15 m → 3584 × 1920 px"
+  },
+  "texture_size_px": {
+    "value": [3584, 1920], "unit": "px", "source": "assumption",
+    "note": "由 len_x/wid_y 与 px_per_m 推导"
+  },
+  "footprint_size_source": {
+    "central_high": {"size_xy": [8.93, 7.74], "source": "official", "ref": "2025 §4.3.2 图4-29"},
+    "trap_high_red": {"size_xy": [5.201, 2.500], "source": "official", "ref": "2025 §4.3.1 图4-25"},
+    "trap_high_blue": {"size_xy": [5.201, 2.500], "source": "official", "ref": "2025 §4.3.1 图4-25"},
+    "base_red": {"size_xy": [1.090, 1.611], "source": "official", "ref": "2025 图4-9"},
+    "base_blue": {"size_xy": [1.090, 1.611], "source": "official", "ref": "2025 图4-9"},
+    "outpost_red": {"footprint": "base_plate [0.650, 0.300]", "source": "assumption", "ref": "直径/底板为 assumption；高度 1.431 m official（2025 图4-33）"},
+    "outpost_blue": {"footprint": "base_plate [0.650, 0.300]", "source": "assumption", "ref": "同上"},
+    "fort_red": {"footprint": "top_width 1.129 方形", "source": "assumption", "ref": "上台宽/内宽 assumption；高度 1.956 m official（2025 图4-24）"},
+    "fort_blue": {"footprint": "top_width 1.129 方形", "source": "assumption", "ref": "同上"},
+    "resource_island": {"size_xy": [2.775, 0.800], "source": "official", "ref": "2025 §4.3.3 图4-31"},
+    "radar_base_red": {"footprint": "platform_xy [1.20, 1.20]", "source": "assumption", "ref": "平台尺寸/坐标均为 assumption"},
+    "radar_base_blue": {"footprint": "platform_xy [1.20, 1.20]", "source": "assumption", "ref": "同上"},
+    "dart_station_red": {"footprint": "slide_xy [1.000, 0.600]", "source": "assumption", "ref": "滑道尺寸 assumption；高度 1.000 m official（2025 图4-13）"},
+    "dart_station_blue": {"footprint": "slide_xy [1.000, 0.600]", "source": "assumption", "ref": "同上"},
+    "road_zone": {"size_xy": [10.125, 3.630], "source": "official", "ref": "长 10.125 m official（2025 图4-35）；宽官方 4.125 m，受不重叠限制取 3.63 m（待复核）"},
+    "fly_ramp": {"size_xy": [1.143, 1.145], "source": "official", "ref": "2025/2026 图4-37 footprint"},
+    "energy_mechanism_red": {"footprint": "diameter 1.40 圆形占位方形", "source": "assumption", "ref": "直径/高度均为 assumption"},
+    "energy_mechanism_blue": {"footprint": "diameter 1.40 圆形占位方形", "source": "assumption", "ref": "同上"},
+    "start_zone_red": {"size_xy": [4.185, 3.906], "source": "official", "ref": "2025/2026 图4-8 启动区；中心 assumption"},
+    "start_zone_blue": {"size_xy": [4.185, 3.906], "source": "official", "ref": "2025/2026 图4-8 启动区；中心 assumption"}
+  },
+  "wave3_increment": {
+    "start_zone_center_x": {
+      "value": 11.9075, "unit": "m", "source": "assumption",
+      "note": "derived：14.0（official 围挡半长，2025 §4.1）- 4.185/2（official 启动区长，2025/2026 图4-8）= 11.9075；旧中心 ±12.8 越出围挡 0.89 m，已内移使外侧边界恰好贴 x=±14.0"
+    },
+    "start_zone_hex": {
+      "value": "六边形轮廓，内接于 4.185×3.906 m 启动区框", "unit": "m", "source": "assumption",
+      "note": "手册称启动区为环绕基地六边形（2025/2026 图4-8）；六边形顶点几何/朝向为 assumption，待图4-5 复核"
+    },
+    "start_zone_label": {
+      "value": "R / B 编号文字", "unit": "-", "source": "assumption",
+      "note": "启动区编号 R（红）/ B（蓝）；官方标号文字与字形未在手册文字中给出，assumption"
+    },
+    "half_boundary_strip": {
+      "value": "中线两侧各 0.10 m 宽色带，净空 0.08 m", "unit": "m", "source": "assumption",
+      "note": "红蓝分区边界色带；位置/宽度/颜色/透明度 assumption，手册未给分区边界坐标（2025 §4.1），待图4-5 复核"
+    },
+    "guide_arrows": {
+      "value": "北线 y=6.95 指向 +x；南线 y=-6.85 指向 -x，箭身长 0.9 m、箭头 0.30 m", "unit": "m", "source": "assumption",
+      "note": "走廊方向引导箭头；位置/线型/尺寸 assumption，最终任务线由 Organizer 确定"
+    },
+    "exchange_tag": {
+      "value": "资源岛旁 EX 标记方框 0.60×0.34 m", "unit": "m", "source": "assumption",
+      "note": "兑换区（资源岛/矿石兑换）标记；位置/文字/方框尺寸 assumption，官方兑换区标识待图4-5 复核"
+    },
+    "supply_tag": {
+      "value": "飞镖站旁 SP 标记方框 0.60×0.34 m（红蓝镜像）", "unit": "m", "source": "assumption",
+      "note": "补给区（飞镖站）标记；位置/文字/方框尺寸 assumption，待图4-5 复核"
+    },
+    "resisland_slot_paint": {
+      "value": "矿石槽 0.640×0.220 m，共 4 条（2 横 2 端）", "unit": "m", "source": "official",
+      "ref": "槽尺寸 official：2025 图4-31（0.640×0.220 m，108° 夹角）；槽位 y=±0.11 / x=±0.32 为 assumption（derived 自 compose_report 几何快照）"
+    },
+    "road_bump_markers": {
+      "value": "6 处凸起提示，x=-0.60/-0.36/-0.12/0.12/0.36/0.60，y=-5.685，间距 0.240 m，凸起高 11±2 mm", "unit": "m", "source": "official",
+      "ref": "数量 6、间距 0.240 m、高 11±2 mm 为 official（2025 §4.4.1 / 图4-36，坡度 50°）；6 个 x 坐标为 assumption（关于 x=0 对称排布，derived 自 compose_report 快照 road_bump_00..05）。凸起为既有实体几何，贴图仅作位置提示"
+    },
+    "road_center_dash": {
+      "value": "公路区中心引导虚线，段长 0.55 m / 间距 0.35 m", "unit": "m", "source": "assumption",
+      "note": "公路区为地面层（height=0，无 deck），路面范围仅由贴图标识；虚线线型/颜色 assumption"
+    },
+    "helipad_pad": {
+      "value": "停机坪圆环半径 0.55 m + 内圈 + H 文字，红 (-12.3,-6.6) / 蓝 (12.3,6.6) 镜像", "unit": "m", "source": "assumption",
+      "note": "手册场地章节未给停机坪结构；位置/尺寸/文字全部 assumption，待图4-5 复核"
+    },
+    "increment_linewidths_colors": {
+      "value": "新增标识线宽/颜色/文字高 0.28 m", "unit": "m/rgb", "source": "assumption",
+      "note": "手册未给白色标线宽度与分区 RGB（见 01 报告 2.12）；全部新增线宽、颜色、字号为 assumption，可调"
+    }
+  },
+  "note": "所有模块 center 坐标均为 assumption（手册为半场图纸，全场定位待图4-5 复核）；上表 footprint_size_source 仅标注占地尺寸来源。wave3_increment 为本轮 A3 纯贴图增量元素的来源对照。"
+}

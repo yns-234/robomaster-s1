@@ -1,0 +1,1110 @@
+{
+  "meta": {
+    "generated_at": "2026-12-22T10:30:57.546805+00:00",
+    "host": "DESKTOP-B6NKE6G",
+    "mujoco_version": "3.11.0",
+    "python": "3.12.16",
+    "dt": 0.002,
+    "gravity": "0 0 -9.81",
+    "integrator": "implicitfast",
+    "n_steps": 1500,
+    "warmup_steps": 600,
+    "body_definition": {
+      "rigid": "single freejoint box, mass 3.30 kg, half-size 0.120 x 0.094 x 0.065",
+      "chassis4": "base_link mass 2.16 kg + 4 hinge wheels mass 0.14 kg, wheel r=0.057543, half-width=0.01931"
+    },
+    "dist_semantics": "dist>0 gap; dist<0 penetration (m). penetration_m = max(0, -min_dist).",
+    "headless": true,
+    "viewer_opened": false,
+    "renderer_used": false
+  },
+  "combos": {
+    "C1_default": {
+      "label": "MuJoCo implicit default (no override)",
+      "friction": "1.0 0.005 0.0001",
+      "solref": "0.02 1",
+      "solimp": "0.9 0.95 0.001 0.5 2",
+      "margin": 0.0,
+      "condim": 3,
+      "note": "Baseline: what phys_scenes_v2.py floor currently gets (geom-level defaults)."
+    },
+    "C2_s1_wheel": {
+      "label": "Existing S1 wheel contact policy",
+      "friction": "0.01 0.0005 0.0001",
+      "solref": "0.015 1",
+      "solimp": "0.95 0.99 0.001",
+      "margin": 0.0,
+      "condim": 3,
+      "note": "Copied from the four wheel_*_col geoms in robomaster_s1_v5_phys.xml."
+    },
+    "C3_stiff_margin1mm": {
+      "label": "Stiff spring + 1 mm contact shell (standoff probe)",
+      "friction": "1.0 0.005 0.0001",
+      "solref": "0.008 1",
+      "solimp": "0.95 0.99 0.001 0.5 2",
+      "margin": 0.001,
+      "condim": 3,
+      "note": "timeconst 0.008 >= 2*dt=0.004; high impedance d_w=0.99; 1 mm pre-contact shell."
+    },
+    "C6_stiff_margin0": {
+      "label": "Stiff spring, no margin (candidate recommendation)",
+      "friction": "1.0 0.005 0.0001",
+      "solref": "0.008 1",
+      "solimp": "0.95 0.99 0.001 0.5 2",
+      "margin": 0.0,
+      "condim": 3,
+      "note": "Same stiff spring as C3 but margin=0: isolates the margin standoff effect."
+    },
+    "C7_s1wheel_margin0.5mm": {
+      "label": "S1-wheel stiffness + 0.5 mm shell",
+      "friction": "1.0 0.005 0.0001",
+      "solref": "0.015 1",
+      "solimp": "0.95 0.99 0.001 0.5 2",
+      "margin": 0.0005,
+      "condim": 3,
+      "note": "Small speculative-contact shell on the proven S1 wheel stiffness."
+    },
+    "C4_hard_direct": {
+      "label": "Hard spring, direct solref format (probe only)",
+      "friction": "1.0 0.005 0.0001",
+      "solref": "-600 30",
+      "solimp": "0.95 0.99 0.001 0.5 2",
+      "margin": 0.0,
+      "condim": 3,
+      "note": "Direct (-stiffness, -damping). Probe for stiffness ceiling / chatter risk."
+    },
+    "C5_soft_counterexample": {
+      "label": "Soft contact (counter-example, must NOT be used)",
+      "friction": "1.0 0.005 0.0001",
+      "solref": "0.04 1",
+      "solimp": "0.5 0.6 0.001 0.5 2",
+      "margin": 0.0,
+      "condim": 3,
+      "note": "Long timeconst + weak impedance: expected to sink / penetrate more; demonstrates the '调软取巧' cost."
+    }
+  },
+  "results": {
+    "C1_default": {
+      "rigid": {
+        "drop": {
+          "body_kind": "rigid",
+          "scenario": "drop",
+          "expected_rest_z_m": 0.065,
+          "rest_z_m": 0.064892,
+          "sink_m": 0.000108,
+          "steady_contact_dist": {
+            "n": 3600,
+            "mean": -0.000108,
+            "std": 0.0,
+            "min": -0.000108,
+            "max": -0.000108
+          },
+          "rest_z_stats": {
+            "n": 900,
+            "mean": 0.064892,
+            "std": 0.0,
+            "min": 0.064892,
+            "max": 0.064892
+          },
+          "vertical_velocity_stats": {
+            "n": 900,
+            "mean": 0.0,
+            "std": 0.0,
+            "min": 0.0,
+            "max": 0.0
+          },
+          "contacts_per_step_mean": 4.0,
+          "max_penetration_all_m": 0.00818,
+          "max_penetration_steady_m": 0.000108,
+          "steady_steps_embedded_gt_1mm": 0,
+          "persistent_embed": false,
+          "sinking_warning": false,
+          "warnings": {}
+        },
+        "rest": {
+          "body_kind": "rigid",
+          "scenario": "rest",
+          "expected_rest_z_m": 0.065,
+          "rest_z_m": 0.064892,
+          "sink_m": 0.000108,
+          "steady_contact_dist": {
+            "n": 3600,
+            "mean": -0.000108,
+            "std": 0.0,
+            "min": -0.000108,
+            "max": -0.000108
+          },
+          "rest_z_stats": {
+            "n": 900,
+            "mean": 0.064892,
+            "std": 0.0,
+            "min": 0.064892,
+            "max": 0.064892
+          },
+          "vertical_velocity_stats": {
+            "n": 900,
+            "mean": 0.0,
+            "std": 0.0,
+            "min": 0.0,
+            "max": 0.0
+          },
+          "contacts_per_step_mean": 4.0,
+          "max_penetration_all_m": 0.000175,
+          "max_penetration_steady_m": 0.000108,
+          "steady_steps_embedded_gt_1mm": 0,
+          "persistent_embed": false,
+          "sinking_warning": false,
+          "warnings": {}
+        }
+      },
+      "chassis4": {
+        "drop": {
+          "body_kind": "chassis4",
+          "scenario": "drop",
+          "expected_rest_z_m": 0.072543,
+          "rest_z_m": 0.072416,
+          "sink_m": 0.000127,
+          "steady_contact_dist": {
+            "n": 7200,
+            "mean": -0.000124,
+            "std": 0.0,
+            "min": -0.000124,
+            "max": -0.000124
+          },
+          "rest_z_stats": {
+            "n": 900,
+            "mean": 0.072416,
+            "std": 0.0,
+            "min": 0.072416,
+            "max": 0.072416
+          },
+          "vertical_velocity_stats": {
+            "n": 900,
+            "mean": 0.0,
+            "std": 0.0,
+            "min": -0.0,
+            "max": 0.0
+          },
+          "contacts_per_step_mean": 8.0,
+          "max_penetration_all_m": 0.004319,
+          "max_penetration_steady_m": 0.000124,
+          "steady_steps_embedded_gt_1mm": 0,
+          "persistent_embed": false,
+          "sinking_warning": false,
+          "warnings": {}
+        },
+        "rest": {
+          "body_kind": "chassis4",
+          "scenario": "rest",
+          "expected_rest_z_m": 0.072543,
+          "rest_z_m": 0.072416,
+          "sink_m": 0.000127,
+          "steady_contact_dist": {
+            "n": 7200,
+            "mean": -0.000124,
+            "std": 0.0,
+            "min": -0.000124,
+            "max": -0.000124
+          },
+          "rest_z_stats": {
+            "n": 900,
+            "mean": 0.072416,
+            "std": 0.0,
+            "min": 0.072416,
+            "max": 0.072416
+          },
+          "vertical_velocity_stats": {
+            "n": 900,
+            "mean": 0.0,
+            "std": 0.0,
+            "min": -0.0,
+            "max": 0.0
+          },
+          "contacts_per_step_mean": 8.0,
+          "max_penetration_all_m": 0.00018,
+          "max_penetration_steady_m": 0.000124,
+          "steady_steps_embedded_gt_1mm": 0,
+          "persistent_embed": false,
+          "sinking_warning": false,
+          "warnings": {}
+        }
+      }
+    },
+    "C2_s1_wheel": {
+      "rigid": {
+        "drop": {
+          "body_kind": "rigid",
+          "scenario": "drop",
+          "expected_rest_z_m": 0.065,
+          "rest_z_m": 0.065,
+          "sink_m": 0.0,
+          "steady_contact_dist": {
+            "n": 3600,
+            "mean": -0.0,
+            "std": 0.0,
+            "min": -0.0,
+            "max": -0.0
+          },
+          "rest_z_stats": {
+            "n": 900,
+            "mean": 0.065,
+            "std": 0.0,
+            "min": 0.065,
+            "max": 0.065
+          },
+          "vertical_velocity_stats": {
+            "n": 900,
+            "mean": -0.0,
+            "std": 0.0,
+            "min": -0.0,
+            "max": 0.0
+          },
+          "contacts_per_step_mean": 4.0,
+          "max_penetration_all_m": 0.006304,
+          "max_penetration_steady_m": 0.0,
+          "steady_steps_embedded_gt_1mm": 0,
+          "persistent_embed": false,
+          "sinking_warning": false,
+          "warnings": {}
+        },
+        "rest": {
+          "body_kind": "rigid",
+          "scenario": "rest",
+          "expected_rest_z_m": 0.065,
+          "rest_z_m": 0.065,
+          "sink_m": 0.0,
+          "steady_contact_dist": {
+            "n": 3600,
+            "mean": -0.0,
+            "std": 0.0,
+            "min": -0.0,
+            "max": -0.0
+          },
+          "rest_z_stats": {
+            "n": 900,
+            "mean": 0.065,
+            "std": 0.0,
+            "min": 0.065,
+            "max": 0.065
+          },
+          "vertical_velocity_stats": {
+            "n": 900,
+            "mean": -0.0,
+            "std": 0.0,
+            "min": -0.0,
+            "max": 0.0
+          },
+          "contacts_per_step_mean": 4.0,
+          "max_penetration_all_m": 0.000111,
+          "max_penetration_steady_m": 0.0,
+          "steady_steps_embedded_gt_1mm": 0,
+          "persistent_embed": false,
+          "sinking_warning": false,
+          "warnings": {}
+        }
+      },
+      "chassis4": {
+        "drop": {
+          "body_kind": "chassis4",
+          "scenario": "drop",
+          "expected_rest_z_m": 0.072543,
+          "rest_z_m": 0.07254,
+          "sink_m": 3e-06,
+          "steady_contact_dist": {
+            "n": 7200,
+            "mean": -0.0,
+            "std": 0.0,
+            "min": -0.0,
+            "max": -0.0
+          },
+          "rest_z_stats": {
+            "n": 900,
+            "mean": 0.07254,
+            "std": 0.0,
+            "min": 0.07254,
+            "max": 0.07254
+          },
+          "vertical_velocity_stats": {
+            "n": 900,
+            "mean": 0.0,
+            "std": 0.0,
+            "min": -0.0,
+            "max": 0.0
+          },
+          "contacts_per_step_mean": 8.0,
+          "max_penetration_all_m": 0.003074,
+          "max_penetration_steady_m": 0.0,
+          "steady_steps_embedded_gt_1mm": 0,
+          "persistent_embed": false,
+          "sinking_warning": false,
+          "warnings": {}
+        },
+        "rest": {
+          "body_kind": "chassis4",
+          "scenario": "rest",
+          "expected_rest_z_m": 0.072543,
+          "rest_z_m": 0.07254,
+          "sink_m": 3e-06,
+          "steady_contact_dist": {
+            "n": 7200,
+            "mean": -0.0,
+            "std": 0.0,
+            "min": -0.0,
+            "max": -0.0
+          },
+          "rest_z_stats": {
+            "n": 900,
+            "mean": 0.07254,
+            "std": 0.0,
+            "min": 0.07254,
+            "max": 0.07254
+          },
+          "vertical_velocity_stats": {
+            "n": 900,
+            "mean": -0.0,
+            "std": 0.0,
+            "min": -0.0,
+            "max": 0.0
+          },
+          "contacts_per_step_mean": 8.0,
+          "max_penetration_all_m": 0.000111,
+          "max_penetration_steady_m": 0.0,
+          "steady_steps_embedded_gt_1mm": 0,
+          "persistent_embed": false,
+          "sinking_warning": false,
+          "warnings": {}
+        }
+      }
+    },
+    "C3_stiff_margin1mm": {
+      "rigid": {
+        "drop": {
+          "body_kind": "rigid",
+          "scenario": "drop",
+          "expected_rest_z_m": 0.065,
+          "rest_z_m": 0.066991,
+          "sink_m": -0.001991,
+          "steady_contact_dist": {
+            "n": 3600,
+            "mean": 0.001991,
+            "std": 0.0,
+            "min": 0.001991,
+            "max": 0.001991
+          },
+          "rest_z_stats": {
+            "n": 900,
+            "mean": 0.066991,
+            "std": 0.0,
+            "min": 0.066991,
+            "max": 0.066991
+          },
+          "vertical_velocity_stats": {
+            "n": 900,
+            "mean": -0.0,
+            "std": 0.0,
+            "min": -0.0,
+            "max": -0.0
+          },
+          "contacts_per_step_mean": 4.0,
+          "max_penetration_all_m": 0.001169,
+          "max_penetration_steady_m": 0.0,
+          "steady_steps_embedded_gt_1mm": 0,
+          "persistent_embed": false,
+          "sinking_warning": false,
+          "warnings": {}
+        },
+        "rest": {
+          "body_kind": "rigid",
+          "scenario": "rest",
+          "expected_rest_z_m": 0.065,
+          "rest_z_m": 0.066991,
+          "sink_m": -0.001991,
+          "steady_contact_dist": {
+            "n": 3600,
+            "mean": 0.001991,
+            "std": 0.0,
+            "min": 0.001991,
+            "max": 0.001991
+          },
+          "rest_z_stats": {
+            "n": 900,
+            "mean": 0.066991,
+            "std": 0.0,
+            "min": 0.066991,
+            "max": 0.066991
+          },
+          "vertical_velocity_stats": {
+            "n": 900,
+            "mean": 0.0,
+            "std": 0.0,
+            "min": 0.0,
+            "max": 0.0
+          },
+          "contacts_per_step_mean": 4.0,
+          "max_penetration_all_m": 0.0,
+          "max_penetration_steady_m": 0.0,
+          "steady_steps_embedded_gt_1mm": 0,
+          "persistent_embed": false,
+          "sinking_warning": false,
+          "warnings": {}
+        }
+      },
+      "chassis4": {
+        "drop": {
+          "body_kind": "chassis4",
+          "scenario": "drop",
+          "expected_rest_z_m": 0.072543,
+          "rest_z_m": 0.07453,
+          "sink_m": -0.001987,
+          "steady_contact_dist": {
+            "n": 7200,
+            "mean": 0.00199,
+            "std": 0.0,
+            "min": 0.00199,
+            "max": 0.00199
+          },
+          "rest_z_stats": {
+            "n": 900,
+            "mean": 0.07453,
+            "std": 0.0,
+            "min": 0.07453,
+            "max": 0.07453
+          },
+          "vertical_velocity_stats": {
+            "n": 900,
+            "mean": -0.0,
+            "std": 0.0,
+            "min": -0.0,
+            "max": 0.0
+          },
+          "contacts_per_step_mean": 8.0,
+          "max_penetration_all_m": 0.0,
+          "max_penetration_steady_m": 0.0,
+          "steady_steps_embedded_gt_1mm": 0,
+          "persistent_embed": false,
+          "sinking_warning": false,
+          "warnings": {}
+        },
+        "rest": {
+          "body_kind": "chassis4",
+          "scenario": "rest",
+          "expected_rest_z_m": 0.072543,
+          "rest_z_m": 0.07453,
+          "sink_m": -0.001987,
+          "steady_contact_dist": {
+            "n": 7200,
+            "mean": 0.00199,
+            "std": 0.0,
+            "min": 0.00199,
+            "max": 0.00199
+          },
+          "rest_z_stats": {
+            "n": 900,
+            "mean": 0.07453,
+            "std": 0.0,
+            "min": 0.07453,
+            "max": 0.07453
+          },
+          "vertical_velocity_stats": {
+            "n": 900,
+            "mean": -0.0,
+            "std": 0.0,
+            "min": -0.0,
+            "max": 0.0
+          },
+          "contacts_per_step_mean": 8.0,
+          "max_penetration_all_m": 0.0,
+          "max_penetration_steady_m": 0.0,
+          "steady_steps_embedded_gt_1mm": 0,
+          "persistent_embed": false,
+          "sinking_warning": false,
+          "warnings": {}
+        }
+      }
+    },
+    "C6_stiff_margin0": {
+      "rigid": {
+        "drop": {
+          "body_kind": "rigid",
+          "scenario": "drop",
+          "expected_rest_z_m": 0.065,
+          "rest_z_m": 0.064991,
+          "sink_m": 9e-06,
+          "steady_contact_dist": {
+            "n": 3600,
+            "mean": -9e-06,
+            "std": 0.0,
+            "min": -9e-06,
+            "max": -9e-06
+          },
+          "rest_z_stats": {
+            "n": 900,
+            "mean": 0.064991,
+            "std": 0.0,
+            "min": 0.064991,
+            "max": 0.064991
+          },
+          "vertical_velocity_stats": {
+            "n": 900,
+            "mean": -0.0,
+            "std": 0.0,
+            "min": -0.0,
+            "max": -0.0
+          },
+          "contacts_per_step_mean": 4.0,
+          "max_penetration_all_m": 0.003431,
+          "max_penetration_steady_m": 9e-06,
+          "steady_steps_embedded_gt_1mm": 0,
+          "persistent_embed": false,
+          "sinking_warning": false,
+          "warnings": {}
+        },
+        "rest": {
+          "body_kind": "rigid",
+          "scenario": "rest",
+          "expected_rest_z_m": 0.065,
+          "rest_z_m": 0.064991,
+          "sink_m": 9e-06,
+          "steady_contact_dist": {
+            "n": 3600,
+            "mean": -9e-06,
+            "std": 0.0,
+            "min": -9e-06,
+            "max": -9e-06
+          },
+          "rest_z_stats": {
+            "n": 900,
+            "mean": 0.064991,
+            "std": 0.0,
+            "min": 0.064991,
+            "max": 0.064991
+          },
+          "vertical_velocity_stats": {
+            "n": 900,
+            "mean": 0.0,
+            "std": 0.0,
+            "min": 0.0,
+            "max": 0.0
+          },
+          "contacts_per_step_mean": 4.0,
+          "max_penetration_all_m": 6.3e-05,
+          "max_penetration_steady_m": 9e-06,
+          "steady_steps_embedded_gt_1mm": 0,
+          "persistent_embed": false,
+          "sinking_warning": false,
+          "warnings": {}
+        }
+      },
+      "chassis4": {
+        "drop": {
+          "body_kind": "chassis4",
+          "scenario": "drop",
+          "expected_rest_z_m": 0.072543,
+          "rest_z_m": 0.07253,
+          "sink_m": 1.3e-05,
+          "steady_contact_dist": {
+            "n": 7200,
+            "mean": -1e-05,
+            "std": 0.0,
+            "min": -1e-05,
+            "max": -1e-05
+          },
+          "rest_z_stats": {
+            "n": 900,
+            "mean": 0.07253,
+            "std": 0.0,
+            "min": 0.07253,
+            "max": 0.07253
+          },
+          "vertical_velocity_stats": {
+            "n": 900,
+            "mean": 0.0,
+            "std": 0.0,
+            "min": -0.0,
+            "max": 0.0
+          },
+          "contacts_per_step_mean": 8.0,
+          "max_penetration_all_m": 0.001233,
+          "max_penetration_steady_m": 1e-05,
+          "steady_steps_embedded_gt_1mm": 0,
+          "persistent_embed": false,
+          "sinking_warning": false,
+          "warnings": {}
+        },
+        "rest": {
+          "body_kind": "chassis4",
+          "scenario": "rest",
+          "expected_rest_z_m": 0.072543,
+          "rest_z_m": 0.07253,
+          "sink_m": 1.3e-05,
+          "steady_contact_dist": {
+            "n": 7200,
+            "mean": -1e-05,
+            "std": 0.0,
+            "min": -1e-05,
+            "max": -1e-05
+          },
+          "rest_z_stats": {
+            "n": 900,
+            "mean": 0.07253,
+            "std": 0.0,
+            "min": 0.07253,
+            "max": 0.07253
+          },
+          "vertical_velocity_stats": {
+            "n": 900,
+            "mean": 0.0,
+            "std": 0.0,
+            "min": -0.0,
+            "max": 0.0
+          },
+          "contacts_per_step_mean": 8.0,
+          "max_penetration_all_m": 6.1e-05,
+          "max_penetration_steady_m": 1e-05,
+          "steady_steps_embedded_gt_1mm": 0,
+          "persistent_embed": false,
+          "sinking_warning": false,
+          "warnings": {}
+        }
+      }
+    },
+    "C7_s1wheel_margin0.5mm": {
+      "rigid": {
+        "drop": {
+          "body_kind": "rigid",
+          "scenario": "drop",
+          "expected_rest_z_m": 0.065,
+          "rest_z_m": 0.06597,
+          "sink_m": -0.00097,
+          "steady_contact_dist": {
+            "n": 3600,
+            "mean": 0.00097,
+            "std": 0.0,
+            "min": 0.00097,
+            "max": 0.00097
+          },
+          "rest_z_stats": {
+            "n": 900,
+            "mean": 0.06597,
+            "std": 0.0,
+            "min": 0.06597,
+            "max": 0.06597
+          },
+          "vertical_velocity_stats": {
+            "n": 900,
+            "mean": -0.0,
+            "std": 0.0,
+            "min": -0.0,
+            "max": 0.0
+          },
+          "contacts_per_step_mean": 4.0,
+          "max_penetration_all_m": 0.004248,
+          "max_penetration_steady_m": 0.0,
+          "steady_steps_embedded_gt_1mm": 0,
+          "persistent_embed": false,
+          "sinking_warning": false,
+          "warnings": {}
+        },
+        "rest": {
+          "body_kind": "rigid",
+          "scenario": "rest",
+          "expected_rest_z_m": 0.065,
+          "rest_z_m": 0.06597,
+          "sink_m": -0.00097,
+          "steady_contact_dist": {
+            "n": 3600,
+            "mean": 0.00097,
+            "std": 0.0,
+            "min": 0.00097,
+            "max": 0.00097
+          },
+          "rest_z_stats": {
+            "n": 900,
+            "mean": 0.06597,
+            "std": 0.0,
+            "min": 0.06597,
+            "max": 0.06597
+          },
+          "vertical_velocity_stats": {
+            "n": 900,
+            "mean": 0.0,
+            "std": 0.0,
+            "min": 0.0,
+            "max": 0.0
+          },
+          "contacts_per_step_mean": 4.0,
+          "max_penetration_all_m": 0.0,
+          "max_penetration_steady_m": 0.0,
+          "steady_steps_embedded_gt_1mm": 0,
+          "persistent_embed": false,
+          "sinking_warning": false,
+          "warnings": {}
+        }
+      },
+      "chassis4": {
+        "drop": {
+          "body_kind": "chassis4",
+          "scenario": "drop",
+          "expected_rest_z_m": 0.072543,
+          "rest_z_m": 0.073505,
+          "sink_m": -0.000962,
+          "steady_contact_dist": {
+            "n": 7200,
+            "mean": 0.000965,
+            "std": 0.0,
+            "min": 0.000965,
+            "max": 0.000965
+          },
+          "rest_z_stats": {
+            "n": 900,
+            "mean": 0.073505,
+            "std": 0.0,
+            "min": 0.073505,
+            "max": 0.073505
+          },
+          "vertical_velocity_stats": {
+            "n": 900,
+            "mean": 0.0,
+            "std": 0.0,
+            "min": -0.0,
+            "max": 0.0
+          },
+          "contacts_per_step_mean": 8.0,
+          "max_penetration_all_m": 0.002842,
+          "max_penetration_steady_m": 0.0,
+          "steady_steps_embedded_gt_1mm": 0,
+          "persistent_embed": false,
+          "sinking_warning": false,
+          "warnings": {}
+        },
+        "rest": {
+          "body_kind": "chassis4",
+          "scenario": "rest",
+          "expected_rest_z_m": 0.072543,
+          "rest_z_m": 0.073505,
+          "sink_m": -0.000962,
+          "steady_contact_dist": {
+            "n": 7200,
+            "mean": 0.000965,
+            "std": 0.0,
+            "min": 0.000965,
+            "max": 0.000965
+          },
+          "rest_z_stats": {
+            "n": 900,
+            "mean": 0.073505,
+            "std": 0.0,
+            "min": 0.073505,
+            "max": 0.073505
+          },
+          "vertical_velocity_stats": {
+            "n": 900,
+            "mean": 0.0,
+            "std": 0.0,
+            "min": -0.0,
+            "max": 0.0
+          },
+          "contacts_per_step_mean": 8.0,
+          "max_penetration_all_m": 0.0,
+          "max_penetration_steady_m": 0.0,
+          "steady_steps_embedded_gt_1mm": 0,
+          "persistent_embed": false,
+          "sinking_warning": false,
+          "warnings": {}
+        }
+      }
+    },
+    "C4_hard_direct": {
+      "rigid": {
+        "drop": {
+          "body_kind": "rigid",
+          "scenario": "drop",
+          "expected_rest_z_m": 0.065,
+          "rest_z_m": 0.064947,
+          "sink_m": 5.3e-05,
+          "steady_contact_dist": {
+            "n": 3600,
+            "mean": -5.3e-05,
+            "std": 0.0,
+            "min": -5.3e-05,
+            "max": -5.3e-05
+          },
+          "rest_z_stats": {
+            "n": 900,
+            "mean": 0.064947,
+            "std": 0.0,
+            "min": 0.064947,
+            "max": 0.064947
+          },
+          "vertical_velocity_stats": {
+            "n": 900,
+            "mean": 0.0,
+            "std": 0.0,
+            "min": 0.0,
+            "max": 0.0
+          },
+          "contacts_per_step_mean": 4.0,
+          "max_penetration_all_m": 0.008379,
+          "max_penetration_steady_m": 5.3e-05,
+          "steady_steps_embedded_gt_1mm": 0,
+          "persistent_embed": false,
+          "sinking_warning": false,
+          "warnings": {}
+        },
+        "rest": {
+          "body_kind": "rigid",
+          "scenario": "rest",
+          "expected_rest_z_m": 0.065,
+          "rest_z_m": 0.064947,
+          "sink_m": 5.3e-05,
+          "steady_contact_dist": {
+            "n": 3600,
+            "mean": -5.3e-05,
+            "std": 0.0,
+            "min": -5.3e-05,
+            "max": -5.3e-05
+          },
+          "rest_z_stats": {
+            "n": 900,
+            "mean": 0.064947,
+            "std": 0.0,
+            "min": 0.064947,
+            "max": 0.064947
+          },
+          "vertical_velocity_stats": {
+            "n": 900,
+            "mean": 0.0,
+            "std": 0.0,
+            "min": 0.0,
+            "max": 0.0
+          },
+          "contacts_per_step_mean": 4.0,
+          "max_penetration_all_m": 0.000162,
+          "max_penetration_steady_m": 5.3e-05,
+          "steady_steps_embedded_gt_1mm": 0,
+          "persistent_embed": false,
+          "sinking_warning": false,
+          "warnings": {}
+        }
+      },
+      "chassis4": {
+        "drop": {
+          "body_kind": "chassis4",
+          "scenario": "drop",
+          "expected_rest_z_m": 0.072543,
+          "rest_z_m": 0.072479,
+          "sink_m": 6.4e-05,
+          "steady_contact_dist": {
+            "n": 7200,
+            "mean": -6.1e-05,
+            "std": 0.0,
+            "min": -6.1e-05,
+            "max": -6.1e-05
+          },
+          "rest_z_stats": {
+            "n": 900,
+            "mean": 0.072479,
+            "std": 0.0,
+            "min": 0.072479,
+            "max": 0.072479
+          },
+          "vertical_velocity_stats": {
+            "n": 900,
+            "mean": 0.0,
+            "std": 0.0,
+            "min": -0.0,
+            "max": 0.0
+          },
+          "contacts_per_step_mean": 8.0,
+          "max_penetration_all_m": 0.004434,
+          "max_penetration_steady_m": 6.1e-05,
+          "steady_steps_embedded_gt_1mm": 0,
+          "persistent_embed": false,
+          "sinking_warning": false,
+          "warnings": {}
+        },
+        "rest": {
+          "body_kind": "chassis4",
+          "scenario": "rest",
+          "expected_rest_z_m": 0.072543,
+          "rest_z_m": 0.072479,
+          "sink_m": 6.4e-05,
+          "steady_contact_dist": {
+            "n": 7200,
+            "mean": -6.1e-05,
+            "std": 0.0,
+            "min": -6.1e-05,
+            "max": -6.1e-05
+          },
+          "rest_z_stats": {
+            "n": 900,
+            "mean": 0.072479,
+            "std": 0.0,
+            "min": 0.072479,
+            "max": 0.072479
+          },
+          "vertical_velocity_stats": {
+            "n": 900,
+            "mean": 0.0,
+            "std": 0.0,
+            "min": -0.0,
+            "max": 0.0
+          },
+          "contacts_per_step_mean": 8.0,
+          "max_penetration_all_m": 0.000162,
+          "max_penetration_steady_m": 6.1e-05,
+          "steady_steps_embedded_gt_1mm": 0,
+          "persistent_embed": false,
+          "sinking_warning": false,
+          "warnings": {}
+        }
+      }
+    },
+    "C5_soft_counterexample": {
+      "rigid": {
+        "drop": {
+          "body_kind": "rigid",
+          "scenario": "drop",
+          "expected_rest_z_m": 0.065,
+          "rest_z_m": 0.06343,
+          "sink_m": 0.00157,
+          "steady_contact_dist": {
+            "n": 3600,
+            "mean": -0.00157,
+            "std": 0.0,
+            "min": -0.00157,
+            "max": -0.00157
+          },
+          "rest_z_stats": {
+            "n": 900,
+            "mean": 0.06343,
+            "std": 0.0,
+            "min": 0.06343,
+            "max": 0.06343
+          },
+          "vertical_velocity_stats": {
+            "n": 900,
+            "mean": 0.0,
+            "std": 0.0,
+            "min": -0.0,
+            "max": 0.0
+          },
+          "contacts_per_step_mean": 4.0,
+          "max_penetration_all_m": 0.012751,
+          "max_penetration_steady_m": 0.00157,
+          "steady_steps_embedded_gt_1mm": 900,
+          "persistent_embed": true,
+          "sinking_warning": true,
+          "warnings": {}
+        },
+        "rest": {
+          "body_kind": "rigid",
+          "scenario": "rest",
+          "expected_rest_z_m": 0.065,
+          "rest_z_m": 0.06343,
+          "sink_m": 0.00157,
+          "steady_contact_dist": {
+            "n": 3600,
+            "mean": -0.00157,
+            "std": 0.0,
+            "min": -0.00157,
+            "max": -0.00157
+          },
+          "rest_z_stats": {
+            "n": 900,
+            "mean": 0.06343,
+            "std": 0.0,
+            "min": 0.06343,
+            "max": 0.06343
+          },
+          "vertical_velocity_stats": {
+            "n": 900,
+            "mean": 0.0,
+            "std": 0.0,
+            "min": -0.0,
+            "max": 0.0
+          },
+          "contacts_per_step_mean": 4.0,
+          "max_penetration_all_m": 0.00157,
+          "max_penetration_steady_m": 0.00157,
+          "steady_steps_embedded_gt_1mm": 900,
+          "persistent_embed": true,
+          "sinking_warning": true,
+          "warnings": {}
+        }
+      },
+      "chassis4": {
+        "drop": {
+          "body_kind": "chassis4",
+          "scenario": "drop",
+          "expected_rest_z_m": 0.072543,
+          "rest_z_m": 0.070723,
+          "sink_m": 0.00182,
+          "steady_contact_dist": {
+            "n": 7200,
+            "mean": -0.001817,
+            "std": 0.0,
+            "min": -0.001817,
+            "max": -0.001817
+          },
+          "rest_z_stats": {
+            "n": 900,
+            "mean": 0.070723,
+            "std": 0.0,
+            "min": 0.070723,
+            "max": 0.070723
+          },
+          "vertical_velocity_stats": {
+            "n": 900,
+            "mean": 0.0,
+            "std": 0.0,
+            "min": 0.0,
+            "max": 0.0
+          },
+          "contacts_per_step_mean": 8.0,
+          "max_penetration_all_m": 0.007632,
+          "max_penetration_steady_m": 0.001817,
+          "steady_steps_embedded_gt_1mm": 900,
+          "persistent_embed": true,
+          "sinking_warning": true,
+          "warnings": {}
+        },
+        "rest": {
+          "body_kind": "chassis4",
+          "scenario": "rest",
+          "expected_rest_z_m": 0.072543,
+          "rest_z_m": 0.070723,
+          "sink_m": 0.00182,
+          "steady_contact_dist": {
+            "n": 7200,
+            "mean": -0.001817,
+            "std": 0.0,
+            "min": -0.001817,
+            "max": -0.001817
+          },
+          "rest_z_stats": {
+            "n": 900,
+            "mean": 0.070723,
+            "std": 0.0,
+            "min": 0.070723,
+            "max": 0.070723
+          },
+          "vertical_velocity_stats": {
+            "n": 900,
+            "mean": -0.0,
+            "std": 0.0,
+            "min": -0.0,
+            "max": -0.0
+          },
+          "contacts_per_step_mean": 8.0,
+          "max_penetration_all_m": 0.001817,
+          "max_penetration_steady_m": 0.001817,
+          "steady_steps_embedded_gt_1mm": 900,
+          "persistent_embed": true,
+          "sinking_warning": true,
+          "warnings": {}
+        }
+      }
+    }
+  }
+}

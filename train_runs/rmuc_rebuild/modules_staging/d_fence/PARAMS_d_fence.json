@@ -1,0 +1,222 @@
+{
+ "_meta": {
+  "module": "d_fence（Wave-3 A1 围挡结构件增量细化 · 内侧面贴装版 R2）",
+  "revision": "2026-12-23 R2：细节件从围挡外表面改到内表面（机器人可见，与官方 2025 截图一致），并整体抬到 z_min ≥ 0.50；旧外侧版备份为 module_d_fence.py.bak_wave3_outer / PARAMS_d_fence.json.bak_wave3_outer",
+  "note": "本模块只在既有四面围挡（fence_north/south/east/west）内表面做贴装增量，不重建既有模块、不修改既有 geom；所有数值标 official / assumption / derived + 出处。",
+  "coordinate": "原点=战场中心，+x=蓝方，-x=红方，+y=宽边，z 向上，地面 z=0，单位米。",
+  "source_legend": {
+   "official": "数值出自 RMUC 2025 规则手册正文/图纸（ref 标注章节或图号）",
+   "assumption": "手册未给该细节尺寸，按工程经验/官方 2025 截图观感取值；集成后应以官方图纸复核",
+   "derived": "由 official 几何尺寸或既有几何实测 AABB 经几何关系推导"
+  }
+ },
+ "field_len_x": {
+  "value": 28.0,
+  "unit": "m",
+  "source": "official",
+  "ref": "spec/field_spec.json field.len_x（RMUC 2025 规则手册 V2.1.0 §4.1：战场长 28 m；spec/field_spec_official.json 同值）",
+  "note": "内表面 x=±14.000 的依据"
+ },
+ "field_wid_y": {
+  "value": 15.0,
+  "unit": "m",
+  "source": "official",
+  "ref": "spec/field_spec.json field.wid_y（RMUC 2025 §4.1：战场宽 15 m）",
+  "note": "内表面 y=±7.500 的依据"
+ },
+ "fence_h": {
+  "value": 2.4,
+  "unit": "m",
+  "source": "official",
+  "ref": "spec/field_spec.json field.fence_h；reports/01_rules_params.md：围挡上边沿距地面 2.4 m（2025 §4.1 / 2026 §4.1）",
+  "note": "既有围挡顶高 z=2.400；本模块细节件顶到 z=2.340（既有灯带下沿），不覆盖灯带带区"
+ },
+ "fence_t": {
+  "value": 0.05,
+  "unit": "m",
+  "source": "assumption",
+  "ref": "spec/field_spec.json field.fence_t；手册未给围挡壁厚，0.05 m 为 provisional 取值",
+  "note": "既有围挡壁厚；内表面 x=±14.000 / y=±7.500 的依据"
+ },
+ "detail_depth": {
+  "value": 0.04,
+  "unit": "m",
+  "source": "derived",
+  "ref": "内表面 y=±7.500 与 keep-clear Z1/Z2 外沿 |y|=7.450（tools/detail_check/detail_check.py KEEP_CLEAR）之间只剩 0.050 m；取 0.040 m 留 0.010 m 余量",
+  "note": "全部细节件贴围挡内表面、向场内凸出 0.040 m；东/西墙无 keep-clear 约束，同样取 0.040 m 保持一致"
+ },
+ "post_width": {
+  "value": 0.06,
+  "unit": "m",
+  "source": "assumption",
+  "ref": "手册图 4-1~4-5 在本环境为 AESV2 加密流无法导出，无官方立柱截面；按黑色钢围栏常见 60 mm 方管取值；官方 2025 截图（ref_images/RMUC2025_user_screenshot_20261222.png）可见立柱为细长方管",
+  "note": "立柱沿墙方向宽度 0.06 m × 进深 0.04 m"
+ },
+ "post_spacing": {
+  "value": 2.0,
+  "unit": "m",
+  "source": "assumption",
+  "ref": "手册图纸不可得；按装配式钢围栏常规立柱间距 ≤2.0 m 取值",
+  "note": "每段自由区间内按 round(段长/2.0) 等分并居中布置，相邻立柱净距 ≥1.88 m"
+ },
+ "rail_height": {
+  "value": 0.08,
+  "unit": "m",
+  "source": "assumption",
+  "ref": "手册未给横梁截面；按 80 mm 高方管取值；官方 2025 截图可见围挡有上下两道横梁",
+  "note": "下横梁与中横梁同截面，进深同为 0.04 m（贴内表面）"
+ },
+ "z_bot_rail": {
+  "value": [
+   0.5,
+   0.58
+  ],
+  "unit": "m",
+  "source": "derived",
+  "ref": "tools/detail_check/detail_check.py TRAP_REACH_Z=0.45：两块实体中只要有一块 z_min ≤ 0.45，其 <0.30 m 的间隙即判 C6 失败。既有 6 段 lightstrip_* 位于 z[2.34,2.40]、距内表面带仅 0.03 m，故全部细节件 z_min 必须 > 0.45；取 0.50 留 0.05 m 余量",
+  "note": "下横梁 z 区间；也是本模块全部细节件的最低高度"
+ },
+ "z_post_a": {
+  "value": [
+   0.58,
+   1.52
+  ],
+  "unit": "m",
+  "source": "derived",
+  "ref": "下横梁顶面 z=0.58 至中横梁底面 z=1.52，两端贴合；南北墙在此区间内还要让开 A5 灯带 z[1.05,1.11]",
+  "note": "立柱下段 z 区间（东/西墙整段；南北墙被 led_strip_cut_z 切成两段）"
+ },
+ "z_mid_rail": {
+  "value": [
+   1.52,
+   1.6
+  ],
+  "unit": "m",
+  "source": "assumption",
+  "ref": "手册未给横梁高度；按官方 2025 截图中围挡中部横梁的相对位置取 z≈1.5 m。底面取 1.52 m 是为与 A5 灯带顶面 z=1.11 保持 0.41 m 间距（> C6 警告阈值 0.40 m）",
+  "note": "中横梁 z 区间"
+ },
+ "z_post_b": {
+  "value": [
+   1.6,
+   2.34
+  ],
+  "unit": "m",
+  "source": "derived",
+  "ref": "中横梁顶面 z=1.60 至既有 lightstrip_* 下沿 z=2.340（tools/integrate/field_composed.xml：pos z=2.37、size z=0.03）",
+  "note": "立柱上段 z 区间；顶面与既有灯带下沿共面贴合，不覆盖 z[2.34,2.40] 灯带带区"
+ },
+ "led_strip_cut_z": {
+  "value": [
+   1.05,
+   1.11
+  ],
+  "unit": "m",
+  "source": "derived",
+  "ref": "modules/d_light（Wave-3 A5）新增 4 条长边灯带：dlight_north_red/blue、dlight_south_red/blue，y[7.498,7.500]、z[1.05,1.11]、x 全长覆盖",
+  "note": "仅南北墙使用：立柱下段在此区间断开为 [0.58,1.05] 与 [1.11,1.50]，两端与灯带上下表面共面贴合（间隙 0）"
+ },
+ "end_margin": {
+  "value": 0.42,
+  "unit": "m",
+  "source": "derived",
+  "ref": "tools/detail_check/detail_check.py C6：间隙 <0.30 m 判失败、<0.40 m 判警告；细节件端部距垂直方向围挡内表面取 0.42 m（0.40 阈值 + 0.02 余量）",
+  "note": "南北墙细节件 x 范围 ±(14.000−0.42)=±13.58；东西墙 y 范围 ±(7.500−0.42)=±7.08；四角内角部不建细节件"
+ },
+ "excl_margin": {
+  "value": 0.42,
+  "unit": "m",
+  "source": "derived",
+  "ref": "同 end_margin：与被避让结构的水平间隙取 ≥0.42 m，避免落入 C6 的 0.30–0.40 m 警告带",
+  "note": "避让区间在既有结构真实 AABB 两侧各外扩 0.42 m"
+ },
+ "min_segment_len": {
+  "value": 0.36,
+  "unit": "m",
+  "source": "derived",
+  "ref": "C6 失败阈值 0.30 m + 立柱宽 0.06 m",
+  "note": "自由区间短于 0.36 m 时整段不建（避免产生孤立短件）"
+ },
+ "exclusions": {
+  "east": [
+   {
+    "name": "base_blue_armor_x_pos",
+    "a": -0.545,
+    "b": 0.545,
+    "source": "derived",
+    "ref": "既有 geom 真实 AABB：x[12.865,13.794] y[-0.545,0.545] z[0.177,1.124]（tools/detail_check/detail_check.py world_aabb 实测），距东墙内表面 0.206 m < 0.30 m"
+   },
+   {
+    "name": "dart_blue_platform",
+    "a": 6.2,
+    "b": 6.8,
+    "source": "derived",
+    "ref": "既有 geom 真实 AABB：x[12.900,13.900] y[6.200,6.800] z[0.920,1.000]，距东墙内表面 0.100 m"
+   },
+   {
+    "name": "radar_blue_platform",
+    "a": -7.0,
+    "b": -5.8,
+    "source": "derived",
+    "ref": "既有 geom 真实 AABB：x[12.700,13.900] y[-7.000,-5.800] z[2.420,2.500]（含同范围 radar_blue_fence_*），距东墙内表面 0.100 m"
+   }
+  ],
+  "west": [
+   {
+    "name": "base_red_armor_x_neg",
+    "a": -0.545,
+    "b": 0.545,
+    "source": "derived",
+    "ref": "既有 geom 真实 AABB：x[-13.794,-12.865] y[-0.545,0.545] z[0.177,1.124]，距西墙内表面 0.206 m < 0.30 m"
+   },
+   {
+    "name": "dart_red_platform",
+    "a": -6.8,
+    "b": -6.2,
+    "source": "derived",
+    "ref": "既有 geom 真实 AABB：x[-13.900,-12.900] y[-6.800,-6.200] z[0.920,1.000]，距西墙内表面 0.100 m"
+   },
+   {
+    "name": "radar_red_platform",
+    "a": 5.8,
+    "b": 7.0,
+    "source": "derived",
+    "ref": "既有 geom 真实 AABB：x[-13.900,-12.700] y[5.800,7.000] z[2.420,2.500]（含同范围 radar_red_fence_*），距西墙内表面 0.100 m"
+   }
+  ],
+  "north": [],
+  "south": [],
+  "note": "南北墙无需避让：雷达平台距北墙内表面 0.500 m（y[5.800,7.000] vs 内表面 7.500）、飞镖站距南墙内表面 0.700 m、公路区 6 处凸起 z≤0.011 m 且 y[-7.350,-4.020]（与 z_min=0.50 的细节件三维间距 ≥0.50 m），均 > 0.40 m"
+ },
+ "fence_rgba": {
+  "value": [
+   0.1,
+   0.1,
+   0.11,
+   1.0
+  ],
+  "unit": "rgba",
+  "source": "official",
+  "ref": "spec/field_spec.json field.fence_rgba（2025 §4.1 / 2026 §4.1：围挡为黑色金属网；RGB 为本项目取值）",
+  "note": "细节件沿用既有围挡黑色，与官方截图观感一致"
+ },
+ "contact": {
+  "value": {
+   "friction": "0.5 0.005 0.0001",
+   "solref": "0.008 1",
+   "solimp": "0.95 0.99 0.001 0.5 2",
+   "margin": "0",
+   "condim": "3"
+  },
+  "unit": "mujoco attrs",
+  "source": "derived",
+  "ref": "tools/phys_params/contact_params.json → surfaces.steel_fence（钢板围挡）：friction 0.5 0.005 0.0001、solref 0.008 1、solimp 0.95 0.99 0.001 0.5 2、margin 0、condim 3、contype 1、conaffinity 1",
+  "note": "WAVE3_CONTRACT §1.2 要求的标定接触参数"
+ },
+ "_not_modeled": {
+  "kick_plate": "落地踢脚板不建：落地件（z_min ≤ 0.45）会使其与既有 lightstrip_*（距内表面带 0.03 m）之间的间隙必然 < 0.30 m，触发 C6 失败",
+  "corner_block": "四角内角块不建：角块若同时贴合两面墙，会与南北/东西墙细节件在角部重叠；改为四墙细节件各自距垂直墙 0.42 m 收口",
+  "led_bracket": "灯带固定耳片不建：耳片必然与相邻立柱形成 < 0.30 m 间隙",
+  "post_cap": "柱帽不建：立柱顶面止于既有灯带下沿 z=2.340，不覆盖 z[2.34,2.40] 灯带带区"
+ }
+}

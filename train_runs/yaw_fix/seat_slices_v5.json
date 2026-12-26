@@ -1,0 +1,916 @@
+{
+  "xml": "D:\\robomaster project\\jumper-main\\jumper-main\\assets\\robomaster\\robomaster_s1_v5_phys.xml",
+  "uarm_slices_yaw_frame": [
+    {
+      "z_range_m": [
+        -0.0,
+        0.002
+      ],
+      "nvert": 85,
+      "centroid_xy_m": [
+        -0.00045,
+        0.00094
+      ],
+      "circle_fit_center_xy_m": [
+        0.00389,
+        0.00039
+      ],
+      "circle_fit_radius_m": 0.02933,
+      "circle_fit_max_resid_m": 0.01026,
+      "radius_from_axis_min_max_m": [
+        0.02294,
+        0.04149
+      ],
+      "xy_min_m": [
+        -0.02494,
+        -0.03578
+      ],
+      "xy_max_m": [
+        0.02501,
+        0.03662
+      ]
+    },
+    {
+      "z_range_m": [
+        0.002,
+        0.004
+      ],
+      "nvert": 45,
+      "centroid_xy_m": [
+        0.0001,
+        -3e-05
+      ],
+      "circle_fit_center_xy_m": [
+        -0.00023,
+        -7e-05
+      ],
+      "circle_fit_radius_m": 0.0322,
+      "circle_fit_max_resid_m": 0.01013,
+      "radius_from_axis_min_max_m": [
+        0.02501,
+        0.04216
+      ],
+      "xy_min_m": [
+        -0.02501,
+        -0.03791
+      ],
+      "xy_max_m": [
+        0.02487,
+        0.03762
+      ]
+    },
+    {
+      "z_range_m": [
+        0.004,
+        0.006
+      ],
+      "nvert": 28,
+      "centroid_xy_m": [
+        -0.00516,
+        -0.002
+      ],
+      "circle_fit_center_xy_m": [
+        -0.00477,
+        -5e-05
+      ],
+      "circle_fit_radius_m": 0.03022,
+      "circle_fit_max_resid_m": 0.00846,
+      "radius_from_axis_min_max_m": [
+        0.02502,
+        0.03779
+      ],
+      "xy_min_m": [
+        -0.01851,
+        -0.03477
+      ],
+      "xy_max_m": [
+        0.02188,
+        0.03477
+      ]
+    },
+    {
+      "z_range_m": [
+        0.006,
+        0.008
+      ],
+      "nvert": 24,
+      "centroid_xy_m": [
+        0.0008,
+        -0.00326
+      ],
+      "circle_fit_center_xy_m": [
+        0.00014,
+        -0.00013
+      ],
+      "circle_fit_radius_m": 0.02625,
+      "circle_fit_max_resid_m": 0.00264,
+      "radius_from_axis_min_max_m": [
+        0.02501,
+        0.02892
+      ],
+      "xy_min_m": [
+        -0.01969,
+        -0.02227
+      ],
+      "xy_max_m": [
+        0.0212,
+        0.02356
+      ]
+    },
+    {
+      "z_range_m": [
+        0.008,
+        0.01
+      ],
+      "nvert": 20,
+      "centroid_xy_m": [
+        -0.00413,
+        0.00574
+      ],
+      "circle_fit_center_xy_m": [
+        0.00025,
+        0.0007
+      ],
+      "circle_fit_radius_m": 0.02578,
+      "circle_fit_max_resid_m": 0.00272,
+      "radius_from_axis_min_max_m": [
+        0.025,
+        0.02921
+      ],
+      "xy_min_m": [
+        -0.02098,
+        -0.01784
+      ],
+      "xy_max_m": [
+        0.02018,
+        0.02349
+      ]
+    },
+    {
+      "z_range_m": [
+        0.01,
+        0.012
+      ],
+      "nvert": 15,
+      "centroid_xy_m": [
+        0.00274,
+        -0.00314
+      ],
+      "circle_fit_center_xy_m": [
+        -0.00032,
+        0.00022
+      ],
+      "circle_fit_radius_m": 0.02666,
+      "circle_fit_max_resid_m": 0.00238,
+      "radius_from_axis_min_max_m": [
+        0.025,
+        0.02896
+      ],
+      "xy_min_m": [
+        -0.0213,
+        -0.02352
+      ],
+      "xy_max_m": [
+        0.02002,
+        0.02268
+      ]
+    },
+    {
+      "z_range_m": [
+        0.012,
+        0.014
+      ],
+      "nvert": 23,
+      "centroid_xy_m": [
+        -0.00291,
+        0.00399
+      ],
+      "circle_fit_center_xy_m": [
+        0.00022,
+        0.00049
+      ],
+      "circle_fit_radius_m": 0.02591,
+      "circle_fit_max_resid_m": 0.0026,
+      "radius_from_axis_min_max_m": [
+        0.025,
+        0.02905
+      ],
+      "xy_min_m": [
+        -0.02267,
+        -0.02147
+      ],
+      "xy_max_m": [
+        0.01862,
+        0.0247
+      ]
+    },
+    {
+      "z_range_m": [
+        0.014,
+        0.016
+      ],
+      "nvert": 17,
+      "centroid_xy_m": [
+        -0.00011,
+        -0.00119
+      ],
+      "circle_fit_center_xy_m": [
+        0.0001,
+        -0.00068
+      ],
+      "circle_fit_radius_m": 0.02528,
+      "circle_fit_max_resid_m": 0.00249,
+      "radius_from_axis_min_max_m": [
+        0.02501,
+        0.0284
+      ],
+      "xy_min_m": [
+        -0.02494,
+        -0.02428
+      ],
+      "xy_max_m": [
+        0.02493,
+        0.01936
+      ]
+    },
+    {
+      "z_range_m": [
+        0.016,
+        0.018
+      ],
+      "nvert": 100,
+      "centroid_xy_m": [
+        -0.00117,
+        -0.00033
+      ],
+      "circle_fit_center_xy_m": [
+        -0.00079,
+        -0.00012
+      ],
+      "circle_fit_radius_m": 0.02642,
+      "circle_fit_max_resid_m": 0.01038,
+      "radius_from_axis_min_max_m": [
+        0.02274,
+        0.03737
+      ],
+      "xy_min_m": [
+        -0.025,
+        -0.02971
+      ],
+      "xy_max_m": [
+        0.02499,
+        0.0288
+      ]
+    },
+    {
+      "z_range_m": [
+        0.018,
+        0.02
+      ],
+      "nvert": 40,
+      "centroid_xy_m": [
+        0.00157,
+        -0.0013
+      ],
+      "circle_fit_center_xy_m": [
+        -0.00506,
+        -0.00063
+      ],
+      "circle_fit_radius_m": 0.02935,
+      "circle_fit_max_resid_m": 0.01143,
+      "radius_from_axis_min_max_m": [
+        0.02301,
+        0.03868
+      ],
+      "xy_min_m": [
+        -0.02317,
+        -0.03215
+      ],
+      "xy_max_m": [
+        0.023,
+        0.03086
+      ]
+    },
+    {
+      "z_range_m": [
+        0.02,
+        0.022
+      ],
+      "nvert": 24,
+      "centroid_xy_m": [
+        -0.01135,
+        -5e-05
+      ],
+      "circle_fit_center_xy_m": [
+        -0.01556,
+        -0.00031
+      ],
+      "circle_fit_radius_m": 0.05233,
+      "circle_fit_max_resid_m": 0.02172,
+      "radius_from_axis_min_max_m": [
+        0.03075,
+        0.06092
+      ],
+      "xy_min_m": [
+        -0.02495,
+        -0.05641
+      ],
+      "xy_max_m": [
+        0.01105,
+        0.05652
+      ]
+    },
+    {
+      "z_range_m": [
+        0.022,
+        0.024
+      ],
+      "nvert": 20,
+      "centroid_xy_m": [
+        -0.01139,
+        -0.00018
+      ],
+      "circle_fit_center_xy_m": [
+        -0.00677,
+        -0.00014
+      ],
+      "circle_fit_radius_m": 0.05822,
+      "circle_fit_max_resid_m": 0.00168,
+      "radius_from_axis_min_max_m": [
+        0.05584,
+        0.06224
+      ],
+      "xy_min_m": [
+        -0.02599,
+        -0.05749
+      ],
+      "xy_max_m": [
+        0.00996,
+        0.05717
+      ]
+    },
+    {
+      "z_range_m": [
+        0.024,
+        0.026
+      ],
+      "nvert": 23,
+      "centroid_xy_m": [
+        -0.01003,
+        0.0123
+      ],
+      "circle_fit_center_xy_m": [
+        -0.00881,
+        0.0
+      ],
+      "circle_fit_radius_m": 0.05912,
+      "circle_fit_max_resid_m": 0.00104,
+      "radius_from_axis_min_max_m": [
+        0.05673,
+        0.063
+      ],
+      "xy_min_m": [
+        -0.02731,
+        -0.05792
+      ],
+      "xy_max_m": [
+        0.00846,
+        0.0579
+      ]
+    },
+    {
+      "z_range_m": [
+        0.026,
+        0.028
+      ],
+      "nvert": 16,
+      "centroid_xy_m": [
+        -0.00857,
+        4e-05
+      ],
+      "circle_fit_center_xy_m": [
+        -0.0058,
+        -0.00013
+      ],
+      "circle_fit_radius_m": 0.05134,
+      "circle_fit_max_resid_m": 0.01321,
+      "radius_from_axis_min_max_m": [
+        0.03716,
+        0.06337
+      ],
+      "xy_min_m": [
+        -0.02775,
+        -0.05799
+      ],
+      "xy_max_m": [
+        0.00741,
+        0.058
+      ]
+    },
+    {
+      "z_range_m": [
+        0.028,
+        0.03
+      ],
+      "nvert": 13,
+      "centroid_xy_m": [
+        -0.00814,
+        0.00308
+      ],
+      "circle_fit_center_xy_m": [
+        -0.00533,
+        0.00012
+      ],
+      "circle_fit_radius_m": 0.04533,
+      "circle_fit_max_resid_m": 0.01202,
+      "radius_from_axis_min_max_m": [
+        0.03777,
+        0.05639
+      ],
+      "xy_min_m": [
+        -0.02954,
+        -0.05601
+      ],
+      "xy_max_m": [
+        0.00648,
+        0.05602
+      ]
+    },
+    {
+      "z_range_m": [
+        0.03,
+        0.032
+      ],
+      "nvert": 10,
+      "centroid_xy_m": [
+        -0.01296,
+        0.00786
+      ],
+      "circle_fit_center_xy_m": [
+        -0.01309,
+        -0.00025
+      ],
+      "circle_fit_radius_m": 0.04343,
+      "circle_fit_max_resid_m": 0.00202,
+      "radius_from_axis_min_max_m": [
+        0.03905,
+        0.05166
+      ],
+      "xy_min_m": [
+        -0.03048,
+        -0.04166
+      ],
+      "xy_max_m": [
+        0.00493,
+        0.04171
+      ]
+    },
+    {
+      "z_range_m": [
+        0.032,
+        0.034
+      ],
+      "nvert": 9,
+      "centroid_xy_m": [
+        -0.0123,
+        -0.00444
+      ],
+      "circle_fit_center_xy_m": [
+        -0.01429,
+        0.00016
+      ],
+      "circle_fit_radius_m": 0.04394,
+      "circle_fit_max_resid_m": 0.00165,
+      "radius_from_axis_min_max_m": [
+        0.03982,
+        0.05239
+      ],
+      "xy_min_m": [
+        -0.03134,
+        -0.04198
+      ],
+      "xy_max_m": [
+        0.00384,
+        0.04198
+      ]
+    }
+  ],
+  "chassis_top_slices_base_frame": [
+    {
+      "z_range_m": [
+        0.04297,
+        0.04497
+      ],
+      "nvert": 153,
+      "centroid_xy_m": [
+        0.01216,
+        0.01288
+      ],
+      "circle_fit_center_xy_m": [
+        -0.00055,
+        -2e-05
+      ],
+      "circle_fit_radius_m": 0.086,
+      "circle_fit_max_resid_m": 0.03556,
+      "radius_from_axis_min_max_m": [
+        0.06903,
+        0.12102
+      ],
+      "xy_min_m": [
+        -0.08207,
+        -0.03968
+      ],
+      "xy_max_m": [
+        0.11638,
+        0.03968
+      ]
+    },
+    {
+      "z_range_m": [
+        0.04097,
+        0.04297
+      ],
+      "nvert": 76,
+      "centroid_xy_m": [
+        0.03379,
+        0.00741
+      ],
+      "circle_fit_center_xy_m": [
+        0.0114,
+        0.00957
+      ],
+      "circle_fit_radius_m": 0.09244,
+      "circle_fit_max_resid_m": 0.03604,
+      "radius_from_axis_min_max_m": [
+        0.07098,
+        0.13503
+      ],
+      "xy_min_m": [
+        -0.08184,
+        -0.04115
+      ],
+      "xy_max_m": [
+        0.13056,
+        0.04225
+      ]
+    },
+    {
+      "z_range_m": [
+        0.03897,
+        0.04097
+      ],
+      "nvert": 61,
+      "centroid_xy_m": [
+        0.0033,
+        0.00648
+      ],
+      "circle_fit_center_xy_m": [
+        -0.01423,
+        0.013
+      ],
+      "circle_fit_radius_m": 0.12812,
+      "circle_fit_max_resid_m": 0.04415,
+      "radius_from_axis_min_max_m": [
+        0.0764,
+        0.14892
+      ],
+      "xy_min_m": [
+        -0.14401,
+        -0.04493
+      ],
+      "xy_max_m": [
+        0.14461,
+        0.04571
+      ]
+    },
+    {
+      "z_range_m": [
+        0.03697,
+        0.03897
+      ],
+      "nvert": 97,
+      "centroid_xy_m": [
+        -0.06434,
+        0.00238
+      ],
+      "circle_fit_center_xy_m": [
+        -0.01598,
+        0.00936
+      ],
+      "circle_fit_radius_m": 0.13118,
+      "circle_fit_max_resid_m": 0.04343,
+      "radius_from_axis_min_max_m": [
+        0.08146,
+        0.15686
+      ],
+      "xy_min_m": [
+        -0.14623,
+        -0.04946
+      ],
+      "xy_max_m": [
+        0.15291,
+        0.04816
+      ]
+    },
+    {
+      "z_range_m": [
+        0.03497,
+        0.03697
+      ],
+      "nvert": 195,
+      "centroid_xy_m": [
+        -0.01387,
+        0.00433
+      ],
+      "circle_fit_center_xy_m": [
+        -0.00729,
+        0.02879
+      ],
+      "circle_fit_radius_m": 0.12157,
+      "circle_fit_max_resid_m": 0.11664,
+      "radius_from_axis_min_max_m": [
+        0.025,
+        0.16094
+      ],
+      "xy_min_m": [
+        -0.14681,
+        -0.05222
+      ],
+      "xy_max_m": [
+        0.15841,
+        0.05347
+      ]
+    },
+    {
+      "z_range_m": [
+        0.03297,
+        0.03497
+      ],
+      "nvert": 215,
+      "centroid_xy_m": [
+        -0.03417,
+        0.00229
+      ],
+      "circle_fit_center_xy_m": [
+        -0.01128,
+        0.01648
+      ],
+      "circle_fit_radius_m": 0.10346,
+      "circle_fit_max_resid_m": 0.09842,
+      "radius_from_axis_min_max_m": [
+        0.025,
+        0.16204
+      ],
+      "xy_min_m": [
+        -0.15065,
+        -0.05629
+      ],
+      "xy_max_m": [
+        0.15972,
+        0.05603
+      ]
+    },
+    {
+      "z_range_m": [
+        0.03097,
+        0.03297
+      ],
+      "nvert": 280,
+      "centroid_xy_m": [
+        -0.08086,
+        0.00027
+      ],
+      "circle_fit_center_xy_m": [
+        -0.01096,
+        -0.00091
+      ],
+      "circle_fit_radius_m": 0.11339,
+      "circle_fit_max_resid_m": 0.05975,
+      "radius_from_axis_min_max_m": [
+        0.08464,
+        0.16218
+      ],
+      "xy_min_m": [
+        -0.1528,
+        -0.0613
+      ],
+      "xy_max_m": [
+        0.15999,
+        0.06155
+      ]
+    },
+    {
+      "z_range_m": [
+        0.02897,
+        0.03097
+      ],
+      "nvert": 453,
+      "centroid_xy_m": [
+        -0.04338,
+        0.00088
+      ],
+      "circle_fit_center_xy_m": [
+        -0.0065,
+        0.0019
+      ],
+      "circle_fit_radius_m": 0.12102,
+      "circle_fit_max_resid_m": 0.07654,
+      "radius_from_axis_min_max_m": [
+        0.05079,
+        0.16363
+      ],
+      "xy_min_m": [
+        -0.15569,
+        -0.06887
+      ],
+      "xy_max_m": [
+        0.15933,
+        0.06963
+      ]
+    },
+    {
+      "z_range_m": [
+        0.02697,
+        0.02897
+      ],
+      "nvert": 368,
+      "centroid_xy_m": [
+        -0.02129,
+        0.00013
+      ],
+      "circle_fit_center_xy_m": [
+        -0.00469,
+        0.00309
+      ],
+      "circle_fit_radius_m": 0.13462,
+      "circle_fit_max_resid_m": 0.0643,
+      "radius_from_axis_min_max_m": [
+        0.07501,
+        0.16382
+      ],
+      "xy_min_m": [
+        -0.15716,
+        -0.0755
+      ],
+      "xy_max_m": [
+        0.15996,
+        0.07548
+      ]
+    },
+    {
+      "z_range_m": [
+        0.02497,
+        0.02697
+      ],
+      "nvert": 311,
+      "centroid_xy_m": [
+        -0.01453,
+        -0.00032
+      ],
+      "circle_fit_center_xy_m": [
+        -0.01026,
+        -0.00054
+      ],
+      "circle_fit_radius_m": 0.1335,
+      "circle_fit_max_resid_m": 0.06876,
+      "radius_from_axis_min_max_m": [
+        0.075,
+        0.16482
+      ],
+      "xy_min_m": [
+        -0.15839,
+        -0.07876
+      ],
+      "xy_max_m": [
+        0.16,
+        0.07875
+      ]
+    },
+    {
+      "z_range_m": [
+        0.02297,
+        0.02497
+      ],
+      "nvert": 405,
+      "centroid_xy_m": [
+        0.00168,
+        -0.00023
+      ],
+      "circle_fit_center_xy_m": [
+        0.0039,
+        -0.00125
+      ],
+      "circle_fit_radius_m": 0.13194,
+      "circle_fit_max_resid_m": 0.04793,
+      "radius_from_axis_min_max_m": [
+        0.08276,
+        0.16589
+      ],
+      "xy_min_m": [
+        -0.15968,
+        -0.0798
+      ],
+      "xy_max_m": [
+        0.16,
+        0.07979
+      ]
+    },
+    {
+      "z_range_m": [
+        0.02097,
+        0.02297
+      ],
+      "nvert": 194,
+      "centroid_xy_m": [
+        0.05541,
+        0.00033
+      ],
+      "circle_fit_center_xy_m": [
+        0.00366,
+        0.00152
+      ],
+      "circle_fit_radius_m": 0.13991,
+      "circle_fit_max_resid_m": 0.05723,
+      "radius_from_axis_min_max_m": [
+        0.0862,
+        0.16679
+      ],
+      "xy_min_m": [
+        -0.1604,
+        -0.08
+      ],
+      "xy_max_m": [
+        0.16,
+        0.08
+      ]
+    }
+  ],
+  "chassis_top_z_base_frame_m": 0.04497,
+  "gimbal_yaw_body_origin_in_base_frame_m": [
+    0.0,
+    0.0,
+    0.035
+  ],
+  "uarm_low3mm_radius_hist": {
+    "bin_edges_m": [
+      0.0,
+      0.005,
+      0.01,
+      0.015,
+      0.02,
+      0.025,
+      0.03,
+      0.035,
+      0.04,
+      0.045,
+      0.05,
+      0.055,
+      0.06
+    ],
+    "counts": [
+      0,
+      0,
+      0,
+      0,
+      25,
+      48,
+      5,
+      25,
+      9,
+      0,
+      0,
+      0
+    ]
+  },
+  "uarm_low3mm_angle_hist": {
+    "bin_edges_deg": [
+      -180.0,
+      -150.0,
+      -120.0,
+      -90.0,
+      -60.0,
+      -30.0,
+      0.0,
+      30.0,
+      60.0,
+      90.0,
+      120.0,
+      150.0,
+      180.0
+    ],
+    "counts": [
+      10,
+      11,
+      14,
+      2,
+      9,
+      9,
+      8,
+      14,
+      3,
+      11,
+      12,
+      9
+    ]
+  }
+}

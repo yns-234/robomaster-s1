@@ -1,0 +1,95 @@
+{
+  "tool": "verify_v3_cpu.py",
+  "generated_at": "2026-12-22T18:31:50+08:00",
+  "scene_source": "existing",
+  "num_envs": 2,
+  "steps": 20,
+  "seed": 2026,
+  "cpu_only": true,
+  "render": false,
+  "window": false,
+  "gpu": false,
+  "status": "passed",
+  "exit_code": 0,
+  "scenes": [
+    {
+      "sid": 1,
+      "key": "phys_v2_s1_rolling_hills",
+      "title": "V2 S1: heightfield hills, 7deg ramp, gravel, 2 pillars, 1 sweeping mover",
+      "compile_s": 0.136,
+      "copies_built": 2,
+      "build_errors": [],
+      "per_copy": [
+        {
+          "nbody": 10,
+          "ngeom": 82,
+          "njnt": 8,
+          "nu": 7,
+          "nq": 14,
+          "nv": 13,
+          "robot_bodies": 7,
+          "robot_joints": 7,
+          "robot_actuators": 2,
+          "target_present": true,
+          "target_geom_present": true
+        },
+        {
+          "nbody": 10,
+          "ngeom": 82,
+          "njnt": 8,
+          "nu": 7,
+          "nq": 14,
+          "nv": 13,
+          "robot_bodies": 7,
+          "robot_joints": 7,
+          "robot_actuators": 2,
+          "target_present": true,
+          "target_geom_present": true
+        }
+      ],
+      "totals": {
+        "copies": 2,
+        "robot_bodies": 14,
+        "robot_joints": 14,
+        "robot_actuators": 4,
+        "targets": 2,
+        "ngeom": 164,
+        "nbody": 20
+      },
+      "rollout": {
+        "mean_step_ms": 0.0527,
+        "max_step_ms": 0.057,
+        "per_copy": [
+          {
+            "forward_finite": true,
+            "steps_run": 20,
+            "steps_requested": 20,
+            "nan_detected": false,
+            "divergent": false,
+            "mean_step_ms": 0.057005001144716516,
+            "max_step_ms": 0.1635999942664057
+          },
+          {
+            "forward_finite": true,
+            "steps_run": 20,
+            "steps_requested": 20,
+            "nan_detected": false,
+            "divergent": false,
+            "mean_step_ms": 0.0484500007587485,
+            "max_step_ms": 0.10409999231342226
+          }
+        ]
+      },
+      "memory_mb": {
+        "before": 56.48046875,
+        "after_build": 143.58203125,
+        "after_rollout": 143.7890625
+      },
+      "ok": true,
+      "issues": []
+    }
+  ],
+  "notes": [],
+  "source_note": "existing v2 catalogue",
+  "wall_s": 0.16
+}

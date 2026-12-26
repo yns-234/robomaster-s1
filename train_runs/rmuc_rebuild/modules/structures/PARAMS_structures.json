@@ -1,0 +1,191 @@
+{
+  "_meta": {
+    "season": "RMUC 2025（V2.1.0 规则手册）",
+    "coord": "原点=战场中心, +x=蓝方, -x=红方, +y=宽边, z 向上, 地面 z=0, 单位米",
+    "source_legend": {
+      "official": "数值出自 RMUC 2025 规则手册图纸/正文（ref 标注图号/章节）；置信度分级见 reports/01_rules_params.md",
+      "assumption": "手册未给该数值，按参考图比例/工程经验取值；集成后如需精调应以官方图纸复核",
+      "contact": "接触参数取自 tools/phys_params/contact_params.json 的 building_shell 表面推荐值（P_static_C6 标定）"
+    },
+    "contact_params": {
+      "friction": [0.5, 0.005, 0.0001],
+      "solref": [0.008, 1.0],
+      "solimp": [0.95, 0.99, 0.001, 0.5, 2],
+      "margin": 0.0,
+      "condim": 3,
+      "contype": 1,
+      "conaffinity": 1,
+      "source": "contact_params.json -> surfaces.building_shell"
+    }
+  },
+
+  "base_top_width": {
+    "value": 1.090, "unit": "m", "source": "official",
+    "ref": "2025 图4-9 基地底座顶宽 1090 mm（M26 图4-9 为 1089 mm）；见 reports/01_rules_params.md §2.4"
+  },
+  "base_total_length": {
+    "value": 1.611, "unit": "m", "source": "official",
+    "ref": "2025 图4-9 基地总长 1611 mm（侧边 769 mm）；见 reports/01_rules_params.md §2.4"
+  },
+  "base_side_segment": {
+    "value": 0.769, "unit": "m", "source": "official",
+    "ref": "2025 图4-9 基地侧边 769 mm（六边形侧边段；本模块把底座 footprint 简化为矩形，斜切角未复刻）"
+  },
+  "base_height_closed": {
+    "value": 1.181, "unit": "m", "source": "official",
+    "ref": "2025 图4-10 护甲闭合最大高 1181 mm（分段 858/913/1043/1093/1150/1181 mm）"
+  },
+  "base_armor_angle_closed_deg": {
+    "value": 27.5, "unit": "deg", "source": "official",
+    "ref": "2025 图4-10/4-11 护甲闭合倾角 27.5°，展开 90.0°；reports/01_rules_params.md §2.4 置信度高"
+  },
+  "base_plate_thickness": {
+    "value": 0.13, "unit": "m", "source": "official",
+    "ref": "2025 图4-9 装甲板厚 130 mm（另注 200 mm）；reports/01_rules_params.md §2.4"
+  },
+  "base_plinth_h": {
+    "value": 0.12, "unit": "m", "source": "assumption",
+    "note": "手册未给基地底部台座高度；取 0.12 m 作为护甲安放基座，可调"
+  },
+
+  "outpost_diameter": {
+    "value": 0.553, "unit": "m", "source": "official",
+    "ref": "2025 图4-33 前哨站底座 Ø553 mm（M26 图4-33 为 Ø550 mm）；reports/01_rules_params.md §2.5 置信度中"
+  },
+  "outpost_height": {
+    "value": 1.431, "unit": "m", "source": "official",
+    "ref": "2025 图4-33 最大高 1431 mm（另注 1451 mm）；M26 最大 1578 mm"
+  },
+  "outpost_base_plate_x": {
+    "value": 0.650, "unit": "m", "source": "official",
+    "ref": "2025 图4-33 底板 650×300 mm（M26 为 650×400 mm）；reports/01_rules_params.md §2.5"
+  },
+  "outpost_base_plate_y": {
+    "value": 0.300, "unit": "m", "source": "official",
+    "ref": "2025 图4-33 底板 650×300 mm"
+  },
+  "outpost_plate_t": {
+    "value": 0.05, "unit": "m", "source": "assumption",
+    "note": "手册未给底板厚度；取 0.05 m"
+  },
+
+  "fort_top_width": {
+    "value": 1.129, "unit": "m", "source": "official",
+    "ref": "2025 图4-24 堡垒顶宽 1129 mm（M26 图4-32 为 1120 mm）；reports/01_rules_params.md §2.6"
+  },
+  "fort_inner_width": {
+    "value": 0.653, "unit": "m", "source": "official",
+    "ref": "2025 图4-24 / M26 图4-32 内层宽 653 mm，两版一致"
+  },
+  "fort_height": {
+    "value": 1.956, "unit": "m", "source": "official",
+    "ref": "2025 图4-24 总高 1956 mm（M26 图4-32 总高 1939 mm）"
+  },
+  "fort_upper_h": {
+    "value": 1.131, "unit": "m", "source": "official",
+    "ref": "2025/M26 上台高 1131 mm；reports/01_rules_params.md §2.6"
+  },
+  "fort_slope_deg": {
+    "value": 20.0, "unit": "deg", "source": "official",
+    "ref": "2025/M26 堡垒坡角 20°；reports/01_rules_params.md §2.6 置信度高"
+  },
+  "fort_plate_t": {
+    "value": 0.15, "unit": "m", "source": "official",
+    "ref": "2025/M26 板厚 150 mm；reports/01_rules_params.md §2.6"
+  },
+  "fort_plinth_h": {
+    "value": 0.25, "unit": "m", "source": "assumption",
+    "note": "手册未给堡垒底座高；取 0.25 m"
+  },
+  "fort_length_x": {
+    "value": 1.20, "unit": "m", "source": "assumption",
+    "note": "手册图纸未给堡垒沿 x 方向长度；按 1.20 m 取值，待图4-5 定位尺寸复核"
+  },
+
+  "radar_platform_x": {
+    "value": 1.20, "unit": "m", "source": "official",
+    "ref": "2025 图4-15 雷达平台 1.200×1.200 m（M26 图4-15 改为 3.400×1.160 m，本场地不采用）"
+  },
+  "radar_platform_y": {
+    "value": 1.20, "unit": "m", "source": "official",
+    "ref": "2025 图4-15 雷达平台 1.200×1.200 m"
+  },
+  "radar_platform_z": {
+    "value": 2.50, "unit": "m", "source": "official",
+    "ref": "2025 §4.2.6 雷达基座平台距地约 2.5 m；reports/01_rules_params.md §2.8 置信度高"
+  },
+  "radar_fence_h": {
+    "value": 1.10, "unit": "m", "source": "official",
+    "ref": "2025 §4.2.6 / M26 §4.2.6 周边围栏高 1.1 m；reports/01_rules_params.md §2.8"
+  },
+  "radar_column_d": {
+    "value": 0.15, "unit": "m", "source": "official",
+    "ref": "2025 图4-15 立柱 Ø150 mm；reports/01_rules_params.md §2.8"
+  },
+  "radar_plat_t": {
+    "value": 0.08, "unit": "m", "source": "assumption",
+    "note": "手册未给平台板厚；取 0.08 m"
+  },
+  "radar_fence_t": {
+    "value": 0.04, "unit": "m", "source": "assumption",
+    "note": "手册未给围栏板厚；取 0.04 m（围栏以四块板栏简化，未做立柱栏杆）"
+  },
+
+  "dart_slide_x": {
+    "value": 1.000, "unit": "m", "source": "official",
+    "ref": "2025 图4-13 滑台平台 1.000×0.600 m；reports/01_rules_params.md §2.9"
+  },
+  "dart_slide_y": {
+    "value": 0.600, "unit": "m", "source": "official",
+    "ref": "2025 图4-13 滑台平台 1.000×0.600 m"
+  },
+  "dart_height": {
+    "value": 1.000, "unit": "m", "source": "official",
+    "ref": "2025 图4-13 发射站高 1000 mm（另注 205 mm）；M26 为 147/213±10 mm"
+  },
+  "dart_plat_t": {
+    "value": 0.08, "unit": "m", "source": "assumption",
+    "note": "手册未给滑台板厚；取 0.08 m"
+  },
+  "dart_pedestal_x": {
+    "value": 0.40, "unit": "m", "source": "assumption",
+    "note": "手册未给台座截面；取 0.40×0.30 m"
+  },
+  "dart_pedestal_y": {
+    "value": 0.30, "unit": "m", "source": "assumption",
+    "note": "手册未给台座截面；取 0.40×0.30 m"
+  },
+
+  "energy_diameter": {
+    "value": 1.40, "unit": "m", "source": "official",
+    "ref": "2025 §4.3.4 能量机关转盘 Ø1.400 m（72° 分度、5 条机械臂）；reports/01_rules_params.md §2.13"
+  },
+  "energy_height": {
+    "value": 2.30, "unit": "m", "source": "official",
+    "ref": "2025 §4.3.4 机关高 2.300 m；reports/01_rules_params.md §2.13"
+  },
+  "energy_base_h": {
+    "value": 0.30, "unit": "m", "source": "official",
+    "ref": "2025 §4.3.4 底座高 300 mm；reports/01_rules_params.md §2.13"
+  },
+  "energy_col_r": {
+    "value": 0.15, "unit": "m", "source": "assumption",
+    "note": "手册未给立柱半径；取 0.15 m（Ø0.30 m）"
+  },
+  "energy_turret_h": {
+    "value": 0.10, "unit": "m", "source": "assumption",
+    "note": "手册未给顶部转盘厚度；取 0.10 m"
+  },
+
+  "module_centers": {
+    "value": "见 spec/field_spec.json -> modules[*].center",
+    "unit": "m", "source": "assumption",
+    "note": "手册为半场图纸，不给全场坐标；各模块中心坐标按 180° 旋转对称与图纸相对位置估算，须以官方图4-5 定位尺寸复核"
+  },
+
+  "team_rgba": {
+    "value": {"red": [0.72, 0.24, 0.20, 1.0], "blue": [0.22, 0.36, 0.74, 1.0]},
+    "unit": "rgba(0~1)", "source": "assumption",
+    "note": "手册未给建筑 RGB；按红蓝队伍语义取色，仅用于可视区分，不影响碰撞"
+  }
+}

@@ -1,0 +1,407 @@
+# -*- coding: utf-8 -*-
+"""
+module_d_highland.py  (Wave-3 子任务 A4：高地 / 坡道 / 公路区 / 飞坡 增量细节)
+=================================================================================
+
+本模块**只做增量细节件**，不重建既有模块。覆盖既有静态几何之上的贴装细节：
+
+  1. 中央高地平台顶面防滑条（贴在 ``central_platform`` 顶面 z=0.400 上）
+  2. 平台边缘压条（顶面周边收口条）
+  3. 平台边缘护栏（立于平台顶面，z>0.400；机器人上不到平台，够不到护栏）
+  4. 两条中央坡道坡面防滑条（贴在 ``central_ramp_pos/neg`` 斜面）
+  5. 两侧梯形高地（``trap_red/blue_frustum``）顶面边缘条 + 坡面防滑条
+  6. 飞坡（``flyramp_body``）起落段细节：起跳门槛条、坡顶沿口条、坡面防滑条、侧沿条
+  7. 公路区凸起北侧端头件（南侧端头处于 keep-clear Z2 走廊内，**故意不建**）
+
+【2026-12-22 用户硬性纠正 · 最高优先级约束】
+  - 中央高地是**实心抬升平台**，**没有隧道**；本模块绝不新增隧道 / 穿廊 / 顶板 /
+    隧道墙几何，也不在平台内部开洞。
+  - 公路区是**地面层**，无 0.40 m 抬升 deck；本模块不引入任何 deck 几何。
+
+硬规则（WAVE3_CONTRACT.md §1）：
+  - 每个新 geom 都是真实碰撞实体：``contype=1 conaffinity=1 condim=3 margin=0``；
+  - 接触参数 solref="0.008 1" solimp="0.95 0.99 0.001 0.5 2"；friction 按
+    ``tools/phys_params/contact_params.json``（高地 high_ground / 坡道 ramp_surface /
+    地面 field_floor_mat）；
+  - 贴装件底面与既有几何贴合（重叠 ≤1 mm）；斜面 / mesh 面贴装的 AABB 近似误判在
+    ``attach_declarations.json`` 中逐条声明；
+  - 不进入 keep-clear Z1（北侧走廊）/ Z2（南侧公路走廊）；不造 <0.30 m 窄缝；
+    不悬空；全部落在 |x|≤14.17、|y|≤7.67、z∈[0,4.0] 内。
+
+坐标约定：原点=战场中心；+x=蓝方，-x=红方；+y=宽边；z 向上，地面 z=0；单位米。
+"""
+
+import json
+import math
+import os
+
+_REPO_ROOT = os.path.abspath(
+    os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", ".."))
+_CONTACT_PARAMS = os.path.join(
+    _REPO_ROOT, "tools", "phys_params", "contact_params.json")
+_PARAMS_PATH = os.path.join(
+    os.path.dirname(os.path.abspath(__file__)), "PARAMS_d_highland.json")
+
+
+# ---------------------------------------------------------------------------
+# 接触参数加载（失败回退安全默认值，与既有模块一致）
+# ---------------------------------------------------------------------------
+def _load_surface_attrs() -> dict:
+    default = {
+        "high_ground": {
+            "friction": "0.7 0.005 0.0001", "solref": "0.008 1",
+            "solimp": "0.95 0.99 0.001 0.5 2", "margin": "0", "condim": "3"},
+        "ramp_surface": {
+            "friction": "0.8 0.005 0.0001", "solref": "0.008 1",
+            "solimp": "0.95 0.99 0.001 0.5 2", "margin": "0", "condim": "3"},
+        "field_floor_mat": {
+            "friction": "0.85 0.005 0.0001", "solref": "0.008 1",
+            "solimp": "0.95 0.99 0.001 0.5 2", "margin": "0", "condim": "3"},
+        "building_shell": {
+            "friction": "0.5 0.005 0.0001", "solref": "0.008 1",
+            "solimp": "0.95 0.99 0.001 0.5 2", "margin": "0", "condim": "3"},
+    }
+    try:
+        with open(_CONTACT_PARAMS, encoding="utf-8") as f:
+            cp = json.load(f)
+        surfaces = cp.get("surfaces", {})
+        out = {}
+        for key in default:
+            s = surfaces.get(key, {})
+            fr = " ".join(str(v) for v in s.get("friction", {}).get("value", [])) \
+                or default[key]["friction"]
+            sr = " ".join(str(v) for v in s.get("solref", {}).get("value", [])) \
+                or default[key]["solref"]
+            si = " ".join(str(v) for v in s.get("solimp", {}).get("value", [])) \
+                or default[key]["solimp"]
+            out[key] = {
+                "friction": fr, "solref": sr, "solimp": si,
+                "margin": str(s.get("margin", {}).get("value", 0)),
+                "condim": str(s.get("condim", {}).get("value", 3)),
+            }
+        return out
+    except Exception:
+        return default
+
+
+_SURF = _load_surface_attrs()
+
+
+def _load_params() -> dict:
+    try:
+        with open(_PARAMS_PATH, encoding="utf-8") as f:
+            return json.load(f)
+    except Exception:
+        return {}
+
+
+_P = _load_params()
+_D = _P.get("detail_dims", {})
+
+# 颜色（assumption：手册未给场地色块，沿用既有模块中性灰系）
+_RGBA_DECK = "0.58 0.60 0.62 1"
+_RGBA_RAMP = "0.50 0.52 0.55 1"
+_RGBA_TRAP = "0.55 0.50 0.46 1"
+_RGBA_FLY = "0.78 0.50 0.16 1"
+_RGBA_ROAD = "0.34 0.35 0.37 1"
+_RGBA_RAIL = "0.30 0.31 0.33 1"
+
+
+def _attrs(surface: str) -> str:
+    a = _SURF[surface]
+    return (f'contype="1" conaffinity="1" condim="{a["condim"]}" '
+            f'friction="{a["friction"]}" solref="{a["solref"]}" '
+            f'solimp="{a["solimp"]}" margin="{a["margin"]}"')
+
+
+def _box(name: str, pos, size, rgba: str, surface: str, euler=None) -> str:
+    euler_attr = ""
+    if euler is not None:
+        euler_attr = f' euler="{euler[0]:.5f} {euler[1]:.5f} {euler[2]:.5f}"'
+    return (
+        f'    <geom name="{name}" type="box" '
+        f'pos="{pos[0]:.4f} {pos[1]:.4f} {pos[2]:.4f}" '
+        f'size="{size[0]:.4f} {size[1]:.4f} {size[2]:.4f}"{euler_attr} '
+        f'{_attrs(surface)} rgba="{rgba}"/>'
+    )
+
+
+def _mod(spec: dict, key: str) -> dict:
+    return (spec.get("modules", {}) or {}).get(key, {}) or {}
+
+
+def emit(spec: dict) -> dict:
+    """标准模块接口：返回 {"geoms","bodies","assets","lights"}。"""
+    geoms: list[str] = []
+
+    # ---- 既有几何基准值（取自 spec；与 compose_report.json 快照一致）----
+    ch = _mod(spec, "central_high")
+    cx, cy = (ch.get("center", [0.0, 0.0]) or [0.0, 0.0])
+    plx, ply = (ch.get("size_xy", [8.930, 7.740]) or [8.930, 7.740])
+    ph = float(ch.get("height", 0.400))
+    ramps = ch.get("ramps", []) or []
+    ramp_w = float(ramps[0].get("width", 1.600)) if ramps else 1.600
+    ramp_deg = float(ramps[0].get("angle_deg", 10.5)) if ramps else 10.5
+
+    # ---- 本模块新增细节尺寸（assumption，取值理由见 PARAMS_d_highland.json）----
+    rib_t = float(_D.get("rib_thickness", 0.012))          # 防滑条厚度
+    rib_w = float(_D.get("rib_width", 0.050))             # 防滑条宽度（走向正交方向）
+    deck_inset = float(_D.get("deck_inset", 0.165))       # 顶面条距平台边缘内缩
+    rail_h = float(_D.get("rail_height", 0.300))         # 护栏高出平台顶面
+    rail_post = float(_D.get("rail_post_size", 0.060))
+    rail_bar = float(_D.get("rail_bar_size", 0.050))
+    pad_w = float(_D.get("edge_pad_width", 0.070))        # 边缘压条径向宽
+    pad_h = float(_D.get("edge_pad_height", 0.030))       # 边缘压条高
+    ramp_rib_n = int(_D.get("ramp_rib_count", 5))
+    trap_strip_w = float(_D.get("trap_strip_width", 0.040))
+    trap_strip_t = float(_D.get("trap_strip_thickness", 0.010))
+    fly_rib_n = int(_D.get("fly_slope_rib_count", 3))
+
+    half_x = plx / 2.0
+    half_y = ply / 2.0
+
+    # =====================================================================
+    # 1) 平台顶面防滑条（横向沿 x，分南北两带，避开中央资源岛投影）
+    #    资源岛投影 x[-1.3875,1.3875] y[-0.400,0.400]；防滑条只布在 |y| 外带。
+    # =====================================================================
+    rib_x_half = half_x - deck_inset
+    band_lo = 0.55
+    band_hi = half_y - deck_inset
+    n_band = 6
+    ys = [band_lo + i * (band_hi - band_lo) / (n_band - 1) for i in range(n_band)]
+    for sign in (1, -1):
+        for i, yv in enumerate(ys):
+            geoms.append(_box(
+                f"dhigh_deck_rib_{'pos' if sign > 0 else 'neg'}_{i:02d}",
+                pos=(cx, cy + sign * yv, ph + rib_t / 2.0),
+                size=(rib_x_half, rib_w / 2.0, rib_t / 2.0),
+                rgba=_RGBA_DECK, surface="high_ground",
+            ))
+
+    # =====================================================================
+    # 2) 平台边缘压条（顶面周边四条收口扁条，贴在 z=ph 顶面边缘）
+    # =====================================================================
+    pad_z = ph + pad_h / 2.0
+    # 两条长边沿 x（±y 边）
+    for sign, tag in ((1, "pos"), (-1, "neg")):
+        geoms.append(_box(
+            f"dhigh_deck_pad_x_{tag}",
+            pos=(cx, cy + sign * (half_y - pad_w / 2.0), pad_z),
+            size=(half_x - pad_w / 2.0, pad_w / 2.0, pad_h / 2.0),
+            rgba=_RGBA_DECK, surface="high_ground",
+        ))
+    # 两条短边沿 y（±x 边）
+    for sign, tag in ((1, "pos"), (-1, "neg")):
+        geoms.append(_box(
+            f"dhigh_deck_pad_y_{tag}",
+            pos=(cx + sign * (half_x - pad_w / 2.0), cy, pad_z),
+            size=(pad_w / 2.0, half_y - pad_w / 2.0, pad_h / 2.0),
+            rgba=_RGBA_DECK, surface="high_ground",
+        ))
+
+    # =====================================================================
+    # 3) 平台边缘护栏（立于顶面；机器人上不到 0.40 m 平台，护栏不可达）
+    #    4 根角柱 + 4 道横杆；不进入任何 keep-clear 走廊。
+    # =====================================================================
+    post_z = ph + rail_h / 2.0
+    rail_z = ph + rail_h - rail_bar / 2.0
+    post_x = half_x - deck_inset
+    post_y = half_y - deck_inset
+    for sx in (1, -1):
+        for sy in (1, -1):
+            geoms.append(_box(
+                f"dhigh_rail_post_{'p' if sx > 0 else 'n'}{'p' if sy > 0 else 'n'}",
+                pos=(cx + sx * post_x, cy + sy * post_y, post_z),
+                size=(rail_post / 2.0, rail_post / 2.0, rail_h / 2.0),
+                rgba=_RGBA_RAIL, surface="building_shell",
+            ))
+    # 横杆：沿 x 两道（±y）
+    for sign, tag in ((1, "pos"), (-1, "neg")):
+        geoms.append(_box(
+            f"dhigh_rail_x_{tag}",
+            pos=(cx, cy + sign * post_y, rail_z),
+            size=(post_x, rail_bar / 2.0, rail_bar / 2.0),
+            rgba=_RGBA_RAIL, surface="building_shell",
+        ))
+    # 横杆：沿 y 两道（±x）
+    for sign, tag in ((1, "pos"), (-1, "neg")):
+        geoms.append(_box(
+            f"dhigh_rail_y_{tag}",
+            pos=(cx + sign * post_x, cy, rail_z),
+            size=(rail_bar / 2.0, post_y, rail_bar / 2.0),
+            rgba=_RGBA_RAIL, surface="building_shell",
+        ))
+
+    # =====================================================================
+    # 4) 中央坡道坡面防滑条（横向沿 x，贴在坡道上斜面）
+    #    坡道 box 厚 0.080，上斜面局部 z'=+0.040；防滑条局部 z'=0.040+rib_t/2。
+    # =====================================================================
+    theta = math.radians(ramp_deg)
+    ramp_half_w = ramp_w / 2.0
+    run = ph / math.tan(theta)
+    slope_len = ph / math.sin(theta)
+    for sign, tag in ((1, "pos"), (-1, "neg")):
+        top_y = cy + sign * half_y
+        bottom_y = cy + sign * (half_y + run)
+        rc_y = (top_y + bottom_y) / 2.0
+        euler_x = -sign * theta
+        # 坡道局部坐标：y' 沿坡向下，z' 垂直斜面向上；与坡道同一旋转
+        for i in range(ramp_rib_n):
+            u = -slope_len / 2.0 + (i + 0.5) * slope_len / ramp_rib_n
+            z_local = 0.040 + rib_t / 2.0
+            wy = rc_y + u * math.cos(theta) - z_local * math.sin(euler_x)
+            wz = ph / 2.0 + u * math.sin(euler_x) + z_local * math.cos(euler_x)
+            geoms.append(_box(
+                f"dhigh_ramp_rib_{tag}_{i:02d}",
+                pos=(cx, wy, wz),
+                size=(ramp_half_w - 0.020, rib_w / 2.0, rib_t / 2.0),
+                rgba=_RGBA_RAMP, surface="ramp_surface",
+                euler=(euler_x, 0.0, 0.0),
+            ))
+
+    # =====================================================================
+    # 5) 梯形高地：顶面边缘条 + 坡面防滑条
+    #    既有 mesh：trap_red_frustum / trap_blue_frustum（闭合梯形台体）。
+    # =====================================================================
+    trap_specs = [
+        ("trap_high_red",  "trap_red",  -1,  1),
+        ("trap_high_blue", "trap_blue",  1, -1),
+    ]
+    for key, prefix, mx, my in trap_specs:
+        m = _mod(spec, key)
+        if not m:
+            continue
+        tcx, tcy = m["center"]
+        L, W = m["size_xy"]
+        th = float(m["height"])
+        ang = m.get("slope_deg", [43.0, 10.0, 20.0])
+        # 与既有 trap_frustum 相同的顶面退距（derived）
+        def _run(deg, half):
+            r = th / math.tan(math.radians(deg))
+            return min(r, half - 0.02)
+        rb = _run(ang[0], L / 2.0)
+        rf = _run(ang[1], L / 2.0)
+        rs = _run(ang[2], W / 2.0)
+        x_back = -L / 2.0 + rb
+        x_front = L / 2.0 - rf
+        y_top = W / 2.0 - rs
+        top_len = x_front - x_back
+        top_wid = 2.0 * y_top
+
+        # 5a) 顶面四条边缘收口条（flat，贴在 z=th 顶面）
+        strip_z = th + trap_strip_t / 2.0
+        for sign, tag in ((1, "pos"), (-1, "neg")):
+            geoms.append(_box(
+                f"dhigh_{prefix}_topstrip_x_{tag}",
+                pos=(tcx + (x_back + x_front) / 2.0,
+                     tcy + sign * (y_top - trap_strip_w / 2.0), strip_z),
+                size=(top_len / 2.0 - trap_strip_w / 2.0, trap_strip_w / 2.0,
+                      trap_strip_t / 2.0),
+                rgba=_RGBA_TRAP, surface="high_ground",
+            ))
+        for sign, tag in ((1, "pos"), (-1, "neg")):
+            geoms.append(_box(
+                f"dhigh_{prefix}_topstrip_y_{tag}",
+                pos=(tcx + sign * (x_front if sign > 0 else x_back), tcy, strip_z),
+                size=(trap_strip_w / 2.0, top_wid / 2.0 - trap_strip_w / 2.0,
+                      trap_strip_t / 2.0),
+                rgba=_RGBA_TRAP, surface="high_ground",
+            ))
+
+        # 5b) ±y 侧翼坡面防滑条（20° 坡面，横向沿 x，贴在 flank 斜面）
+        flank_theta = math.radians(ang[2])
+        flank_slope = th / math.sin(flank_theta)
+        for sign, tag in ((1, "pos"), (-1, "neg")):
+            euler_x = -sign * flank_theta
+            for i in range(3):
+                u = -flank_slope / 2.0 + (i + 0.5) * flank_slope / 3.0
+                z_local = 0.012 + trap_strip_t / 2.0
+                # 坡面局部系：y' 沿坡向下（向台体外侧），z' 垂直坡面
+                wy = tcy + sign * (y_top + rs / 2.0) \
+                    + u * math.cos(flank_theta) - z_local * math.sin(euler_x)
+                wz = th / 2.0 + u * math.sin(euler_x) + z_local * math.cos(euler_x)
+                geoms.append(_box(
+                    f"dhigh_{prefix}_flankrib_{tag}_{i:02d}",
+                    pos=(tcx + (x_back + x_front) / 2.0, wy, wz),
+                    size=(top_len / 2.0 - 0.030, trap_strip_w / 2.0,
+                          trap_strip_t / 2.0),
+                    rgba=_RGBA_TRAP, surface="high_ground",
+                    euler=(euler_x, 0.0, 0.0),
+                ))
+
+    # =====================================================================
+    # 6) 飞坡起落段细节（贴在 flyramp_body 闭合五棱柱上）
+    # =====================================================================
+    fly = _mod(spec, "fly_ramp")
+    if fly:
+        fx, fy = fly["center"]
+        Lx, Ly = fly["size_xy"]
+        low_h = float(fly.get("platform_h", 0.200))
+        top_h = float(fly.get("height", 0.553))
+        ramp_len = float(fly.get("slope_len", 0.650))
+        ramp_deg_f = float(fly.get("slope_deg", 17.0))
+        fr = math.radians(ramp_deg_f)
+        run = ramp_len * math.cos(fr)
+        rise = ramp_len * math.sin(fr)
+        x0 = -Lx / 2.0 + 0.12
+        lip_x = x0 + run
+        lip_z = low_h + rise
+
+        # 6a) 起跳门槛条：低平台前缘（-x 端），贴在低平台顶面 z=low_h
+        geoms.append(_box(
+            "dhigh_fly_threshold",
+            pos=(fx + (-Lx / 2.0 + x0) / 2.0, fy, low_h + trap_strip_t / 2.0),
+            size=((x0 + Lx / 2.0) / 2.0, Ly / 2.0 - 0.030, trap_strip_t / 2.0),
+            rgba=_RGBA_FLY, surface="ramp_surface",
+        ))
+        # 6b) 坡顶沿口条：lip 棱线处，沿 y 方向
+        geoms.append(_box(
+            "dhigh_fly_lip_bar",
+            pos=(fx + lip_x, fy, lip_z + trap_strip_t / 2.0),
+            size=(trap_strip_w / 2.0, Ly / 2.0 - 0.030, trap_strip_t / 2.0),
+            rgba=_RGBA_FLY, surface="ramp_surface",
+        ))
+        # 6c) 坡面防滑条（17° 斜面，横向沿 y）
+        for i in range(fly_rib_n):
+            u = -ramp_len / 2.0 + (i + 0.5) * ramp_len / fly_rib_n
+            z_local = 0.012 + trap_strip_t / 2.0
+            euler_y = -fr
+            wx = fx + (x0 + lip_x) / 2.0 + u * math.cos(fr) - z_local * math.sin(euler_y)
+            wz = (low_h + lip_z) / 2.0 + u * math.sin(euler_y) + z_local * math.cos(euler_y)
+            geoms.append(_box(
+                f"dhigh_fly_sloperib_{i:02d}",
+                pos=(wx, fy, wz),
+                size=(trap_strip_w / 2.0, Ly / 2.0 - 0.030, trap_strip_t / 2.0),
+                rgba=_RGBA_FLY, surface="ramp_surface",
+                euler=(0.0, euler_y, 0.0),
+            ))
+        # 6d) 两侧沿口条（±y 边沿，贴在飞坡轮廓上，竖向薄条）
+        for sign, tag in ((1, "pos"), (-1, "neg")):
+            geoms.append(_box(
+                f"dhigh_fly_side_{tag}",
+                pos=(fx, fy + sign * (Ly / 2.0 - 0.015), top_h / 2.0),
+                size=(Lx / 2.0 - 0.030, 0.015, top_h / 2.0),
+                rgba=_RGBA_FLY, surface="ramp_surface",
+            ))
+
+    # =====================================================================
+    # 7) 公路区凸起北侧端头件
+    #    6 处凸起 y∈[-7.350,-4.020]；南侧端头 y=-7.350 落在 keep-clear Z2
+    #    走廊 y[-7.45,-6.55] 内，**故意不建**；只在北侧端头 y≈-4.020 建一道
+    #    横向收口条（地面层，z∈[0,0.010]）。
+    # =====================================================================
+    road = _mod(spec, "road_zone")
+    if road:
+        rcx, rcy = road["center"]
+        bumps = road.get("bumps", {}) or {}
+        n_b = int(bumps.get("count", 6))
+        spacing = float(bumps.get("spacing", 0.240))
+        span_x = (n_b - 1) * spacing / 2.0
+        geoms.append(_box(
+            "dhigh_road_north_cap",
+            pos=(rcx, rcy + 1.665 - 0.020, 0.005),
+            size=(span_x + 0.020, 0.020, 0.005),
+            rgba=_RGBA_ROAD, surface="field_floor_mat",
+        ))
+
+    return {"geoms": geoms, "bodies": [], "assets": [], "lights": []}

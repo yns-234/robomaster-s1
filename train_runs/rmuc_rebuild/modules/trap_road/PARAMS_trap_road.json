@@ -1,0 +1,269 @@
+{
+  "_meta": {
+    "season": "RMUC 2025（规则手册 V2.1.0）",
+    "coord": "原点=战场中心, +x=蓝方, -x=红方, +y=宽边, z 向上, 地面 z=0, 单位米",
+    "contact_source": "tools/phys_params/contact_params.json（策略 P_static_C6：solref 0.008 1 / solimp 0.95 0.99 0.001 0.5 2 / margin 0 / condim 3）",
+    "source_legend": "official=规则手册/图纸给定数值；assumption=手册未给定值或全场定位，按 spec 取舍/工程估计"
+  },
+  "trap_red_center": {
+    "value": [
+      -9.5,
+      5.0
+    ],
+    "unit": "m",
+    "source": "assumption",
+    "ref": "spec/modules/trap_high_red/center；手册为半场图纸，全场中心坐标按对称与图纸相对位置估算，待手册图4-5 复核"
+  },
+  "trap_blue_center": {
+    "value": [
+      9.5,
+      -5.0
+    ],
+    "unit": "m",
+    "source": "assumption",
+    "ref": "spec/modules/trap_high_blue/center；180° 旋转对称定位"
+  },
+  "trap_size_xy": {
+    "value": [
+      5.201,
+      2.5
+    ],
+    "unit": "m",
+    "source": "official",
+    "ref": "2025 §4.3.1 图4-25 梯形高地平面图：长向 5201 mm、宽向 2500 mm（2026 图4-25 为 6707×3798 mm，本目标赛季取 2025 版）"
+  },
+  "trap_height": {
+    "value": 0.4,
+    "unit": "m",
+    "source": "assumption",
+    "ref": "2025 §4.3.1 相对高度区间 200–600 mm（2026 为 200–400 mm）；手册只给区间未给定值，0.40 m 取 spec 定值（与中央高地同高）"
+  },
+  "trap_slope_deg": {
+    "value": {
+      "back_neg_x": 43.0,
+      "front_pos_x": 10.0,
+      "flank_pm_y": 20.0
+    },
+    "unit": "deg",
+    "source": "official",
+    "ref": "2025 图4-25 断面坡角 43°/10°/20°（图纸另注 125° 夹角；2026 图4-25 为 43°/23°）。实现：-x 后侧陡墙 43°，+x 前侧缓坡 10°，±y 侧翼 20°"
+  },
+  "trap_slope_run_m": {
+    "value": {
+      "back": 0.429,
+      "front": 2.269,
+      "flank": 1.099
+    },
+    "unit": "m",
+    "source": "derived",
+    "note": "水平退距 = h/tan(坡角)，h=0.40 m；43°→0.429 m，10°→2.269 m，20°→1.099 m，均在占地半宽内可行"
+  },
+  "road_center": {
+    "value": [
+      0.0,
+      -5.685
+    ],
+    "unit": "m",
+    "source": "assumption",
+    "ref": "spec/modules/road_zone/center；全场定位按对称约定估算，待手册图4-5 复核"
+  },
+  "road_length": {
+    "value": 10.125,
+    "unit": "m",
+    "source": "official",
+    "ref": "2025 §4.4 图4-35 公路区平面图：长 10125 mm（2026 图4-35 定位长 8901 mm）"
+  },
+  "road_width_official": {
+    "value": 4.125,
+    "unit": "m",
+    "source": "official",
+    "ref": "2025 图4-35 公路区宽 4125 mm"
+  },
+  "road_width_used": {
+    "value": 3.63,
+    "unit": "m",
+    "source": "assumption",
+    "ref": "冲突取舍：中央高地宽 7.74 m（半宽 3.87 m）+ 战场宽 15 m（半宽 7.5 m），两侧各剩 3.63 m；官方宽 4.125 m 与之冲突 0.495 m，按不重叠原则取 3.63 m，列为待手册图4-5 复核项（见报告 11 第 3 节）"
+  },
+  "road_height": {
+    "value": 0.0,
+    "unit": "m",
+    "source": "corrected",
+    "ref": "2026-12-22 纠正：公路区为地面层，无抬升平台。此前 0.40 m 为 assumption（手册未给标高）且与参考图不符。"
+  },
+  "road_bump_count": {
+    "value": 6,
+    "unit": "count",
+    "source": "official",
+    "ref": "2025 §4.4.1 / 2026 §4.4.1：公路区设 6 处凸起（起伏路段）"
+  },
+  "road_bump_spacing": {
+    "value": 0.24,
+    "unit": "m",
+    "source": "official",
+    "ref": "spec/图4-36：凸起间距 240 mm"
+  },
+  "road_bump_height": {
+    "value": 0.011,
+    "unit": "m",
+    "source": "official",
+    "ref": "2025 断面：高 11±2 mm（取 0.011 m）；此前采用的 0.200 m 为误读，已纠正"
+  },
+  "road_bump_footprint_x": {
+    "value": 0.0185,
+    "unit": "m",
+    "source": "derived",
+    "note": "底宽 = 2*h/tan(50deg) = 2*0.011/1.1918 = 0.0185 m（坡度 50° 为 2025 断面官方值）"
+  },
+  "road_bump_y_half": {
+    "value": 1.665,
+    "unit": "m",
+    "source": "assumption",
+    "note": "凸起横跨路面，两侧留 0.15 m 边距（road 半宽 1.815 - 0.15）"
+  },
+  "fly_center": {
+    "value": [
+      0.0,
+      5.7
+    ],
+    "unit": "m",
+    "source": "assumption",
+    "ref": "spec/modules/fly_ramp/center；全场定位按图纸相对位置估算"
+  },
+  "fly_footprint": {
+    "value": [
+      1.143,
+      1.145
+    ],
+    "unit": "m",
+    "source": "official",
+    "ref": "2025/2026 图4-37 飞坡 footprint 1143×1145 mm，深 860 mm"
+  },
+  "fly_slope_deg": {
+    "value": 17.0,
+    "unit": "deg",
+    "source": "official",
+    "ref": "2025/2026 图4-37：坡角 17°"
+  },
+  "fly_slope_len": {
+    "value": 0.65,
+    "unit": "m",
+    "source": "official",
+    "ref": "2025/2026 图4-37：坡长 650 mm"
+  },
+  "fly_platform_h": {
+    "value": 0.2,
+    "unit": "m",
+    "source": "official",
+    "ref": "2025/2026 图4-37：平台高 200 mm"
+  },
+  "fly_top_h": {
+    "value": 0.553,
+    "unit": "m",
+    "source": "official",
+    "ref": "2025/2026 图4-37：顶高 553 mm（断面 151/203 mm）"
+  },
+  "fly_ramp_run_rise": {
+    "value": {
+      "horizontal_run": 0.621,
+      "rise": 0.19
+    },
+    "unit": "m",
+    "source": "derived",
+    "note": "斜坡水平投影 = 0.650·cos17°=0.621 m，升高 = 0.650·sin17°=0.190 m；lip 高 0.390 m，后侧竖墙到 0.553 m"
+  },
+  "contact": {
+    "trap_surface": {
+      "surface": "high_ground",
+      "friction": [
+        0.7,
+        0.005,
+        0.0001
+      ],
+      "source": "contact_params.json"
+    },
+    "road_deck_surface": {
+      "surface": "field_floor_mat",
+      "friction": [
+        0.85,
+        0.005,
+        0.0001
+      ],
+      "source": "contact_params.json"
+    },
+    "road_bump_surface": {
+      "surface": "high_ground",
+      "friction": [
+        0.7,
+        0.005,
+        0.0001
+      ],
+      "source": "contact_params.json"
+    },
+    "fly_ramp_surface": {
+      "surface": "ramp_surface",
+      "friction": [
+        0.8,
+        0.005,
+        0.0001
+      ],
+      "source": "contact_params.json"
+    },
+    "shared": {
+      "solref": [
+        0.008,
+        1.0
+      ],
+      "solimp": [
+        0.95,
+        0.99,
+        0.001,
+        0.5,
+        2
+      ],
+      "margin": 0.0,
+      "condim": 3,
+      "contype": 1,
+      "conaffinity": 1
+    }
+  },
+  "color_rgba": {
+    "trap_red": [
+      0.72,
+      0.2,
+      0.16,
+      1.0
+    ],
+    "trap_blue": [
+      0.16,
+      0.34,
+      0.72,
+      1.0
+    ],
+    "road_deck": [
+      0.55,
+      0.57,
+      0.6,
+      1.0
+    ],
+    "road_bump": [
+      0.3,
+      0.31,
+      0.33,
+      1.0
+    ],
+    "fly_ramp": [
+      0.85,
+      0.55,
+      0.18,
+      1.0
+    ],
+    "source": "assumption",
+    "note": "手册未给场地构件 RGB，颜色为工程估算"
+  },
+  "_corrections_20261222": {
+    "road_deck_removed": true,
+    "decision": "公路区改为地面层：删除 road_deck（0.40 m 抬升平台），6 处凸起直接落在地面 z=0，凸起高度按 2025 断面 11±2 mm。路面范围改由地面贴图标识。",
+    "backup": "modules/trap_road/module_trap_road.py.bak_wave2_deck"
+  }
+}

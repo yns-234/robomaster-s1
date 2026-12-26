@@ -1,0 +1,69 @@
+{
+  "config": {
+    "teacher_ckpt": "train_runs\\teacher_v4_mixed\\teacher_s1\\teacher_best.pt",
+    "student_ckpt": "train_runs\\student_v5_focus\\student_best.pt",
+    "encoder_ckpt": "D:\\robomaster project\\exports\\robomaster_world_track\\appearance_encoder\\encoder.pt",
+    "out": "train_runs\\student_v9_latency",
+    "scene_v2": 5,
+    "mixed_scenes": [
+      4,
+      5,
+      6,
+      7
+    ],
+    "envs_per_scene": 3,
+    "random_spawn": false,
+    "num_envs": 12,
+    "seed": 2026,
+    "device": "cpu",
+    "rounds": 3,
+    "collect_steps": 200,
+    "train_steps": 200,
+    "buffer_size": 10000,
+    "beta_start": 0.6,
+    "lr": 0.0001,
+    "eval_steps": 180,
+    "view_lanes": 1,
+    "shot_every": 20.0,
+    "visual_dr": true,
+    "sensor_dr": true,
+    "motor_dr": true,
+    "camera_dr": true,
+    "bg_dr": true
+  },
+  "rounds": [
+    {
+      "round": 1,
+      "beta": 0.6,
+      "buffer": 2400,
+      "mse": 0.00821,
+      "wall_s": 54.1
+    },
+    {
+      "round": 2,
+      "beta": 0.3,
+      "buffer": 4800,
+      "mse": 0.00748,
+      "wall_s": 105.9
+    },
+    {
+      "round": 3,
+      "beta": 0.0,
+      "buffer": 7200,
+      "mse": 0.02244,
+      "wall_s": 153.7
+    }
+  ],
+  "eval": {
+    "num_envs": 12,
+    "steps": 180,
+    "progress_mean_m": 1.28,
+    "progress_min_m": 0.442,
+    "err_mean_deg": 31.113,
+    "err_median_deg": 21.03,
+    "err_p95_deg": 116.2,
+    "worst_env_err_deg": 62.046,
+    "wall_hit_steps": 833,
+    "tip_events": 0
+  }
+}

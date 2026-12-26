@@ -1,0 +1,1289 @@
+{
+  "module": "central_high",
+  "season": "RMUC 2025",
+  "emit": {
+    "n_geoms": 8,
+    "n_bodies": 0,
+    "n_assets": 0,
+    "n_lights": 0
+  },
+  "compile": {
+    "ok": true,
+    "error": ""
+  },
+  "floating_check": {
+    "floating_suspects": [],
+    "pass": true
+  },
+  "bounds_check": {
+    "bounds": {
+      "x": [
+        -14.0,
+        14.0
+      ],
+      "y": [
+        -7.5,
+        7.5
+      ]
+    },
+    "out_of_bounds": [],
+    "pass": true
+  },
+  "collision_check": {
+    "non_colliding_statics": [],
+    "margin_nonzero": [],
+    "pass": true
+  },
+  "own_penetration_check": {
+    "penetrating_pairs": [],
+    "pass": true
+  },
+  "geoms": [
+    {
+      "name": "floor",
+      "type": 0,
+      "pos": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "aabb_min": [
+        -14.0,
+        -7.5,
+        0.0
+      ],
+      "aabb_max": [
+        14.0,
+        7.5,
+        0.0
+      ],
+      "contype": 1,
+      "conaffinity": 1,
+      "margin": 0.0,
+      "friction": [
+        0.85,
+        0.005,
+        0.0001
+      ],
+      "solref": [
+        0.008,
+        1.0
+      ],
+      "solimp": [
+        0.95,
+        0.99,
+        0.001,
+        0.5,
+        2.0
+      ]
+    },
+    {
+      "name": "central_platform",
+      "type": 6,
+      "pos": [
+        0.0,
+        0.0,
+        0.2
+      ],
+      "aabb_min": [
+        -4.465,
+        -3.87,
+        0.0
+      ],
+      "aabb_max": [
+        4.465,
+        3.87,
+        0.4
+      ],
+      "contype": 1,
+      "conaffinity": 1,
+      "margin": 0.0,
+      "friction": [
+        0.7,
+        0.005,
+        0.0001
+      ],
+      "solref": [
+        0.008,
+        1.0
+      ],
+      "solimp": [
+        0.95,
+        0.99,
+        0.001,
+        0.5,
+        2.0
+      ]
+    },
+    {
+      "name": "central_ramp_neg",
+      "type": 6,
+      "pos": [
+        0.0,
+        -4.9491,
+        0.2
+      ],
+      "aabb_min": [
+        -0.8,
+        -6.0355,
+        -0.0393
+      ],
+      "aabb_max": [
+        0.8,
+        -3.8627,
+        0.4393
+      ],
+      "contype": 1,
+      "conaffinity": 1,
+      "margin": 0.0,
+      "friction": [
+        0.8,
+        0.005,
+        0.0001
+      ],
+      "solref": [
+        0.008,
+        1.0
+      ],
+      "solimp": [
+        0.95,
+        0.99,
+        0.001,
+        0.5,
+        2.0
+      ]
+    },
+    {
+      "name": "central_ramp_pos",
+      "type": 6,
+      "pos": [
+        0.0,
+        4.9491,
+        0.2
+      ],
+      "aabb_min": [
+        -0.8,
+        3.8627,
+        -0.0393
+      ],
+      "aabb_max": [
+        0.8,
+        6.0355,
+        0.4393
+      ],
+      "contype": 1,
+      "conaffinity": 1,
+      "margin": 0.0,
+      "friction": [
+        0.8,
+        0.005,
+        0.0001
+      ],
+      "solref": [
+        0.008,
+        1.0
+      ],
+      "solimp": [
+        0.95,
+        0.99,
+        0.001,
+        0.5,
+        2.0
+      ]
+    },
+    {
+      "name": "resisland_body",
+      "type": 6,
+      "pos": [
+        0.0,
+        0.0,
+        0.665
+      ],
+      "aabb_min": [
+        -1.3875,
+        -0.4,
+        0.4
+      ],
+      "aabb_max": [
+        1.3875,
+        0.4,
+        0.93
+      ],
+      "contype": 1,
+      "conaffinity": 1,
+      "margin": 0.0,
+      "friction": [
+        0.5,
+        0.005,
+        0.0001
+      ],
+      "solref": [
+        0.008,
+        1.0
+      ],
+      "solimp": [
+        0.95,
+        0.99,
+        0.001,
+        0.5,
+        2.0
+      ]
+    },
+    {
+      "name": "resisland_slot_side_pos",
+      "type": 6,
+      "pos": [
+        0.0,
+        0.11,
+        0.97
+      ],
+      "aabb_min": [
+        -0.32,
+        0.095,
+        0.93
+      ],
+      "aabb_max": [
+        0.32,
+        0.125,
+        1.01
+      ],
+      "contype": 1,
+      "conaffinity": 1,
+      "margin": 0.0,
+      "friction": [
+        0.5,
+        0.005,
+        0.0001
+      ],
+      "solref": [
+        0.008,
+        1.0
+      ],
+      "solimp": [
+        0.95,
+        0.99,
+        0.001,
+        0.5,
+        2.0
+      ]
+    },
+    {
+      "name": "resisland_slot_side_neg",
+      "type": 6,
+      "pos": [
+        0.0,
+        -0.11,
+        0.97
+      ],
+      "aabb_min": [
+        -0.32,
+        -0.125,
+        0.93
+      ],
+      "aabb_max": [
+        0.32,
+        -0.095,
+        1.01
+      ],
+      "contype": 1,
+      "conaffinity": 1,
+      "margin": 0.0,
+      "friction": [
+        0.5,
+        0.005,
+        0.0001
+      ],
+      "solref": [
+        0.008,
+        1.0
+      ],
+      "solimp": [
+        0.95,
+        0.99,
+        0.001,
+        0.5,
+        2.0
+      ]
+    },
+    {
+      "name": "resisland_slot_end_pos",
+      "type": 6,
+      "pos": [
+        0.32,
+        0.0,
+        0.97
+      ],
+      "aabb_min": [
+        0.305,
+        -0.11,
+        0.93
+      ],
+      "aabb_max": [
+        0.335,
+        0.11,
+        1.01
+      ],
+      "contype": 1,
+      "conaffinity": 1,
+      "margin": 0.0,
+      "friction": [
+        0.5,
+        0.005,
+        0.0001
+      ],
+      "solref": [
+        0.008,
+        1.0
+      ],
+      "solimp": [
+        0.95,
+        0.99,
+        0.001,
+        0.5,
+        2.0
+      ]
+    },
+    {
+      "name": "resisland_slot_end_neg",
+      "type": 6,
+      "pos": [
+        -0.32,
+        0.0,
+        0.97
+      ],
+      "aabb_min": [
+        -0.335,
+        -0.11,
+        0.93
+      ],
+      "aabb_max": [
+        -0.305,
+        0.11,
+        1.01
+      ],
+      "contype": 1,
+      "conaffinity": 1,
+      "margin": 0.0,
+      "friction": [
+        0.5,
+        0.005,
+        0.0001
+      ],
+      "solref": [
+        0.008,
+        1.0
+      ],
+      "solimp": [
+        0.95,
+        0.99,
+        0.001,
+        0.5,
+        2.0
+      ]
+    }
+  ],
+  "solid_platform_check": {
+    "name_blacklist_hits": [],
+    "solidity": {
+      "platform_aabb_min": [
+        -4.465,
+        -3.87,
+        0.0
+      ],
+      "platform_aabb_max": [
+        4.465,
+        3.87,
+        0.4
+      ],
+      "samples": 429,
+      "inside": 429,
+      "solid_ratio": 1.0,
+      "pass": true
+    },
+    "blocked_test": {
+      "probe": {
+        "x": 0.3,
+        "y": 0.24,
+        "z": 0.3,
+        "center_z": 0.15
+      },
+      "samples": 105,
+      "blocked_by_platform": 105,
+      "blocked_ratio": 1.0,
+      "pass": true,
+      "detail": [
+        {
+          "x": -4.165,
+          "y": -3.0,
+          "blocked_by_platform": true,
+          "overlapping_geoms": [
+            "central_platform"
+          ]
+        },
+        {
+          "x": -3.57,
+          "y": -3.0,
+          "blocked_by_platform": true,
+          "overlapping_geoms": [
+            "central_platform"
+          ]
+        },
+        {
+          "x": -2.975,
+          "y": -3.0,
+          "blocked_by_platform": true,
+          "overlapping_geoms": [
+            "central_platform"
+          ]
+        },
+        {
+          "x": -2.38,
+          "y": -3.0,
+          "blocked_by_platform": true,
+          "overlapping_geoms": [
+            "central_platform"
+          ]
+        },
+        {
+          "x": -1.785,
+          "y": -3.0,
+          "blocked_by_platform": true,
+          "overlapping_geoms": [
+            "central_platform"
+          ]
+        },
+        {
+          "x": -1.19,
+          "y": -3.0,
+          "blocked_by_platform": true,
+          "overlapping_geoms": [
+            "central_platform"
+          ]
+        },
+        {
+          "x": -0.595,
+          "y": -3.0,
+          "blocked_by_platform": true,
+          "overlapping_geoms": [
+            "central_platform"
+          ]
+        },
+        {
+          "x": 0.0,
+          "y": -3.0,
+          "blocked_by_platform": true,
+          "overlapping_geoms": [
+            "central_platform"
+          ]
+        },
+        {
+          "x": 0.595,
+          "y": -3.0,
+          "blocked_by_platform": true,
+          "overlapping_geoms": [
+            "central_platform"
+          ]
+        },
+        {
+          "x": 1.19,
+          "y": -3.0,
+          "blocked_by_platform": true,
+          "overlapping_geoms": [
+            "central_platform"
+          ]
+        },
+        {
+          "x": 1.785,
+          "y": -3.0,
+          "blocked_by_platform": true,
+          "overlapping_geoms": [
+            "central_platform"
+          ]
+        },
+        {
+          "x": 2.38,
+          "y": -3.0,
+          "blocked_by_platform": true,
+          "overlapping_geoms": [
+            "central_platform"
+          ]
+        },
+        {
+          "x": 2.975,
+          "y": -3.0,
+          "blocked_by_platform": true,
+          "overlapping_geoms": [
+            "central_platform"
+          ]
+        },
+        {
+          "x": 3.57,
+          "y": -3.0,
+          "blocked_by_platform": true,
+          "overlapping_geoms": [
+            "central_platform"
+          ]
+        },
+        {
+          "x": 4.165,
+          "y": -3.0,
+          "blocked_by_platform": true,
+          "overlapping_geoms": [
+            "central_platform"
+          ]
+        },
+        {
+          "x": -4.165,
+          "y": -2.2,
+          "blocked_by_platform": true,
+          "overlapping_geoms": [
+            "central_platform"
+          ]
+        },
+        {
+          "x": -3.57,
+          "y": -2.2,
+          "blocked_by_platform": true,
+          "overlapping_geoms": [
+            "central_platform"
+          ]
+        },
+        {
+          "x": -2.975,
+          "y": -2.2,
+          "blocked_by_platform": true,
+          "overlapping_geoms": [
+            "central_platform"
+          ]
+        },
+        {
+          "x": -2.38,
+          "y": -2.2,
+          "blocked_by_platform": true,
+          "overlapping_geoms": [
+            "central_platform"
+          ]
+        },
+        {
+          "x": -1.785,
+          "y": -2.2,
+          "blocked_by_platform": true,
+          "overlapping_geoms": [
+            "central_platform"
+          ]
+        },
+        {
+          "x": -1.19,
+          "y": -2.2,
+          "blocked_by_platform": true,
+          "overlapping_geoms": [
+            "central_platform"
+          ]
+        },
+        {
+          "x": -0.595,
+          "y": -2.2,
+          "blocked_by_platform": true,
+          "overlapping_geoms": [
+            "central_platform"
+          ]
+        },
+        {
+          "x": 0.0,
+          "y": -2.2,
+          "blocked_by_platform": true,
+          "overlapping_geoms": [
+            "central_platform"
+          ]
+        },
+        {
+          "x": 0.595,
+          "y": -2.2,
+          "blocked_by_platform": true,
+          "overlapping_geoms": [
+            "central_platform"
+          ]
+        },
+        {
+          "x": 1.19,
+          "y": -2.2,
+          "blocked_by_platform": true,
+          "overlapping_geoms": [
+            "central_platform"
+          ]
+        },
+        {
+          "x": 1.785,
+          "y": -2.2,
+          "blocked_by_platform": true,
+          "overlapping_geoms": [
+            "central_platform"
+          ]
+        },
+        {
+          "x": 2.38,
+          "y": -2.2,
+          "blocked_by_platform": true,
+          "overlapping_geoms": [
+            "central_platform"
+          ]
+        },
+        {
+          "x": 2.975,
+          "y": -2.2,
+          "blocked_by_platform": true,
+          "overlapping_geoms": [
+            "central_platform"
+          ]
+        },
+        {
+          "x": 3.57,
+          "y": -2.2,
+          "blocked_by_platform": true,
+          "overlapping_geoms": [
+            "central_platform"
+          ]
+        },
+        {
+          "x": 4.165,
+          "y": -2.2,
+          "blocked_by_platform": true,
+          "overlapping_geoms": [
+            "central_platform"
+          ]
+        },
+        {
+          "x": -4.165,
+          "y": -1.0,
+          "blocked_by_platform": true,
+          "overlapping_geoms": [
+            "central_platform"
+          ]
+        },
+        {
+          "x": -3.57,
+          "y": -1.0,
+          "blocked_by_platform": true,
+          "overlapping_geoms": [
+            "central_platform"
+          ]
+        },
+        {
+          "x": -2.975,
+          "y": -1.0,
+          "blocked_by_platform": true,
+          "overlapping_geoms": [
+            "central_platform"
+          ]
+        },
+        {
+          "x": -2.38,
+          "y": -1.0,
+          "blocked_by_platform": true,
+          "overlapping_geoms": [
+            "central_platform"
+          ]
+        },
+        {
+          "x": -1.785,
+          "y": -1.0,
+          "blocked_by_platform": true,
+          "overlapping_geoms": [
+            "central_platform"
+          ]
+        },
+        {
+          "x": -1.19,
+          "y": -1.0,
+          "blocked_by_platform": true,
+          "overlapping_geoms": [
+            "central_platform"
+          ]
+        },
+        {
+          "x": -0.595,
+          "y": -1.0,
+          "blocked_by_platform": true,
+          "overlapping_geoms": [
+            "central_platform"
+          ]
+        },
+        {
+          "x": 0.0,
+          "y": -1.0,
+          "blocked_by_platform": true,
+          "overlapping_geoms": [
+            "central_platform"
+          ]
+        },
+        {
+          "x": 0.595,
+          "y": -1.0,
+          "blocked_by_platform": true,
+          "overlapping_geoms": [
+            "central_platform"
+          ]
+        },
+        {
+          "x": 1.19,
+          "y": -1.0,
+          "blocked_by_platform": true,
+          "overlapping_geoms": [
+            "central_platform"
+          ]
+        },
+        {
+          "x": 1.785,
+          "y": -1.0,
+          "blocked_by_platform": true,
+          "overlapping_geoms": [
+            "central_platform"
+          ]
+        },
+        {
+          "x": 2.38,
+          "y": -1.0,
+          "blocked_by_platform": true,
+          "overlapping_geoms": [
+            "central_platform"
+          ]
+        },
+        {
+          "x": 2.975,
+          "y": -1.0,
+          "blocked_by_platform": true,
+          "overlapping_geoms": [
+            "central_platform"
+          ]
+        },
+        {
+          "x": 3.57,
+          "y": -1.0,
+          "blocked_by_platform": true,
+          "overlapping_geoms": [
+            "central_platform"
+          ]
+        },
+        {
+          "x": 4.165,
+          "y": -1.0,
+          "blocked_by_platform": true,
+          "overlapping_geoms": [
+            "central_platform"
+          ]
+        },
+        {
+          "x": -4.165,
+          "y": 0.0,
+          "blocked_by_platform": true,
+          "overlapping_geoms": [
+            "central_platform"
+          ]
+        },
+        {
+          "x": -3.57,
+          "y": 0.0,
+          "blocked_by_platform": true,
+          "overlapping_geoms": [
+            "central_platform"
+          ]
+        },
+        {
+          "x": -2.975,
+          "y": 0.0,
+          "blocked_by_platform": true,
+          "overlapping_geoms": [
+            "central_platform"
+          ]
+        },
+        {
+          "x": -2.38,
+          "y": 0.0,
+          "blocked_by_platform": true,
+          "overlapping_geoms": [
+            "central_platform"
+          ]
+        },
+        {
+          "x": -1.785,
+          "y": 0.0,
+          "blocked_by_platform": true,
+          "overlapping_geoms": [
+            "central_platform"
+          ]
+        },
+        {
+          "x": -1.19,
+          "y": 0.0,
+          "blocked_by_platform": true,
+          "overlapping_geoms": [
+            "central_platform"
+          ]
+        },
+        {
+          "x": -0.595,
+          "y": 0.0,
+          "blocked_by_platform": true,
+          "overlapping_geoms": [
+            "central_platform"
+          ]
+        },
+        {
+          "x": 0.0,
+          "y": 0.0,
+          "blocked_by_platform": true,
+          "overlapping_geoms": [
+            "central_platform"
+          ]
+        },
+        {
+          "x": 0.595,
+          "y": 0.0,
+          "blocked_by_platform": true,
+          "overlapping_geoms": [
+            "central_platform"
+          ]
+        },
+        {
+          "x": 1.19,
+          "y": 0.0,
+          "blocked_by_platform": true,
+          "overlapping_geoms": [
+            "central_platform"
+          ]
+        },
+        {
+          "x": 1.785,
+          "y": 0.0,
+          "blocked_by_platform": true,
+          "overlapping_geoms": [
+            "central_platform"
+          ]
+        },
+        {
+          "x": 2.38,
+          "y": 0.0,
+          "blocked_by_platform": true,
+          "overlapping_geoms": [
+            "central_platform"
+          ]
+        },
+        {
+          "x": 2.975,
+          "y": 0.0,
+          "blocked_by_platform": true,
+          "overlapping_geoms": [
+            "central_platform"
+          ]
+        },
+        {
+          "x": 3.57,
+          "y": 0.0,
+          "blocked_by_platform": true,
+          "overlapping_geoms": [
+            "central_platform"
+          ]
+        },
+        {
+          "x": 4.165,
+          "y": 0.0,
+          "blocked_by_platform": true,
+          "overlapping_geoms": [
+            "central_platform"
+          ]
+        },
+        {
+          "x": -4.165,
+          "y": 1.0,
+          "blocked_by_platform": true,
+          "overlapping_geoms": [
+            "central_platform"
+          ]
+        },
+        {
+          "x": -3.57,
+          "y": 1.0,
+          "blocked_by_platform": true,
+          "overlapping_geoms": [
+            "central_platform"
+          ]
+        },
+        {
+          "x": -2.975,
+          "y": 1.0,
+          "blocked_by_platform": true,
+          "overlapping_geoms": [
+            "central_platform"
+          ]
+        },
+        {
+          "x": -2.38,
+          "y": 1.0,
+          "blocked_by_platform": true,
+          "overlapping_geoms": [
+            "central_platform"
+          ]
+        },
+        {
+          "x": -1.785,
+          "y": 1.0,
+          "blocked_by_platform": true,
+          "overlapping_geoms": [
+            "central_platform"
+          ]
+        },
+        {
+          "x": -1.19,
+          "y": 1.0,
+          "blocked_by_platform": true,
+          "overlapping_geoms": [
+            "central_platform"
+          ]
+        },
+        {
+          "x": -0.595,
+          "y": 1.0,
+          "blocked_by_platform": true,
+          "overlapping_geoms": [
+            "central_platform"
+          ]
+        },
+        {
+          "x": 0.0,
+          "y": 1.0,
+          "blocked_by_platform": true,
+          "overlapping_geoms": [
+            "central_platform"
+          ]
+        },
+        {
+          "x": 0.595,
+          "y": 1.0,
+          "blocked_by_platform": true,
+          "overlapping_geoms": [
+            "central_platform"
+          ]
+        },
+        {
+          "x": 1.19,
+          "y": 1.0,
+          "blocked_by_platform": true,
+          "overlapping_geoms": [
+            "central_platform"
+          ]
+        },
+        {
+          "x": 1.785,
+          "y": 1.0,
+          "blocked_by_platform": true,
+          "overlapping_geoms": [
+            "central_platform"
+          ]
+        },
+        {
+          "x": 2.38,
+          "y": 1.0,
+          "blocked_by_platform": true,
+          "overlapping_geoms": [
+            "central_platform"
+          ]
+        },
+        {
+          "x": 2.975,
+          "y": 1.0,
+          "blocked_by_platform": true,
+          "overlapping_geoms": [
+            "central_platform"
+          ]
+        },
+        {
+          "x": 3.57,
+          "y": 1.0,
+          "blocked_by_platform": true,
+          "overlapping_geoms": [
+            "central_platform"
+          ]
+        },
+        {
+          "x": 4.165,
+          "y": 1.0,
+          "blocked_by_platform": true,
+          "overlapping_geoms": [
+            "central_platform"
+          ]
+        },
+        {
+          "x": -4.165,
+          "y": 2.2,
+          "blocked_by_platform": true,
+          "overlapping_geoms": [
+            "central_platform"
+          ]
+        },
+        {
+          "x": -3.57,
+          "y": 2.2,
+          "blocked_by_platform": true,
+          "overlapping_geoms": [
+            "central_platform"
+          ]
+        },
+        {
+          "x": -2.975,
+          "y": 2.2,
+          "blocked_by_platform": true,
+          "overlapping_geoms": [
+            "central_platform"
+          ]
+        },
+        {
+          "x": -2.38,
+          "y": 2.2,
+          "blocked_by_platform": true,
+          "overlapping_geoms": [
+            "central_platform"
+          ]
+        },
+        {
+          "x": -1.785,
+          "y": 2.2,
+          "blocked_by_platform": true,
+          "overlapping_geoms": [
+            "central_platform"
+          ]
+        },
+        {
+          "x": -1.19,
+          "y": 2.2,
+          "blocked_by_platform": true,
+          "overlapping_geoms": [
+            "central_platform"
+          ]
+        },
+        {
+          "x": -0.595,
+          "y": 2.2,
+          "blocked_by_platform": true,
+          "overlapping_geoms": [
+            "central_platform"
+          ]
+        },
+        {
+          "x": 0.0,
+          "y": 2.2,
+          "blocked_by_platform": true,
+          "overlapping_geoms": [
+            "central_platform"
+          ]
+        },
+        {
+          "x": 0.595,
+          "y": 2.2,
+          "blocked_by_platform": true,
+          "overlapping_geoms": [
+            "central_platform"
+          ]
+        },
+        {
+          "x": 1.19,
+          "y": 2.2,
+          "blocked_by_platform": true,
+          "overlapping_geoms": [
+            "central_platform"
+          ]
+        },
+        {
+          "x": 1.785,
+          "y": 2.2,
+          "blocked_by_platform": true,
+          "overlapping_geoms": [
+            "central_platform"
+          ]
+        },
+        {
+          "x": 2.38,
+          "y": 2.2,
+          "blocked_by_platform": true,
+          "overlapping_geoms": [
+            "central_platform"
+          ]
+        },
+        {
+          "x": 2.975,
+          "y": 2.2,
+          "blocked_by_platform": true,
+          "overlapping_geoms": [
+            "central_platform"
+          ]
+        },
+        {
+          "x": 3.57,
+          "y": 2.2,
+          "blocked_by_platform": true,
+          "overlapping_geoms": [
+            "central_platform"
+          ]
+        },
+        {
+          "x": 4.165,
+          "y": 2.2,
+          "blocked_by_platform": true,
+          "overlapping_geoms": [
+            "central_platform"
+          ]
+        },
+        {
+          "x": -4.165,
+          "y": 3.0,
+          "blocked_by_platform": true,
+          "overlapping_geoms": [
+            "central_platform"
+          ]
+        },
+        {
+          "x": -3.57,
+          "y": 3.0,
+          "blocked_by_platform": true,
+          "overlapping_geoms": [
+            "central_platform"
+          ]
+        },
+        {
+          "x": -2.975,
+          "y": 3.0,
+          "blocked_by_platform": true,
+          "overlapping_geoms": [
+            "central_platform"
+          ]
+        },
+        {
+          "x": -2.38,
+          "y": 3.0,
+          "blocked_by_platform": true,
+          "overlapping_geoms": [
+            "central_platform"
+          ]
+        },
+        {
+          "x": -1.785,
+          "y": 3.0,
+          "blocked_by_platform": true,
+          "overlapping_geoms": [
+            "central_platform"
+          ]
+        },
+        {
+          "x": -1.19,
+          "y": 3.0,
+          "blocked_by_platform": true,
+          "overlapping_geoms": [
+            "central_platform"
+          ]
+        },
+        {
+          "x": -0.595,
+          "y": 3.0,
+          "blocked_by_platform": true,
+          "overlapping_geoms": [
+            "central_platform"
+          ]
+        },
+        {
+          "x": 0.0,
+          "y": 3.0,
+          "blocked_by_platform": true,
+          "overlapping_geoms": [
+            "central_platform"
+          ]
+        },
+        {
+          "x": 0.595,
+          "y": 3.0,
+          "blocked_by_platform": true,
+          "overlapping_geoms": [
+            "central_platform"
+          ]
+        },
+        {
+          "x": 1.19,
+          "y": 3.0,
+          "blocked_by_platform": true,
+          "overlapping_geoms": [
+            "central_platform"
+          ]
+        },
+        {
+          "x": 1.785,
+          "y": 3.0,
+          "blocked_by_platform": true,
+          "overlapping_geoms": [
+            "central_platform"
+          ]
+        },
+        {
+          "x": 2.38,
+          "y": 3.0,
+          "blocked_by_platform": true,
+          "overlapping_geoms": [
+            "central_platform"
+          ]
+        },
+        {
+          "x": 2.975,
+          "y": 3.0,
+          "blocked_by_platform": true,
+          "overlapping_geoms": [
+            "central_platform"
+          ]
+        },
+        {
+          "x": 3.57,
+          "y": 3.0,
+          "blocked_by_platform": true,
+          "overlapping_geoms": [
+            "central_platform"
+          ]
+        },
+        {
+          "x": 4.165,
+          "y": 3.0,
+          "blocked_by_platform": true,
+          "overlapping_geoms": [
+            "central_platform"
+          ]
+        }
+      ]
+    },
+    "corridor_test": {
+      "rows": [
+        {
+          "corridor": "Z1_north_ground_corridor",
+          "y": 6.95,
+          "x_range": [
+            -12.0,
+            12.0
+          ],
+          "samples": 49,
+          "clear": 49,
+          "blocked": [],
+          "pass": true
+        },
+        {
+          "corridor": "Z2_south_road_zone",
+          "y": -6.85,
+          "x_range": [
+            -12.0,
+            12.0
+          ],
+          "samples": 49,
+          "clear": 49,
+          "blocked": [],
+          "pass": true
+        }
+      ],
+      "pass": true
+    },
+    "pass": true
+  },
+  "pass": true
+}

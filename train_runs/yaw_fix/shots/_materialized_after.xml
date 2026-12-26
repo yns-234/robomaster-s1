@@ -1,0 +1,190 @@
+<mujoco model="robomaster_s1_v6_yawfix">
+  <!--
+    RoboMaster S1 v6 — v5 real-physics model with ONE change: the gimbal yaw axis
+    is moved onto the gimbal's own centre.
+
+    Everything else (meshes, geoms, inertials, joints, actuators, sensors, limits)
+    is byte-identical to robomaster_s1_v5_phys.xml, which stays untouched.
+
+    The single edit is the `pos` attribute of the `gimbal_yaw` hinge:
+      v5: <joint name="gimbal_yaw" type="hinge" axis="0 0 1" .../>            (anchor = yaw-link origin)
+      v6: <joint name="gimbal_yaw" type="hinge" axis="0 0 1" pos="-0.020797 0 0" .../>
+    Measured with train_runs/yaw_fix/measure_yaw_axis.py (zero pose, yaw-link frame):
+      v5 yaw axis (base frame)                 = (0.000, 0.000, 0.035) m
+      U-arm (gimbal bottom yoke) AABB centre   = x = -20.797 mm  -> offset 20.797 mm
+      gimbal (yaw+pitch) centre of mass        = x = -20.613 mm  -> offset 20.613 mm
+      turret head shell AABB centre            = x = -34.3   mm  -> offset 34.3   mm
+      U-arm bottom seat-ring circle centre     = x =  +0.2   mm  -> offset  0.2   mm
+    v6 puts the axis at the U-arm AABB centre (which also coincides with the
+    gimbal centre of mass to within 0.18 mm), so the gimbal body spins about its
+    own centre instead of orbiting it.  Because the joint anchor moved but no
+    body/geom moved, the zero-pose geometry of every geom is unchanged.
+    Side effect (measured, see yaw_fix report): the bottom seat ring, which used
+    to sit exactly on the axis, now sweeps a circle of radius 20.797 mm.
+  -->
+  <compiler angle="radian" autolimits="true" meshdir="D:/robomaster project/jumper-main/jumper-main/assets/robomaster/meshes_v4"/>
+
+  <default>
+    <default class="s1_visual">
+      <geom contype="0" conaffinity="0" group="1" mass="0"/>
+    </default>
+    <default class="s1_collision">
+      <geom contype="1" conaffinity="1" group="3" condim="3" rgba="0.15 0.85 0.25 0.25" mass="0"/>
+    </default>
+    <joint damping="0.4" armature="0.005"/>
+  </default>
+
+  <asset>
+    <texture name="floor_grid" type="2d" builtin="checker" rgb1="0.10 0.17 0.27" rgb2="0.15 0.24 0.36" width="256" height="256"/>
+    <material name="floor_mat" texture="floor_grid" texrepeat="12 12" reflectance="0.12"/>
+
+    <material name="s1_body_dark" rgba="0.045 0.050 0.060 1" metallic="0.35" roughness="0.52"/>
+    <material name="s1_body_gray" rgba="0.115 0.125 0.145 1" metallic="0.30" roughness="0.50"/>
+    <material name="s1_wheel_rubber" rgba="0.060 0.062 0.068 1" metallic="0.0" roughness="0.88"/>
+    <material name="s1_wheel_metal" rgba="0.205 0.215 0.235 1" metallic="0.55" roughness="0.48"/>
+    <material name="s1_gimbal_gray" rgba="0.300 0.315 0.340 1" metallic="0.35" roughness="0.44"/>
+    <material name="s1_gimbal_dark" rgba="0.085 0.092 0.108 1" metallic="0.40" roughness="0.48"/>
+    <material name="s1_barrel" rgba="0.075 0.082 0.095 1" metallic="0.55" roughness="0.40"/>
+    <material name="s1_camera_bezel" rgba="0.165 0.175 0.190 1" metallic="0.40" roughness="0.40"/>
+    <material name="s1_lens" rgba="0.008 0.012 0.020 1" metallic="0.10" roughness="0.06"/>
+    <material name="s1_muzzle" rgba="0.980 0.400 0.035 1" metallic="0.10" roughness="0.38" emission="0.45"/>
+    <material name="s1_antenna" rgba="0.060 0.065 0.075 1" metallic="0.15" roughness="0.62"/>
+    <material name="s1_cyan" rgba="0.030 0.780 1.000 1" metallic="0.0" roughness="0.25" emission="0.95"/>
+    <material name="s1_armor_glass" rgba="0.030 0.085 0.125 1" metallic="0.25" roughness="0.22"/>
+    <mesh name="base_shell" file="base_shell.stl"/>
+    <mesh name="base_trim" file="base_trim.stl"/>
+    <mesh name="uarm" file="uarm.stl"/>
+    <mesh name="turret_shell" file="turret_shell.stl"/>
+    <mesh name="turret_barrel" file="turret_barrel.stl"/>
+    <mesh name="turret_dark" file="turret_dark.stl"/>
+    <mesh name="camera_bezel" file="camera_bezel.stl"/>
+    <mesh name="camera_lens" file="camera_lens.stl"/>
+    <mesh name="muzzle" file="muzzle.stl"/>
+    <mesh name="antenna" file="antenna.stl"/>
+    <mesh name="armor_ring" file="armor_ring.obj"/>
+    <mesh name="armor_plate" file="armor_plate.obj"/>
+    <mesh name="gimbal_ring" file="turret_ring.obj"/>
+    <mesh name="wheel_fl_rubber" file="../meshes_v5/wheel_fl_rubber.stl"/>
+    <mesh name="wheel_fl_metal" file="../meshes_v5/wheel_fl_metal.stl"/>
+    <mesh name="wheel_fr_rubber" file="../meshes_v5/wheel_fr_rubber.stl"/>
+    <mesh name="wheel_fr_metal" file="../meshes_v5/wheel_fr_metal.stl"/>
+    <mesh name="wheel_rl_rubber" file="../meshes_v5/wheel_rl_rubber.stl"/>
+    <mesh name="wheel_rl_metal" file="../meshes_v5/wheel_rl_metal.stl"/>
+    <mesh name="wheel_rr_rubber" file="../meshes_v5/wheel_rr_rubber.stl"/>
+    <mesh name="wheel_rr_metal" file="../meshes_v5/wheel_rr_metal.stl"/>
+  </asset>
+
+  <worldbody>
+    <light name="key_light" directional="true" pos="1.5 1.0 3.0" dir="-0.4 -0.4 -1.0" diffuse="0.85 0.88 0.92" specular="0.4 0.4 0.4" ambient="0.32 0.34 0.38"/>
+    <light name="fill_light" directional="true" pos="-1.0 1.5 2.0" dir="0.4 -0.5 -0.8" diffuse="0.35 0.38 0.42" ambient="0.08 0.09 0.10"/>
+    <geom name="preview_floor" type="plane" pos="0 0 0" size="4 4 0.05" material="floor_mat" contype="0" conaffinity="0"/>
+    <site name="yaw_axis_marker" type="cylinder" size="0.0015 0.20" pos="0 0 0.20" rgba="1 0.1 0.8 0.55"/>
+
+    <body name="base_link" pos="0 0 0.073068">
+      <freejoint name="root"/>
+      <inertial pos="0.000 0.000 -0.005" mass="2.16" diaginertia="0.0110 0.0220 0.0285" quat="1 0 0 0"/>
+
+      <site name="imu_site" pos="0 0 0" size="0.005" rgba="1 0 0 0"/>
+
+      <!-- Unmodified v4 CAD chassis visuals (armor rings centered as on real S1) -->
+      <geom name="base_shell_vis" class="s1_visual" type="mesh" mesh="base_shell" material="s1_body_dark"/>
+      <geom name="base_trim_vis" class="s1_visual" type="mesh" mesh="base_trim" material="s1_body_gray"/>
+      <geom name="base_armor_front_glass" class="s1_visual" type="mesh" mesh="armor_plate" material="s1_armor_glass" pos="0.16007 0.00000 -0.00200" quat="0.500000 0.500000 0.500000 0.500000"/>
+      <geom name="base_armor_front_led" class="s1_visual" type="mesh" mesh="armor_ring" material="s1_cyan" pos="0.16117 0.00000 -0.00200" quat="0.500000 0.500000 0.500000 0.500000"/>
+      <geom name="base_armor_rear_glass" class="s1_visual" type="mesh" mesh="armor_plate" material="s1_armor_glass" pos="-0.16423 0.00000 -0.00200" quat="-0.500000 -0.500000 0.500000 0.500000"/>
+      <geom name="base_armor_rear_led" class="s1_visual" type="mesh" mesh="armor_ring" material="s1_cyan" pos="-0.16533 0.00000 -0.00200" quat="-0.500000 -0.500000 0.500000 0.500000"/>
+      <geom name="base_armor_side_l_glass" class="s1_visual" type="mesh" mesh="armor_plate" material="s1_armor_glass" pos="0.00000 0.08060 -0.00200" quat="0.000000 0.000000 0.707107 0.707107"/>
+      <geom name="base_armor_side_l_led" class="s1_visual" type="mesh" mesh="armor_ring" material="s1_cyan" pos="0.00000 0.08170 -0.00200" quat="0.000000 0.000000 0.707107 0.707107"/>
+      <geom name="base_armor_side_r_glass" class="s1_visual" type="mesh" mesh="armor_plate" material="s1_armor_glass" pos="0.00000 -0.08060 -0.00200" quat="0.707107 0.707107 0.000000 0.000000"/>
+      <geom name="base_armor_side_r_led" class="s1_visual" type="mesh" mesh="armor_ring" material="s1_cyan" pos="0.00000 -0.08170 -0.00200" quat="0.707107 0.707107 0.000000 0.000000"/>
+
+      <!-- Simplified chassis collision envelope (~3.3 cm clearance above wheel bottoms) -->
+      <geom name="base_col" class="s1_collision" type="box" pos="-0.002 0.0 0.002" size="0.162 0.072 0.042" friction="0.4 0.005 0.0001"/>
+      <geom name="bumper_front_col" class="s1_collision" type="box" pos="0.160 0.0 0.002" size="0.008 0.095 0.032" friction="0.4 0.005 0.0001"/>
+      <geom name="bumper_rear_col" class="s1_collision" type="box" pos="-0.164 0.0 0.002" size="0.008 0.095 0.032" friction="0.4 0.005 0.0001"/>
+
+      <!-- Four independent physically driven wheels -->
+      <body name="wheel_fl" pos="0.110017 0.093913 -0.015000">
+        <joint name="wheel_fl_joint" type="hinge" axis="0 1 0" damping="0.04" armature="0.002"/>
+        <inertial pos="0 0 0" mass="0.14" diaginertia="0.00018 0.00028 0.00018"/>
+        <geom name="wheel_fl_rubber_vis" class="s1_visual" type="mesh" mesh="wheel_fl_rubber" material="s1_wheel_rubber"/>
+        <geom name="wheel_fl_metal_vis" class="s1_visual" type="mesh" mesh="wheel_fl_metal" material="s1_wheel_metal"/>
+        <geom name="wheel_fl_col" class="s1_collision" type="cylinder"
+              size="0.057543 0.019310" euler="1.5707963 0 0"
+              priority="2" friction="0.01 0.0005 0.0001" solref="0.015 1.0" solimp="0.95 0.99 0.001"/>
+      </body>
+      <body name="wheel_fr" pos="0.109969 -0.093923 -0.015000">
+        <joint name="wheel_fr_joint" type="hinge" axis="0 1 0" damping="0.04" armature="0.002"/>
+        <inertial pos="0 0 0" mass="0.14" diaginertia="0.00018 0.00028 0.00018"/>
+        <geom name="wheel_fr_rubber_vis" class="s1_visual" type="mesh" mesh="wheel_fr_rubber" material="s1_wheel_rubber"/>
+        <geom name="wheel_fr_metal_vis" class="s1_visual" type="mesh" mesh="wheel_fr_metal" material="s1_wheel_metal"/>
+        <geom name="wheel_fr_col" class="s1_collision" type="cylinder"
+              size="0.057543 0.019310" euler="1.5707963 0 0"
+              priority="2" friction="0.01 0.0005 0.0001" solref="0.015 1.0" solimp="0.95 0.99 0.001"/>
+      </body>
+      <body name="wheel_rl" pos="-0.110000 0.093927 -0.015000">
+        <joint name="wheel_rl_joint" type="hinge" axis="0 1 0" damping="0.04" armature="0.002"/>
+        <inertial pos="0 0 0" mass="0.14" diaginertia="0.00018 0.00028 0.00018"/>
+        <geom name="wheel_rl_rubber_vis" class="s1_visual" type="mesh" mesh="wheel_rl_rubber" material="s1_wheel_rubber"/>
+        <geom name="wheel_rl_metal_vis" class="s1_visual" type="mesh" mesh="wheel_rl_metal" material="s1_wheel_metal"/>
+        <geom name="wheel_rl_col" class="s1_collision" type="cylinder"
+              size="0.057543 0.019310" euler="1.5707963 0 0"
+              priority="2" friction="0.01 0.0005 0.0001" solref="0.015 1.0" solimp="0.95 0.99 0.001"/>
+      </body>
+      <body name="wheel_rr" pos="-0.110000 -0.093912 -0.015000">
+        <joint name="wheel_rr_joint" type="hinge" axis="0 1 0" damping="0.04" armature="0.002"/>
+        <inertial pos="0 0 0" mass="0.14" diaginertia="0.00018 0.00028 0.00018"/>
+        <geom name="wheel_rr_rubber_vis" class="s1_visual" type="mesh" mesh="wheel_rr_rubber" material="s1_wheel_rubber"/>
+        <geom name="wheel_rr_metal_vis" class="s1_visual" type="mesh" mesh="wheel_rr_metal" material="s1_wheel_metal"/>
+        <geom name="wheel_rr_col" class="s1_collision" type="cylinder"
+              size="0.057543 0.019310" euler="1.5707963 0 0"
+              priority="2" friction="0.01 0.0005 0.0001" solref="0.015 1.0" solimp="0.95 0.99 0.001"/>
+      </body>
+
+      <!-- Centered yaw pivot matching fixed v4 CAD -->
+      <body name="gimbal_yaw_link" pos="0.000000000 0 0.035000000">
+        <joint name="gimbal_yaw" type="hinge" axis="0 0 1" limited="true"
+               pos="-0.020797 0 0"
+               range="-4.712389 4.712389" damping="0.5"/>
+        <inertial pos="-0.026303848 0.000 0.060" mass="0.33" diaginertia="0.0010 0.0012 0.0005" quat="1 0 0 0"/>
+        <geom name="uarm_vis" class="s1_visual" type="mesh" mesh="uarm" material="s1_gimbal_gray" pos="-0.027303848 0 0"/>
+        <geom name="uarm_ring_l" class="s1_visual" type="mesh" mesh="gimbal_ring" material="s1_cyan" pos="-0.022303848 0.08920 0.09500" quat="0.000000 0.000000 0.707107 0.707107"/>
+        <geom name="uarm_ring_r" class="s1_visual" type="mesh" mesh="gimbal_ring" material="s1_cyan" pos="-0.022303848 -0.08920 0.09500" quat="0.707107 0.707107 0.000000 0.000000"/>
+
+        <body name="gimbal_pitch_link" pos="-0.028101734 0 0.084258286">
+          <joint name="gimbal_pitch" type="hinge" axis="0 1 0" limited="true"
+                 range="-0.418879 0.715585" damping="0.4"/>
+          <inertial pos="0.015 0.000 0.012" mass="0.25" diaginertia="0.0007 0.0016 0.0012" quat="1 0 0 0"/>
+          <geom name="turret_shell_vis" class="s1_visual" type="mesh" mesh="turret_shell" material="s1_gimbal_gray"/>
+          <geom name="turret_barrel_vis" class="s1_visual" type="mesh" mesh="turret_barrel" material="s1_barrel"/>
+          <geom name="turret_dark_vis" class="s1_visual" type="mesh" mesh="turret_dark" material="s1_gimbal_dark"/>
+          <geom name="camera_bezel_vis" class="s1_visual" type="mesh" mesh="camera_bezel" material="s1_camera_bezel"/>
+          <geom name="camera_lens_vis" class="s1_visual" type="mesh" mesh="camera_lens" material="s1_lens"/>
+          <geom name="muzzle_vis" class="s1_visual" type="mesh" mesh="muzzle" material="s1_muzzle"/>
+          <geom name="antenna_vis" class="s1_visual" type="mesh" mesh="antenna" material="s1_antenna"/>
+          <geom name="turret_col" class="s1_collision" type="box" pos="0.005 0.0 0.010" size="0.068 0.040 0.050"/>
+          <camera name="onboard" pos="0.068 0.0 0.050" xyaxes="0 -1 0 0.173648 0 0.984808" fovy="60"/>
+        </body>
+      </body>
+    </body>
+  </worldbody>
+
+  <actuator>
+    <velocity name="act_wheel_fl" joint="wheel_fl_joint" kv="1.5" ctrlrange="-18 18" forcerange="-2.2 2.2"/>
+    <velocity name="act_wheel_fr" joint="wheel_fr_joint" kv="1.5" ctrlrange="-18 18" forcerange="-2.2 2.2"/>
+    <velocity name="act_wheel_rl" joint="wheel_rl_joint" kv="1.5" ctrlrange="-18 18" forcerange="-2.2 2.2"/>
+    <velocity name="act_wheel_rr" joint="wheel_rr_joint" kv="1.5" ctrlrange="-18 18" forcerange="-2.2 2.2"/>
+    <position name="act_gyaw" joint="gimbal_yaw" kp="8.0" ctrlrange="-4.363323 4.363323" forcerange="-5 5"/>
+    <position name="act_gpitch" joint="gimbal_pitch" kp="8.0" ctrlrange="-0.349066 0.610865" forcerange="-5 5"/>
+  </actuator>
+
+  <sensor>
+    <gyro name="imu_gyro" site="imu_site"/>
+    <accelerometer name="imu_acc" site="imu_site"/>
+    <framequat name="imu_quat" objtype="site" objname="imu_site"/>
+    <framelinvel name="gt_lin_vel" objtype="body" objname="base_link"/>
+  </sensor>
+  <visual>
+    <global fovy="20.0"/>
+  </visual>
+</mujoco>

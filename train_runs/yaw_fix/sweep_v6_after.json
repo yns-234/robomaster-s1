@@ -1,0 +1,4439 @@
+{
+  "created": "2026-12-22T18:34:10+08:00",
+  "xml": "D:\\robomaster project\\jumper-main\\jumper-main\\assets\\robomaster\\robomaster_s1_v6_yawfix.xml",
+  "mujoco_version": "3.11.0",
+  "sweep_deg": [
+    0.0,
+    360.0
+  ],
+  "sweep_step_deg": 2.0,
+  "n_angles": 181,
+  "sweep_wallclock_s": 0.96,
+  "yaw_joint_range_deg": [
+    -270.0,
+    270.0
+  ],
+  "note_range": "the joint range is +-270 deg; the sweep is kinematic (qpos set directly), so it covers the full 360 deg regardless of the limit",
+  "material_points_yaw_link_frame_m": {
+    "seat_ring_centre": [
+      0.000137,
+      0.000108,
+      0.011
+    ],
+    "uarm_aabb_centre": [
+      -0.020797,
+      0.0,
+      0.060005
+    ],
+    "pitch_pivot": [
+      -0.028102,
+      0.0,
+      0.084258
+    ],
+    "yaw_link_com": [
+      -0.026304,
+      0.0,
+      0.06
+    ],
+    "turret_head_aabb_centre": [
+      -0.03426,
+      0.0,
+      0.091757
+    ]
+  },
+  "max_orbit_radius_mm": {
+    "seat_ring_centre": 20.935,
+    "uarm_aabb_centre": 0.001,
+    "pitch_pivot": 7.305,
+    "yaw_link_com": 5.507,
+    "turret_head_aabb_centre": 13.463
+  },
+  "min_dist_visual": {
+    "value_m": -0.009006,
+    "yaw_deg": 216.0,
+    "pair": [
+      "uarm_vis",
+      "base_trim_vis"
+    ],
+    "penetration": true
+  },
+  "min_dist_collision": {
+    "value_m": 0.0,
+    "yaw_deg": 2.0,
+    "pair": [
+      "turret_col",
+      "base_col"
+    ],
+    "penetration": false
+  },
+  "swept_envelope_base_frame_m": {
+    "min": [
+      -0.174582,
+      -0.153785,
+      0.035
+    ],
+    "max": [
+      0.132988,
+      0.153785,
+      0.267887
+    ],
+    "extent": [
+      0.30757,
+      0.30757,
+      0.232887
+    ]
+  },
+  "vertex_proximity_at_worst_visual_angle": {
+    "yaw_deg": 216.0,
+    "min_vertex_gap_m": 0.000623,
+    "n_gimbal_verts": 12586,
+    "n_chassis_verts": 39675
+  },
+  "caveat": "mj_geomDistance uses the convex hull of mesh geoms; a negative value means the hulls overlap, which is a conservative flag, not proof of triangle-mesh intersection. Collision geoms are the simplified boxes/cylinders of the v5 model, not the CAD shell.",
+  "per_angle": [
+    {
+      "yaw_deg": 0.0,
+      "axis_base_xy_mm": [
+        -20.797,
+        0.0
+      ],
+      "orbit_radius_mm": {
+        "seat_ring_centre": 20.935,
+        "uarm_aabb_centre": 0.001,
+        "pitch_pivot": 7.305,
+        "yaw_link_com": 5.507,
+        "turret_head_aabb_centre": 13.463
+      },
+      "min_dist_visual_m": -0.007935,
+      "min_dist_visual_pair": [
+        "uarm_vis",
+        "base_shell_vis"
+      ],
+      "min_dist_collision_m": 0.035258,
+      "min_dist_collision_pair": [
+        "turret_col",
+        "base_col"
+      ]
+    },
+    {
+      "yaw_deg": 2.0,
+      "axis_base_xy_mm": [
+        -20.797,
+        0.0
+      ],
+      "orbit_radius_mm": {
+        "seat_ring_centre": 20.935,
+        "uarm_aabb_centre": 0.001,
+        "pitch_pivot": 7.305,
+        "yaw_link_com": 5.507,
+        "turret_head_aabb_centre": 13.463
+      },
+      "min_dist_visual_m": -0.007932,
+      "min_dist_visual_pair": [
+        "uarm_vis",
+        "base_shell_vis"
+      ],
+      "min_dist_collision_m": 0.0,
+      "min_dist_collision_pair": [
+        "turret_col",
+        "base_col"
+      ]
+    },
+    {
+      "yaw_deg": 4.0,
+      "axis_base_xy_mm": [
+        -20.797,
+        0.0
+      ],
+      "orbit_radius_mm": {
+        "seat_ring_centre": 20.935,
+        "uarm_aabb_centre": 0.001,
+        "pitch_pivot": 7.305,
+        "yaw_link_com": 5.507,
+        "turret_head_aabb_centre": 13.463
+      },
+      "min_dist_visual_m": -0.00793,
+      "min_dist_visual_pair": [
+        "uarm_vis",
+        "base_shell_vis"
+      ],
+      "min_dist_collision_m": 0.0,
+      "min_dist_collision_pair": [
+        "turret_col",
+        "base_col"
+      ]
+    },
+    {
+      "yaw_deg": 6.0,
+      "axis_base_xy_mm": [
+        -20.797,
+        0.0
+      ],
+      "orbit_radius_mm": {
+        "seat_ring_centre": 20.935,
+        "uarm_aabb_centre": 0.001,
+        "pitch_pivot": 7.305,
+        "yaw_link_com": 5.507,
+        "turret_head_aabb_centre": 13.463
+      },
+      "min_dist_visual_m": -0.007959,
+      "min_dist_visual_pair": [
+        "uarm_vis",
+        "base_shell_vis"
+      ],
+      "min_dist_collision_m": 0.035258,
+      "min_dist_collision_pair": [
+        "turret_col",
+        "base_col"
+      ]
+    },
+    {
+      "yaw_deg": 8.0,
+      "axis_base_xy_mm": [
+        -20.797,
+        0.0
+      ],
+      "orbit_radius_mm": {
+        "seat_ring_centre": 20.935,
+        "uarm_aabb_centre": 0.001,
+        "pitch_pivot": 7.305,
+        "yaw_link_com": 5.507,
+        "turret_head_aabb_centre": 13.463
+      },
+      "min_dist_visual_m": -0.008006,
+      "min_dist_visual_pair": [
+        "uarm_vis",
+        "base_shell_vis"
+      ],
+      "min_dist_collision_m": 0.035258,
+      "min_dist_collision_pair": [
+        "turret_col",
+        "base_col"
+      ]
+    },
+    {
+      "yaw_deg": 10.0,
+      "axis_base_xy_mm": [
+        -20.797,
+        0.0
+      ],
+      "orbit_radius_mm": {
+        "seat_ring_centre": 20.935,
+        "uarm_aabb_centre": 0.001,
+        "pitch_pivot": 7.305,
+        "yaw_link_com": 5.507,
+        "turret_head_aabb_centre": 13.463
+      },
+      "min_dist_visual_m": -0.008051,
+      "min_dist_visual_pair": [
+        "uarm_vis",
+        "base_shell_vis"
+      ],
+      "min_dist_collision_m": 0.035258,
+      "min_dist_collision_pair": [
+        "turret_col",
+        "base_col"
+      ]
+    },
+    {
+      "yaw_deg": 12.0,
+      "axis_base_xy_mm": [
+        -20.797,
+        0.0
+      ],
+      "orbit_radius_mm": {
+        "seat_ring_centre": 20.935,
+        "uarm_aabb_centre": 0.001,
+        "pitch_pivot": 7.305,
+        "yaw_link_com": 5.507,
+        "turret_head_aabb_centre": 13.463
+      },
+      "min_dist_visual_m": -0.008093,
+      "min_dist_visual_pair": [
+        "uarm_vis",
+        "base_shell_vis"
+      ],
+      "min_dist_collision_m": 0.035258,
+      "min_dist_collision_pair": [
+        "turret_col",
+        "base_col"
+      ]
+    },
+    {
+      "yaw_deg": 14.0,
+      "axis_base_xy_mm": [
+        -20.797,
+        0.0
+      ],
+      "orbit_radius_mm": {
+        "seat_ring_centre": 20.935,
+        "uarm_aabb_centre": 0.001,
+        "pitch_pivot": 7.305,
+        "yaw_link_com": 5.507,
+        "turret_head_aabb_centre": 13.463
+      },
+      "min_dist_visual_m": -0.008132,
+      "min_dist_visual_pair": [
+        "uarm_vis",
+        "base_shell_vis"
+      ],
+      "min_dist_collision_m": 0.035258,
+      "min_dist_collision_pair": [
+        "turret_col",
+        "base_col"
+      ]
+    },
+    {
+      "yaw_deg": 16.0,
+      "axis_base_xy_mm": [
+        -20.797,
+        0.0
+      ],
+      "orbit_radius_mm": {
+        "seat_ring_centre": 20.935,
+        "uarm_aabb_centre": 0.001,
+        "pitch_pivot": 7.305,
+        "yaw_link_com": 5.507,
+        "turret_head_aabb_centre": 13.463
+      },
+      "min_dist_visual_m": -0.008168,
+      "min_dist_visual_pair": [
+        "uarm_vis",
+        "base_shell_vis"
+      ],
+      "min_dist_collision_m": 0.035258,
+      "min_dist_collision_pair": [
+        "turret_col",
+        "base_col"
+      ]
+    },
+    {
+      "yaw_deg": 18.0,
+      "axis_base_xy_mm": [
+        -20.797,
+        0.0
+      ],
+      "orbit_radius_mm": {
+        "seat_ring_centre": 20.935,
+        "uarm_aabb_centre": 0.001,
+        "pitch_pivot": 7.305,
+        "yaw_link_com": 5.507,
+        "turret_head_aabb_centre": 13.463
+      },
+      "min_dist_visual_m": -0.008201,
+      "min_dist_visual_pair": [
+        "uarm_vis",
+        "base_shell_vis"
+      ],
+      "min_dist_collision_m": 0.035258,
+      "min_dist_collision_pair": [
+        "turret_col",
+        "base_col"
+      ]
+    },
+    {
+      "yaw_deg": 20.0,
+      "axis_base_xy_mm": [
+        -20.797,
+        0.0
+      ],
+      "orbit_radius_mm": {
+        "seat_ring_centre": 20.935,
+        "uarm_aabb_centre": 0.001,
+        "pitch_pivot": 7.305,
+        "yaw_link_com": 5.507,
+        "turret_head_aabb_centre": 13.463
+      },
+      "min_dist_visual_m": -0.008231,
+      "min_dist_visual_pair": [
+        "uarm_vis",
+        "base_shell_vis"
+      ],
+      "min_dist_collision_m": 0.035258,
+      "min_dist_collision_pair": [
+        "turret_col",
+        "base_col"
+      ]
+    },
+    {
+      "yaw_deg": 22.0,
+      "axis_base_xy_mm": [
+        -20.797,
+        0.0
+      ],
+      "orbit_radius_mm": {
+        "seat_ring_centre": 20.935,
+        "uarm_aabb_centre": 0.001,
+        "pitch_pivot": 7.305,
+        "yaw_link_com": 5.507,
+        "turret_head_aabb_centre": 13.463
+      },
+      "min_dist_visual_m": -0.008257,
+      "min_dist_visual_pair": [
+        "uarm_vis",
+        "base_shell_vis"
+      ],
+      "min_dist_collision_m": 0.035258,
+      "min_dist_collision_pair": [
+        "turret_col",
+        "base_col"
+      ]
+    },
+    {
+      "yaw_deg": 24.0,
+      "axis_base_xy_mm": [
+        -20.797,
+        0.0
+      ],
+      "orbit_radius_mm": {
+        "seat_ring_centre": 20.935,
+        "uarm_aabb_centre": 0.001,
+        "pitch_pivot": 7.305,
+        "yaw_link_com": 5.507,
+        "turret_head_aabb_centre": 13.463
+      },
+      "min_dist_visual_m": -0.008281,
+      "min_dist_visual_pair": [
+        "uarm_vis",
+        "base_shell_vis"
+      ],
+      "min_dist_collision_m": 0.035258,
+      "min_dist_collision_pair": [
+        "turret_col",
+        "base_col"
+      ]
+    },
+    {
+      "yaw_deg": 26.0,
+      "axis_base_xy_mm": [
+        -20.797,
+        0.0
+      ],
+      "orbit_radius_mm": {
+        "seat_ring_centre": 20.935,
+        "uarm_aabb_centre": 0.001,
+        "pitch_pivot": 7.305,
+        "yaw_link_com": 5.507,
+        "turret_head_aabb_centre": 13.463
+      },
+      "min_dist_visual_m": -0.008301,
+      "min_dist_visual_pair": [
+        "uarm_vis",
+        "base_shell_vis"
+      ],
+      "min_dist_collision_m": 0.0,
+      "min_dist_collision_pair": [
+        "turret_col",
+        "base_col"
+      ]
+    },
+    {
+      "yaw_deg": 28.0,
+      "axis_base_xy_mm": [
+        -20.797,
+        0.0
+      ],
+      "orbit_radius_mm": {
+        "seat_ring_centre": 20.935,
+        "uarm_aabb_centre": 0.001,
+        "pitch_pivot": 7.305,
+        "yaw_link_com": 5.507,
+        "turret_head_aabb_centre": 13.463
+      },
+      "min_dist_visual_m": -0.008318,
+      "min_dist_visual_pair": [
+        "uarm_vis",
+        "base_shell_vis"
+      ],
+      "min_dist_collision_m": 0.0,
+      "min_dist_collision_pair": [
+        "turret_col",
+        "base_col"
+      ]
+    },
+    {
+      "yaw_deg": 30.0,
+      "axis_base_xy_mm": [
+        -20.797,
+        0.0
+      ],
+      "orbit_radius_mm": {
+        "seat_ring_centre": 20.935,
+        "uarm_aabb_centre": 0.001,
+        "pitch_pivot": 7.305,
+        "yaw_link_com": 5.507,
+        "turret_head_aabb_centre": 13.463
+      },
+      "min_dist_visual_m": -0.008331,
+      "min_dist_visual_pair": [
+        "uarm_vis",
+        "base_shell_vis"
+      ],
+      "min_dist_collision_m": 0.035258,
+      "min_dist_collision_pair": [
+        "turret_col",
+        "base_col"
+      ]
+    },
+    {
+      "yaw_deg": 32.0,
+      "axis_base_xy_mm": [
+        -20.797,
+        0.0
+      ],
+      "orbit_radius_mm": {
+        "seat_ring_centre": 20.935,
+        "uarm_aabb_centre": 0.001,
+        "pitch_pivot": 7.305,
+        "yaw_link_com": 5.507,
+        "turret_head_aabb_centre": 13.463
+      },
+      "min_dist_visual_m": -0.008342,
+      "min_dist_visual_pair": [
+        "uarm_vis",
+        "base_shell_vis"
+      ],
+      "min_dist_collision_m": 0.035258,
+      "min_dist_collision_pair": [
+        "turret_col",
+        "base_col"
+      ]
+    },
+    {
+      "yaw_deg": 34.0,
+      "axis_base_xy_mm": [
+        -20.797,
+        0.0
+      ],
+      "orbit_radius_mm": {
+        "seat_ring_centre": 20.935,
+        "uarm_aabb_centre": 0.001,
+        "pitch_pivot": 7.305,
+        "yaw_link_com": 5.507,
+        "turret_head_aabb_centre": 13.463
+      },
+      "min_dist_visual_m": -0.008349,
+      "min_dist_visual_pair": [
+        "uarm_vis",
+        "base_shell_vis"
+      ],
+      "min_dist_collision_m": 0.0,
+      "min_dist_collision_pair": [
+        "turret_col",
+        "base_col"
+      ]
+    },
+    {
+      "yaw_deg": 36.0,
+      "axis_base_xy_mm": [
+        -20.797,
+        0.0
+      ],
+      "orbit_radius_mm": {
+        "seat_ring_centre": 20.935,
+        "uarm_aabb_centre": 0.001,
+        "pitch_pivot": 7.305,
+        "yaw_link_com": 5.507,
+        "turret_head_aabb_centre": 13.463
+      },
+      "min_dist_visual_m": -0.008352,
+      "min_dist_visual_pair": [
+        "uarm_vis",
+        "base_shell_vis"
+      ],
+      "min_dist_collision_m": 0.035258,
+      "min_dist_collision_pair": [
+        "turret_col",
+        "base_col"
+      ]
+    },
+    {
+      "yaw_deg": 38.0,
+      "axis_base_xy_mm": [
+        -20.797,
+        0.0
+      ],
+      "orbit_radius_mm": {
+        "seat_ring_centre": 20.935,
+        "uarm_aabb_centre": 0.001,
+        "pitch_pivot": 7.305,
+        "yaw_link_com": 5.507,
+        "turret_head_aabb_centre": 13.463
+      },
+      "min_dist_visual_m": -0.008353,
+      "min_dist_visual_pair": [
+        "uarm_vis",
+        "base_shell_vis"
+      ],
+      "min_dist_collision_m": 0.035258,
+      "min_dist_collision_pair": [
+        "turret_col",
+        "base_col"
+      ]
+    },
+    {
+      "yaw_deg": 40.0,
+      "axis_base_xy_mm": [
+        -20.797,
+        0.0
+      ],
+      "orbit_radius_mm": {
+        "seat_ring_centre": 20.935,
+        "uarm_aabb_centre": 0.001,
+        "pitch_pivot": 7.305,
+        "yaw_link_com": 5.507,
+        "turret_head_aabb_centre": 13.463
+      },
+      "min_dist_visual_m": -0.00835,
+      "min_dist_visual_pair": [
+        "uarm_vis",
+        "base_shell_vis"
+      ],
+      "min_dist_collision_m": 0.035258,
+      "min_dist_collision_pair": [
+        "turret_col",
+        "base_col"
+      ]
+    },
+    {
+      "yaw_deg": 42.0,
+      "axis_base_xy_mm": [
+        -20.797,
+        0.0
+      ],
+      "orbit_radius_mm": {
+        "seat_ring_centre": 20.935,
+        "uarm_aabb_centre": 0.001,
+        "pitch_pivot": 7.305,
+        "yaw_link_com": 5.507,
+        "turret_head_aabb_centre": 13.463
+      },
+      "min_dist_visual_m": -0.008344,
+      "min_dist_visual_pair": [
+        "uarm_vis",
+        "base_shell_vis"
+      ],
+      "min_dist_collision_m": 0.035258,
+      "min_dist_collision_pair": [
+        "turret_col",
+        "base_col"
+      ]
+    },
+    {
+      "yaw_deg": 44.0,
+      "axis_base_xy_mm": [
+        -20.797,
+        0.0
+      ],
+      "orbit_radius_mm": {
+        "seat_ring_centre": 20.935,
+        "uarm_aabb_centre": 0.001,
+        "pitch_pivot": 7.305,
+        "yaw_link_com": 5.507,
+        "turret_head_aabb_centre": 13.463
+      },
+      "min_dist_visual_m": -0.008334,
+      "min_dist_visual_pair": [
+        "uarm_vis",
+        "base_shell_vis"
+      ],
+      "min_dist_collision_m": 0.035258,
+      "min_dist_collision_pair": [
+        "turret_col",
+        "base_col"
+      ]
+    },
+    {
+      "yaw_deg": 46.0,
+      "axis_base_xy_mm": [
+        -20.797,
+        0.0
+      ],
+      "orbit_radius_mm": {
+        "seat_ring_centre": 20.935,
+        "uarm_aabb_centre": 0.001,
+        "pitch_pivot": 7.305,
+        "yaw_link_com": 5.507,
+        "turret_head_aabb_centre": 13.463
+      },
+      "min_dist_visual_m": -0.008321,
+      "min_dist_visual_pair": [
+        "uarm_vis",
+        "base_shell_vis"
+      ],
+      "min_dist_collision_m": 0.035258,
+      "min_dist_collision_pair": [
+        "turret_col",
+        "base_col"
+      ]
+    },
+    {
+      "yaw_deg": 48.0,
+      "axis_base_xy_mm": [
+        -20.797,
+        0.0
+      ],
+      "orbit_radius_mm": {
+        "seat_ring_centre": 20.935,
+        "uarm_aabb_centre": 0.001,
+        "pitch_pivot": 7.305,
+        "yaw_link_com": 5.507,
+        "turret_head_aabb_centre": 13.463
+      },
+      "min_dist_visual_m": -0.008305,
+      "min_dist_visual_pair": [
+        "uarm_vis",
+        "base_shell_vis"
+      ],
+      "min_dist_collision_m": 0.035258,
+      "min_dist_collision_pair": [
+        "turret_col",
+        "base_col"
+      ]
+    },
+    {
+      "yaw_deg": 50.0,
+      "axis_base_xy_mm": [
+        -20.797,
+        0.0
+      ],
+      "orbit_radius_mm": {
+        "seat_ring_centre": 20.935,
+        "uarm_aabb_centre": 0.001,
+        "pitch_pivot": 7.305,
+        "yaw_link_com": 5.507,
+        "turret_head_aabb_centre": 13.463
+      },
+      "min_dist_visual_m": -0.008286,
+      "min_dist_visual_pair": [
+        "uarm_vis",
+        "base_shell_vis"
+      ],
+      "min_dist_collision_m": 0.035258,
+      "min_dist_collision_pair": [
+        "turret_col",
+        "base_col"
+      ]
+    },
+    {
+      "yaw_deg": 52.0,
+      "axis_base_xy_mm": [
+        -20.797,
+        0.0
+      ],
+      "orbit_radius_mm": {
+        "seat_ring_centre": 20.935,
+        "uarm_aabb_centre": 0.001,
+        "pitch_pivot": 7.305,
+        "yaw_link_com": 5.507,
+        "turret_head_aabb_centre": 13.463
+      },
+      "min_dist_visual_m": -0.008263,
+      "min_dist_visual_pair": [
+        "uarm_vis",
+        "base_shell_vis"
+      ],
+      "min_dist_collision_m": 0.035258,
+      "min_dist_collision_pair": [
+        "turret_col",
+        "base_col"
+      ]
+    },
+    {
+      "yaw_deg": 54.0,
+      "axis_base_xy_mm": [
+        -20.797,
+        0.0
+      ],
+      "orbit_radius_mm": {
+        "seat_ring_centre": 20.935,
+        "uarm_aabb_centre": 0.001,
+        "pitch_pivot": 7.305,
+        "yaw_link_com": 5.507,
+        "turret_head_aabb_centre": 13.463
+      },
+      "min_dist_visual_m": -0.008237,
+      "min_dist_visual_pair": [
+        "uarm_vis",
+        "base_shell_vis"
+      ],
+      "min_dist_collision_m": 0.035258,
+      "min_dist_collision_pair": [
+        "turret_col",
+        "base_col"
+      ]
+    },
+    {
+      "yaw_deg": 56.0,
+      "axis_base_xy_mm": [
+        -20.797,
+        0.0
+      ],
+      "orbit_radius_mm": {
+        "seat_ring_centre": 20.935,
+        "uarm_aabb_centre": 0.001,
+        "pitch_pivot": 7.305,
+        "yaw_link_com": 5.507,
+        "turret_head_aabb_centre": 13.463
+      },
+      "min_dist_visual_m": -0.008208,
+      "min_dist_visual_pair": [
+        "uarm_vis",
+        "base_shell_vis"
+      ],
+      "min_dist_collision_m": 0.0,
+      "min_dist_collision_pair": [
+        "turret_col",
+        "base_col"
+      ]
+    },
+    {
+      "yaw_deg": 58.0,
+      "axis_base_xy_mm": [
+        -20.797,
+        0.0
+      ],
+      "orbit_radius_mm": {
+        "seat_ring_centre": 20.935,
+        "uarm_aabb_centre": 0.001,
+        "pitch_pivot": 7.305,
+        "yaw_link_com": 5.507,
+        "turret_head_aabb_centre": 13.463
+      },
+      "min_dist_visual_m": -0.008176,
+      "min_dist_visual_pair": [
+        "uarm_vis",
+        "base_shell_vis"
+      ],
+      "min_dist_collision_m": 0.035258,
+      "min_dist_collision_pair": [
+        "turret_col",
+        "base_col"
+      ]
+    },
+    {
+      "yaw_deg": 60.0,
+      "axis_base_xy_mm": [
+        -20.797,
+        0.0
+      ],
+      "orbit_radius_mm": {
+        "seat_ring_centre": 20.935,
+        "uarm_aabb_centre": 0.001,
+        "pitch_pivot": 7.305,
+        "yaw_link_com": 5.507,
+        "turret_head_aabb_centre": 13.463
+      },
+      "min_dist_visual_m": -0.008141,
+      "min_dist_visual_pair": [
+        "uarm_vis",
+        "base_shell_vis"
+      ],
+      "min_dist_collision_m": 0.035258,
+      "min_dist_collision_pair": [
+        "turret_col",
+        "base_col"
+      ]
+    },
+    {
+      "yaw_deg": 62.0,
+      "axis_base_xy_mm": [
+        -20.797,
+        0.0
+      ],
+      "orbit_radius_mm": {
+        "seat_ring_centre": 20.935,
+        "uarm_aabb_centre": 0.001,
+        "pitch_pivot": 7.305,
+        "yaw_link_com": 5.507,
+        "turret_head_aabb_centre": 13.463
+      },
+      "min_dist_visual_m": -0.008103,
+      "min_dist_visual_pair": [
+        "uarm_vis",
+        "base_shell_vis"
+      ],
+      "min_dist_collision_m": 0.035258,
+      "min_dist_collision_pair": [
+        "turret_col",
+        "base_col"
+      ]
+    },
+    {
+      "yaw_deg": 64.0,
+      "axis_base_xy_mm": [
+        -20.797,
+        0.0
+      ],
+      "orbit_radius_mm": {
+        "seat_ring_centre": 20.935,
+        "uarm_aabb_centre": 0.001,
+        "pitch_pivot": 7.305,
+        "yaw_link_com": 5.507,
+        "turret_head_aabb_centre": 13.463
+      },
+      "min_dist_visual_m": -0.008061,
+      "min_dist_visual_pair": [
+        "uarm_vis",
+        "base_shell_vis"
+      ],
+      "min_dist_collision_m": 0.035258,
+      "min_dist_collision_pair": [
+        "turret_col",
+        "base_col"
+      ]
+    },
+    {
+      "yaw_deg": 66.0,
+      "axis_base_xy_mm": [
+        -20.797,
+        0.0
+      ],
+      "orbit_radius_mm": {
+        "seat_ring_centre": 20.935,
+        "uarm_aabb_centre": 0.001,
+        "pitch_pivot": 7.305,
+        "yaw_link_com": 5.507,
+        "turret_head_aabb_centre": 13.463
+      },
+      "min_dist_visual_m": -0.008017,
+      "min_dist_visual_pair": [
+        "uarm_vis",
+        "base_shell_vis"
+      ],
+      "min_dist_collision_m": 0.035258,
+      "min_dist_collision_pair": [
+        "turret_col",
+        "base_col"
+      ]
+    },
+    {
+      "yaw_deg": 68.0,
+      "axis_base_xy_mm": [
+        -20.797,
+        0.0
+      ],
+      "orbit_radius_mm": {
+        "seat_ring_centre": 20.935,
+        "uarm_aabb_centre": 0.001,
+        "pitch_pivot": 7.305,
+        "yaw_link_com": 5.507,
+        "turret_head_aabb_centre": 13.463
+      },
+      "min_dist_visual_m": -0.00797,
+      "min_dist_visual_pair": [
+        "uarm_vis",
+        "base_shell_vis"
+      ],
+      "min_dist_collision_m": 0.0,
+      "min_dist_collision_pair": [
+        "turret_col",
+        "base_col"
+      ]
+    },
+    {
+      "yaw_deg": 70.0,
+      "axis_base_xy_mm": [
+        -20.797,
+        0.0
+      ],
+      "orbit_radius_mm": {
+        "seat_ring_centre": 20.935,
+        "uarm_aabb_centre": 0.001,
+        "pitch_pivot": 7.305,
+        "yaw_link_com": 5.507,
+        "turret_head_aabb_centre": 13.463
+      },
+      "min_dist_visual_m": -0.00792,
+      "min_dist_visual_pair": [
+        "uarm_vis",
+        "base_shell_vis"
+      ],
+      "min_dist_collision_m": 0.035258,
+      "min_dist_collision_pair": [
+        "turret_col",
+        "base_col"
+      ]
+    },
+    {
+      "yaw_deg": 72.0,
+      "axis_base_xy_mm": [
+        -20.797,
+        0.0
+      ],
+      "orbit_radius_mm": {
+        "seat_ring_centre": 20.935,
+        "uarm_aabb_centre": 0.001,
+        "pitch_pivot": 7.305,
+        "yaw_link_com": 5.507,
+        "turret_head_aabb_centre": 13.463
+      },
+      "min_dist_visual_m": -0.007867,
+      "min_dist_visual_pair": [
+        "uarm_vis",
+        "base_shell_vis"
+      ],
+      "min_dist_collision_m": 0.0,
+      "min_dist_collision_pair": [
+        "turret_col",
+        "base_col"
+      ]
+    },
+    {
+      "yaw_deg": 74.0,
+      "axis_base_xy_mm": [
+        -20.797,
+        0.0
+      ],
+      "orbit_radius_mm": {
+        "seat_ring_centre": 20.935,
+        "uarm_aabb_centre": 0.001,
+        "pitch_pivot": 7.305,
+        "yaw_link_com": 5.507,
+        "turret_head_aabb_centre": 13.463
+      },
+      "min_dist_visual_m": -0.007811,
+      "min_dist_visual_pair": [
+        "uarm_vis",
+        "base_shell_vis"
+      ],
+      "min_dist_collision_m": 0.035258,
+      "min_dist_collision_pair": [
+        "turret_col",
+        "base_col"
+      ]
+    },
+    {
+      "yaw_deg": 76.0,
+      "axis_base_xy_mm": [
+        -20.797,
+        0.0
+      ],
+      "orbit_radius_mm": {
+        "seat_ring_centre": 20.935,
+        "uarm_aabb_centre": 0.001,
+        "pitch_pivot": 7.305,
+        "yaw_link_com": 5.507,
+        "turret_head_aabb_centre": 13.463
+      },
+      "min_dist_visual_m": -0.007753,
+      "min_dist_visual_pair": [
+        "uarm_vis",
+        "base_shell_vis"
+      ],
+      "min_dist_collision_m": 0.035258,
+      "min_dist_collision_pair": [
+        "turret_col",
+        "base_col"
+      ]
+    },
+    {
+      "yaw_deg": 78.0,
+      "axis_base_xy_mm": [
+        -20.797,
+        0.0
+      ],
+      "orbit_radius_mm": {
+        "seat_ring_centre": 20.935,
+        "uarm_aabb_centre": 0.001,
+        "pitch_pivot": 7.305,
+        "yaw_link_com": 5.507,
+        "turret_head_aabb_centre": 13.463
+      },
+      "min_dist_visual_m": -0.007692,
+      "min_dist_visual_pair": [
+        "uarm_vis",
+        "base_shell_vis"
+      ],
+      "min_dist_collision_m": 0.035258,
+      "min_dist_collision_pair": [
+        "turret_col",
+        "base_col"
+      ]
+    },
+    {
+      "yaw_deg": 80.0,
+      "axis_base_xy_mm": [
+        -20.797,
+        0.0
+      ],
+      "orbit_radius_mm": {
+        "seat_ring_centre": 20.935,
+        "uarm_aabb_centre": 0.001,
+        "pitch_pivot": 7.305,
+        "yaw_link_com": 5.507,
+        "turret_head_aabb_centre": 13.463
+      },
+      "min_dist_visual_m": -0.007629,
+      "min_dist_visual_pair": [
+        "uarm_vis",
+        "base_shell_vis"
+      ],
+      "min_dist_collision_m": 0.035258,
+      "min_dist_collision_pair": [
+        "turret_col",
+        "base_col"
+      ]
+    },
+    {
+      "yaw_deg": 82.0,
+      "axis_base_xy_mm": [
+        -20.797,
+        0.0
+      ],
+      "orbit_radius_mm": {
+        "seat_ring_centre": 20.935,
+        "uarm_aabb_centre": 0.001,
+        "pitch_pivot": 7.305,
+        "yaw_link_com": 5.507,
+        "turret_head_aabb_centre": 13.463
+      },
+      "min_dist_visual_m": -0.007555,
+      "min_dist_visual_pair": [
+        "uarm_vis",
+        "base_shell_vis"
+      ],
+      "min_dist_collision_m": 0.035258,
+      "min_dist_collision_pair": [
+        "turret_col",
+        "base_col"
+      ]
+    },
+    {
+      "yaw_deg": 84.0,
+      "axis_base_xy_mm": [
+        -20.797,
+        0.0
+      ],
+      "orbit_radius_mm": {
+        "seat_ring_centre": 20.935,
+        "uarm_aabb_centre": 0.001,
+        "pitch_pivot": 7.305,
+        "yaw_link_com": 5.507,
+        "turret_head_aabb_centre": 13.463
+      },
+      "min_dist_visual_m": -0.007482,
+      "min_dist_visual_pair": [
+        "uarm_vis",
+        "base_shell_vis"
+      ],
+      "min_dist_collision_m": 0.035258,
+      "min_dist_collision_pair": [
+        "turret_col",
+        "base_col"
+      ]
+    },
+    {
+      "yaw_deg": 86.0,
+      "axis_base_xy_mm": [
+        -20.797,
+        0.0
+      ],
+      "orbit_radius_mm": {
+        "seat_ring_centre": 20.935,
+        "uarm_aabb_centre": 0.001,
+        "pitch_pivot": 7.305,
+        "yaw_link_com": 5.507,
+        "turret_head_aabb_centre": 13.463
+      },
+      "min_dist_visual_m": -0.007412,
+      "min_dist_visual_pair": [
+        "uarm_vis",
+        "base_shell_vis"
+      ],
+      "min_dist_collision_m": 0.0,
+      "min_dist_collision_pair": [
+        "turret_col",
+        "base_col"
+      ]
+    },
+    {
+      "yaw_deg": 88.0,
+      "axis_base_xy_mm": [
+        -20.797,
+        0.0
+      ],
+      "orbit_radius_mm": {
+        "seat_ring_centre": 20.935,
+        "uarm_aabb_centre": 0.001,
+        "pitch_pivot": 7.305,
+        "yaw_link_com": 5.507,
+        "turret_head_aabb_centre": 13.463
+      },
+      "min_dist_visual_m": -0.007344,
+      "min_dist_visual_pair": [
+        "uarm_vis",
+        "base_shell_vis"
+      ],
+      "min_dist_collision_m": 0.035258,
+      "min_dist_collision_pair": [
+        "turret_col",
+        "base_col"
+      ]
+    },
+    {
+      "yaw_deg": 90.0,
+      "axis_base_xy_mm": [
+        -20.797,
+        0.0
+      ],
+      "orbit_radius_mm": {
+        "seat_ring_centre": 20.935,
+        "uarm_aabb_centre": 0.001,
+        "pitch_pivot": 7.305,
+        "yaw_link_com": 5.507,
+        "turret_head_aabb_centre": 13.463
+      },
+      "min_dist_visual_m": -0.007279,
+      "min_dist_visual_pair": [
+        "uarm_vis",
+        "base_shell_vis"
+      ],
+      "min_dist_collision_m": 0.0,
+      "min_dist_collision_pair": [
+        "turret_col",
+        "base_col"
+      ]
+    },
+    {
+      "yaw_deg": 92.0,
+      "axis_base_xy_mm": [
+        -20.797,
+        0.0
+      ],
+      "orbit_radius_mm": {
+        "seat_ring_centre": 20.935,
+        "uarm_aabb_centre": 0.001,
+        "pitch_pivot": 7.305,
+        "yaw_link_com": 5.507,
+        "turret_head_aabb_centre": 13.463
+      },
+      "min_dist_visual_m": -0.007336,
+      "min_dist_visual_pair": [
+        "uarm_vis",
+        "base_trim_vis"
+      ],
+      "min_dist_collision_m": 0.035258,
+      "min_dist_collision_pair": [
+        "turret_col",
+        "base_col"
+      ]
+    },
+    {
+      "yaw_deg": 94.0,
+      "axis_base_xy_mm": [
+        -20.797,
+        0.0
+      ],
+      "orbit_radius_mm": {
+        "seat_ring_centre": 20.935,
+        "uarm_aabb_centre": 0.001,
+        "pitch_pivot": 7.305,
+        "yaw_link_com": 5.507,
+        "turret_head_aabb_centre": 13.463
+      },
+      "min_dist_visual_m": -0.007446,
+      "min_dist_visual_pair": [
+        "uarm_vis",
+        "base_trim_vis"
+      ],
+      "min_dist_collision_m": 0.035258,
+      "min_dist_collision_pair": [
+        "turret_col",
+        "base_col"
+      ]
+    },
+    {
+      "yaw_deg": 96.0,
+      "axis_base_xy_mm": [
+        -20.797,
+        0.0
+      ],
+      "orbit_radius_mm": {
+        "seat_ring_centre": 20.935,
+        "uarm_aabb_centre": 0.001,
+        "pitch_pivot": 7.305,
+        "yaw_link_com": 5.507,
+        "turret_head_aabb_centre": 13.463
+      },
+      "min_dist_visual_m": -0.007561,
+      "min_dist_visual_pair": [
+        "uarm_vis",
+        "base_trim_vis"
+      ],
+      "min_dist_collision_m": 0.035258,
+      "min_dist_collision_pair": [
+        "turret_col",
+        "base_col"
+      ]
+    },
+    {
+      "yaw_deg": 98.0,
+      "axis_base_xy_mm": [
+        -20.797,
+        0.0
+      ],
+      "orbit_radius_mm": {
+        "seat_ring_centre": 20.935,
+        "uarm_aabb_centre": 0.001,
+        "pitch_pivot": 7.305,
+        "yaw_link_com": 5.507,
+        "turret_head_aabb_centre": 13.463
+      },
+      "min_dist_visual_m": -0.00768,
+      "min_dist_visual_pair": [
+        "uarm_vis",
+        "base_trim_vis"
+      ],
+      "min_dist_collision_m": 0.035258,
+      "min_dist_collision_pair": [
+        "turret_col",
+        "base_col"
+      ]
+    },
+    {
+      "yaw_deg": 100.0,
+      "axis_base_xy_mm": [
+        -20.797,
+        0.0
+      ],
+      "orbit_radius_mm": {
+        "seat_ring_centre": 20.935,
+        "uarm_aabb_centre": 0.001,
+        "pitch_pivot": 7.305,
+        "yaw_link_com": 5.507,
+        "turret_head_aabb_centre": 13.463
+      },
+      "min_dist_visual_m": -0.007805,
+      "min_dist_visual_pair": [
+        "uarm_vis",
+        "base_trim_vis"
+      ],
+      "min_dist_collision_m": 0.035258,
+      "min_dist_collision_pair": [
+        "turret_col",
+        "base_col"
+      ]
+    },
+    {
+      "yaw_deg": 102.0,
+      "axis_base_xy_mm": [
+        -20.797,
+        0.0
+      ],
+      "orbit_radius_mm": {
+        "seat_ring_centre": 20.935,
+        "uarm_aabb_centre": 0.001,
+        "pitch_pivot": 7.305,
+        "yaw_link_com": 5.507,
+        "turret_head_aabb_centre": 13.463
+      },
+      "min_dist_visual_m": -0.007911,
+      "min_dist_visual_pair": [
+        "uarm_vis",
+        "base_trim_vis"
+      ],
+      "min_dist_collision_m": 0.035258,
+      "min_dist_collision_pair": [
+        "turret_col",
+        "base_col"
+      ]
+    },
+    {
+      "yaw_deg": 104.0,
+      "axis_base_xy_mm": [
+        -20.797,
+        0.0
+      ],
+      "orbit_radius_mm": {
+        "seat_ring_centre": 20.935,
+        "uarm_aabb_centre": 0.001,
+        "pitch_pivot": 7.305,
+        "yaw_link_com": 5.507,
+        "turret_head_aabb_centre": 13.463
+      },
+      "min_dist_visual_m": -0.008012,
+      "min_dist_visual_pair": [
+        "uarm_vis",
+        "base_trim_vis"
+      ],
+      "min_dist_collision_m": 0.035258,
+      "min_dist_collision_pair": [
+        "turret_col",
+        "base_col"
+      ]
+    },
+    {
+      "yaw_deg": 106.0,
+      "axis_base_xy_mm": [
+        -20.797,
+        0.0
+      ],
+      "orbit_radius_mm": {
+        "seat_ring_centre": 20.935,
+        "uarm_aabb_centre": 0.001,
+        "pitch_pivot": 7.305,
+        "yaw_link_com": 5.507,
+        "turret_head_aabb_centre": 13.463
+      },
+      "min_dist_visual_m": -0.008107,
+      "min_dist_visual_pair": [
+        "uarm_vis",
+        "base_trim_vis"
+      ],
+      "min_dist_collision_m": 0.0,
+      "min_dist_collision_pair": [
+        "turret_col",
+        "base_col"
+      ]
+    },
+    {
+      "yaw_deg": 108.0,
+      "axis_base_xy_mm": [
+        -20.797,
+        0.0
+      ],
+      "orbit_radius_mm": {
+        "seat_ring_centre": 20.935,
+        "uarm_aabb_centre": 0.001,
+        "pitch_pivot": 7.305,
+        "yaw_link_com": 5.507,
+        "turret_head_aabb_centre": 13.463
+      },
+      "min_dist_visual_m": -0.008199,
+      "min_dist_visual_pair": [
+        "uarm_vis",
+        "base_trim_vis"
+      ],
+      "min_dist_collision_m": 0.035258,
+      "min_dist_collision_pair": [
+        "turret_col",
+        "base_col"
+      ]
+    },
+    {
+      "yaw_deg": 110.0,
+      "axis_base_xy_mm": [
+        -20.797,
+        0.0
+      ],
+      "orbit_radius_mm": {
+        "seat_ring_centre": 20.935,
+        "uarm_aabb_centre": 0.001,
+        "pitch_pivot": 7.305,
+        "yaw_link_com": 5.507,
+        "turret_head_aabb_centre": 13.463
+      },
+      "min_dist_visual_m": -0.008286,
+      "min_dist_visual_pair": [
+        "uarm_vis",
+        "base_trim_vis"
+      ],
+      "min_dist_collision_m": 0.035258,
+      "min_dist_collision_pair": [
+        "turret_col",
+        "base_col"
+      ]
+    },
+    {
+      "yaw_deg": 112.0,
+      "axis_base_xy_mm": [
+        -20.797,
+        0.0
+      ],
+      "orbit_radius_mm": {
+        "seat_ring_centre": 20.935,
+        "uarm_aabb_centre": 0.001,
+        "pitch_pivot": 7.305,
+        "yaw_link_com": 5.507,
+        "turret_head_aabb_centre": 13.463
+      },
+      "min_dist_visual_m": -0.008368,
+      "min_dist_visual_pair": [
+        "uarm_vis",
+        "base_trim_vis"
+      ],
+      "min_dist_collision_m": 0.0,
+      "min_dist_collision_pair": [
+        "turret_col",
+        "base_col"
+      ]
+    },
+    {
+      "yaw_deg": 114.0,
+      "axis_base_xy_mm": [
+        -20.797,
+        0.0
+      ],
+      "orbit_radius_mm": {
+        "seat_ring_centre": 20.935,
+        "uarm_aabb_centre": 0.001,
+        "pitch_pivot": 7.305,
+        "yaw_link_com": 5.507,
+        "turret_head_aabb_centre": 13.463
+      },
+      "min_dist_visual_m": -0.008446,
+      "min_dist_visual_pair": [
+        "uarm_vis",
+        "base_trim_vis"
+      ],
+      "min_dist_collision_m": 0.035258,
+      "min_dist_collision_pair": [
+        "turret_col",
+        "base_col"
+      ]
+    },
+    {
+      "yaw_deg": 116.0,
+      "axis_base_xy_mm": [
+        -20.797,
+        0.0
+      ],
+      "orbit_radius_mm": {
+        "seat_ring_centre": 20.935,
+        "uarm_aabb_centre": 0.001,
+        "pitch_pivot": 7.305,
+        "yaw_link_com": 5.507,
+        "turret_head_aabb_centre": 13.463
+      },
+      "min_dist_visual_m": -0.008519,
+      "min_dist_visual_pair": [
+        "uarm_vis",
+        "base_trim_vis"
+      ],
+      "min_dist_collision_m": 0.035258,
+      "min_dist_collision_pair": [
+        "turret_col",
+        "base_col"
+      ]
+    },
+    {
+      "yaw_deg": 118.0,
+      "axis_base_xy_mm": [
+        -20.797,
+        0.0
+      ],
+      "orbit_radius_mm": {
+        "seat_ring_centre": 20.935,
+        "uarm_aabb_centre": 0.001,
+        "pitch_pivot": 7.305,
+        "yaw_link_com": 5.507,
+        "turret_head_aabb_centre": 13.463
+      },
+      "min_dist_visual_m": -0.008587,
+      "min_dist_visual_pair": [
+        "uarm_vis",
+        "base_trim_vis"
+      ],
+      "min_dist_collision_m": 0.035258,
+      "min_dist_collision_pair": [
+        "turret_col",
+        "base_col"
+      ]
+    },
+    {
+      "yaw_deg": 120.0,
+      "axis_base_xy_mm": [
+        -20.797,
+        0.0
+      ],
+      "orbit_radius_mm": {
+        "seat_ring_centre": 20.935,
+        "uarm_aabb_centre": 0.001,
+        "pitch_pivot": 7.305,
+        "yaw_link_com": 5.507,
+        "turret_head_aabb_centre": 13.463
+      },
+      "min_dist_visual_m": -0.00865,
+      "min_dist_visual_pair": [
+        "uarm_vis",
+        "base_trim_vis"
+      ],
+      "min_dist_collision_m": 0.035258,
+      "min_dist_collision_pair": [
+        "turret_col",
+        "base_col"
+      ]
+    },
+    {
+      "yaw_deg": 122.0,
+      "axis_base_xy_mm": [
+        -20.797,
+        0.0
+      ],
+      "orbit_radius_mm": {
+        "seat_ring_centre": 20.935,
+        "uarm_aabb_centre": 0.001,
+        "pitch_pivot": 7.305,
+        "yaw_link_com": 5.507,
+        "turret_head_aabb_centre": 13.463
+      },
+      "min_dist_visual_m": -0.008709,
+      "min_dist_visual_pair": [
+        "uarm_vis",
+        "base_trim_vis"
+      ],
+      "min_dist_collision_m": 0.0,
+      "min_dist_collision_pair": [
+        "turret_col",
+        "base_col"
+      ]
+    },
+    {
+      "yaw_deg": 124.0,
+      "axis_base_xy_mm": [
+        -20.797,
+        0.0
+      ],
+      "orbit_radius_mm": {
+        "seat_ring_centre": 20.935,
+        "uarm_aabb_centre": 0.001,
+        "pitch_pivot": 7.305,
+        "yaw_link_com": 5.507,
+        "turret_head_aabb_centre": 13.463
+      },
+      "min_dist_visual_m": -0.008762,
+      "min_dist_visual_pair": [
+        "uarm_vis",
+        "base_trim_vis"
+      ],
+      "min_dist_collision_m": 0.035258,
+      "min_dist_collision_pair": [
+        "turret_col",
+        "base_col"
+      ]
+    },
+    {
+      "yaw_deg": 126.0,
+      "axis_base_xy_mm": [
+        -20.797,
+        0.0
+      ],
+      "orbit_radius_mm": {
+        "seat_ring_centre": 20.935,
+        "uarm_aabb_centre": 0.001,
+        "pitch_pivot": 7.305,
+        "yaw_link_com": 5.507,
+        "turret_head_aabb_centre": 13.463
+      },
+      "min_dist_visual_m": -0.00881,
+      "min_dist_visual_pair": [
+        "uarm_vis",
+        "base_trim_vis"
+      ],
+      "min_dist_collision_m": 0.035258,
+      "min_dist_collision_pair": [
+        "turret_col",
+        "base_col"
+      ]
+    },
+    {
+      "yaw_deg": 128.0,
+      "axis_base_xy_mm": [
+        -20.797,
+        0.0
+      ],
+      "orbit_radius_mm": {
+        "seat_ring_centre": 20.935,
+        "uarm_aabb_centre": 0.001,
+        "pitch_pivot": 7.305,
+        "yaw_link_com": 5.507,
+        "turret_head_aabb_centre": 13.463
+      },
+      "min_dist_visual_m": -0.008852,
+      "min_dist_visual_pair": [
+        "uarm_vis",
+        "base_trim_vis"
+      ],
+      "min_dist_collision_m": 0.035258,
+      "min_dist_collision_pair": [
+        "turret_col",
+        "base_col"
+      ]
+    },
+    {
+      "yaw_deg": 130.0,
+      "axis_base_xy_mm": [
+        -20.797,
+        0.0
+      ],
+      "orbit_radius_mm": {
+        "seat_ring_centre": 20.935,
+        "uarm_aabb_centre": 0.001,
+        "pitch_pivot": 7.305,
+        "yaw_link_com": 5.507,
+        "turret_head_aabb_centre": 13.463
+      },
+      "min_dist_visual_m": -0.00889,
+      "min_dist_visual_pair": [
+        "uarm_vis",
+        "base_trim_vis"
+      ],
+      "min_dist_collision_m": 0.035258,
+      "min_dist_collision_pair": [
+        "turret_col",
+        "base_col"
+      ]
+    },
+    {
+      "yaw_deg": 132.0,
+      "axis_base_xy_mm": [
+        -20.797,
+        0.0
+      ],
+      "orbit_radius_mm": {
+        "seat_ring_centre": 20.935,
+        "uarm_aabb_centre": 0.001,
+        "pitch_pivot": 7.305,
+        "yaw_link_com": 5.507,
+        "turret_head_aabb_centre": 13.463
+      },
+      "min_dist_visual_m": -0.008922,
+      "min_dist_visual_pair": [
+        "uarm_vis",
+        "base_trim_vis"
+      ],
+      "min_dist_collision_m": 0.035258,
+      "min_dist_collision_pair": [
+        "turret_col",
+        "base_col"
+      ]
+    },
+    {
+      "yaw_deg": 134.0,
+      "axis_base_xy_mm": [
+        -20.797,
+        0.0
+      ],
+      "orbit_radius_mm": {
+        "seat_ring_centre": 20.935,
+        "uarm_aabb_centre": 0.001,
+        "pitch_pivot": 7.305,
+        "yaw_link_com": 5.507,
+        "turret_head_aabb_centre": 13.463
+      },
+      "min_dist_visual_m": -0.008949,
+      "min_dist_visual_pair": [
+        "uarm_vis",
+        "base_trim_vis"
+      ],
+      "min_dist_collision_m": 0.035258,
+      "min_dist_collision_pair": [
+        "turret_col",
+        "base_col"
+      ]
+    },
+    {
+      "yaw_deg": 136.0,
+      "axis_base_xy_mm": [
+        -20.797,
+        0.0
+      ],
+      "orbit_radius_mm": {
+        "seat_ring_centre": 20.935,
+        "uarm_aabb_centre": 0.001,
+        "pitch_pivot": 7.305,
+        "yaw_link_com": 5.507,
+        "turret_head_aabb_centre": 13.463
+      },
+      "min_dist_visual_m": -0.00897,
+      "min_dist_visual_pair": [
+        "uarm_vis",
+        "base_trim_vis"
+      ],
+      "min_dist_collision_m": 0.035258,
+      "min_dist_collision_pair": [
+        "turret_col",
+        "base_col"
+      ]
+    },
+    {
+      "yaw_deg": 138.0,
+      "axis_base_xy_mm": [
+        -20.797,
+        0.0
+      ],
+      "orbit_radius_mm": {
+        "seat_ring_centre": 20.935,
+        "uarm_aabb_centre": 0.001,
+        "pitch_pivot": 7.305,
+        "yaw_link_com": 5.507,
+        "turret_head_aabb_centre": 13.463
+      },
+      "min_dist_visual_m": -0.008986,
+      "min_dist_visual_pair": [
+        "uarm_vis",
+        "base_trim_vis"
+      ],
+      "min_dist_collision_m": 0.0,
+      "min_dist_collision_pair": [
+        "turret_col",
+        "base_col"
+      ]
+    },
+    {
+      "yaw_deg": 140.0,
+      "axis_base_xy_mm": [
+        -20.797,
+        0.0
+      ],
+      "orbit_radius_mm": {
+        "seat_ring_centre": 20.935,
+        "uarm_aabb_centre": 0.001,
+        "pitch_pivot": 7.305,
+        "yaw_link_com": 5.507,
+        "turret_head_aabb_centre": 13.463
+      },
+      "min_dist_visual_m": -0.008997,
+      "min_dist_visual_pair": [
+        "uarm_vis",
+        "base_trim_vis"
+      ],
+      "min_dist_collision_m": 0.035258,
+      "min_dist_collision_pair": [
+        "turret_col",
+        "base_col"
+      ]
+    },
+    {
+      "yaw_deg": 142.0,
+      "axis_base_xy_mm": [
+        -20.797,
+        0.0
+      ],
+      "orbit_radius_mm": {
+        "seat_ring_centre": 20.935,
+        "uarm_aabb_centre": 0.001,
+        "pitch_pivot": 7.305,
+        "yaw_link_com": 5.507,
+        "turret_head_aabb_centre": 13.463
+      },
+      "min_dist_visual_m": -0.009002,
+      "min_dist_visual_pair": [
+        "uarm_vis",
+        "base_trim_vis"
+      ],
+      "min_dist_collision_m": 0.035258,
+      "min_dist_collision_pair": [
+        "turret_col",
+        "base_col"
+      ]
+    },
+    {
+      "yaw_deg": 144.0,
+      "axis_base_xy_mm": [
+        -20.797,
+        0.0
+      ],
+      "orbit_radius_mm": {
+        "seat_ring_centre": 20.935,
+        "uarm_aabb_centre": 0.001,
+        "pitch_pivot": 7.305,
+        "yaw_link_com": 5.507,
+        "turret_head_aabb_centre": 13.463
+      },
+      "min_dist_visual_m": -0.009002,
+      "min_dist_visual_pair": [
+        "uarm_vis",
+        "base_trim_vis"
+      ],
+      "min_dist_collision_m": 0.035258,
+      "min_dist_collision_pair": [
+        "turret_col",
+        "base_col"
+      ]
+    },
+    {
+      "yaw_deg": 146.0,
+      "axis_base_xy_mm": [
+        -20.797,
+        0.0
+      ],
+      "orbit_radius_mm": {
+        "seat_ring_centre": 20.935,
+        "uarm_aabb_centre": 0.001,
+        "pitch_pivot": 7.305,
+        "yaw_link_com": 5.507,
+        "turret_head_aabb_centre": 13.463
+      },
+      "min_dist_visual_m": -0.008996,
+      "min_dist_visual_pair": [
+        "uarm_vis",
+        "base_trim_vis"
+      ],
+      "min_dist_collision_m": 0.035258,
+      "min_dist_collision_pair": [
+        "turret_col",
+        "base_col"
+      ]
+    },
+    {
+      "yaw_deg": 148.0,
+      "axis_base_xy_mm": [
+        -20.797,
+        0.0
+      ],
+      "orbit_radius_mm": {
+        "seat_ring_centre": 20.935,
+        "uarm_aabb_centre": 0.001,
+        "pitch_pivot": 7.305,
+        "yaw_link_com": 5.507,
+        "turret_head_aabb_centre": 13.463
+      },
+      "min_dist_visual_m": -0.008985,
+      "min_dist_visual_pair": [
+        "uarm_vis",
+        "base_trim_vis"
+      ],
+      "min_dist_collision_m": 0.035258,
+      "min_dist_collision_pair": [
+        "turret_col",
+        "base_col"
+      ]
+    },
+    {
+      "yaw_deg": 150.0,
+      "axis_base_xy_mm": [
+        -20.797,
+        0.0
+      ],
+      "orbit_radius_mm": {
+        "seat_ring_centre": 20.935,
+        "uarm_aabb_centre": 0.001,
+        "pitch_pivot": 7.305,
+        "yaw_link_com": 5.507,
+        "turret_head_aabb_centre": 13.463
+      },
+      "min_dist_visual_m": -0.008969,
+      "min_dist_visual_pair": [
+        "uarm_vis",
+        "base_trim_vis"
+      ],
+      "min_dist_collision_m": 0.035258,
+      "min_dist_collision_pair": [
+        "turret_col",
+        "base_col"
+      ]
+    },
+    {
+      "yaw_deg": 152.0,
+      "axis_base_xy_mm": [
+        -20.797,
+        0.0
+      ],
+      "orbit_radius_mm": {
+        "seat_ring_centre": 20.935,
+        "uarm_aabb_centre": 0.001,
+        "pitch_pivot": 7.305,
+        "yaw_link_com": 5.507,
+        "turret_head_aabb_centre": 13.463
+      },
+      "min_dist_visual_m": -0.008947,
+      "min_dist_visual_pair": [
+        "uarm_vis",
+        "base_trim_vis"
+      ],
+      "min_dist_collision_m": 0.035258,
+      "min_dist_collision_pair": [
+        "turret_col",
+        "base_col"
+      ]
+    },
+    {
+      "yaw_deg": 154.0,
+      "axis_base_xy_mm": [
+        -20.797,
+        0.0
+      ],
+      "orbit_radius_mm": {
+        "seat_ring_centre": 20.935,
+        "uarm_aabb_centre": 0.001,
+        "pitch_pivot": 7.305,
+        "yaw_link_com": 5.507,
+        "turret_head_aabb_centre": 13.463
+      },
+      "min_dist_visual_m": -0.008919,
+      "min_dist_visual_pair": [
+        "uarm_vis",
+        "base_trim_vis"
+      ],
+      "min_dist_collision_m": 0.035258,
+      "min_dist_collision_pair": [
+        "turret_col",
+        "base_col"
+      ]
+    },
+    {
+      "yaw_deg": 156.0,
+      "axis_base_xy_mm": [
+        -20.797,
+        0.0
+      ],
+      "orbit_radius_mm": {
+        "seat_ring_centre": 20.935,
+        "uarm_aabb_centre": 0.001,
+        "pitch_pivot": 7.305,
+        "yaw_link_com": 5.507,
+        "turret_head_aabb_centre": 13.463
+      },
+      "min_dist_visual_m": -0.008887,
+      "min_dist_visual_pair": [
+        "uarm_vis",
+        "base_trim_vis"
+      ],
+      "min_dist_collision_m": 0.035258,
+      "min_dist_collision_pair": [
+        "turret_col",
+        "base_col"
+      ]
+    },
+    {
+      "yaw_deg": 158.0,
+      "axis_base_xy_mm": [
+        -20.797,
+        0.0
+      ],
+      "orbit_radius_mm": {
+        "seat_ring_centre": 20.935,
+        "uarm_aabb_centre": 0.001,
+        "pitch_pivot": 7.305,
+        "yaw_link_com": 5.507,
+        "turret_head_aabb_centre": 13.463
+      },
+      "min_dist_visual_m": -0.008849,
+      "min_dist_visual_pair": [
+        "uarm_vis",
+        "base_trim_vis"
+      ],
+      "min_dist_collision_m": 0.035258,
+      "min_dist_collision_pair": [
+        "turret_col",
+        "base_col"
+      ]
+    },
+    {
+      "yaw_deg": 160.0,
+      "axis_base_xy_mm": [
+        -20.797,
+        0.0
+      ],
+      "orbit_radius_mm": {
+        "seat_ring_centre": 20.935,
+        "uarm_aabb_centre": 0.001,
+        "pitch_pivot": 7.305,
+        "yaw_link_com": 5.507,
+        "turret_head_aabb_centre": 13.463
+      },
+      "min_dist_visual_m": -0.008806,
+      "min_dist_visual_pair": [
+        "uarm_vis",
+        "base_trim_vis"
+      ],
+      "min_dist_collision_m": 0.035258,
+      "min_dist_collision_pair": [
+        "turret_col",
+        "base_col"
+      ]
+    },
+    {
+      "yaw_deg": 162.0,
+      "axis_base_xy_mm": [
+        -20.797,
+        0.0
+      ],
+      "orbit_radius_mm": {
+        "seat_ring_centre": 20.935,
+        "uarm_aabb_centre": 0.001,
+        "pitch_pivot": 7.305,
+        "yaw_link_com": 5.507,
+        "turret_head_aabb_centre": 13.463
+      },
+      "min_dist_visual_m": -0.008757,
+      "min_dist_visual_pair": [
+        "uarm_vis",
+        "base_trim_vis"
+      ],
+      "min_dist_collision_m": 0.035258,
+      "min_dist_collision_pair": [
+        "turret_col",
+        "base_col"
+      ]
+    },
+    {
+      "yaw_deg": 164.0,
+      "axis_base_xy_mm": [
+        -20.797,
+        0.0
+      ],
+      "orbit_radius_mm": {
+        "seat_ring_centre": 20.935,
+        "uarm_aabb_centre": 0.001,
+        "pitch_pivot": 7.305,
+        "yaw_link_com": 5.507,
+        "turret_head_aabb_centre": 13.463
+      },
+      "min_dist_visual_m": -0.008704,
+      "min_dist_visual_pair": [
+        "uarm_vis",
+        "base_trim_vis"
+      ],
+      "min_dist_collision_m": 0.0,
+      "min_dist_collision_pair": [
+        "turret_col",
+        "base_col"
+      ]
+    },
+    {
+      "yaw_deg": 166.0,
+      "axis_base_xy_mm": [
+        -20.797,
+        0.0
+      ],
+      "orbit_radius_mm": {
+        "seat_ring_centre": 20.935,
+        "uarm_aabb_centre": 0.001,
+        "pitch_pivot": 7.305,
+        "yaw_link_com": 5.507,
+        "turret_head_aabb_centre": 13.463
+      },
+      "min_dist_visual_m": -0.008645,
+      "min_dist_visual_pair": [
+        "uarm_vis",
+        "base_trim_vis"
+      ],
+      "min_dist_collision_m": 0.035258,
+      "min_dist_collision_pair": [
+        "turret_col",
+        "base_col"
+      ]
+    },
+    {
+      "yaw_deg": 168.0,
+      "axis_base_xy_mm": [
+        -20.797,
+        0.0
+      ],
+      "orbit_radius_mm": {
+        "seat_ring_centre": 20.935,
+        "uarm_aabb_centre": 0.001,
+        "pitch_pivot": 7.305,
+        "yaw_link_com": 5.507,
+        "turret_head_aabb_centre": 13.463
+      },
+      "min_dist_visual_m": -0.008581,
+      "min_dist_visual_pair": [
+        "uarm_vis",
+        "base_trim_vis"
+      ],
+      "min_dist_collision_m": 0.035258,
+      "min_dist_collision_pair": [
+        "turret_col",
+        "base_col"
+      ]
+    },
+    {
+      "yaw_deg": 170.0,
+      "axis_base_xy_mm": [
+        -20.797,
+        0.0
+      ],
+      "orbit_radius_mm": {
+        "seat_ring_centre": 20.935,
+        "uarm_aabb_centre": 0.001,
+        "pitch_pivot": 7.305,
+        "yaw_link_com": 5.507,
+        "turret_head_aabb_centre": 13.463
+      },
+      "min_dist_visual_m": -0.008513,
+      "min_dist_visual_pair": [
+        "uarm_vis",
+        "base_trim_vis"
+      ],
+      "min_dist_collision_m": 0.035258,
+      "min_dist_collision_pair": [
+        "turret_col",
+        "base_col"
+      ]
+    },
+    {
+      "yaw_deg": 172.0,
+      "axis_base_xy_mm": [
+        -20.797,
+        0.0
+      ],
+      "orbit_radius_mm": {
+        "seat_ring_centre": 20.935,
+        "uarm_aabb_centre": 0.001,
+        "pitch_pivot": 7.305,
+        "yaw_link_com": 5.507,
+        "turret_head_aabb_centre": 13.463
+      },
+      "min_dist_visual_m": -0.00844,
+      "min_dist_visual_pair": [
+        "uarm_vis",
+        "base_trim_vis"
+      ],
+      "min_dist_collision_m": 0.035258,
+      "min_dist_collision_pair": [
+        "turret_col",
+        "base_col"
+      ]
+    },
+    {
+      "yaw_deg": 174.0,
+      "axis_base_xy_mm": [
+        -20.797,
+        0.0
+      ],
+      "orbit_radius_mm": {
+        "seat_ring_centre": 20.935,
+        "uarm_aabb_centre": 0.001,
+        "pitch_pivot": 7.305,
+        "yaw_link_com": 5.507,
+        "turret_head_aabb_centre": 13.463
+      },
+      "min_dist_visual_m": -0.008361,
+      "min_dist_visual_pair": [
+        "uarm_vis",
+        "base_trim_vis"
+      ],
+      "min_dist_collision_m": 0.035258,
+      "min_dist_collision_pair": [
+        "turret_col",
+        "base_col"
+      ]
+    },
+    {
+      "yaw_deg": 176.0,
+      "axis_base_xy_mm": [
+        -20.797,
+        0.0
+      ],
+      "orbit_radius_mm": {
+        "seat_ring_centre": 20.935,
+        "uarm_aabb_centre": 0.001,
+        "pitch_pivot": 7.305,
+        "yaw_link_com": 5.507,
+        "turret_head_aabb_centre": 13.463
+      },
+      "min_dist_visual_m": -0.008303,
+      "min_dist_visual_pair": [
+        "uarm_vis",
+        "base_trim_vis"
+      ],
+      "min_dist_collision_m": 0.035258,
+      "min_dist_collision_pair": [
+        "turret_col",
+        "base_col"
+      ]
+    },
+    {
+      "yaw_deg": 178.0,
+      "axis_base_xy_mm": [
+        -20.797,
+        0.0
+      ],
+      "orbit_radius_mm": {
+        "seat_ring_centre": 20.935,
+        "uarm_aabb_centre": 0.001,
+        "pitch_pivot": 7.305,
+        "yaw_link_com": 5.507,
+        "turret_head_aabb_centre": 13.463
+      },
+      "min_dist_visual_m": -0.008308,
+      "min_dist_visual_pair": [
+        "uarm_vis",
+        "base_trim_vis"
+      ],
+      "min_dist_collision_m": 0.035258,
+      "min_dist_collision_pair": [
+        "turret_col",
+        "base_col"
+      ]
+    },
+    {
+      "yaw_deg": 180.0,
+      "axis_base_xy_mm": [
+        -20.797,
+        0.0
+      ],
+      "orbit_radius_mm": {
+        "seat_ring_centre": 20.935,
+        "uarm_aabb_centre": 0.001,
+        "pitch_pivot": 7.305,
+        "yaw_link_com": 5.507,
+        "turret_head_aabb_centre": 13.463
+      },
+      "min_dist_visual_m": -0.008309,
+      "min_dist_visual_pair": [
+        "uarm_vis",
+        "base_trim_vis"
+      ],
+      "min_dist_collision_m": 0.035258,
+      "min_dist_collision_pair": [
+        "turret_col",
+        "base_col"
+      ]
+    },
+    {
+      "yaw_deg": 182.0,
+      "axis_base_xy_mm": [
+        -20.797,
+        0.0
+      ],
+      "orbit_radius_mm": {
+        "seat_ring_centre": 20.935,
+        "uarm_aabb_centre": 0.001,
+        "pitch_pivot": 7.305,
+        "yaw_link_com": 5.507,
+        "turret_head_aabb_centre": 13.463
+      },
+      "min_dist_visual_m": -0.008305,
+      "min_dist_visual_pair": [
+        "uarm_vis",
+        "base_trim_vis"
+      ],
+      "min_dist_collision_m": 0.035258,
+      "min_dist_collision_pair": [
+        "turret_col",
+        "base_col"
+      ]
+    },
+    {
+      "yaw_deg": 184.0,
+      "axis_base_xy_mm": [
+        -20.797,
+        0.0
+      ],
+      "orbit_radius_mm": {
+        "seat_ring_centre": 20.935,
+        "uarm_aabb_centre": 0.001,
+        "pitch_pivot": 7.305,
+        "yaw_link_com": 5.507,
+        "turret_head_aabb_centre": 13.463
+      },
+      "min_dist_visual_m": -0.008301,
+      "min_dist_visual_pair": [
+        "uarm_vis",
+        "base_trim_vis"
+      ],
+      "min_dist_collision_m": 0.035258,
+      "min_dist_collision_pair": [
+        "turret_col",
+        "base_col"
+      ]
+    },
+    {
+      "yaw_deg": 186.0,
+      "axis_base_xy_mm": [
+        -20.797,
+        0.0
+      ],
+      "orbit_radius_mm": {
+        "seat_ring_centre": 20.935,
+        "uarm_aabb_centre": 0.001,
+        "pitch_pivot": 7.305,
+        "yaw_link_com": 5.507,
+        "turret_head_aabb_centre": 13.463
+      },
+      "min_dist_visual_m": -0.008359,
+      "min_dist_visual_pair": [
+        "uarm_vis",
+        "base_trim_vis"
+      ],
+      "min_dist_collision_m": 0.035258,
+      "min_dist_collision_pair": [
+        "turret_col",
+        "base_col"
+      ]
+    },
+    {
+      "yaw_deg": 188.0,
+      "axis_base_xy_mm": [
+        -20.797,
+        0.0
+      ],
+      "orbit_radius_mm": {
+        "seat_ring_centre": 20.935,
+        "uarm_aabb_centre": 0.001,
+        "pitch_pivot": 7.305,
+        "yaw_link_com": 5.507,
+        "turret_head_aabb_centre": 13.463
+      },
+      "min_dist_visual_m": -0.008437,
+      "min_dist_visual_pair": [
+        "uarm_vis",
+        "base_trim_vis"
+      ],
+      "min_dist_collision_m": 0.035258,
+      "min_dist_collision_pair": [
+        "turret_col",
+        "base_col"
+      ]
+    },
+    {
+      "yaw_deg": 190.0,
+      "axis_base_xy_mm": [
+        -20.797,
+        0.0
+      ],
+      "orbit_radius_mm": {
+        "seat_ring_centre": 20.935,
+        "uarm_aabb_centre": 0.001,
+        "pitch_pivot": 7.305,
+        "yaw_link_com": 5.507,
+        "turret_head_aabb_centre": 13.463
+      },
+      "min_dist_visual_m": -0.008511,
+      "min_dist_visual_pair": [
+        "uarm_vis",
+        "base_trim_vis"
+      ],
+      "min_dist_collision_m": 0.035258,
+      "min_dist_collision_pair": [
+        "turret_col",
+        "base_col"
+      ]
+    },
+    {
+      "yaw_deg": 192.0,
+      "axis_base_xy_mm": [
+        -20.797,
+        0.0
+      ],
+      "orbit_radius_mm": {
+        "seat_ring_centre": 20.935,
+        "uarm_aabb_centre": 0.001,
+        "pitch_pivot": 7.305,
+        "yaw_link_com": 5.507,
+        "turret_head_aabb_centre": 13.463
+      },
+      "min_dist_visual_m": -0.00858,
+      "min_dist_visual_pair": [
+        "uarm_vis",
+        "base_trim_vis"
+      ],
+      "min_dist_collision_m": 0.035258,
+      "min_dist_collision_pair": [
+        "turret_col",
+        "base_col"
+      ]
+    },
+    {
+      "yaw_deg": 194.0,
+      "axis_base_xy_mm": [
+        -20.797,
+        0.0
+      ],
+      "orbit_radius_mm": {
+        "seat_ring_centre": 20.935,
+        "uarm_aabb_centre": 0.001,
+        "pitch_pivot": 7.305,
+        "yaw_link_com": 5.507,
+        "turret_head_aabb_centre": 13.463
+      },
+      "min_dist_visual_m": -0.008644,
+      "min_dist_visual_pair": [
+        "uarm_vis",
+        "base_trim_vis"
+      ],
+      "min_dist_collision_m": 0.035258,
+      "min_dist_collision_pair": [
+        "turret_col",
+        "base_col"
+      ]
+    },
+    {
+      "yaw_deg": 196.0,
+      "axis_base_xy_mm": [
+        -20.797,
+        0.0
+      ],
+      "orbit_radius_mm": {
+        "seat_ring_centre": 20.935,
+        "uarm_aabb_centre": 0.001,
+        "pitch_pivot": 7.305,
+        "yaw_link_com": 5.507,
+        "turret_head_aabb_centre": 13.463
+      },
+      "min_dist_visual_m": -0.008703,
+      "min_dist_visual_pair": [
+        "uarm_vis",
+        "base_trim_vis"
+      ],
+      "min_dist_collision_m": 0.035258,
+      "min_dist_collision_pair": [
+        "turret_col",
+        "base_col"
+      ]
+    },
+    {
+      "yaw_deg": 198.0,
+      "axis_base_xy_mm": [
+        -20.797,
+        0.0
+      ],
+      "orbit_radius_mm": {
+        "seat_ring_centre": 20.935,
+        "uarm_aabb_centre": 0.001,
+        "pitch_pivot": 7.305,
+        "yaw_link_com": 5.507,
+        "turret_head_aabb_centre": 13.463
+      },
+      "min_dist_visual_m": -0.008757,
+      "min_dist_visual_pair": [
+        "uarm_vis",
+        "base_trim_vis"
+      ],
+      "min_dist_collision_m": 0.035258,
+      "min_dist_collision_pair": [
+        "turret_col",
+        "base_col"
+      ]
+    },
+    {
+      "yaw_deg": 200.0,
+      "axis_base_xy_mm": [
+        -20.797,
+        0.0
+      ],
+      "orbit_radius_mm": {
+        "seat_ring_centre": 20.935,
+        "uarm_aabb_centre": 0.001,
+        "pitch_pivot": 7.305,
+        "yaw_link_com": 5.507,
+        "turret_head_aabb_centre": 13.463
+      },
+      "min_dist_visual_m": -0.008806,
+      "min_dist_visual_pair": [
+        "uarm_vis",
+        "base_trim_vis"
+      ],
+      "min_dist_collision_m": 0.035258,
+      "min_dist_collision_pair": [
+        "turret_col",
+        "base_col"
+      ]
+    },
+    {
+      "yaw_deg": 202.0,
+      "axis_base_xy_mm": [
+        -20.797,
+        0.0
+      ],
+      "orbit_radius_mm": {
+        "seat_ring_centre": 20.935,
+        "uarm_aabb_centre": 0.001,
+        "pitch_pivot": 7.305,
+        "yaw_link_com": 5.507,
+        "turret_head_aabb_centre": 13.463
+      },
+      "min_dist_visual_m": -0.00885,
+      "min_dist_visual_pair": [
+        "uarm_vis",
+        "base_trim_vis"
+      ],
+      "min_dist_collision_m": 0.035258,
+      "min_dist_collision_pair": [
+        "turret_col",
+        "base_col"
+      ]
+    },
+    {
+      "yaw_deg": 204.0,
+      "axis_base_xy_mm": [
+        -20.797,
+        0.0
+      ],
+      "orbit_radius_mm": {
+        "seat_ring_centre": 20.935,
+        "uarm_aabb_centre": 0.001,
+        "pitch_pivot": 7.305,
+        "yaw_link_com": 5.507,
+        "turret_head_aabb_centre": 13.463
+      },
+      "min_dist_visual_m": -0.008888,
+      "min_dist_visual_pair": [
+        "uarm_vis",
+        "base_trim_vis"
+      ],
+      "min_dist_collision_m": 0.035258,
+      "min_dist_collision_pair": [
+        "turret_col",
+        "base_col"
+      ]
+    },
+    {
+      "yaw_deg": 206.0,
+      "axis_base_xy_mm": [
+        -20.797,
+        0.0
+      ],
+      "orbit_radius_mm": {
+        "seat_ring_centre": 20.935,
+        "uarm_aabb_centre": 0.001,
+        "pitch_pivot": 7.305,
+        "yaw_link_com": 5.507,
+        "turret_head_aabb_centre": 13.463
+      },
+      "min_dist_visual_m": -0.008921,
+      "min_dist_visual_pair": [
+        "uarm_vis",
+        "base_trim_vis"
+      ],
+      "min_dist_collision_m": 0.0,
+      "min_dist_collision_pair": [
+        "turret_col",
+        "base_col"
+      ]
+    },
+    {
+      "yaw_deg": 208.0,
+      "axis_base_xy_mm": [
+        -20.797,
+        0.0
+      ],
+      "orbit_radius_mm": {
+        "seat_ring_centre": 20.935,
+        "uarm_aabb_centre": 0.001,
+        "pitch_pivot": 7.305,
+        "yaw_link_com": 5.507,
+        "turret_head_aabb_centre": 13.463
+      },
+      "min_dist_visual_m": -0.008949,
+      "min_dist_visual_pair": [
+        "uarm_vis",
+        "base_trim_vis"
+      ],
+      "min_dist_collision_m": 0.035258,
+      "min_dist_collision_pair": [
+        "turret_col",
+        "base_col"
+      ]
+    },
+    {
+      "yaw_deg": 210.0,
+      "axis_base_xy_mm": [
+        -20.797,
+        0.0
+      ],
+      "orbit_radius_mm": {
+        "seat_ring_centre": 20.935,
+        "uarm_aabb_centre": 0.001,
+        "pitch_pivot": 7.305,
+        "yaw_link_com": 5.507,
+        "turret_head_aabb_centre": 13.463
+      },
+      "min_dist_visual_m": -0.008971,
+      "min_dist_visual_pair": [
+        "uarm_vis",
+        "base_trim_vis"
+      ],
+      "min_dist_collision_m": 0.035258,
+      "min_dist_collision_pair": [
+        "turret_col",
+        "base_col"
+      ]
+    },
+    {
+      "yaw_deg": 212.0,
+      "axis_base_xy_mm": [
+        -20.797,
+        0.0
+      ],
+      "orbit_radius_mm": {
+        "seat_ring_centre": 20.935,
+        "uarm_aabb_centre": 0.001,
+        "pitch_pivot": 7.305,
+        "yaw_link_com": 5.507,
+        "turret_head_aabb_centre": 13.463
+      },
+      "min_dist_visual_m": -0.008988,
+      "min_dist_visual_pair": [
+        "uarm_vis",
+        "base_trim_vis"
+      ],
+      "min_dist_collision_m": 0.035258,
+      "min_dist_collision_pair": [
+        "turret_col",
+        "base_col"
+      ]
+    },
+    {
+      "yaw_deg": 214.0,
+      "axis_base_xy_mm": [
+        -20.797,
+        0.0
+      ],
+      "orbit_radius_mm": {
+        "seat_ring_centre": 20.935,
+        "uarm_aabb_centre": 0.001,
+        "pitch_pivot": 7.305,
+        "yaw_link_com": 5.507,
+        "turret_head_aabb_centre": 13.463
+      },
+      "min_dist_visual_m": -0.009,
+      "min_dist_visual_pair": [
+        "uarm_vis",
+        "base_trim_vis"
+      ],
+      "min_dist_collision_m": 0.035258,
+      "min_dist_collision_pair": [
+        "turret_col",
+        "base_col"
+      ]
+    },
+    {
+      "yaw_deg": 216.0,
+      "axis_base_xy_mm": [
+        -20.797,
+        0.0
+      ],
+      "orbit_radius_mm": {
+        "seat_ring_centre": 20.935,
+        "uarm_aabb_centre": 0.001,
+        "pitch_pivot": 7.305,
+        "yaw_link_com": 5.507,
+        "turret_head_aabb_centre": 13.463
+      },
+      "min_dist_visual_m": -0.009006,
+      "min_dist_visual_pair": [
+        "uarm_vis",
+        "base_trim_vis"
+      ],
+      "min_dist_collision_m": 0.035258,
+      "min_dist_collision_pair": [
+        "turret_col",
+        "base_col"
+      ]
+    },
+    {
+      "yaw_deg": 218.0,
+      "axis_base_xy_mm": [
+        -20.797,
+        0.0
+      ],
+      "orbit_radius_mm": {
+        "seat_ring_centre": 20.935,
+        "uarm_aabb_centre": 0.001,
+        "pitch_pivot": 7.305,
+        "yaw_link_com": 5.507,
+        "turret_head_aabb_centre": 13.463
+      },
+      "min_dist_visual_m": -0.009006,
+      "min_dist_visual_pair": [
+        "uarm_vis",
+        "base_trim_vis"
+      ],
+      "min_dist_collision_m": 0.035258,
+      "min_dist_collision_pair": [
+        "turret_col",
+        "base_col"
+      ]
+    },
+    {
+      "yaw_deg": 220.0,
+      "axis_base_xy_mm": [
+        -20.797,
+        0.0
+      ],
+      "orbit_radius_mm": {
+        "seat_ring_centre": 20.935,
+        "uarm_aabb_centre": 0.001,
+        "pitch_pivot": 7.305,
+        "yaw_link_com": 5.507,
+        "turret_head_aabb_centre": 13.463
+      },
+      "min_dist_visual_m": -0.009001,
+      "min_dist_visual_pair": [
+        "uarm_vis",
+        "base_trim_vis"
+      ],
+      "min_dist_collision_m": 0.035258,
+      "min_dist_collision_pair": [
+        "turret_col",
+        "base_col"
+      ]
+    },
+    {
+      "yaw_deg": 222.0,
+      "axis_base_xy_mm": [
+        -20.797,
+        0.0
+      ],
+      "orbit_radius_mm": {
+        "seat_ring_centre": 20.935,
+        "uarm_aabb_centre": 0.001,
+        "pitch_pivot": 7.305,
+        "yaw_link_com": 5.507,
+        "turret_head_aabb_centre": 13.463
+      },
+      "min_dist_visual_m": -0.008991,
+      "min_dist_visual_pair": [
+        "uarm_vis",
+        "base_trim_vis"
+      ],
+      "min_dist_collision_m": 0.035258,
+      "min_dist_collision_pair": [
+        "turret_col",
+        "base_col"
+      ]
+    },
+    {
+      "yaw_deg": 224.0,
+      "axis_base_xy_mm": [
+        -20.797,
+        0.0
+      ],
+      "orbit_radius_mm": {
+        "seat_ring_centre": 20.935,
+        "uarm_aabb_centre": 0.001,
+        "pitch_pivot": 7.305,
+        "yaw_link_com": 5.507,
+        "turret_head_aabb_centre": 13.463
+      },
+      "min_dist_visual_m": -0.008975,
+      "min_dist_visual_pair": [
+        "uarm_vis",
+        "base_trim_vis"
+      ],
+      "min_dist_collision_m": 0.035258,
+      "min_dist_collision_pair": [
+        "turret_col",
+        "base_col"
+      ]
+    },
+    {
+      "yaw_deg": 226.0,
+      "axis_base_xy_mm": [
+        -20.797,
+        0.0
+      ],
+      "orbit_radius_mm": {
+        "seat_ring_centre": 20.935,
+        "uarm_aabb_centre": 0.001,
+        "pitch_pivot": 7.305,
+        "yaw_link_com": 5.507,
+        "turret_head_aabb_centre": 13.463
+      },
+      "min_dist_visual_m": -0.008954,
+      "min_dist_visual_pair": [
+        "uarm_vis",
+        "base_trim_vis"
+      ],
+      "min_dist_collision_m": 0.035258,
+      "min_dist_collision_pair": [
+        "turret_col",
+        "base_col"
+      ]
+    },
+    {
+      "yaw_deg": 228.0,
+      "axis_base_xy_mm": [
+        -20.797,
+        0.0
+      ],
+      "orbit_radius_mm": {
+        "seat_ring_centre": 20.935,
+        "uarm_aabb_centre": 0.001,
+        "pitch_pivot": 7.305,
+        "yaw_link_com": 5.507,
+        "turret_head_aabb_centre": 13.463
+      },
+      "min_dist_visual_m": -0.008928,
+      "min_dist_visual_pair": [
+        "uarm_vis",
+        "base_trim_vis"
+      ],
+      "min_dist_collision_m": 0.0,
+      "min_dist_collision_pair": [
+        "turret_col",
+        "base_col"
+      ]
+    },
+    {
+      "yaw_deg": 230.0,
+      "axis_base_xy_mm": [
+        -20.797,
+        0.0
+      ],
+      "orbit_radius_mm": {
+        "seat_ring_centre": 20.935,
+        "uarm_aabb_centre": 0.001,
+        "pitch_pivot": 7.305,
+        "yaw_link_com": 5.507,
+        "turret_head_aabb_centre": 13.463
+      },
+      "min_dist_visual_m": -0.008896,
+      "min_dist_visual_pair": [
+        "uarm_vis",
+        "base_trim_vis"
+      ],
+      "min_dist_collision_m": 0.035258,
+      "min_dist_collision_pair": [
+        "turret_col",
+        "base_col"
+      ]
+    },
+    {
+      "yaw_deg": 232.0,
+      "axis_base_xy_mm": [
+        -20.797,
+        0.0
+      ],
+      "orbit_radius_mm": {
+        "seat_ring_centre": 20.935,
+        "uarm_aabb_centre": 0.001,
+        "pitch_pivot": 7.305,
+        "yaw_link_com": 5.507,
+        "turret_head_aabb_centre": 13.463
+      },
+      "min_dist_visual_m": -0.008859,
+      "min_dist_visual_pair": [
+        "uarm_vis",
+        "base_trim_vis"
+      ],
+      "min_dist_collision_m": 0.035258,
+      "min_dist_collision_pair": [
+        "turret_col",
+        "base_col"
+      ]
+    },
+    {
+      "yaw_deg": 234.0,
+      "axis_base_xy_mm": [
+        -20.797,
+        0.0
+      ],
+      "orbit_radius_mm": {
+        "seat_ring_centre": 20.935,
+        "uarm_aabb_centre": 0.001,
+        "pitch_pivot": 7.305,
+        "yaw_link_com": 5.507,
+        "turret_head_aabb_centre": 13.463
+      },
+      "min_dist_visual_m": -0.008816,
+      "min_dist_visual_pair": [
+        "uarm_vis",
+        "base_trim_vis"
+      ],
+      "min_dist_collision_m": 0.035258,
+      "min_dist_collision_pair": [
+        "turret_col",
+        "base_col"
+      ]
+    },
+    {
+      "yaw_deg": 236.0,
+      "axis_base_xy_mm": [
+        -20.797,
+        0.0
+      ],
+      "orbit_radius_mm": {
+        "seat_ring_centre": 20.935,
+        "uarm_aabb_centre": 0.001,
+        "pitch_pivot": 7.305,
+        "yaw_link_com": 5.507,
+        "turret_head_aabb_centre": 13.463
+      },
+      "min_dist_visual_m": -0.008768,
+      "min_dist_visual_pair": [
+        "uarm_vis",
+        "base_trim_vis"
+      ],
+      "min_dist_collision_m": 0.035258,
+      "min_dist_collision_pair": [
+        "turret_col",
+        "base_col"
+      ]
+    },
+    {
+      "yaw_deg": 238.0,
+      "axis_base_xy_mm": [
+        -20.797,
+        0.0
+      ],
+      "orbit_radius_mm": {
+        "seat_ring_centre": 20.935,
+        "uarm_aabb_centre": 0.001,
+        "pitch_pivot": 7.305,
+        "yaw_link_com": 5.507,
+        "turret_head_aabb_centre": 13.463
+      },
+      "min_dist_visual_m": -0.008715,
+      "min_dist_visual_pair": [
+        "uarm_vis",
+        "base_trim_vis"
+      ],
+      "min_dist_collision_m": 0.035258,
+      "min_dist_collision_pair": [
+        "turret_col",
+        "base_col"
+      ]
+    },
+    {
+      "yaw_deg": 240.0,
+      "axis_base_xy_mm": [
+        -20.797,
+        0.0
+      ],
+      "orbit_radius_mm": {
+        "seat_ring_centre": 20.935,
+        "uarm_aabb_centre": 0.001,
+        "pitch_pivot": 7.305,
+        "yaw_link_com": 5.507,
+        "turret_head_aabb_centre": 13.463
+      },
+      "min_dist_visual_m": -0.008657,
+      "min_dist_visual_pair": [
+        "uarm_vis",
+        "base_trim_vis"
+      ],
+      "min_dist_collision_m": 0.035258,
+      "min_dist_collision_pair": [
+        "turret_col",
+        "base_col"
+      ]
+    },
+    {
+      "yaw_deg": 242.0,
+      "axis_base_xy_mm": [
+        -20.797,
+        0.0
+      ],
+      "orbit_radius_mm": {
+        "seat_ring_centre": 20.935,
+        "uarm_aabb_centre": 0.001,
+        "pitch_pivot": 7.305,
+        "yaw_link_com": 5.507,
+        "turret_head_aabb_centre": 13.463
+      },
+      "min_dist_visual_m": -0.008594,
+      "min_dist_visual_pair": [
+        "uarm_vis",
+        "base_trim_vis"
+      ],
+      "min_dist_collision_m": 0.035258,
+      "min_dist_collision_pair": [
+        "turret_col",
+        "base_col"
+      ]
+    },
+    {
+      "yaw_deg": 244.0,
+      "axis_base_xy_mm": [
+        -20.797,
+        0.0
+      ],
+      "orbit_radius_mm": {
+        "seat_ring_centre": 20.935,
+        "uarm_aabb_centre": 0.001,
+        "pitch_pivot": 7.305,
+        "yaw_link_com": 5.507,
+        "turret_head_aabb_centre": 13.463
+      },
+      "min_dist_visual_m": -0.008526,
+      "min_dist_visual_pair": [
+        "uarm_vis",
+        "base_trim_vis"
+      ],
+      "min_dist_collision_m": 0.0,
+      "min_dist_collision_pair": [
+        "turret_col",
+        "base_col"
+      ]
+    },
+    {
+      "yaw_deg": 246.0,
+      "axis_base_xy_mm": [
+        -20.797,
+        0.0
+      ],
+      "orbit_radius_mm": {
+        "seat_ring_centre": 20.935,
+        "uarm_aabb_centre": 0.001,
+        "pitch_pivot": 7.305,
+        "yaw_link_com": 5.507,
+        "turret_head_aabb_centre": 13.463
+      },
+      "min_dist_visual_m": -0.008454,
+      "min_dist_visual_pair": [
+        "uarm_vis",
+        "base_trim_vis"
+      ],
+      "min_dist_collision_m": 0.035258,
+      "min_dist_collision_pair": [
+        "turret_col",
+        "base_col"
+      ]
+    },
+    {
+      "yaw_deg": 248.0,
+      "axis_base_xy_mm": [
+        -20.797,
+        0.0
+      ],
+      "orbit_radius_mm": {
+        "seat_ring_centre": 20.935,
+        "uarm_aabb_centre": 0.001,
+        "pitch_pivot": 7.305,
+        "yaw_link_com": 5.507,
+        "turret_head_aabb_centre": 13.463
+      },
+      "min_dist_visual_m": -0.008376,
+      "min_dist_visual_pair": [
+        "uarm_vis",
+        "base_trim_vis"
+      ],
+      "min_dist_collision_m": 0.035258,
+      "min_dist_collision_pair": [
+        "turret_col",
+        "base_col"
+      ]
+    },
+    {
+      "yaw_deg": 250.0,
+      "axis_base_xy_mm": [
+        -20.797,
+        0.0
+      ],
+      "orbit_radius_mm": {
+        "seat_ring_centre": 20.935,
+        "uarm_aabb_centre": 0.001,
+        "pitch_pivot": 7.305,
+        "yaw_link_com": 5.507,
+        "turret_head_aabb_centre": 13.463
+      },
+      "min_dist_visual_m": -0.008294,
+      "min_dist_visual_pair": [
+        "uarm_vis",
+        "base_trim_vis"
+      ],
+      "min_dist_collision_m": 0.035258,
+      "min_dist_collision_pair": [
+        "turret_col",
+        "base_col"
+      ]
+    },
+    {
+      "yaw_deg": 252.0,
+      "axis_base_xy_mm": [
+        -20.797,
+        0.0
+      ],
+      "orbit_radius_mm": {
+        "seat_ring_centre": 20.935,
+        "uarm_aabb_centre": 0.001,
+        "pitch_pivot": 7.305,
+        "yaw_link_com": 5.507,
+        "turret_head_aabb_centre": 13.463
+      },
+      "min_dist_visual_m": -0.008207,
+      "min_dist_visual_pair": [
+        "uarm_vis",
+        "base_trim_vis"
+      ],
+      "min_dist_collision_m": 0.035258,
+      "min_dist_collision_pair": [
+        "turret_col",
+        "base_col"
+      ]
+    },
+    {
+      "yaw_deg": 254.0,
+      "axis_base_xy_mm": [
+        -20.797,
+        0.0
+      ],
+      "orbit_radius_mm": {
+        "seat_ring_centre": 20.935,
+        "uarm_aabb_centre": 0.001,
+        "pitch_pivot": 7.305,
+        "yaw_link_com": 5.507,
+        "turret_head_aabb_centre": 13.463
+      },
+      "min_dist_visual_m": -0.008115,
+      "min_dist_visual_pair": [
+        "uarm_vis",
+        "base_trim_vis"
+      ],
+      "min_dist_collision_m": 0.035258,
+      "min_dist_collision_pair": [
+        "turret_col",
+        "base_col"
+      ]
+    },
+    {
+      "yaw_deg": 256.0,
+      "axis_base_xy_mm": [
+        -20.797,
+        0.0
+      ],
+      "orbit_radius_mm": {
+        "seat_ring_centre": 20.935,
+        "uarm_aabb_centre": 0.001,
+        "pitch_pivot": 7.305,
+        "yaw_link_com": 5.507,
+        "turret_head_aabb_centre": 13.463
+      },
+      "min_dist_visual_m": -0.00802,
+      "min_dist_visual_pair": [
+        "uarm_vis",
+        "base_trim_vis"
+      ],
+      "min_dist_collision_m": 0.035258,
+      "min_dist_collision_pair": [
+        "turret_col",
+        "base_col"
+      ]
+    },
+    {
+      "yaw_deg": 258.0,
+      "axis_base_xy_mm": [
+        -20.797,
+        0.0
+      ],
+      "orbit_radius_mm": {
+        "seat_ring_centre": 20.935,
+        "uarm_aabb_centre": 0.001,
+        "pitch_pivot": 7.305,
+        "yaw_link_com": 5.507,
+        "turret_head_aabb_centre": 13.463
+      },
+      "min_dist_visual_m": -0.00792,
+      "min_dist_visual_pair": [
+        "uarm_vis",
+        "base_trim_vis"
+      ],
+      "min_dist_collision_m": 0.0,
+      "min_dist_collision_pair": [
+        "turret_col",
+        "base_col"
+      ]
+    },
+    {
+      "yaw_deg": 260.0,
+      "axis_base_xy_mm": [
+        -20.797,
+        0.0
+      ],
+      "orbit_radius_mm": {
+        "seat_ring_centre": 20.935,
+        "uarm_aabb_centre": 0.001,
+        "pitch_pivot": 7.305,
+        "yaw_link_com": 5.507,
+        "turret_head_aabb_centre": 13.463
+      },
+      "min_dist_visual_m": -0.007814,
+      "min_dist_visual_pair": [
+        "uarm_vis",
+        "base_trim_vis"
+      ],
+      "min_dist_collision_m": 0.035258,
+      "min_dist_collision_pair": [
+        "turret_col",
+        "base_col"
+      ]
+    },
+    {
+      "yaw_deg": 262.0,
+      "axis_base_xy_mm": [
+        -20.797,
+        0.0
+      ],
+      "orbit_radius_mm": {
+        "seat_ring_centre": 20.935,
+        "uarm_aabb_centre": 0.001,
+        "pitch_pivot": 7.305,
+        "yaw_link_com": 5.507,
+        "turret_head_aabb_centre": 13.463
+      },
+      "min_dist_visual_m": -0.007689,
+      "min_dist_visual_pair": [
+        "uarm_vis",
+        "base_trim_vis"
+      ],
+      "min_dist_collision_m": 0.035258,
+      "min_dist_collision_pair": [
+        "turret_col",
+        "base_col"
+      ]
+    },
+    {
+      "yaw_deg": 264.0,
+      "axis_base_xy_mm": [
+        -20.797,
+        0.0
+      ],
+      "orbit_radius_mm": {
+        "seat_ring_centre": 20.935,
+        "uarm_aabb_centre": 0.001,
+        "pitch_pivot": 7.305,
+        "yaw_link_com": 5.507,
+        "turret_head_aabb_centre": 13.463
+      },
+      "min_dist_visual_m": -0.007569,
+      "min_dist_visual_pair": [
+        "uarm_vis",
+        "base_trim_vis"
+      ],
+      "min_dist_collision_m": 0.035258,
+      "min_dist_collision_pair": [
+        "turret_col",
+        "base_col"
+      ]
+    },
+    {
+      "yaw_deg": 266.0,
+      "axis_base_xy_mm": [
+        -20.797,
+        0.0
+      ],
+      "orbit_radius_mm": {
+        "seat_ring_centre": 20.935,
+        "uarm_aabb_centre": 0.001,
+        "pitch_pivot": 7.305,
+        "yaw_link_com": 5.507,
+        "turret_head_aabb_centre": 13.463
+      },
+      "min_dist_visual_m": -0.007454,
+      "min_dist_visual_pair": [
+        "uarm_vis",
+        "base_trim_vis"
+      ],
+      "min_dist_collision_m": 0.035258,
+      "min_dist_collision_pair": [
+        "turret_col",
+        "base_col"
+      ]
+    },
+    {
+      "yaw_deg": 268.0,
+      "axis_base_xy_mm": [
+        -20.797,
+        0.0
+      ],
+      "orbit_radius_mm": {
+        "seat_ring_centre": 20.935,
+        "uarm_aabb_centre": 0.001,
+        "pitch_pivot": 7.305,
+        "yaw_link_com": 5.507,
+        "turret_head_aabb_centre": 13.463
+      },
+      "min_dist_visual_m": -0.007343,
+      "min_dist_visual_pair": [
+        "uarm_vis",
+        "base_trim_vis"
+      ],
+      "min_dist_collision_m": 0.035258,
+      "min_dist_collision_pair": [
+        "turret_col",
+        "base_col"
+      ]
+    },
+    {
+      "yaw_deg": 270.0,
+      "axis_base_xy_mm": [
+        -20.797,
+        0.0
+      ],
+      "orbit_radius_mm": {
+        "seat_ring_centre": 20.935,
+        "uarm_aabb_centre": 0.001,
+        "pitch_pivot": 7.305,
+        "yaw_link_com": 5.507,
+        "turret_head_aabb_centre": 13.463
+      },
+      "min_dist_visual_m": -0.007279,
+      "min_dist_visual_pair": [
+        "uarm_vis",
+        "base_shell_vis"
+      ],
+      "min_dist_collision_m": 0.0,
+      "min_dist_collision_pair": [
+        "turret_col",
+        "base_col"
+      ]
+    },
+    {
+      "yaw_deg": 272.0,
+      "axis_base_xy_mm": [
+        -20.797,
+        0.0
+      ],
+      "orbit_radius_mm": {
+        "seat_ring_centre": 20.935,
+        "uarm_aabb_centre": 0.001,
+        "pitch_pivot": 7.305,
+        "yaw_link_com": 5.507,
+        "turret_head_aabb_centre": 13.463
+      },
+      "min_dist_visual_m": -0.007344,
+      "min_dist_visual_pair": [
+        "uarm_vis",
+        "base_shell_vis"
+      ],
+      "min_dist_collision_m": 0.035258,
+      "min_dist_collision_pair": [
+        "turret_col",
+        "base_col"
+      ]
+    },
+    {
+      "yaw_deg": 274.0,
+      "axis_base_xy_mm": [
+        -20.797,
+        0.0
+      ],
+      "orbit_radius_mm": {
+        "seat_ring_centre": 20.935,
+        "uarm_aabb_centre": 0.001,
+        "pitch_pivot": 7.305,
+        "yaw_link_com": 5.507,
+        "turret_head_aabb_centre": 13.463
+      },
+      "min_dist_visual_m": -0.007415,
+      "min_dist_visual_pair": [
+        "uarm_vis",
+        "base_shell_vis"
+      ],
+      "min_dist_collision_m": 0.0,
+      "min_dist_collision_pair": [
+        "turret_col",
+        "base_col"
+      ]
+    },
+    {
+      "yaw_deg": 276.0,
+      "axis_base_xy_mm": [
+        -20.797,
+        0.0
+      ],
+      "orbit_radius_mm": {
+        "seat_ring_centre": 20.935,
+        "uarm_aabb_centre": 0.001,
+        "pitch_pivot": 7.305,
+        "yaw_link_com": 5.507,
+        "turret_head_aabb_centre": 13.463
+      },
+      "min_dist_visual_m": -0.007488,
+      "min_dist_visual_pair": [
+        "uarm_vis",
+        "base_shell_vis"
+      ],
+      "min_dist_collision_m": 0.035258,
+      "min_dist_collision_pair": [
+        "turret_col",
+        "base_col"
+      ]
+    },
+    {
+      "yaw_deg": 278.0,
+      "axis_base_xy_mm": [
+        -20.797,
+        0.0
+      ],
+      "orbit_radius_mm": {
+        "seat_ring_centre": 20.935,
+        "uarm_aabb_centre": 0.001,
+        "pitch_pivot": 7.305,
+        "yaw_link_com": 5.507,
+        "turret_head_aabb_centre": 13.463
+      },
+      "min_dist_visual_m": -0.00756,
+      "min_dist_visual_pair": [
+        "uarm_vis",
+        "base_shell_vis"
+      ],
+      "min_dist_collision_m": 0.035258,
+      "min_dist_collision_pair": [
+        "turret_col",
+        "base_col"
+      ]
+    },
+    {
+      "yaw_deg": 280.0,
+      "axis_base_xy_mm": [
+        -20.797,
+        0.0
+      ],
+      "orbit_radius_mm": {
+        "seat_ring_centre": 20.935,
+        "uarm_aabb_centre": 0.001,
+        "pitch_pivot": 7.305,
+        "yaw_link_com": 5.507,
+        "turret_head_aabb_centre": 13.463
+      },
+      "min_dist_visual_m": -0.007626,
+      "min_dist_visual_pair": [
+        "uarm_vis",
+        "base_shell_vis"
+      ],
+      "min_dist_collision_m": 0.035258,
+      "min_dist_collision_pair": [
+        "turret_col",
+        "base_col"
+      ]
+    },
+    {
+      "yaw_deg": 282.0,
+      "axis_base_xy_mm": [
+        -20.797,
+        0.0
+      ],
+      "orbit_radius_mm": {
+        "seat_ring_centre": 20.935,
+        "uarm_aabb_centre": 0.001,
+        "pitch_pivot": 7.305,
+        "yaw_link_com": 5.507,
+        "turret_head_aabb_centre": 13.463
+      },
+      "min_dist_visual_m": -0.007689,
+      "min_dist_visual_pair": [
+        "uarm_vis",
+        "base_shell_vis"
+      ],
+      "min_dist_collision_m": 0.035258,
+      "min_dist_collision_pair": [
+        "turret_col",
+        "base_col"
+      ]
+    },
+    {
+      "yaw_deg": 284.0,
+      "axis_base_xy_mm": [
+        -20.797,
+        0.0
+      ],
+      "orbit_radius_mm": {
+        "seat_ring_centre": 20.935,
+        "uarm_aabb_centre": 0.001,
+        "pitch_pivot": 7.305,
+        "yaw_link_com": 5.507,
+        "turret_head_aabb_centre": 13.463
+      },
+      "min_dist_visual_m": -0.00775,
+      "min_dist_visual_pair": [
+        "uarm_vis",
+        "base_shell_vis"
+      ],
+      "min_dist_collision_m": 0.035258,
+      "min_dist_collision_pair": [
+        "turret_col",
+        "base_col"
+      ]
+    },
+    {
+      "yaw_deg": 286.0,
+      "axis_base_xy_mm": [
+        -20.797,
+        0.0
+      ],
+      "orbit_radius_mm": {
+        "seat_ring_centre": 20.935,
+        "uarm_aabb_centre": 0.001,
+        "pitch_pivot": 7.305,
+        "yaw_link_com": 5.507,
+        "turret_head_aabb_centre": 13.463
+      },
+      "min_dist_visual_m": -0.007808,
+      "min_dist_visual_pair": [
+        "uarm_vis",
+        "base_shell_vis"
+      ],
+      "min_dist_collision_m": 0.035258,
+      "min_dist_collision_pair": [
+        "turret_col",
+        "base_col"
+      ]
+    },
+    {
+      "yaw_deg": 288.0,
+      "axis_base_xy_mm": [
+        -20.797,
+        0.0
+      ],
+      "orbit_radius_mm": {
+        "seat_ring_centre": 20.935,
+        "uarm_aabb_centre": 0.001,
+        "pitch_pivot": 7.305,
+        "yaw_link_com": 5.507,
+        "turret_head_aabb_centre": 13.463
+      },
+      "min_dist_visual_m": -0.007864,
+      "min_dist_visual_pair": [
+        "uarm_vis",
+        "base_shell_vis"
+      ],
+      "min_dist_collision_m": 0.035258,
+      "min_dist_collision_pair": [
+        "turret_col",
+        "base_col"
+      ]
+    },
+    {
+      "yaw_deg": 290.0,
+      "axis_base_xy_mm": [
+        -20.797,
+        0.0
+      ],
+      "orbit_radius_mm": {
+        "seat_ring_centre": 20.935,
+        "uarm_aabb_centre": 0.001,
+        "pitch_pivot": 7.305,
+        "yaw_link_com": 5.507,
+        "turret_head_aabb_centre": 13.463
+      },
+      "min_dist_visual_m": -0.007917,
+      "min_dist_visual_pair": [
+        "uarm_vis",
+        "base_shell_vis"
+      ],
+      "min_dist_collision_m": 0.035258,
+      "min_dist_collision_pair": [
+        "turret_col",
+        "base_col"
+      ]
+    },
+    {
+      "yaw_deg": 292.0,
+      "axis_base_xy_mm": [
+        -20.797,
+        0.0
+      ],
+      "orbit_radius_mm": {
+        "seat_ring_centre": 20.935,
+        "uarm_aabb_centre": 0.001,
+        "pitch_pivot": 7.305,
+        "yaw_link_com": 5.507,
+        "turret_head_aabb_centre": 13.463
+      },
+      "min_dist_visual_m": -0.007967,
+      "min_dist_visual_pair": [
+        "uarm_vis",
+        "base_shell_vis"
+      ],
+      "min_dist_collision_m": 0.035258,
+      "min_dist_collision_pair": [
+        "turret_col",
+        "base_col"
+      ]
+    },
+    {
+      "yaw_deg": 294.0,
+      "axis_base_xy_mm": [
+        -20.797,
+        0.0
+      ],
+      "orbit_radius_mm": {
+        "seat_ring_centre": 20.935,
+        "uarm_aabb_centre": 0.001,
+        "pitch_pivot": 7.305,
+        "yaw_link_com": 5.507,
+        "turret_head_aabb_centre": 13.463
+      },
+      "min_dist_visual_m": -0.008014,
+      "min_dist_visual_pair": [
+        "uarm_vis",
+        "base_shell_vis"
+      ],
+      "min_dist_collision_m": 0.0,
+      "min_dist_collision_pair": [
+        "turret_col",
+        "base_col"
+      ]
+    },
+    {
+      "yaw_deg": 296.0,
+      "axis_base_xy_mm": [
+        -20.797,
+        0.0
+      ],
+      "orbit_radius_mm": {
+        "seat_ring_centre": 20.935,
+        "uarm_aabb_centre": 0.001,
+        "pitch_pivot": 7.305,
+        "yaw_link_com": 5.507,
+        "turret_head_aabb_centre": 13.463
+      },
+      "min_dist_visual_m": -0.008059,
+      "min_dist_visual_pair": [
+        "uarm_vis",
+        "base_shell_vis"
+      ],
+      "min_dist_collision_m": 0.035258,
+      "min_dist_collision_pair": [
+        "turret_col",
+        "base_col"
+      ]
+    },
+    {
+      "yaw_deg": 298.0,
+      "axis_base_xy_mm": [
+        -20.797,
+        0.0
+      ],
+      "orbit_radius_mm": {
+        "seat_ring_centre": 20.935,
+        "uarm_aabb_centre": 0.001,
+        "pitch_pivot": 7.305,
+        "yaw_link_com": 5.507,
+        "turret_head_aabb_centre": 13.463
+      },
+      "min_dist_visual_m": -0.0081,
+      "min_dist_visual_pair": [
+        "uarm_vis",
+        "base_shell_vis"
+      ],
+      "min_dist_collision_m": 0.035258,
+      "min_dist_collision_pair": [
+        "turret_col",
+        "base_col"
+      ]
+    },
+    {
+      "yaw_deg": 300.0,
+      "axis_base_xy_mm": [
+        -20.797,
+        0.0
+      ],
+      "orbit_radius_mm": {
+        "seat_ring_centre": 20.935,
+        "uarm_aabb_centre": 0.001,
+        "pitch_pivot": 7.305,
+        "yaw_link_com": 5.507,
+        "turret_head_aabb_centre": 13.463
+      },
+      "min_dist_visual_m": -0.008139,
+      "min_dist_visual_pair": [
+        "uarm_vis",
+        "base_shell_vis"
+      ],
+      "min_dist_collision_m": 0.035258,
+      "min_dist_collision_pair": [
+        "turret_col",
+        "base_col"
+      ]
+    },
+    {
+      "yaw_deg": 302.0,
+      "axis_base_xy_mm": [
+        -20.797,
+        0.0
+      ],
+      "orbit_radius_mm": {
+        "seat_ring_centre": 20.935,
+        "uarm_aabb_centre": 0.001,
+        "pitch_pivot": 7.305,
+        "yaw_link_com": 5.507,
+        "turret_head_aabb_centre": 13.463
+      },
+      "min_dist_visual_m": -0.008174,
+      "min_dist_visual_pair": [
+        "uarm_vis",
+        "base_shell_vis"
+      ],
+      "min_dist_collision_m": 0.035258,
+      "min_dist_collision_pair": [
+        "turret_col",
+        "base_col"
+      ]
+    },
+    {
+      "yaw_deg": 304.0,
+      "axis_base_xy_mm": [
+        -20.797,
+        0.0
+      ],
+      "orbit_radius_mm": {
+        "seat_ring_centre": 20.935,
+        "uarm_aabb_centre": 0.001,
+        "pitch_pivot": 7.305,
+        "yaw_link_com": 5.507,
+        "turret_head_aabb_centre": 13.463
+      },
+      "min_dist_visual_m": -0.008206,
+      "min_dist_visual_pair": [
+        "uarm_vis",
+        "base_shell_vis"
+      ],
+      "min_dist_collision_m": 0.0,
+      "min_dist_collision_pair": [
+        "turret_col",
+        "base_col"
+      ]
+    },
+    {
+      "yaw_deg": 306.0,
+      "axis_base_xy_mm": [
+        -20.797,
+        0.0
+      ],
+      "orbit_radius_mm": {
+        "seat_ring_centre": 20.935,
+        "uarm_aabb_centre": 0.001,
+        "pitch_pivot": 7.305,
+        "yaw_link_com": 5.507,
+        "turret_head_aabb_centre": 13.463
+      },
+      "min_dist_visual_m": -0.008235,
+      "min_dist_visual_pair": [
+        "uarm_vis",
+        "base_shell_vis"
+      ],
+      "min_dist_collision_m": 0.035258,
+      "min_dist_collision_pair": [
+        "turret_col",
+        "base_col"
+      ]
+    },
+    {
+      "yaw_deg": 308.0,
+      "axis_base_xy_mm": [
+        -20.797,
+        0.0
+      ],
+      "orbit_radius_mm": {
+        "seat_ring_centre": 20.935,
+        "uarm_aabb_centre": 0.001,
+        "pitch_pivot": 7.305,
+        "yaw_link_com": 5.507,
+        "turret_head_aabb_centre": 13.463
+      },
+      "min_dist_visual_m": -0.008261,
+      "min_dist_visual_pair": [
+        "uarm_vis",
+        "base_shell_vis"
+      ],
+      "min_dist_collision_m": 0.035258,
+      "min_dist_collision_pair": [
+        "turret_col",
+        "base_col"
+      ]
+    },
+    {
+      "yaw_deg": 310.0,
+      "axis_base_xy_mm": [
+        -20.797,
+        0.0
+      ],
+      "orbit_radius_mm": {
+        "seat_ring_centre": 20.935,
+        "uarm_aabb_centre": 0.001,
+        "pitch_pivot": 7.305,
+        "yaw_link_com": 5.507,
+        "turret_head_aabb_centre": 13.463
+      },
+      "min_dist_visual_m": -0.008284,
+      "min_dist_visual_pair": [
+        "uarm_vis",
+        "base_shell_vis"
+      ],
+      "min_dist_collision_m": 0.035258,
+      "min_dist_collision_pair": [
+        "turret_col",
+        "base_col"
+      ]
+    },
+    {
+      "yaw_deg": 312.0,
+      "axis_base_xy_mm": [
+        -20.797,
+        0.0
+      ],
+      "orbit_radius_mm": {
+        "seat_ring_centre": 20.935,
+        "uarm_aabb_centre": 0.001,
+        "pitch_pivot": 7.305,
+        "yaw_link_com": 5.507,
+        "turret_head_aabb_centre": 13.463
+      },
+      "min_dist_visual_m": -0.008304,
+      "min_dist_visual_pair": [
+        "uarm_vis",
+        "base_shell_vis"
+      ],
+      "min_dist_collision_m": 0.035258,
+      "min_dist_collision_pair": [
+        "turret_col",
+        "base_col"
+      ]
+    },
+    {
+      "yaw_deg": 314.0,
+      "axis_base_xy_mm": [
+        -20.797,
+        0.0
+      ],
+      "orbit_radius_mm": {
+        "seat_ring_centre": 20.935,
+        "uarm_aabb_centre": 0.001,
+        "pitch_pivot": 7.305,
+        "yaw_link_com": 5.507,
+        "turret_head_aabb_centre": 13.463
+      },
+      "min_dist_visual_m": -0.00832,
+      "min_dist_visual_pair": [
+        "uarm_vis",
+        "base_shell_vis"
+      ],
+      "min_dist_collision_m": 0.035258,
+      "min_dist_collision_pair": [
+        "turret_col",
+        "base_col"
+      ]
+    },
+    {
+      "yaw_deg": 316.0,
+      "axis_base_xy_mm": [
+        -20.797,
+        0.0
+      ],
+      "orbit_radius_mm": {
+        "seat_ring_centre": 20.935,
+        "uarm_aabb_centre": 0.001,
+        "pitch_pivot": 7.305,
+        "yaw_link_com": 5.507,
+        "turret_head_aabb_centre": 13.463
+      },
+      "min_dist_visual_m": -0.008333,
+      "min_dist_visual_pair": [
+        "uarm_vis",
+        "base_shell_vis"
+      ],
+      "min_dist_collision_m": 0.035258,
+      "min_dist_collision_pair": [
+        "turret_col",
+        "base_col"
+      ]
+    },
+    {
+      "yaw_deg": 318.0,
+      "axis_base_xy_mm": [
+        -20.797,
+        0.0
+      ],
+      "orbit_radius_mm": {
+        "seat_ring_centre": 20.935,
+        "uarm_aabb_centre": 0.001,
+        "pitch_pivot": 7.305,
+        "yaw_link_com": 5.507,
+        "turret_head_aabb_centre": 13.463
+      },
+      "min_dist_visual_m": -0.008343,
+      "min_dist_visual_pair": [
+        "uarm_vis",
+        "base_shell_vis"
+      ],
+      "min_dist_collision_m": 0.035258,
+      "min_dist_collision_pair": [
+        "turret_col",
+        "base_col"
+      ]
+    },
+    {
+      "yaw_deg": 320.0,
+      "axis_base_xy_mm": [
+        -20.797,
+        0.0
+      ],
+      "orbit_radius_mm": {
+        "seat_ring_centre": 20.935,
+        "uarm_aabb_centre": 0.001,
+        "pitch_pivot": 7.305,
+        "yaw_link_com": 5.507,
+        "turret_head_aabb_centre": 13.463
+      },
+      "min_dist_visual_m": -0.008349,
+      "min_dist_visual_pair": [
+        "uarm_vis",
+        "base_shell_vis"
+      ],
+      "min_dist_collision_m": 0.0,
+      "min_dist_collision_pair": [
+        "turret_col",
+        "base_col"
+      ]
+    },
+    {
+      "yaw_deg": 322.0,
+      "axis_base_xy_mm": [
+        -20.797,
+        0.0
+      ],
+      "orbit_radius_mm": {
+        "seat_ring_centre": 20.935,
+        "uarm_aabb_centre": 0.001,
+        "pitch_pivot": 7.305,
+        "yaw_link_com": 5.507,
+        "turret_head_aabb_centre": 13.463
+      },
+      "min_dist_visual_m": -0.008353,
+      "min_dist_visual_pair": [
+        "uarm_vis",
+        "base_shell_vis"
+      ],
+      "min_dist_collision_m": 0.035258,
+      "min_dist_collision_pair": [
+        "turret_col",
+        "base_col"
+      ]
+    },
+    {
+      "yaw_deg": 324.0,
+      "axis_base_xy_mm": [
+        -20.797,
+        0.0
+      ],
+      "orbit_radius_mm": {
+        "seat_ring_centre": 20.935,
+        "uarm_aabb_centre": 0.001,
+        "pitch_pivot": 7.305,
+        "yaw_link_com": 5.507,
+        "turret_head_aabb_centre": 13.463
+      },
+      "min_dist_visual_m": -0.008353,
+      "min_dist_visual_pair": [
+        "uarm_vis",
+        "base_shell_vis"
+      ],
+      "min_dist_collision_m": 0.035258,
+      "min_dist_collision_pair": [
+        "turret_col",
+        "base_col"
+      ]
+    },
+    {
+      "yaw_deg": 326.0,
+      "axis_base_xy_mm": [
+        -20.797,
+        0.0
+      ],
+      "orbit_radius_mm": {
+        "seat_ring_centre": 20.935,
+        "uarm_aabb_centre": 0.001,
+        "pitch_pivot": 7.305,
+        "yaw_link_com": 5.507,
+        "turret_head_aabb_centre": 13.463
+      },
+      "min_dist_visual_m": -0.008349,
+      "min_dist_visual_pair": [
+        "uarm_vis",
+        "base_shell_vis"
+      ],
+      "min_dist_collision_m": 0.035258,
+      "min_dist_collision_pair": [
+        "turret_col",
+        "base_col"
+      ]
+    },
+    {
+      "yaw_deg": 328.0,
+      "axis_base_xy_mm": [
+        -20.797,
+        0.0
+      ],
+      "orbit_radius_mm": {
+        "seat_ring_centre": 20.935,
+        "uarm_aabb_centre": 0.001,
+        "pitch_pivot": 7.305,
+        "yaw_link_com": 5.507,
+        "turret_head_aabb_centre": 13.463
+      },
+      "min_dist_visual_m": -0.008342,
+      "min_dist_visual_pair": [
+        "uarm_vis",
+        "base_shell_vis"
+      ],
+      "min_dist_collision_m": 0.035258,
+      "min_dist_collision_pair": [
+        "turret_col",
+        "base_col"
+      ]
+    },
+    {
+      "yaw_deg": 330.0,
+      "axis_base_xy_mm": [
+        -20.797,
+        0.0
+      ],
+      "orbit_radius_mm": {
+        "seat_ring_centre": 20.935,
+        "uarm_aabb_centre": 0.001,
+        "pitch_pivot": 7.305,
+        "yaw_link_com": 5.507,
+        "turret_head_aabb_centre": 13.463
+      },
+      "min_dist_visual_m": -0.008332,
+      "min_dist_visual_pair": [
+        "uarm_vis",
+        "base_shell_vis"
+      ],
+      "min_dist_collision_m": 0.035258,
+      "min_dist_collision_pair": [
+        "turret_col",
+        "base_col"
+      ]
+    },
+    {
+      "yaw_deg": 332.0,
+      "axis_base_xy_mm": [
+        -20.797,
+        0.0
+      ],
+      "orbit_radius_mm": {
+        "seat_ring_centre": 20.935,
+        "uarm_aabb_centre": 0.001,
+        "pitch_pivot": 7.305,
+        "yaw_link_com": 5.507,
+        "turret_head_aabb_centre": 13.463
+      },
+      "min_dist_visual_m": -0.008319,
+      "min_dist_visual_pair": [
+        "uarm_vis",
+        "base_shell_vis"
+      ],
+      "min_dist_collision_m": 0.0,
+      "min_dist_collision_pair": [
+        "turret_col",
+        "base_col"
+      ]
+    },
+    {
+      "yaw_deg": 334.0,
+      "axis_base_xy_mm": [
+        -20.797,
+        0.0
+      ],
+      "orbit_radius_mm": {
+        "seat_ring_centre": 20.935,
+        "uarm_aabb_centre": 0.001,
+        "pitch_pivot": 7.305,
+        "yaw_link_com": 5.507,
+        "turret_head_aabb_centre": 13.463
+      },
+      "min_dist_visual_m": -0.008302,
+      "min_dist_visual_pair": [
+        "uarm_vis",
+        "base_shell_vis"
+      ],
+      "min_dist_collision_m": 0.035258,
+      "min_dist_collision_pair": [
+        "turret_col",
+        "base_col"
+      ]
+    },
+    {
+      "yaw_deg": 336.0,
+      "axis_base_xy_mm": [
+        -20.797,
+        0.0
+      ],
+      "orbit_radius_mm": {
+        "seat_ring_centre": 20.935,
+        "uarm_aabb_centre": 0.001,
+        "pitch_pivot": 7.305,
+        "yaw_link_com": 5.507,
+        "turret_head_aabb_centre": 13.463
+      },
+      "min_dist_visual_m": -0.008283,
+      "min_dist_visual_pair": [
+        "uarm_vis",
+        "base_shell_vis"
+      ],
+      "min_dist_collision_m": 0.035258,
+      "min_dist_collision_pair": [
+        "turret_col",
+        "base_col"
+      ]
+    },
+    {
+      "yaw_deg": 338.0,
+      "axis_base_xy_mm": [
+        -20.797,
+        0.0
+      ],
+      "orbit_radius_mm": {
+        "seat_ring_centre": 20.935,
+        "uarm_aabb_centre": 0.001,
+        "pitch_pivot": 7.305,
+        "yaw_link_com": 5.507,
+        "turret_head_aabb_centre": 13.463
+      },
+      "min_dist_visual_m": -0.00826,
+      "min_dist_visual_pair": [
+        "uarm_vis",
+        "base_shell_vis"
+      ],
+      "min_dist_collision_m": 0.035258,
+      "min_dist_collision_pair": [
+        "turret_col",
+        "base_col"
+      ]
+    },
+    {
+      "yaw_deg": 340.0,
+      "axis_base_xy_mm": [
+        -20.797,
+        0.0
+      ],
+      "orbit_radius_mm": {
+        "seat_ring_centre": 20.935,
+        "uarm_aabb_centre": 0.001,
+        "pitch_pivot": 7.305,
+        "yaw_link_com": 5.507,
+        "turret_head_aabb_centre": 13.463
+      },
+      "min_dist_visual_m": -0.008233,
+      "min_dist_visual_pair": [
+        "uarm_vis",
+        "base_shell_vis"
+      ],
+      "min_dist_collision_m": 0.035258,
+      "min_dist_collision_pair": [
+        "turret_col",
+        "base_col"
+      ]
+    },
+    {
+      "yaw_deg": 342.0,
+      "axis_base_xy_mm": [
+        -20.797,
+        0.0
+      ],
+      "orbit_radius_mm": {
+        "seat_ring_centre": 20.935,
+        "uarm_aabb_centre": 0.001,
+        "pitch_pivot": 7.305,
+        "yaw_link_com": 5.507,
+        "turret_head_aabb_centre": 13.463
+      },
+      "min_dist_visual_m": -0.008204,
+      "min_dist_visual_pair": [
+        "uarm_vis",
+        "base_shell_vis"
+      ],
+      "min_dist_collision_m": 0.035258,
+      "min_dist_collision_pair": [
+        "turret_col",
+        "base_col"
+      ]
+    },
+    {
+      "yaw_deg": 344.0,
+      "axis_base_xy_mm": [
+        -20.797,
+        0.0
+      ],
+      "orbit_radius_mm": {
+        "seat_ring_centre": 20.935,
+        "uarm_aabb_centre": 0.001,
+        "pitch_pivot": 7.305,
+        "yaw_link_com": 5.507,
+        "turret_head_aabb_centre": 13.463
+      },
+      "min_dist_visual_m": -0.008171,
+      "min_dist_visual_pair": [
+        "uarm_vis",
+        "base_shell_vis"
+      ],
+      "min_dist_collision_m": 0.035258,
+      "min_dist_collision_pair": [
+        "turret_col",
+        "base_col"
+      ]
+    },
+    {
+      "yaw_deg": 346.0,
+      "axis_base_xy_mm": [
+        -20.797,
+        0.0
+      ],
+      "orbit_radius_mm": {
+        "seat_ring_centre": 20.935,
+        "uarm_aabb_centre": 0.001,
+        "pitch_pivot": 7.305,
+        "yaw_link_com": 5.507,
+        "turret_head_aabb_centre": 13.463
+      },
+      "min_dist_visual_m": -0.008136,
+      "min_dist_visual_pair": [
+        "uarm_vis",
+        "base_shell_vis"
+      ],
+      "min_dist_collision_m": 0.035258,
+      "min_dist_collision_pair": [
+        "turret_col",
+        "base_col"
+      ]
+    },
+    {
+      "yaw_deg": 348.0,
+      "axis_base_xy_mm": [
+        -20.797,
+        0.0
+      ],
+      "orbit_radius_mm": {
+        "seat_ring_centre": 20.935,
+        "uarm_aabb_centre": 0.001,
+        "pitch_pivot": 7.305,
+        "yaw_link_com": 5.507,
+        "turret_head_aabb_centre": 13.463
+      },
+      "min_dist_visual_m": -0.008097,
+      "min_dist_visual_pair": [
+        "uarm_vis",
+        "base_shell_vis"
+      ],
+      "min_dist_collision_m": 0.035258,
+      "min_dist_collision_pair": [
+        "turret_col",
+        "base_col"
+      ]
+    },
+    {
+      "yaw_deg": 350.0,
+      "axis_base_xy_mm": [
+        -20.797,
+        0.0
+      ],
+      "orbit_radius_mm": {
+        "seat_ring_centre": 20.935,
+        "uarm_aabb_centre": 0.001,
+        "pitch_pivot": 7.305,
+        "yaw_link_com": 5.507,
+        "turret_head_aabb_centre": 13.463
+      },
+      "min_dist_visual_m": -0.008055,
+      "min_dist_visual_pair": [
+        "uarm_vis",
+        "base_shell_vis"
+      ],
+      "min_dist_collision_m": 0.035258,
+      "min_dist_collision_pair": [
+        "turret_col",
+        "base_col"
+      ]
+    },
+    {
+      "yaw_deg": 352.0,
+      "axis_base_xy_mm": [
+        -20.797,
+        0.0
+      ],
+      "orbit_radius_mm": {
+        "seat_ring_centre": 20.935,
+        "uarm_aabb_centre": 0.001,
+        "pitch_pivot": 7.305,
+        "yaw_link_com": 5.507,
+        "turret_head_aabb_centre": 13.463
+      },
+      "min_dist_visual_m": -0.008011,
+      "min_dist_visual_pair": [
+        "uarm_vis",
+        "base_shell_vis"
+      ],
+      "min_dist_collision_m": 0.035258,
+      "min_dist_collision_pair": [
+        "turret_col",
+        "base_col"
+      ]
+    },
+    {
+      "yaw_deg": 354.0,
+      "axis_base_xy_mm": [
+        -20.797,
+        0.0
+      ],
+      "orbit_radius_mm": {
+        "seat_ring_centre": 20.935,
+        "uarm_aabb_centre": 0.001,
+        "pitch_pivot": 7.305,
+        "yaw_link_com": 5.507,
+        "turret_head_aabb_centre": 13.463
+      },
+      "min_dist_visual_m": -0.007963,
+      "min_dist_visual_pair": [
+        "uarm_vis",
+        "base_shell_vis"
+      ],
+      "min_dist_collision_m": 0.035258,
+      "min_dist_collision_pair": [
+        "turret_col",
+        "base_col"
+      ]
+    },
+    {
+      "yaw_deg": 356.0,
+      "axis_base_xy_mm": [
+        -20.797,
+        0.0
+      ],
+      "orbit_radius_mm": {
+        "seat_ring_centre": 20.935,
+        "uarm_aabb_centre": 0.001,
+        "pitch_pivot": 7.305,
+        "yaw_link_com": 5.507,
+        "turret_head_aabb_centre": 13.463
+      },
+      "min_dist_visual_m": -0.007931,
+      "min_dist_visual_pair": [
+        "uarm_vis",
+        "base_shell_vis"
+      ],
+      "min_dist_collision_m": 0.035258,
+      "min_dist_collision_pair": [
+        "turret_col",
+        "base_col"
+      ]
+    },
+    {
+      "yaw_deg": 358.0,
+      "axis_base_xy_mm": [
+        -20.797,
+        0.0
+      ],
+      "orbit_radius_mm": {
+        "seat_ring_centre": 20.935,
+        "uarm_aabb_centre": 0.001,
+        "pitch_pivot": 7.305,
+        "yaw_link_com": 5.507,
+        "turret_head_aabb_centre": 13.463
+      },
+      "min_dist_visual_m": -0.007934,
+      "min_dist_visual_pair": [
+        "uarm_vis",
+        "base_shell_vis"
+      ],
+      "min_dist_collision_m": 0.035258,
+      "min_dist_collision_pair": [
+        "turret_col",
+        "base_col"
+      ]
+    },
+    {
+      "yaw_deg": 360.0,
+      "axis_base_xy_mm": [
+        -20.797,
+        0.0
+      ],
+      "orbit_radius_mm": {
+        "seat_ring_centre": 20.935,
+        "uarm_aabb_centre": 0.001,
+        "pitch_pivot": 7.305,
+        "yaw_link_com": 5.507,
+        "turret_head_aabb_centre": 13.463
+      },
+      "min_dist_visual_m": -0.007935,
+      "min_dist_visual_pair": [
+        "uarm_vis",
+        "base_shell_vis"
+      ],
+      "min_dist_collision_m": 0.0,
+      "min_dist_collision_pair": [
+        "turret_col",
+        "base_col"
+      ]
+    }
+  ]
+}

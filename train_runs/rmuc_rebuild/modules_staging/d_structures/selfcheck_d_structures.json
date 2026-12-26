@@ -1,0 +1,1335 @@
+{
+  "module": "d_structures",
+  "module_path": "D:\\robomaster project\\train_runs\\rmuc_rebuild\\modules_staging\\d_structures\\module_d_structures.py",
+  "modules_used": [
+    "central_high",
+    "field_skeleton",
+    "ground_paint",
+    "structures",
+    "trap_road",
+    "d_structures"
+  ],
+  "n_geom_total": 116,
+  "n_geom_existing": 74,
+  "n_new_geoms": 42,
+  "new_geom_names": [
+    "dstruct_base_blue_foot_0",
+    "dstruct_base_blue_foot_1",
+    "dstruct_base_red_foot_0",
+    "dstruct_base_red_foot_1",
+    "dstruct_energy_blue_boss_0",
+    "dstruct_energy_blue_boss_1",
+    "dstruct_energy_blue_boss_2",
+    "dstruct_energy_blue_boss_3",
+    "dstruct_energy_blue_boss_4",
+    "dstruct_energy_blue_boss_5",
+    "dstruct_energy_blue_rim_0",
+    "dstruct_energy_blue_rim_1",
+    "dstruct_energy_blue_rim_2",
+    "dstruct_energy_blue_rim_3",
+    "dstruct_energy_blue_rim_4",
+    "dstruct_energy_red_boss_0",
+    "dstruct_energy_red_boss_1",
+    "dstruct_energy_red_boss_2",
+    "dstruct_energy_red_boss_3",
+    "dstruct_energy_red_boss_4",
+    "dstruct_energy_red_boss_5",
+    "dstruct_energy_red_rim_0",
+    "dstruct_energy_red_rim_1",
+    "dstruct_energy_red_rim_2",
+    "dstruct_energy_red_rim_3",
+    "dstruct_energy_red_rim_4",
+    "dstruct_fort_blue_cap_0",
+    "dstruct_fort_blue_cap_1",
+    "dstruct_fort_red_cap_0",
+    "dstruct_fort_red_cap_1",
+    "dstruct_outpost_blue_pad_0",
+    "dstruct_outpost_blue_pad_1",
+    "dstruct_outpost_red_pad_0",
+    "dstruct_outpost_red_pad_1",
+    "dstruct_radar_blue_anchor_0",
+    "dstruct_radar_blue_anchor_1",
+    "dstruct_radar_blue_anchor_2",
+    "dstruct_radar_blue_anchor_3",
+    "dstruct_radar_red_anchor_0",
+    "dstruct_radar_red_anchor_1",
+    "dstruct_radar_red_anchor_2",
+    "dstruct_radar_red_anchor_3"
+  ],
+  "n_lights": 4,
+  "declarations_file": null,
+  "checks": {
+    "C9_existing_field_untouched": {
+      "pass": true,
+      "changed": []
+    },
+    "C7_naming": {
+      "pass": true,
+      "required_prefix": "dstruct_",
+      "bad_names": [],
+      "n_new_geoms": 42
+    },
+    "C1_collision": {
+      "pass": true,
+      "bad": [],
+      "snapshot": {
+        "dstruct_base_blue_foot_0": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ]
+        },
+        "dstruct_base_blue_foot_1": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ]
+        },
+        "dstruct_base_red_foot_0": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ]
+        },
+        "dstruct_base_red_foot_1": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ]
+        },
+        "dstruct_energy_blue_boss_0": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ]
+        },
+        "dstruct_energy_blue_boss_1": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ]
+        },
+        "dstruct_energy_blue_boss_2": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ]
+        },
+        "dstruct_energy_blue_boss_3": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ]
+        },
+        "dstruct_energy_blue_boss_4": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ]
+        },
+        "dstruct_energy_blue_boss_5": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ]
+        },
+        "dstruct_energy_blue_rim_0": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ]
+        },
+        "dstruct_energy_blue_rim_1": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ]
+        },
+        "dstruct_energy_blue_rim_2": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ]
+        },
+        "dstruct_energy_blue_rim_3": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ]
+        },
+        "dstruct_energy_blue_rim_4": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ]
+        },
+        "dstruct_energy_red_boss_0": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ]
+        },
+        "dstruct_energy_red_boss_1": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ]
+        },
+        "dstruct_energy_red_boss_2": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ]
+        },
+        "dstruct_energy_red_boss_3": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ]
+        },
+        "dstruct_energy_red_boss_4": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ]
+        },
+        "dstruct_energy_red_boss_5": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ]
+        },
+        "dstruct_energy_red_rim_0": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ]
+        },
+        "dstruct_energy_red_rim_1": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ]
+        },
+        "dstruct_energy_red_rim_2": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ]
+        },
+        "dstruct_energy_red_rim_3": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ]
+        },
+        "dstruct_energy_red_rim_4": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ]
+        },
+        "dstruct_fort_blue_cap_0": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ]
+        },
+        "dstruct_fort_blue_cap_1": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ]
+        },
+        "dstruct_fort_red_cap_0": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ]
+        },
+        "dstruct_fort_red_cap_1": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ]
+        },
+        "dstruct_outpost_blue_pad_0": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ]
+        },
+        "dstruct_outpost_blue_pad_1": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ]
+        },
+        "dstruct_outpost_red_pad_0": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ]
+        },
+        "dstruct_outpost_red_pad_1": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ]
+        },
+        "dstruct_radar_blue_anchor_0": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ]
+        },
+        "dstruct_radar_blue_anchor_1": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ]
+        },
+        "dstruct_radar_blue_anchor_2": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ]
+        },
+        "dstruct_radar_blue_anchor_3": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ]
+        },
+        "dstruct_radar_red_anchor_0": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ]
+        },
+        "dstruct_radar_red_anchor_1": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ]
+        },
+        "dstruct_radar_red_anchor_2": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ]
+        },
+        "dstruct_radar_red_anchor_3": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ]
+        }
+      }
+    },
+    "C2_envelope": {
+      "pass": true,
+      "envelope": {
+        "x": 14.17,
+        "y": 7.67,
+        "zmax": 4.0
+      },
+      "bad": []
+    },
+    "C3_support": {
+      "pass": true,
+      "floating": []
+    },
+    "C4_keep_clear": {
+      "pass": true,
+      "zones": [
+        {
+          "name": "Z1_north_corridor",
+          "lo": [
+            -12.2,
+            6.55,
+            0.0
+          ],
+          "hi": [
+            12.2,
+            7.45,
+            0.6
+          ]
+        },
+        {
+          "name": "Z2_south_corridor",
+          "lo": [
+            -12.2,
+            -7.45,
+            0.0
+          ],
+          "hi": [
+            12.2,
+            -6.55,
+            0.6
+          ]
+        }
+      ],
+      "hits": []
+    },
+    "C5_no_overlap": {
+      "pass": true,
+      "overlaps": [],
+      "declared_surface_mounts": []
+    },
+    "C6_narrow_gap": {
+      "pass": true,
+      "fail_pairs": [],
+      "warn_pairs": [
+        {
+          "a": "dstruct_base_blue_foot_1",
+          "b": "fence_east",
+          "gap_m": 0.2945,
+          "approximate": false
+        },
+        {
+          "a": "dstruct_base_blue_foot_1",
+          "b": "base_blue_armor_y_pos",
+          "gap_m": 0.2363,
+          "approximate": false
+        },
+        {
+          "a": "dstruct_base_blue_foot_1",
+          "b": "base_blue_armor_y_neg",
+          "gap_m": 0.2363,
+          "approximate": false
+        },
+        {
+          "a": "dstruct_base_red_foot_0",
+          "b": "fence_west",
+          "gap_m": 0.2945,
+          "approximate": false
+        },
+        {
+          "a": "dstruct_base_red_foot_1",
+          "b": "base_red_armor_y_pos",
+          "gap_m": 0.2363,
+          "approximate": false
+        },
+        {
+          "a": "dstruct_base_red_foot_1",
+          "b": "base_red_armor_y_neg",
+          "gap_m": 0.2363,
+          "approximate": false
+        },
+        {
+          "a": "dstruct_energy_blue_boss_0",
+          "b": "energy_blue_column",
+          "gap_m": 0.35,
+          "approximate": false
+        },
+        {
+          "a": "dstruct_energy_blue_boss_1",
+          "b": "energy_blue_column",
+          "gap_m": 0.332,
+          "approximate": false
+        },
+        {
+          "a": "dstruct_energy_blue_boss_2",
+          "b": "energy_blue_column",
+          "gap_m": 0.332,
+          "approximate": false
+        },
+        {
+          "a": "dstruct_energy_blue_boss_3",
+          "b": "energy_blue_column",
+          "gap_m": 0.35,
+          "approximate": false
+        },
+        {
+          "a": "dstruct_energy_blue_boss_4",
+          "b": "energy_blue_column",
+          "gap_m": 0.332,
+          "approximate": false
+        },
+        {
+          "a": "dstruct_energy_blue_boss_5",
+          "b": "energy_blue_column",
+          "gap_m": 0.332,
+          "approximate": false
+        },
+        {
+          "a": "dstruct_energy_blue_rim_0",
+          "b": "energy_blue_column",
+          "gap_m": 0.3833,
+          "approximate": false
+        },
+        {
+          "a": "dstruct_energy_blue_rim_1",
+          "b": "energy_blue_column",
+          "gap_m": 0.3485,
+          "approximate": false
+        },
+        {
+          "a": "dstruct_energy_blue_rim_2",
+          "b": "energy_blue_column",
+          "gap_m": 0.3558,
+          "approximate": false
+        },
+        {
+          "a": "dstruct_energy_blue_rim_3",
+          "b": "energy_blue_column",
+          "gap_m": 0.3558,
+          "approximate": false
+        },
+        {
+          "a": "dstruct_energy_blue_rim_4",
+          "b": "energy_blue_column",
+          "gap_m": 0.3485,
+          "approximate": false
+        },
+        {
+          "a": "dstruct_energy_red_boss_0",
+          "b": "energy_red_column",
+          "gap_m": 0.35,
+          "approximate": false
+        },
+        {
+          "a": "dstruct_energy_red_boss_1",
+          "b": "energy_red_column",
+          "gap_m": 0.332,
+          "approximate": false
+        },
+        {
+          "a": "dstruct_energy_red_boss_2",
+          "b": "energy_red_column",
+          "gap_m": 0.332,
+          "approximate": false
+        },
+        {
+          "a": "dstruct_energy_red_boss_3",
+          "b": "energy_red_column",
+          "gap_m": 0.35,
+          "approximate": false
+        },
+        {
+          "a": "dstruct_energy_red_boss_4",
+          "b": "energy_red_column",
+          "gap_m": 0.332,
+          "approximate": false
+        },
+        {
+          "a": "dstruct_energy_red_boss_5",
+          "b": "energy_red_column",
+          "gap_m": 0.332,
+          "approximate": false
+        },
+        {
+          "a": "dstruct_energy_red_rim_0",
+          "b": "energy_red_column",
+          "gap_m": 0.3833,
+          "approximate": false
+        },
+        {
+          "a": "dstruct_energy_red_rim_1",
+          "b": "energy_red_column",
+          "gap_m": 0.3485,
+          "approximate": false
+        },
+        {
+          "a": "dstruct_energy_red_rim_2",
+          "b": "energy_red_column",
+          "gap_m": 0.3558,
+          "approximate": false
+        },
+        {
+          "a": "dstruct_energy_red_rim_3",
+          "b": "energy_red_column",
+          "gap_m": 0.3558,
+          "approximate": false
+        },
+        {
+          "a": "dstruct_energy_red_rim_4",
+          "b": "energy_red_column",
+          "gap_m": 0.3485,
+          "approximate": false
+        },
+        {
+          "a": "dstruct_outpost_blue_pad_0",
+          "b": "outpost_blue_body",
+          "gap_m": 0.0495,
+          "approximate": false
+        },
+        {
+          "a": "dstruct_outpost_blue_pad_1",
+          "b": "outpost_blue_body",
+          "gap_m": 0.0495,
+          "approximate": false
+        },
+        {
+          "a": "dstruct_outpost_red_pad_0",
+          "b": "outpost_red_body",
+          "gap_m": 0.0495,
+          "approximate": false
+        },
+        {
+          "a": "dstruct_outpost_red_pad_1",
+          "b": "outpost_red_body",
+          "gap_m": 0.0495,
+          "approximate": false
+        },
+        {
+          "a": "dstruct_radar_blue_anchor_0",
+          "b": "radar_blue_column",
+          "gap_m": 0.1088,
+          "approximate": false
+        },
+        {
+          "a": "dstruct_radar_blue_anchor_0",
+          "b": "dstruct_radar_blue_anchor_1",
+          "gap_m": 0.26,
+          "approximate": false
+        },
+        {
+          "a": "dstruct_radar_blue_anchor_0",
+          "b": "dstruct_radar_blue_anchor_2",
+          "gap_m": 0.26,
+          "approximate": false
+        },
+        {
+          "a": "dstruct_radar_blue_anchor_0",
+          "b": "dstruct_radar_blue_anchor_3",
+          "gap_m": 0.3677,
+          "approximate": false
+        },
+        {
+          "a": "dstruct_radar_blue_anchor_1",
+          "b": "radar_blue_column",
+          "gap_m": 0.1088,
+          "approximate": false
+        },
+        {
+          "a": "dstruct_radar_blue_anchor_1",
+          "b": "dstruct_radar_blue_anchor_2",
+          "gap_m": 0.3677,
+          "approximate": false
+        },
+        {
+          "a": "dstruct_radar_blue_anchor_1",
+          "b": "dstruct_radar_blue_anchor_3",
+          "gap_m": 0.26,
+          "approximate": false
+        },
+        {
+          "a": "dstruct_radar_blue_anchor_2",
+          "b": "radar_blue_column",
+          "gap_m": 0.1088,
+          "approximate": false
+        },
+        {
+          "a": "dstruct_radar_blue_anchor_2",
+          "b": "dstruct_radar_blue_anchor_3",
+          "gap_m": 0.26,
+          "approximate": false
+        },
+        {
+          "a": "dstruct_radar_blue_anchor_3",
+          "b": "radar_blue_column",
+          "gap_m": 0.1088,
+          "approximate": false
+        },
+        {
+          "a": "dstruct_radar_red_anchor_0",
+          "b": "radar_red_column",
+          "gap_m": 0.1088,
+          "approximate": false
+        },
+        {
+          "a": "dstruct_radar_red_anchor_0",
+          "b": "dstruct_radar_red_anchor_1",
+          "gap_m": 0.26,
+          "approximate": false
+        },
+        {
+          "a": "dstruct_radar_red_anchor_0",
+          "b": "dstruct_radar_red_anchor_2",
+          "gap_m": 0.26,
+          "approximate": false
+        },
+        {
+          "a": "dstruct_radar_red_anchor_0",
+          "b": "dstruct_radar_red_anchor_3",
+          "gap_m": 0.3677,
+          "approximate": false
+        },
+        {
+          "a": "dstruct_radar_red_anchor_1",
+          "b": "radar_red_column",
+          "gap_m": 0.1088,
+          "approximate": false
+        },
+        {
+          "a": "dstruct_radar_red_anchor_1",
+          "b": "dstruct_radar_red_anchor_2",
+          "gap_m": 0.3677,
+          "approximate": false
+        },
+        {
+          "a": "dstruct_radar_red_anchor_1",
+          "b": "dstruct_radar_red_anchor_3",
+          "gap_m": 0.26,
+          "approximate": false
+        },
+        {
+          "a": "dstruct_radar_red_anchor_2",
+          "b": "radar_red_column",
+          "gap_m": 0.1088,
+          "approximate": false
+        },
+        {
+          "a": "dstruct_radar_red_anchor_2",
+          "b": "dstruct_radar_red_anchor_3",
+          "gap_m": 0.26,
+          "approximate": false
+        },
+        {
+          "a": "dstruct_radar_red_anchor_3",
+          "b": "radar_red_column",
+          "gap_m": 0.1088,
+          "approximate": false
+        }
+      ],
+      "note": "warn_pairs must each be justified in the module report"
+    },
+    "C8_meshes": {
+      "pass": true,
+      "meshes": []
+    }
+  },
+  "verdict": "PASS"
+}

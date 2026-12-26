@@ -1,0 +1,56 @@
+{
+  "module": "ground_paint",
+  "module_path": "D:\\robomaster project\\train_runs\\rmuc_rebuild\\modules\\ground_paint\\module_ground_paint.py",
+  "modules_used": [
+    "central_high",
+    "field_skeleton",
+    "ground_paint",
+    "structures",
+    "trap_road",
+    "ground_paint"
+  ],
+  "n_geom_total": 74,
+  "n_new_geoms": 0,
+  "n_lights": 4,
+  "checks": {
+    "C9_existing_field_untouched": {
+      "pass": true,
+      "changed": []
+    },
+    "C7_naming": {
+      "pass": true,
+      "required_prefix": "",
+      "bad_names": [],
+      "n_new_geoms": 0
+    },
+    "C1_collision": {
+      "pass": true,
+      "note": "module emits no geoms (texture/lights only)"
+    },
+    "C2_envelope": {
+      "pass": true,
+      "note": "module emits no geoms (texture/lights only)"
+    },
+    "C3_support": {
+      "pass": true,
+      "note": "module emits no geoms (texture/lights only)"
+    },
+    "C4_keep_clear": {
+      "pass": true,
+      "note": "module emits no geoms (texture/lights only)"
+    },
+    "C5_no_overlap": {
+      "pass": true,
+      "note": "module emits no geoms (texture/lights only)"
+    },
+    "C6_narrow_gap": {
+      "pass": true,
+      "note": "module emits no geoms (texture/lights only)"
+    },
+    "C8_meshes": {
+      "pass": true,
+      "note": "module emits no geoms (texture/lights only)"
+    }
+  },
+  "verdict": "PASS"
+}

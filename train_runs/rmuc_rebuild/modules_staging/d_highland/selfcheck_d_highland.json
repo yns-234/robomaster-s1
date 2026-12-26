@@ -1,0 +1,2846 @@
+{
+  "module": "d_highland",
+  "module_path": "D:\\robomaster project\\train_runs\\rmuc_rebuild\\modules_staging\\d_highland\\module_d_highland.py",
+  "modules_used": [
+    "central_high",
+    "field_skeleton",
+    "ground_paint",
+    "structures",
+    "trap_road",
+    "d_highland"
+  ],
+  "n_geom_total": 136,
+  "n_geom_existing": 74,
+  "n_new_geoms": 62,
+  "new_geom_names": [
+    "dhigh_deck_pad_x_neg",
+    "dhigh_deck_pad_x_pos",
+    "dhigh_deck_pad_y_neg",
+    "dhigh_deck_pad_y_pos",
+    "dhigh_deck_rib_neg_00",
+    "dhigh_deck_rib_neg_01",
+    "dhigh_deck_rib_neg_02",
+    "dhigh_deck_rib_neg_03",
+    "dhigh_deck_rib_neg_04",
+    "dhigh_deck_rib_neg_05",
+    "dhigh_deck_rib_pos_00",
+    "dhigh_deck_rib_pos_01",
+    "dhigh_deck_rib_pos_02",
+    "dhigh_deck_rib_pos_03",
+    "dhigh_deck_rib_pos_04",
+    "dhigh_deck_rib_pos_05",
+    "dhigh_fly_lip_bar",
+    "dhigh_fly_side_neg",
+    "dhigh_fly_side_pos",
+    "dhigh_fly_sloperib_00",
+    "dhigh_fly_sloperib_01",
+    "dhigh_fly_sloperib_02",
+    "dhigh_fly_threshold",
+    "dhigh_rail_post_nn",
+    "dhigh_rail_post_np",
+    "dhigh_rail_post_pn",
+    "dhigh_rail_post_pp",
+    "dhigh_rail_x_neg",
+    "dhigh_rail_x_pos",
+    "dhigh_rail_y_neg",
+    "dhigh_rail_y_pos",
+    "dhigh_ramp_rib_neg_00",
+    "dhigh_ramp_rib_neg_01",
+    "dhigh_ramp_rib_neg_02",
+    "dhigh_ramp_rib_neg_03",
+    "dhigh_ramp_rib_neg_04",
+    "dhigh_ramp_rib_pos_00",
+    "dhigh_ramp_rib_pos_01",
+    "dhigh_ramp_rib_pos_02",
+    "dhigh_ramp_rib_pos_03",
+    "dhigh_ramp_rib_pos_04",
+    "dhigh_road_north_cap",
+    "dhigh_trap_blue_flankrib_neg_00",
+    "dhigh_trap_blue_flankrib_neg_01",
+    "dhigh_trap_blue_flankrib_neg_02",
+    "dhigh_trap_blue_flankrib_pos_00",
+    "dhigh_trap_blue_flankrib_pos_01",
+    "dhigh_trap_blue_flankrib_pos_02",
+    "dhigh_trap_blue_topstrip_x_neg",
+    "dhigh_trap_blue_topstrip_x_pos",
+    "dhigh_trap_blue_topstrip_y_neg",
+    "dhigh_trap_blue_topstrip_y_pos",
+    "dhigh_trap_red_flankrib_neg_00",
+    "dhigh_trap_red_flankrib_neg_01",
+    "dhigh_trap_red_flankrib_neg_02",
+    "dhigh_trap_red_flankrib_pos_00",
+    "dhigh_trap_red_flankrib_pos_01",
+    "dhigh_trap_red_flankrib_pos_02",
+    "dhigh_trap_red_topstrip_x_neg",
+    "dhigh_trap_red_topstrip_x_pos",
+    "dhigh_trap_red_topstrip_y_neg",
+    "dhigh_trap_red_topstrip_y_pos"
+  ],
+  "n_lights": 4,
+  "declarations_file": null,
+  "checks": {
+    "C9_existing_field_untouched": {
+      "pass": true,
+      "changed": []
+    },
+    "C7_naming": {
+      "pass": true,
+      "required_prefix": "dhigh_",
+      "bad_names": [],
+      "n_new_geoms": 62
+    },
+    "C1_collision": {
+      "pass": true,
+      "bad": [],
+      "snapshot": {
+        "dhigh_deck_pad_x_neg": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.7,
+            0.005,
+            0.0001
+          ]
+        },
+        "dhigh_deck_pad_x_pos": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.7,
+            0.005,
+            0.0001
+          ]
+        },
+        "dhigh_deck_pad_y_neg": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.7,
+            0.005,
+            0.0001
+          ]
+        },
+        "dhigh_deck_pad_y_pos": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.7,
+            0.005,
+            0.0001
+          ]
+        },
+        "dhigh_deck_rib_neg_00": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.7,
+            0.005,
+            0.0001
+          ]
+        },
+        "dhigh_deck_rib_neg_01": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.7,
+            0.005,
+            0.0001
+          ]
+        },
+        "dhigh_deck_rib_neg_02": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.7,
+            0.005,
+            0.0001
+          ]
+        },
+        "dhigh_deck_rib_neg_03": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.7,
+            0.005,
+            0.0001
+          ]
+        },
+        "dhigh_deck_rib_neg_04": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.7,
+            0.005,
+            0.0001
+          ]
+        },
+        "dhigh_deck_rib_neg_05": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.7,
+            0.005,
+            0.0001
+          ]
+        },
+        "dhigh_deck_rib_pos_00": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.7,
+            0.005,
+            0.0001
+          ]
+        },
+        "dhigh_deck_rib_pos_01": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.7,
+            0.005,
+            0.0001
+          ]
+        },
+        "dhigh_deck_rib_pos_02": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.7,
+            0.005,
+            0.0001
+          ]
+        },
+        "dhigh_deck_rib_pos_03": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.7,
+            0.005,
+            0.0001
+          ]
+        },
+        "dhigh_deck_rib_pos_04": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.7,
+            0.005,
+            0.0001
+          ]
+        },
+        "dhigh_deck_rib_pos_05": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.7,
+            0.005,
+            0.0001
+          ]
+        },
+        "dhigh_fly_lip_bar": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.8,
+            0.005,
+            0.0001
+          ]
+        },
+        "dhigh_fly_side_neg": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.8,
+            0.005,
+            0.0001
+          ]
+        },
+        "dhigh_fly_side_pos": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.8,
+            0.005,
+            0.0001
+          ]
+        },
+        "dhigh_fly_sloperib_00": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.8,
+            0.005,
+            0.0001
+          ]
+        },
+        "dhigh_fly_sloperib_01": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.8,
+            0.005,
+            0.0001
+          ]
+        },
+        "dhigh_fly_sloperib_02": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.8,
+            0.005,
+            0.0001
+          ]
+        },
+        "dhigh_fly_threshold": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.8,
+            0.005,
+            0.0001
+          ]
+        },
+        "dhigh_rail_post_nn": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ]
+        },
+        "dhigh_rail_post_np": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ]
+        },
+        "dhigh_rail_post_pn": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ]
+        },
+        "dhigh_rail_post_pp": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ]
+        },
+        "dhigh_rail_x_neg": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ]
+        },
+        "dhigh_rail_x_pos": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ]
+        },
+        "dhigh_rail_y_neg": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ]
+        },
+        "dhigh_rail_y_pos": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ]
+        },
+        "dhigh_ramp_rib_neg_00": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.8,
+            0.005,
+            0.0001
+          ]
+        },
+        "dhigh_ramp_rib_neg_01": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.8,
+            0.005,
+            0.0001
+          ]
+        },
+        "dhigh_ramp_rib_neg_02": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.8,
+            0.005,
+            0.0001
+          ]
+        },
+        "dhigh_ramp_rib_neg_03": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.8,
+            0.005,
+            0.0001
+          ]
+        },
+        "dhigh_ramp_rib_neg_04": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.8,
+            0.005,
+            0.0001
+          ]
+        },
+        "dhigh_ramp_rib_pos_00": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.8,
+            0.005,
+            0.0001
+          ]
+        },
+        "dhigh_ramp_rib_pos_01": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.8,
+            0.005,
+            0.0001
+          ]
+        },
+        "dhigh_ramp_rib_pos_02": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.8,
+            0.005,
+            0.0001
+          ]
+        },
+        "dhigh_ramp_rib_pos_03": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.8,
+            0.005,
+            0.0001
+          ]
+        },
+        "dhigh_ramp_rib_pos_04": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.8,
+            0.005,
+            0.0001
+          ]
+        },
+        "dhigh_road_north_cap": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.85,
+            0.005,
+            0.0001
+          ]
+        },
+        "dhigh_trap_blue_flankrib_neg_00": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.7,
+            0.005,
+            0.0001
+          ]
+        },
+        "dhigh_trap_blue_flankrib_neg_01": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.7,
+            0.005,
+            0.0001
+          ]
+        },
+        "dhigh_trap_blue_flankrib_neg_02": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.7,
+            0.005,
+            0.0001
+          ]
+        },
+        "dhigh_trap_blue_flankrib_pos_00": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.7,
+            0.005,
+            0.0001
+          ]
+        },
+        "dhigh_trap_blue_flankrib_pos_01": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.7,
+            0.005,
+            0.0001
+          ]
+        },
+        "dhigh_trap_blue_flankrib_pos_02": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.7,
+            0.005,
+            0.0001
+          ]
+        },
+        "dhigh_trap_blue_topstrip_x_neg": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.7,
+            0.005,
+            0.0001
+          ]
+        },
+        "dhigh_trap_blue_topstrip_x_pos": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.7,
+            0.005,
+            0.0001
+          ]
+        },
+        "dhigh_trap_blue_topstrip_y_neg": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.7,
+            0.005,
+            0.0001
+          ]
+        },
+        "dhigh_trap_blue_topstrip_y_pos": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.7,
+            0.005,
+            0.0001
+          ]
+        },
+        "dhigh_trap_red_flankrib_neg_00": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.7,
+            0.005,
+            0.0001
+          ]
+        },
+        "dhigh_trap_red_flankrib_neg_01": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.7,
+            0.005,
+            0.0001
+          ]
+        },
+        "dhigh_trap_red_flankrib_neg_02": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.7,
+            0.005,
+            0.0001
+          ]
+        },
+        "dhigh_trap_red_flankrib_pos_00": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.7,
+            0.005,
+            0.0001
+          ]
+        },
+        "dhigh_trap_red_flankrib_pos_01": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.7,
+            0.005,
+            0.0001
+          ]
+        },
+        "dhigh_trap_red_flankrib_pos_02": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.7,
+            0.005,
+            0.0001
+          ]
+        },
+        "dhigh_trap_red_topstrip_x_neg": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.7,
+            0.005,
+            0.0001
+          ]
+        },
+        "dhigh_trap_red_topstrip_x_pos": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.7,
+            0.005,
+            0.0001
+          ]
+        },
+        "dhigh_trap_red_topstrip_y_neg": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.7,
+            0.005,
+            0.0001
+          ]
+        },
+        "dhigh_trap_red_topstrip_y_pos": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.7,
+            0.005,
+            0.0001
+          ]
+        }
+      }
+    },
+    "C2_envelope": {
+      "pass": true,
+      "envelope": {
+        "x": 14.17,
+        "y": 7.67,
+        "zmax": 4.0
+      },
+      "bad": []
+    },
+    "C3_support": {
+      "pass": false,
+      "floating": [
+        {
+          "geom": "dhigh_trap_blue_flankrib_neg_00",
+          "z_min": 0.0711
+        },
+        {
+          "geom": "dhigh_trap_blue_flankrib_neg_02",
+          "z_min": 0.3378
+        },
+        {
+          "geom": "dhigh_trap_blue_flankrib_pos_00",
+          "z_min": 0.3378
+        },
+        {
+          "geom": "dhigh_trap_blue_flankrib_pos_01",
+          "z_min": 0.2045
+        },
+        {
+          "geom": "dhigh_trap_blue_topstrip_y_neg",
+          "z_min": 0.4
+        },
+        {
+          "geom": "dhigh_trap_red_flankrib_neg_00",
+          "z_min": 0.0711
+        },
+        {
+          "geom": "dhigh_trap_red_flankrib_neg_01",
+          "z_min": 0.2045
+        },
+        {
+          "geom": "dhigh_trap_red_flankrib_pos_02",
+          "z_min": 0.0711
+        },
+        {
+          "geom": "dhigh_trap_red_topstrip_y_neg",
+          "z_min": 0.4
+        }
+      ]
+    },
+    "C4_keep_clear": {
+      "pass": true,
+      "zones": [
+        {
+          "name": "Z1_north_corridor",
+          "lo": [
+            -12.2,
+            6.55,
+            0.0
+          ],
+          "hi": [
+            12.2,
+            7.45,
+            0.6
+          ]
+        },
+        {
+          "name": "Z2_south_corridor",
+          "lo": [
+            -12.2,
+            -7.45,
+            0.0
+          ],
+          "hi": [
+            12.2,
+            -6.55,
+            0.6
+          ]
+        }
+      ],
+      "hits": []
+    },
+    "C5_no_overlap": {
+      "pass": false,
+      "overlaps": [
+        {
+          "a": "dhigh_deck_pad_x_neg",
+          "b": "dhigh_deck_pad_y_neg",
+          "penetration_m": 0.03,
+          "approximate": false
+        },
+        {
+          "a": "dhigh_deck_pad_x_neg",
+          "b": "dhigh_deck_pad_y_pos",
+          "penetration_m": 0.03,
+          "approximate": false
+        },
+        {
+          "a": "dhigh_deck_pad_x_pos",
+          "b": "dhigh_deck_pad_y_neg",
+          "penetration_m": 0.03,
+          "approximate": false
+        },
+        {
+          "a": "dhigh_deck_pad_x_pos",
+          "b": "dhigh_deck_pad_y_pos",
+          "penetration_m": 0.03,
+          "approximate": false
+        },
+        {
+          "a": "dhigh_deck_rib_neg_05",
+          "b": "dhigh_rail_post_nn",
+          "penetration_m": 0.012,
+          "approximate": false
+        },
+        {
+          "a": "dhigh_deck_rib_neg_05",
+          "b": "dhigh_rail_post_pn",
+          "penetration_m": 0.012,
+          "approximate": false
+        },
+        {
+          "a": "dhigh_deck_rib_pos_05",
+          "b": "dhigh_rail_post_np",
+          "penetration_m": 0.012,
+          "approximate": false
+        },
+        {
+          "a": "dhigh_deck_rib_pos_05",
+          "b": "dhigh_rail_post_pp",
+          "penetration_m": 0.012,
+          "approximate": false
+        },
+        {
+          "a": "dhigh_fly_lip_bar",
+          "b": "flyramp_body",
+          "penetration_m": 0.0432,
+          "approximate": false
+        },
+        {
+          "a": "dhigh_fly_side_neg",
+          "b": "central_ramp_pos",
+          "penetration_m": 0.2041,
+          "approximate": false
+        },
+        {
+          "a": "dhigh_fly_side_neg",
+          "b": "flyramp_body",
+          "penetration_m": 0.03,
+          "approximate": false
+        },
+        {
+          "a": "dhigh_fly_side_pos",
+          "b": "flyramp_body",
+          "penetration_m": 0.03,
+          "approximate": false
+        },
+        {
+          "a": "dhigh_fly_sloperib_01",
+          "b": "flyramp_body",
+          "penetration_m": 0.0273,
+          "approximate": false
+        },
+        {
+          "a": "dhigh_fly_sloperib_02",
+          "b": "flyramp_body",
+          "penetration_m": 0.149,
+          "approximate": false
+        },
+        {
+          "a": "dhigh_fly_threshold",
+          "b": "central_ramp_pos",
+          "penetration_m": 0.002,
+          "approximate": false
+        },
+        {
+          "a": "dhigh_fly_threshold",
+          "b": "flyramp_body",
+          "penetration_m": 0.0354,
+          "approximate": false
+        },
+        {
+          "a": "dhigh_rail_post_nn",
+          "b": "dhigh_rail_x_neg",
+          "penetration_m": 0.03,
+          "approximate": false
+        },
+        {
+          "a": "dhigh_rail_post_nn",
+          "b": "dhigh_rail_y_neg",
+          "penetration_m": 0.03,
+          "approximate": false
+        },
+        {
+          "a": "dhigh_rail_post_np",
+          "b": "dhigh_rail_x_pos",
+          "penetration_m": 0.03,
+          "approximate": false
+        },
+        {
+          "a": "dhigh_rail_post_np",
+          "b": "dhigh_rail_y_neg",
+          "penetration_m": 0.03,
+          "approximate": false
+        },
+        {
+          "a": "dhigh_rail_post_pn",
+          "b": "dhigh_rail_x_neg",
+          "penetration_m": 0.03,
+          "approximate": false
+        },
+        {
+          "a": "dhigh_rail_post_pn",
+          "b": "dhigh_rail_y_pos",
+          "penetration_m": 0.03,
+          "approximate": false
+        },
+        {
+          "a": "dhigh_rail_post_pp",
+          "b": "dhigh_rail_x_pos",
+          "penetration_m": 0.03,
+          "approximate": false
+        },
+        {
+          "a": "dhigh_rail_post_pp",
+          "b": "dhigh_rail_y_pos",
+          "penetration_m": 0.03,
+          "approximate": false
+        },
+        {
+          "a": "dhigh_rail_x_neg",
+          "b": "dhigh_rail_y_neg",
+          "penetration_m": 0.025,
+          "approximate": false
+        },
+        {
+          "a": "dhigh_rail_x_neg",
+          "b": "dhigh_rail_y_pos",
+          "penetration_m": 0.025,
+          "approximate": false
+        },
+        {
+          "a": "dhigh_rail_x_pos",
+          "b": "dhigh_rail_y_neg",
+          "penetration_m": 0.025,
+          "approximate": false
+        },
+        {
+          "a": "dhigh_rail_x_pos",
+          "b": "dhigh_rail_y_pos",
+          "penetration_m": 0.025,
+          "approximate": false
+        },
+        {
+          "a": "dhigh_ramp_rib_pos_03",
+          "b": "flyramp_body",
+          "penetration_m": 0.1757,
+          "approximate": false
+        },
+        {
+          "a": "dhigh_ramp_rib_pos_04",
+          "b": "flyramp_body",
+          "penetration_m": 0.0957,
+          "approximate": false
+        },
+        {
+          "a": "dhigh_road_north_cap",
+          "b": "road_bump_00",
+          "penetration_m": 0.01,
+          "approximate": false
+        },
+        {
+          "a": "dhigh_road_north_cap",
+          "b": "road_bump_01",
+          "penetration_m": 0.01,
+          "approximate": false
+        },
+        {
+          "a": "dhigh_road_north_cap",
+          "b": "road_bump_02",
+          "penetration_m": 0.01,
+          "approximate": false
+        },
+        {
+          "a": "dhigh_road_north_cap",
+          "b": "road_bump_03",
+          "penetration_m": 0.01,
+          "approximate": false
+        },
+        {
+          "a": "dhigh_road_north_cap",
+          "b": "road_bump_04",
+          "penetration_m": 0.01,
+          "approximate": false
+        },
+        {
+          "a": "dhigh_road_north_cap",
+          "b": "road_bump_05",
+          "penetration_m": 0.01,
+          "approximate": false
+        },
+        {
+          "a": "dhigh_trap_blue_flankrib_pos_02",
+          "b": "fort_blue_ramp_neg",
+          "penetration_m": 0.0939,
+          "approximate": false
+        }
+      ],
+      "declared_surface_mounts": []
+    },
+    "C6_narrow_gap": {
+      "pass": false,
+      "fail_pairs": [
+        {
+          "a": "dhigh_deck_pad_x_neg",
+          "b": "dhigh_deck_rib_neg_05",
+          "gap_m": 0.07,
+          "approximate": false
+        },
+        {
+          "a": "dhigh_deck_pad_x_neg",
+          "b": "dhigh_rail_post_nn",
+          "gap_m": 0.065,
+          "approximate": false
+        },
+        {
+          "a": "dhigh_deck_pad_x_neg",
+          "b": "dhigh_rail_post_pn",
+          "gap_m": 0.065,
+          "approximate": false
+        },
+        {
+          "a": "dhigh_deck_pad_x_neg",
+          "b": "dhigh_rail_x_neg",
+          "gap_m": 0.2309,
+          "approximate": false
+        },
+        {
+          "a": "dhigh_deck_pad_x_neg",
+          "b": "dhigh_rail_y_neg",
+          "gap_m": 0.2396,
+          "approximate": false
+        },
+        {
+          "a": "dhigh_deck_pad_x_neg",
+          "b": "dhigh_rail_y_pos",
+          "gap_m": 0.2396,
+          "approximate": false
+        },
+        {
+          "a": "dhigh_deck_pad_x_neg",
+          "b": "dhigh_ramp_rib_neg_04",
+          "gap_m": 0.1985,
+          "approximate": false
+        },
+        {
+          "a": "dhigh_deck_pad_x_pos",
+          "b": "dhigh_deck_rib_pos_05",
+          "gap_m": 0.07,
+          "approximate": false
+        },
+        {
+          "a": "dhigh_deck_pad_x_pos",
+          "b": "dhigh_rail_post_np",
+          "gap_m": 0.065,
+          "approximate": false
+        },
+        {
+          "a": "dhigh_deck_pad_x_pos",
+          "b": "dhigh_rail_post_pp",
+          "gap_m": 0.065,
+          "approximate": false
+        },
+        {
+          "a": "dhigh_deck_pad_x_pos",
+          "b": "dhigh_rail_x_pos",
+          "gap_m": 0.2309,
+          "approximate": false
+        },
+        {
+          "a": "dhigh_deck_pad_x_pos",
+          "b": "dhigh_rail_y_neg",
+          "gap_m": 0.2396,
+          "approximate": false
+        },
+        {
+          "a": "dhigh_deck_pad_x_pos",
+          "b": "dhigh_rail_y_pos",
+          "gap_m": 0.2396,
+          "approximate": false
+        },
+        {
+          "a": "dhigh_deck_pad_x_pos",
+          "b": "dhigh_ramp_rib_pos_00",
+          "gap_m": 0.1985,
+          "approximate": false
+        },
+        {
+          "a": "dhigh_deck_pad_y_neg",
+          "b": "dhigh_deck_rib_neg_00",
+          "gap_m": 0.095,
+          "approximate": false
+        },
+        {
+          "a": "dhigh_deck_pad_y_neg",
+          "b": "dhigh_deck_rib_neg_01",
+          "gap_m": 0.095,
+          "approximate": false
+        },
+        {
+          "a": "dhigh_deck_pad_y_neg",
+          "b": "dhigh_deck_rib_neg_02",
+          "gap_m": 0.095,
+          "approximate": false
+        },
+        {
+          "a": "dhigh_deck_pad_y_neg",
+          "b": "dhigh_deck_rib_neg_03",
+          "gap_m": 0.095,
+          "approximate": false
+        },
+        {
+          "a": "dhigh_deck_pad_y_neg",
+          "b": "dhigh_deck_rib_neg_04",
+          "gap_m": 0.095,
+          "approximate": false
+        },
+        {
+          "a": "dhigh_deck_pad_y_neg",
+          "b": "dhigh_deck_rib_neg_05",
+          "gap_m": 0.095,
+          "approximate": false
+        },
+        {
+          "a": "dhigh_deck_pad_y_neg",
+          "b": "dhigh_deck_rib_pos_00",
+          "gap_m": 0.095,
+          "approximate": false
+        },
+        {
+          "a": "dhigh_deck_pad_y_neg",
+          "b": "dhigh_deck_rib_pos_01",
+          "gap_m": 0.095,
+          "approximate": false
+        },
+        {
+          "a": "dhigh_deck_pad_y_neg",
+          "b": "dhigh_deck_rib_pos_02",
+          "gap_m": 0.095,
+          "approximate": false
+        },
+        {
+          "a": "dhigh_deck_pad_y_neg",
+          "b": "dhigh_deck_rib_pos_03",
+          "gap_m": 0.095,
+          "approximate": false
+        },
+        {
+          "a": "dhigh_deck_pad_y_neg",
+          "b": "dhigh_deck_rib_pos_04",
+          "gap_m": 0.095,
+          "approximate": false
+        },
+        {
+          "a": "dhigh_deck_pad_y_neg",
+          "b": "dhigh_deck_rib_pos_05",
+          "gap_m": 0.095,
+          "approximate": false
+        },
+        {
+          "a": "dhigh_deck_pad_y_neg",
+          "b": "dhigh_rail_post_nn",
+          "gap_m": 0.065,
+          "approximate": false
+        },
+        {
+          "a": "dhigh_deck_pad_y_neg",
+          "b": "dhigh_rail_post_np",
+          "gap_m": 0.065,
+          "approximate": false
+        },
+        {
+          "a": "dhigh_deck_pad_y_neg",
+          "b": "dhigh_rail_x_neg",
+          "gap_m": 0.2396,
+          "approximate": false
+        },
+        {
+          "a": "dhigh_deck_pad_y_neg",
+          "b": "dhigh_rail_x_pos",
+          "gap_m": 0.2396,
+          "approximate": false
+        },
+        {
+          "a": "dhigh_deck_pad_y_neg",
+          "b": "dhigh_rail_y_neg",
+          "gap_m": 0.2309,
+          "approximate": false
+        },
+        {
+          "a": "dhigh_deck_pad_y_pos",
+          "b": "dhigh_deck_rib_neg_00",
+          "gap_m": 0.095,
+          "approximate": false
+        },
+        {
+          "a": "dhigh_deck_pad_y_pos",
+          "b": "dhigh_deck_rib_neg_01",
+          "gap_m": 0.095,
+          "approximate": false
+        },
+        {
+          "a": "dhigh_deck_pad_y_pos",
+          "b": "dhigh_deck_rib_neg_02",
+          "gap_m": 0.095,
+          "approximate": false
+        },
+        {
+          "a": "dhigh_deck_pad_y_pos",
+          "b": "dhigh_deck_rib_neg_03",
+          "gap_m": 0.095,
+          "approximate": false
+        },
+        {
+          "a": "dhigh_deck_pad_y_pos",
+          "b": "dhigh_deck_rib_neg_04",
+          "gap_m": 0.095,
+          "approximate": false
+        },
+        {
+          "a": "dhigh_deck_pad_y_pos",
+          "b": "dhigh_deck_rib_neg_05",
+          "gap_m": 0.095,
+          "approximate": false
+        },
+        {
+          "a": "dhigh_deck_pad_y_pos",
+          "b": "dhigh_deck_rib_pos_00",
+          "gap_m": 0.095,
+          "approximate": false
+        },
+        {
+          "a": "dhigh_deck_pad_y_pos",
+          "b": "dhigh_deck_rib_pos_01",
+          "gap_m": 0.095,
+          "approximate": false
+        },
+        {
+          "a": "dhigh_deck_pad_y_pos",
+          "b": "dhigh_deck_rib_pos_02",
+          "gap_m": 0.095,
+          "approximate": false
+        },
+        {
+          "a": "dhigh_deck_pad_y_pos",
+          "b": "dhigh_deck_rib_pos_03",
+          "gap_m": 0.095,
+          "approximate": false
+        },
+        {
+          "a": "dhigh_deck_pad_y_pos",
+          "b": "dhigh_deck_rib_pos_04",
+          "gap_m": 0.095,
+          "approximate": false
+        },
+        {
+          "a": "dhigh_deck_pad_y_pos",
+          "b": "dhigh_deck_rib_pos_05",
+          "gap_m": 0.095,
+          "approximate": false
+        },
+        {
+          "a": "dhigh_deck_pad_y_pos",
+          "b": "dhigh_rail_post_pn",
+          "gap_m": 0.065,
+          "approximate": false
+        },
+        {
+          "a": "dhigh_deck_pad_y_pos",
+          "b": "dhigh_rail_post_pp",
+          "gap_m": 0.065,
+          "approximate": false
+        },
+        {
+          "a": "dhigh_deck_pad_y_pos",
+          "b": "dhigh_rail_x_neg",
+          "gap_m": 0.2396,
+          "approximate": false
+        },
+        {
+          "a": "dhigh_deck_pad_y_pos",
+          "b": "dhigh_rail_x_pos",
+          "gap_m": 0.2396,
+          "approximate": false
+        },
+        {
+          "a": "dhigh_deck_pad_y_pos",
+          "b": "dhigh_rail_y_pos",
+          "gap_m": 0.2309,
+          "approximate": false
+        },
+        {
+          "a": "dhigh_deck_rib_neg_00",
+          "b": "resisland_body",
+          "gap_m": 0.125,
+          "approximate": false
+        },
+        {
+          "a": "dhigh_deck_rib_neg_00",
+          "b": "dhigh_rail_y_neg",
+          "gap_m": 0.238,
+          "approximate": false
+        },
+        {
+          "a": "dhigh_deck_rib_neg_00",
+          "b": "dhigh_rail_y_pos",
+          "gap_m": 0.238,
+          "approximate": false
+        },
+        {
+          "a": "dhigh_deck_rib_neg_01",
+          "b": "dhigh_rail_y_neg",
+          "gap_m": 0.238,
+          "approximate": false
+        },
+        {
+          "a": "dhigh_deck_rib_neg_01",
+          "b": "dhigh_rail_y_pos",
+          "gap_m": 0.238,
+          "approximate": false
+        },
+        {
+          "a": "dhigh_deck_rib_neg_02",
+          "b": "dhigh_rail_y_neg",
+          "gap_m": 0.238,
+          "approximate": false
+        },
+        {
+          "a": "dhigh_deck_rib_neg_02",
+          "b": "dhigh_rail_y_pos",
+          "gap_m": 0.238,
+          "approximate": false
+        },
+        {
+          "a": "dhigh_deck_rib_neg_03",
+          "b": "dhigh_rail_y_neg",
+          "gap_m": 0.238,
+          "approximate": false
+        },
+        {
+          "a": "dhigh_deck_rib_neg_03",
+          "b": "dhigh_rail_y_pos",
+          "gap_m": 0.238,
+          "approximate": false
+        },
+        {
+          "a": "dhigh_deck_rib_neg_04",
+          "b": "dhigh_rail_y_neg",
+          "gap_m": 0.238,
+          "approximate": false
+        },
+        {
+          "a": "dhigh_deck_rib_neg_04",
+          "b": "dhigh_rail_y_pos",
+          "gap_m": 0.238,
+          "approximate": false
+        },
+        {
+          "a": "dhigh_deck_rib_neg_05",
+          "b": "central_ramp_neg",
+          "gap_m": 0.1376,
+          "approximate": false
+        },
+        {
+          "a": "dhigh_deck_rib_neg_05",
+          "b": "dhigh_rail_x_neg",
+          "gap_m": 0.238,
+          "approximate": false
+        },
+        {
+          "a": "dhigh_deck_rib_neg_05",
+          "b": "dhigh_rail_y_neg",
+          "gap_m": 0.238,
+          "approximate": false
+        },
+        {
+          "a": "dhigh_deck_rib_neg_05",
+          "b": "dhigh_rail_y_pos",
+          "gap_m": 0.238,
+          "approximate": false
+        },
+        {
+          "a": "dhigh_deck_rib_pos_00",
+          "b": "resisland_body",
+          "gap_m": 0.125,
+          "approximate": false
+        },
+        {
+          "a": "dhigh_deck_rib_pos_00",
+          "b": "dhigh_rail_y_neg",
+          "gap_m": 0.238,
+          "approximate": false
+        },
+        {
+          "a": "dhigh_deck_rib_pos_00",
+          "b": "dhigh_rail_y_pos",
+          "gap_m": 0.238,
+          "approximate": false
+        },
+        {
+          "a": "dhigh_deck_rib_pos_01",
+          "b": "dhigh_rail_y_neg",
+          "gap_m": 0.238,
+          "approximate": false
+        },
+        {
+          "a": "dhigh_deck_rib_pos_01",
+          "b": "dhigh_rail_y_pos",
+          "gap_m": 0.238,
+          "approximate": false
+        },
+        {
+          "a": "dhigh_deck_rib_pos_02",
+          "b": "dhigh_rail_y_neg",
+          "gap_m": 0.238,
+          "approximate": false
+        },
+        {
+          "a": "dhigh_deck_rib_pos_02",
+          "b": "dhigh_rail_y_pos",
+          "gap_m": 0.238,
+          "approximate": false
+        },
+        {
+          "a": "dhigh_deck_rib_pos_03",
+          "b": "dhigh_rail_y_neg",
+          "gap_m": 0.238,
+          "approximate": false
+        },
+        {
+          "a": "dhigh_deck_rib_pos_03",
+          "b": "dhigh_rail_y_pos",
+          "gap_m": 0.238,
+          "approximate": false
+        },
+        {
+          "a": "dhigh_deck_rib_pos_04",
+          "b": "dhigh_rail_y_neg",
+          "gap_m": 0.238,
+          "approximate": false
+        },
+        {
+          "a": "dhigh_deck_rib_pos_04",
+          "b": "dhigh_rail_y_pos",
+          "gap_m": 0.238,
+          "approximate": false
+        },
+        {
+          "a": "dhigh_deck_rib_pos_05",
+          "b": "central_ramp_pos",
+          "gap_m": 0.1376,
+          "approximate": false
+        },
+        {
+          "a": "dhigh_deck_rib_pos_05",
+          "b": "dhigh_rail_x_pos",
+          "gap_m": 0.238,
+          "approximate": false
+        },
+        {
+          "a": "dhigh_deck_rib_pos_05",
+          "b": "dhigh_rail_y_neg",
+          "gap_m": 0.238,
+          "approximate": false
+        },
+        {
+          "a": "dhigh_deck_rib_pos_05",
+          "b": "dhigh_rail_y_pos",
+          "gap_m": 0.238,
+          "approximate": false
+        },
+        {
+          "a": "dhigh_fly_lip_bar",
+          "b": "central_ramp_pos",
+          "gap_m": 0.1848,
+          "approximate": false
+        },
+        {
+          "a": "dhigh_fly_lip_bar",
+          "b": "dhigh_fly_sloperib_01",
+          "gap_m": 0.2763,
+          "approximate": false
+        },
+        {
+          "a": "dhigh_fly_lip_bar",
+          "b": "dhigh_fly_sloperib_02",
+          "gap_m": 0.1449,
+          "approximate": false
+        },
+        {
+          "a": "dhigh_fly_lip_bar",
+          "b": "dhigh_ramp_rib_pos_02",
+          "gap_m": 0.2258,
+          "approximate": false
+        },
+        {
+          "a": "dhigh_fly_side_neg",
+          "b": "dhigh_ramp_rib_pos_02",
+          "gap_m": 0.1443,
+          "approximate": false
+        },
+        {
+          "a": "dhigh_fly_side_neg",
+          "b": "dhigh_ramp_rib_pos_03",
+          "gap_m": 0.2059,
+          "approximate": false
+        },
+        {
+          "a": "dhigh_fly_side_pos",
+          "b": "central_ramp_pos",
+          "gap_m": 0.207,
+          "approximate": false
+        },
+        {
+          "a": "dhigh_fly_sloperib_00",
+          "b": "central_ramp_pos",
+          "gap_m": 0.1592,
+          "approximate": false
+        },
+        {
+          "a": "dhigh_fly_sloperib_00",
+          "b": "flyramp_body",
+          "gap_m": 0.0943,
+          "approximate": false
+        },
+        {
+          "a": "dhigh_fly_sloperib_00",
+          "b": "dhigh_fly_sloperib_01",
+          "gap_m": 0.1785,
+          "approximate": false
+        },
+        {
+          "a": "dhigh_fly_sloperib_00",
+          "b": "dhigh_fly_threshold",
+          "gap_m": 0.1788,
+          "approximate": false
+        },
+        {
+          "a": "dhigh_fly_sloperib_00",
+          "b": "dhigh_ramp_rib_pos_02",
+          "gap_m": 0.2102,
+          "approximate": false
+        },
+        {
+          "a": "dhigh_fly_sloperib_01",
+          "b": "central_ramp_pos",
+          "gap_m": 0.097,
+          "approximate": false
+        },
+        {
+          "a": "dhigh_fly_sloperib_01",
+          "b": "dhigh_fly_sloperib_02",
+          "gap_m": 0.1785,
+          "approximate": false
+        },
+        {
+          "a": "dhigh_fly_sloperib_01",
+          "b": "dhigh_ramp_rib_pos_02",
+          "gap_m": 0.1825,
+          "approximate": false
+        },
+        {
+          "a": "dhigh_fly_sloperib_01",
+          "b": "dhigh_ramp_rib_pos_03",
+          "gap_m": 0.125,
+          "approximate": false
+        },
+        {
+          "a": "dhigh_fly_sloperib_02",
+          "b": "central_ramp_pos",
+          "gap_m": 0.0346,
+          "approximate": false
+        },
+        {
+          "a": "dhigh_fly_sloperib_02",
+          "b": "dhigh_ramp_rib_pos_02",
+          "gap_m": 0.1743,
+          "approximate": false
+        },
+        {
+          "a": "dhigh_fly_sloperib_02",
+          "b": "dhigh_ramp_rib_pos_03",
+          "gap_m": 0.0616,
+          "approximate": false
+        },
+        {
+          "a": "dhigh_fly_threshold",
+          "b": "dhigh_ramp_rib_pos_02",
+          "gap_m": 0.1781,
+          "approximate": false
+        },
+        {
+          "a": "dhigh_fly_threshold",
+          "b": "dhigh_ramp_rib_pos_03",
+          "gap_m": 0.0243,
+          "approximate": false
+        },
+        {
+          "a": "dhigh_rail_x_neg",
+          "b": "central_platform",
+          "gap_m": 0.25,
+          "approximate": false
+        },
+        {
+          "a": "dhigh_rail_x_neg",
+          "b": "central_ramp_neg",
+          "gap_m": 0.257,
+          "approximate": false
+        },
+        {
+          "a": "dhigh_rail_x_pos",
+          "b": "central_platform",
+          "gap_m": 0.25,
+          "approximate": false
+        },
+        {
+          "a": "dhigh_rail_x_pos",
+          "b": "central_ramp_pos",
+          "gap_m": 0.257,
+          "approximate": false
+        },
+        {
+          "a": "dhigh_rail_y_neg",
+          "b": "central_platform",
+          "gap_m": 0.25,
+          "approximate": false
+        },
+        {
+          "a": "dhigh_rail_y_pos",
+          "b": "central_platform",
+          "gap_m": 0.25,
+          "approximate": false
+        },
+        {
+          "a": "dhigh_ramp_rib_neg_04",
+          "b": "central_platform",
+          "gap_m": 0.1986,
+          "approximate": false
+        },
+        {
+          "a": "dhigh_ramp_rib_pos_00",
+          "b": "central_platform",
+          "gap_m": 0.1986,
+          "approximate": false
+        },
+        {
+          "a": "dhigh_ramp_rib_pos_02",
+          "b": "flyramp_body",
+          "gap_m": 0.1443,
+          "approximate": false
+        },
+        {
+          "a": "dhigh_trap_blue_flankrib_neg_02",
+          "b": "trap_blue_frustum",
+          "gap_m": 0.012,
+          "approximate": false
+        },
+        {
+          "a": "dhigh_trap_blue_flankrib_neg_02",
+          "b": "dhigh_trap_blue_topstrip_x_neg",
+          "gap_m": 0.1754,
+          "approximate": false
+        },
+        {
+          "a": "dhigh_trap_blue_flankrib_neg_02",
+          "b": "dhigh_trap_blue_topstrip_y_pos",
+          "gap_m": 0.1949,
+          "approximate": false
+        },
+        {
+          "a": "dhigh_trap_blue_flankrib_pos_00",
+          "b": "trap_blue_frustum",
+          "gap_m": 0.012,
+          "approximate": false
+        },
+        {
+          "a": "dhigh_trap_blue_flankrib_pos_00",
+          "b": "dhigh_trap_blue_topstrip_x_pos",
+          "gap_m": 0.1754,
+          "approximate": false
+        },
+        {
+          "a": "dhigh_trap_blue_flankrib_pos_00",
+          "b": "dhigh_trap_blue_topstrip_y_pos",
+          "gap_m": 0.1949,
+          "approximate": false
+        },
+        {
+          "a": "dhigh_trap_blue_flankrib_pos_01",
+          "b": "fort_blue_ramp_neg",
+          "gap_m": 0.1743,
+          "approximate": false
+        },
+        {
+          "a": "dhigh_trap_blue_flankrib_pos_01",
+          "b": "trap_blue_frustum",
+          "gap_m": 0.012,
+          "approximate": false
+        },
+        {
+          "a": "dhigh_trap_blue_topstrip_x_neg",
+          "b": "dhigh_trap_blue_topstrip_x_pos",
+          "gap_m": 0.222,
+          "approximate": false
+        },
+        {
+          "a": "dhigh_trap_red_flankrib_neg_01",
+          "b": "trap_red_frustum",
+          "gap_m": 0.012,
+          "approximate": false
+        },
+        {
+          "a": "dhigh_trap_red_flankrib_neg_02",
+          "b": "trap_red_frustum",
+          "gap_m": 0.012,
+          "approximate": false
+        },
+        {
+          "a": "dhigh_trap_red_flankrib_neg_02",
+          "b": "dhigh_trap_red_topstrip_x_neg",
+          "gap_m": 0.1754,
+          "approximate": false
+        },
+        {
+          "a": "dhigh_trap_red_flankrib_neg_02",
+          "b": "dhigh_trap_red_topstrip_y_pos",
+          "gap_m": 0.1949,
+          "approximate": false
+        },
+        {
+          "a": "dhigh_trap_red_flankrib_pos_00",
+          "b": "dhigh_trap_red_topstrip_x_pos",
+          "gap_m": 0.1754,
+          "approximate": false
+        },
+        {
+          "a": "dhigh_trap_red_flankrib_pos_00",
+          "b": "dhigh_trap_red_topstrip_y_pos",
+          "gap_m": 0.1949,
+          "approximate": false
+        },
+        {
+          "a": "dhigh_trap_red_topstrip_x_neg",
+          "b": "dhigh_trap_red_topstrip_x_pos",
+          "gap_m": 0.222,
+          "approximate": false
+        }
+      ],
+      "warn_pairs": [
+        {
+          "a": "dhigh_deck_rib_neg_05",
+          "b": "dhigh_ramp_rib_neg_04",
+          "gap_m": 0.3385,
+          "approximate": false
+        },
+        {
+          "a": "dhigh_deck_rib_pos_05",
+          "b": "dhigh_ramp_rib_pos_00",
+          "gap_m": 0.3385,
+          "approximate": false
+        },
+        {
+          "a": "dhigh_fly_lip_bar",
+          "b": "dhigh_ramp_rib_pos_04",
+          "gap_m": 0.2943,
+          "approximate": false
+        },
+        {
+          "a": "dhigh_fly_sloperib_00",
+          "b": "dhigh_fly_sloperib_02",
+          "gap_m": 0.3948,
+          "approximate": false
+        },
+        {
+          "a": "dhigh_fly_sloperib_00",
+          "b": "dhigh_ramp_rib_pos_04",
+          "gap_m": 0.2683,
+          "approximate": false
+        },
+        {
+          "a": "dhigh_fly_sloperib_01",
+          "b": "dhigh_fly_threshold",
+          "gap_m": 0.3116,
+          "approximate": false
+        },
+        {
+          "a": "dhigh_fly_sloperib_01",
+          "b": "dhigh_ramp_rib_pos_04",
+          "gap_m": 0.205,
+          "approximate": false
+        },
+        {
+          "a": "dhigh_fly_sloperib_02",
+          "b": "dhigh_ramp_rib_pos_04",
+          "gap_m": 0.1416,
+          "approximate": false
+        },
+        {
+          "a": "dhigh_fly_threshold",
+          "b": "dhigh_ramp_rib_pos_04",
+          "gap_m": 0.1043,
+          "approximate": false
+        },
+        {
+          "a": "dhigh_ramp_rib_neg_00",
+          "b": "road_bump_00",
+          "gap_m": 0.0637,
+          "approximate": false
+        },
+        {
+          "a": "dhigh_ramp_rib_neg_00",
+          "b": "road_bump_01",
+          "gap_m": 0.0637,
+          "approximate": false
+        },
+        {
+          "a": "dhigh_ramp_rib_neg_00",
+          "b": "road_bump_04",
+          "gap_m": 0.0637,
+          "approximate": false
+        },
+        {
+          "a": "dhigh_ramp_rib_neg_00",
+          "b": "road_bump_05",
+          "gap_m": 0.0637,
+          "approximate": false
+        },
+        {
+          "a": "dhigh_ramp_rib_neg_00",
+          "b": "dhigh_ramp_rib_neg_01",
+          "gap_m": 0.389,
+          "approximate": false
+        },
+        {
+          "a": "dhigh_ramp_rib_neg_01",
+          "b": "road_bump_00",
+          "gap_m": 0.1437,
+          "approximate": false
+        },
+        {
+          "a": "dhigh_ramp_rib_neg_01",
+          "b": "road_bump_01",
+          "gap_m": 0.1437,
+          "approximate": false
+        },
+        {
+          "a": "dhigh_ramp_rib_neg_01",
+          "b": "road_bump_02",
+          "gap_m": 0.1437,
+          "approximate": false
+        },
+        {
+          "a": "dhigh_ramp_rib_neg_01",
+          "b": "road_bump_03",
+          "gap_m": 0.1437,
+          "approximate": false
+        },
+        {
+          "a": "dhigh_ramp_rib_neg_01",
+          "b": "road_bump_04",
+          "gap_m": 0.1437,
+          "approximate": false
+        },
+        {
+          "a": "dhigh_ramp_rib_neg_01",
+          "b": "road_bump_05",
+          "gap_m": 0.1437,
+          "approximate": false
+        },
+        {
+          "a": "dhigh_ramp_rib_neg_01",
+          "b": "dhigh_ramp_rib_neg_02",
+          "gap_m": 0.389,
+          "approximate": false
+        },
+        {
+          "a": "dhigh_ramp_rib_neg_02",
+          "b": "road_bump_00",
+          "gap_m": 0.2237,
+          "approximate": false
+        },
+        {
+          "a": "dhigh_ramp_rib_neg_02",
+          "b": "road_bump_01",
+          "gap_m": 0.2237,
+          "approximate": false
+        },
+        {
+          "a": "dhigh_ramp_rib_neg_02",
+          "b": "road_bump_02",
+          "gap_m": 0.2237,
+          "approximate": false
+        },
+        {
+          "a": "dhigh_ramp_rib_neg_02",
+          "b": "road_bump_03",
+          "gap_m": 0.2237,
+          "approximate": false
+        },
+        {
+          "a": "dhigh_ramp_rib_neg_02",
+          "b": "road_bump_04",
+          "gap_m": 0.2237,
+          "approximate": false
+        },
+        {
+          "a": "dhigh_ramp_rib_neg_02",
+          "b": "road_bump_05",
+          "gap_m": 0.2237,
+          "approximate": false
+        },
+        {
+          "a": "dhigh_ramp_rib_neg_02",
+          "b": "dhigh_ramp_rib_neg_03",
+          "gap_m": 0.389,
+          "approximate": false
+        },
+        {
+          "a": "dhigh_ramp_rib_neg_03",
+          "b": "road_bump_00",
+          "gap_m": 0.3037,
+          "approximate": false
+        },
+        {
+          "a": "dhigh_ramp_rib_neg_03",
+          "b": "road_bump_01",
+          "gap_m": 0.3037,
+          "approximate": false
+        },
+        {
+          "a": "dhigh_ramp_rib_neg_03",
+          "b": "road_bump_02",
+          "gap_m": 0.3037,
+          "approximate": false
+        },
+        {
+          "a": "dhigh_ramp_rib_neg_03",
+          "b": "road_bump_03",
+          "gap_m": 0.3037,
+          "approximate": false
+        },
+        {
+          "a": "dhigh_ramp_rib_neg_03",
+          "b": "road_bump_04",
+          "gap_m": 0.3037,
+          "approximate": false
+        },
+        {
+          "a": "dhigh_ramp_rib_neg_03",
+          "b": "road_bump_05",
+          "gap_m": 0.3037,
+          "approximate": false
+        },
+        {
+          "a": "dhigh_ramp_rib_neg_03",
+          "b": "dhigh_ramp_rib_neg_04",
+          "gap_m": 0.389,
+          "approximate": false
+        },
+        {
+          "a": "dhigh_ramp_rib_neg_04",
+          "b": "road_bump_00",
+          "gap_m": 0.3837,
+          "approximate": false
+        },
+        {
+          "a": "dhigh_ramp_rib_neg_04",
+          "b": "road_bump_01",
+          "gap_m": 0.3837,
+          "approximate": false
+        },
+        {
+          "a": "dhigh_ramp_rib_neg_04",
+          "b": "road_bump_02",
+          "gap_m": 0.3837,
+          "approximate": false
+        },
+        {
+          "a": "dhigh_ramp_rib_neg_04",
+          "b": "road_bump_03",
+          "gap_m": 0.3837,
+          "approximate": false
+        },
+        {
+          "a": "dhigh_ramp_rib_neg_04",
+          "b": "road_bump_04",
+          "gap_m": 0.3837,
+          "approximate": false
+        },
+        {
+          "a": "dhigh_ramp_rib_neg_04",
+          "b": "road_bump_05",
+          "gap_m": 0.3837,
+          "approximate": false
+        },
+        {
+          "a": "dhigh_ramp_rib_neg_04",
+          "b": "dhigh_road_north_cap",
+          "gap_m": 0.389,
+          "approximate": false
+        },
+        {
+          "a": "dhigh_ramp_rib_pos_00",
+          "b": "dhigh_ramp_rib_pos_01",
+          "gap_m": 0.389,
+          "approximate": false
+        },
+        {
+          "a": "dhigh_ramp_rib_pos_01",
+          "b": "dhigh_ramp_rib_pos_02",
+          "gap_m": 0.389,
+          "approximate": false
+        },
+        {
+          "a": "dhigh_ramp_rib_pos_02",
+          "b": "dhigh_ramp_rib_pos_03",
+          "gap_m": 0.389,
+          "approximate": false
+        },
+        {
+          "a": "dhigh_ramp_rib_pos_03",
+          "b": "dhigh_ramp_rib_pos_04",
+          "gap_m": 0.389,
+          "approximate": false
+        },
+        {
+          "a": "dhigh_road_north_cap",
+          "b": "central_platform",
+          "gap_m": 0.15,
+          "approximate": false
+        },
+        {
+          "a": "dhigh_road_north_cap",
+          "b": "central_ramp_neg",
+          "gap_m": 0.3088,
+          "approximate": false
+        },
+        {
+          "a": "dhigh_trap_blue_flankrib_neg_00",
+          "b": "trap_blue_frustum",
+          "gap_m": 0.0119,
+          "approximate": false
+        },
+        {
+          "a": "dhigh_trap_blue_flankrib_neg_00",
+          "b": "dhigh_trap_blue_flankrib_neg_01",
+          "gap_m": 0.3498,
+          "approximate": false
+        },
+        {
+          "a": "dhigh_trap_blue_flankrib_neg_01",
+          "b": "dhigh_trap_blue_flankrib_neg_02",
+          "gap_m": 0.3498,
+          "approximate": false
+        },
+        {
+          "a": "dhigh_trap_blue_flankrib_pos_00",
+          "b": "dhigh_trap_blue_flankrib_pos_01",
+          "gap_m": 0.3498,
+          "approximate": false
+        },
+        {
+          "a": "dhigh_trap_blue_flankrib_pos_01",
+          "b": "dhigh_trap_blue_flankrib_pos_02",
+          "gap_m": 0.3498,
+          "approximate": false
+        },
+        {
+          "a": "dhigh_trap_blue_flankrib_pos_02",
+          "b": "fort_blue_plinth",
+          "gap_m": 0.3424,
+          "approximate": false
+        },
+        {
+          "a": "dhigh_trap_blue_flankrib_pos_02",
+          "b": "trap_blue_frustum",
+          "gap_m": 0.0119,
+          "approximate": false
+        },
+        {
+          "a": "dhigh_trap_blue_topstrip_y_neg",
+          "b": "trap_blue_frustum",
+          "gap_m": 0.316,
+          "approximate": false
+        },
+        {
+          "a": "dhigh_trap_red_flankrib_neg_00",
+          "b": "trap_red_frustum",
+          "gap_m": 0.0119,
+          "approximate": false
+        },
+        {
+          "a": "dhigh_trap_red_flankrib_neg_00",
+          "b": "dhigh_trap_red_flankrib_neg_01",
+          "gap_m": 0.3498,
+          "approximate": false
+        },
+        {
+          "a": "dhigh_trap_red_flankrib_neg_01",
+          "b": "dhigh_trap_red_flankrib_neg_02",
+          "gap_m": 0.3498,
+          "approximate": false
+        },
+        {
+          "a": "dhigh_trap_red_flankrib_pos_00",
+          "b": "dhigh_trap_red_flankrib_pos_01",
+          "gap_m": 0.3498,
+          "approximate": false
+        },
+        {
+          "a": "dhigh_trap_red_flankrib_pos_01",
+          "b": "dhigh_trap_red_flankrib_pos_02",
+          "gap_m": 0.3498,
+          "approximate": false
+        },
+        {
+          "a": "dhigh_trap_red_flankrib_pos_02",
+          "b": "trap_red_frustum",
+          "gap_m": 0.0119,
+          "approximate": false
+        },
+        {
+          "a": "dhigh_trap_red_topstrip_y_neg",
+          "b": "trap_red_frustum",
+          "gap_m": 0.316,
+          "approximate": false
+        }
+      ],
+      "note": "warn_pairs must each be justified in the module report"
+    },
+    "C8_meshes": {
+      "pass": true,
+      "meshes": []
+    }
+  },
+  "verdict": "FAIL"
+}

@@ -1,0 +1,424 @@
+{
+  "compile": {
+    "ok": true,
+    "ngeom_total": 11
+  },
+  "geoms": [
+    {
+      "name": "trap_red_frustum",
+      "pos": [
+        -9.5,
+        5.0,
+        0.0
+      ],
+      "aabb_min": [
+        -12.1005,
+        3.75,
+        0.0
+      ],
+      "aabb_max": [
+        -6.8995,
+        6.25,
+        0.4
+      ],
+      "contype": 1,
+      "conaffinity": 1,
+      "margin": 0.0,
+      "friction": [
+        0.7,
+        0.005,
+        0.0001
+      ],
+      "model_xpos": [
+        -9.80056,
+        5.0,
+        0.13071
+      ],
+      "supported": true,
+      "support_note": "z_min<=0",
+      "in_field": true,
+      "central_overlap": false,
+      "contype_ok": true,
+      "margin_ok": true
+    },
+    {
+      "name": "trap_blue_frustum",
+      "pos": [
+        9.5,
+        -5.0,
+        0.0
+      ],
+      "aabb_min": [
+        6.8995,
+        -6.25,
+        0.0
+      ],
+      "aabb_max": [
+        12.1005,
+        -3.75,
+        0.4
+      ],
+      "contype": 1,
+      "conaffinity": 1,
+      "margin": 0.0,
+      "friction": [
+        0.7,
+        0.005,
+        0.0001
+      ],
+      "model_xpos": [
+        9.19944,
+        -5.0,
+        0.13071
+      ],
+      "supported": true,
+      "support_note": "z_min<=0",
+      "in_field": true,
+      "central_overlap": false,
+      "contype_ok": true,
+      "margin_ok": true
+    },
+    {
+      "name": "road_deck",
+      "pos": [
+        0.0,
+        -5.685,
+        0.2
+      ],
+      "aabb_min": [
+        -5.0625,
+        -7.5,
+        0.0
+      ],
+      "aabb_max": [
+        5.0625,
+        -3.87,
+        0.4
+      ],
+      "contype": 1,
+      "conaffinity": 1,
+      "margin": 0.0,
+      "friction": [
+        0.85,
+        0.005,
+        0.0001
+      ],
+      "model_xpos": [
+        0.0,
+        -5.685,
+        0.2
+      ],
+      "supported": true,
+      "support_note": "z_min<=0",
+      "in_field": true,
+      "central_overlap": false,
+      "contype_ok": true,
+      "margin_ok": true
+    },
+    {
+      "name": "road_bump_00",
+      "pos": [
+        -0.6,
+        -5.685,
+        0.4
+      ],
+      "aabb_min": [
+        -0.72,
+        -7.35,
+        0.4
+      ],
+      "aabb_max": [
+        -0.48,
+        -4.02,
+        0.6
+      ],
+      "contype": 1,
+      "conaffinity": 1,
+      "margin": 0.0,
+      "friction": [
+        0.7,
+        0.005,
+        0.0001
+      ],
+      "model_xpos": [
+        -0.6,
+        -5.685,
+        0.46667
+      ],
+      "supported": true,
+      "support_note": "rests_on:road_deck",
+      "in_field": true,
+      "central_overlap": false,
+      "contype_ok": true,
+      "margin_ok": true
+    },
+    {
+      "name": "road_bump_01",
+      "pos": [
+        -0.36,
+        -5.685,
+        0.4
+      ],
+      "aabb_min": [
+        -0.48,
+        -7.35,
+        0.4
+      ],
+      "aabb_max": [
+        -0.24,
+        -4.02,
+        0.6
+      ],
+      "contype": 1,
+      "conaffinity": 1,
+      "margin": 0.0,
+      "friction": [
+        0.7,
+        0.005,
+        0.0001
+      ],
+      "model_xpos": [
+        -0.36,
+        -5.685,
+        0.46667
+      ],
+      "supported": true,
+      "support_note": "rests_on:road_deck",
+      "in_field": true,
+      "central_overlap": false,
+      "contype_ok": true,
+      "margin_ok": true
+    },
+    {
+      "name": "road_bump_02",
+      "pos": [
+        -0.12,
+        -5.685,
+        0.4
+      ],
+      "aabb_min": [
+        -0.24,
+        -7.35,
+        0.4
+      ],
+      "aabb_max": [
+        0.0,
+        -4.02,
+        0.6
+      ],
+      "contype": 1,
+      "conaffinity": 1,
+      "margin": 0.0,
+      "friction": [
+        0.7,
+        0.005,
+        0.0001
+      ],
+      "model_xpos": [
+        -0.12,
+        -5.685,
+        0.46667
+      ],
+      "supported": true,
+      "support_note": "rests_on:road_deck",
+      "in_field": true,
+      "central_overlap": false,
+      "contype_ok": true,
+      "margin_ok": true
+    },
+    {
+      "name": "road_bump_03",
+      "pos": [
+        0.12,
+        -5.685,
+        0.4
+      ],
+      "aabb_min": [
+        0.0,
+        -7.35,
+        0.4
+      ],
+      "aabb_max": [
+        0.24,
+        -4.02,
+        0.6
+      ],
+      "contype": 1,
+      "conaffinity": 1,
+      "margin": 0.0,
+      "friction": [
+        0.7,
+        0.005,
+        0.0001
+      ],
+      "model_xpos": [
+        0.12,
+        -5.685,
+        0.46667
+      ],
+      "supported": true,
+      "support_note": "rests_on:road_deck",
+      "in_field": true,
+      "central_overlap": false,
+      "contype_ok": true,
+      "margin_ok": true
+    },
+    {
+      "name": "road_bump_04",
+      "pos": [
+        0.36,
+        -5.685,
+        0.4
+      ],
+      "aabb_min": [
+        0.24,
+        -7.35,
+        0.4
+      ],
+      "aabb_max": [
+        0.48,
+        -4.02,
+        0.6
+      ],
+      "contype": 1,
+      "conaffinity": 1,
+      "margin": 0.0,
+      "friction": [
+        0.7,
+        0.005,
+        0.0001
+      ],
+      "model_xpos": [
+        0.36,
+        -5.685,
+        0.46667
+      ],
+      "supported": true,
+      "support_note": "rests_on:road_deck",
+      "in_field": true,
+      "central_overlap": false,
+      "contype_ok": true,
+      "margin_ok": true
+    },
+    {
+      "name": "road_bump_05",
+      "pos": [
+        0.6,
+        -5.685,
+        0.4
+      ],
+      "aabb_min": [
+        0.48,
+        -7.35,
+        0.4
+      ],
+      "aabb_max": [
+        0.72,
+        -4.02,
+        0.6
+      ],
+      "contype": 1,
+      "conaffinity": 1,
+      "margin": 0.0,
+      "friction": [
+        0.7,
+        0.005,
+        0.0001
+      ],
+      "model_xpos": [
+        0.6,
+        -5.685,
+        0.46667
+      ],
+      "supported": true,
+      "support_note": "rests_on:road_deck",
+      "in_field": true,
+      "central_overlap": false,
+      "contype_ok": true,
+      "margin_ok": true
+    },
+    {
+      "name": "flyramp_body",
+      "pos": [
+        0.0,
+        5.7,
+        0.0
+      ],
+      "aabb_min": [
+        -0.5715,
+        5.1275,
+        0.0
+      ],
+      "aabb_max": [
+        0.5715,
+        6.2725,
+        0.553
+      ],
+      "contype": 1,
+      "conaffinity": 1,
+      "margin": 0.0,
+      "friction": [
+        0.8,
+        0.005,
+        0.0001
+      ],
+      "model_xpos": [
+        0.10188,
+        5.7,
+        0.19022
+      ],
+      "supported": true,
+      "support_note": "z_min<=0",
+      "in_field": true,
+      "central_overlap": false,
+      "contype_ok": true,
+      "margin_ok": true
+    }
+  ],
+  "mesh_checks": [
+    {
+      "mesh": "trap_frustum",
+      "n_verts": 8,
+      "n_faces": 12,
+      "volume_m3": 2.356458,
+      "index_valid": true,
+      "edge_manifold": true,
+      "n_edges": 18,
+      "bad_edges": [],
+      "closed": true
+    },
+    {
+      "mesh": "road_bump",
+      "n_verts": 6,
+      "n_faces": 8,
+      "volume_m3": 0.02664,
+      "index_valid": true,
+      "edge_manifold": true,
+      "n_edges": 12,
+      "bad_edges": [],
+      "closed": true
+    },
+    {
+      "mesh": "fly_ramp",
+      "n_verts": 12,
+      "n_faces": 20,
+      "volume_m3": 0.15139,
+      "index_valid": true,
+      "edge_manifold": true,
+      "n_edges": 30,
+      "bad_edges": [],
+      "closed": true
+    }
+  ],
+  "checks": {
+    "compile": true,
+    "all_contype_ok": true,
+    "all_margin_ok": true,
+    "all_supported": true,
+    "all_in_field": true,
+    "no_central_overlap": true,
+    "all_mesh_closed": true,
+    "geom_count": 10
+  },
+  "pass": true
+}

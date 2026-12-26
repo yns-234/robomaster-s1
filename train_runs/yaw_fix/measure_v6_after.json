@@ -1,0 +1,585 @@
+{
+  "created": "2026-12-22T18:44:02+08:00",
+  "xml": "D:\\robomaster project\\jumper-main\\jumper-main\\assets\\robomaster\\robomaster_s1_v6_yawfix.xml",
+  "mujoco_version": "3.11.0",
+  "nbody": 8,
+  "ngeom": 36,
+  "yaw_axis": {
+    "anchor_world_m": [
+      -0.020797,
+      0.0,
+      0.108068
+    ],
+    "anchor_base_frame_m": [
+      -0.020797,
+      0.0,
+      0.035
+    ],
+    "axis_base_frame": [
+      0.0,
+      0.0,
+      1.0
+    ],
+    "yaw_body_origin_base_frame_m": [
+      0.0,
+      0.0,
+      0.035
+    ],
+    "joint_range_rad": [
+      -4.712389,
+      4.712389
+    ],
+    "joint_damping": 0.5,
+    "body_pos_in_parent_m": [
+      0.0,
+      0.0,
+      0.035
+    ],
+    "joint_pos_in_body_m": [
+      -0.020797,
+      0.0,
+      0.0
+    ]
+  },
+  "geoms_in_yaw_frame": {
+    "uarm_vis": {
+      "body": "gimbal_yaw_link",
+      "nvert": 2507,
+      "aabb_yaw_frame_m": {
+        "min": [
+          -0.066606,
+          -0.087991,
+          -0.0
+        ],
+        "max": [
+          0.025013,
+          0.087992,
+          0.120009
+        ],
+        "center": [
+          -0.020797,
+          0.0,
+          0.060005
+        ],
+        "extent": [
+          0.091619,
+          0.175983,
+          0.120009
+        ]
+      },
+      "vertex_centroid_yaw_frame_m": [
+        -0.017779,
+        0.000288,
+        0.078356
+      ]
+    },
+    "uarm_ring_l": {
+      "body": "gimbal_yaw_link",
+      "nvert": 288,
+      "aabb_yaw_frame_m": {
+        "min": [
+          -0.051304,
+          0.0881,
+          0.066
+        ],
+        "max": [
+          0.006696,
+          0.0903,
+          0.124
+        ],
+        "center": [
+          -0.022304,
+          0.0892,
+          0.095
+        ],
+        "extent": [
+          0.058,
+          0.0022,
+          0.058
+        ]
+      },
+      "vertex_centroid_yaw_frame_m": [
+        -0.022304,
+        0.0892,
+        0.095
+      ]
+    },
+    "uarm_ring_r": {
+      "body": "gimbal_yaw_link",
+      "nvert": 288,
+      "aabb_yaw_frame_m": {
+        "min": [
+          -0.051304,
+          -0.0903,
+          0.066
+        ],
+        "max": [
+          0.006696,
+          -0.0881,
+          0.124
+        ],
+        "center": [
+          -0.022304,
+          -0.0892,
+          0.095
+        ],
+        "extent": [
+          0.058,
+          0.0022,
+          0.058
+        ]
+      },
+      "vertex_centroid_yaw_frame_m": [
+        -0.022304,
+        -0.0892,
+        0.095
+      ]
+    },
+    "turret_shell_vis": {
+      "body": "gimbal_pitch_link",
+      "nvert": 3576,
+      "aabb_yaw_frame_m": {
+        "min": [
+          -0.107418,
+          -0.034,
+          0.024256
+        ],
+        "max": [
+          0.038898,
+          0.034,
+          0.159258
+        ],
+        "center": [
+          -0.03426,
+          0.0,
+          0.091757
+        ],
+        "extent": [
+          0.146316,
+          0.068,
+          0.135002
+        ]
+      },
+      "vertex_centroid_yaw_frame_m": [
+        -0.027697,
+        0.000393,
+        0.123716
+      ]
+    },
+    "turret_barrel_vis": {
+      "body": "gimbal_pitch_link",
+      "nvert": 872,
+      "aabb_yaw_frame_m": {
+        "min": [
+          0.036898,
+          -0.017967,
+          0.052258
+        ],
+        "max": [
+          0.121898,
+          0.017967,
+          0.101258
+        ],
+        "center": [
+          0.079398,
+          -0.0,
+          0.076758
+        ],
+        "extent": [
+          0.085,
+          0.035934,
+          0.049
+        ]
+      },
+      "vertex_centroid_yaw_frame_m": [
+        0.048197,
+        1.6e-05,
+        0.084603
+      ]
+    },
+    "turret_dark_vis": {
+      "body": "gimbal_pitch_link",
+      "nvert": 2802,
+      "aabb_yaw_frame_m": {
+        "min": [
+          -0.093102,
+          -0.034001,
+          0.026272
+        ],
+        "max": [
+          0.0419,
+          0.034001,
+          0.145229
+        ],
+        "center": [
+          -0.025601,
+          0.0,
+          0.085751
+        ],
+        "extent": [
+          0.135002,
+          0.068001,
+          0.118957
+        ]
+      },
+      "vertex_centroid_yaw_frame_m": [
+        -0.0234,
+        -5.4e-05,
+        0.112645
+      ]
+    },
+    "camera_bezel_vis": {
+      "body": "gimbal_pitch_link",
+      "nvert": 176,
+      "aabb_yaw_frame_m": {
+        "min": [
+          0.026898,
+          -0.0175,
+          0.110258
+        ],
+        "max": [
+          0.038898,
+          0.0175,
+          0.133258
+        ],
+        "center": [
+          0.032898,
+          0.0,
+          0.121758
+        ],
+        "extent": [
+          0.012,
+          0.035,
+          0.023
+        ]
+      },
+      "vertex_centroid_yaw_frame_m": [
+        0.036807,
+        -0.0,
+        0.121758
+      ]
+    },
+    "camera_lens_vis": {
+      "body": "gimbal_pitch_link",
+      "nvert": 236,
+      "aabb_yaw_frame_m": {
+        "min": [
+          0.036898,
+          -0.012789,
+          0.114469
+        ],
+        "max": [
+          0.038898,
+          0.012789,
+          0.129047
+        ],
+        "center": [
+          0.037898,
+          0.0,
+          0.121758
+        ],
+        "extent": [
+          0.002,
+          0.025578,
+          0.014578
+        ]
+      },
+      "vertex_centroid_yaw_frame_m": [
+        0.037653,
+        -0.0,
+        0.121758
+      ]
+    },
+    "muzzle_vis": {
+      "body": "gimbal_pitch_link",
+      "nvert": 487,
+      "aabb_yaw_frame_m": {
+        "min": [
+          0.121898,
+          -0.00825,
+          0.071808
+        ],
+        "max": [
+          0.132898,
+          0.00825,
+          0.097008
+        ],
+        "center": [
+          0.127398,
+          0.0,
+          0.084408
+        ],
+        "extent": [
+          0.011,
+          0.0165,
+          0.0252
+        ]
+      },
+      "vertex_centroid_yaw_frame_m": [
+        0.128805,
+        -2e-06,
+        0.082692
+      ]
+    },
+    "antenna_vis": {
+      "body": "gimbal_pitch_link",
+      "nvert": 1354,
+      "aabb_yaw_frame_m": {
+        "min": [
+          -0.057711,
+          -0.038,
+          0.146716
+        ],
+        "max": [
+          -0.042072,
+          0.038,
+          0.232887
+        ],
+        "center": [
+          -0.049891,
+          0.0,
+          0.189801
+        ],
+        "extent": [
+          0.015639,
+          0.076,
+          0.086171
+        ]
+      },
+      "vertex_centroid_yaw_frame_m": [
+        -0.048692,
+        6.7e-05,
+        0.165553
+      ]
+    }
+  },
+  "uarm_bottom_slice": {
+    "1.0mm": {
+      "nvert": 45,
+      "z_min_m": -0.0,
+      "centroid_xy_m": [
+        -0.002409,
+        0.000443
+      ],
+      "circle_fit_center_xy_m": [
+        0.004255,
+        0.000336
+      ],
+      "circle_fit_radius_m": 0.028998,
+      "radius_min_max_m": [
+        0.018726,
+        0.038414
+      ],
+      "xy_extent_m": [
+        0.04601,
+        0.069364
+      ]
+    },
+    "2.0mm": {
+      "nvert": 85,
+      "z_min_m": -0.0,
+      "centroid_xy_m": [
+        -0.000449,
+        0.000942
+      ],
+      "circle_fit_center_xy_m": [
+        0.003889,
+        0.000395
+      ],
+      "circle_fit_radius_m": 0.029332,
+      "radius_min_max_m": [
+        0.019072,
+        0.039462
+      ],
+      "xy_extent_m": [
+        0.049956,
+        0.072408
+      ]
+    },
+    "3.0mm": {
+      "nvert": 112,
+      "z_min_m": -0.0,
+      "centroid_xy_m": [
+        -0.001173,
+        0.000565
+      ],
+      "circle_fit_center_xy_m": [
+        0.003303,
+        2.4e-05
+      ],
+      "circle_fit_radius_m": 0.030399,
+      "radius_min_max_m": [
+        0.019703,
+        0.040846
+      ],
+      "xy_extent_m": [
+        0.050019,
+        0.075539
+      ]
+    },
+    "5.0mm": {
+      "nvert": 148,
+      "z_min_m": -0.0,
+      "centroid_xy_m": [
+        -0.001589,
+        -8.6e-05
+      ],
+      "circle_fit_center_xy_m": [
+        0.001933,
+        0.000188
+      ],
+      "circle_fit_radius_m": 0.030687,
+      "radius_min_max_m": [
+        0.021029,
+        0.041196
+      ],
+      "xy_extent_m": [
+        0.050019,
+        0.075539
+      ]
+    }
+  },
+  "uarm_only": {
+    "aabb_yaw_frame_m": {
+      "min": [
+        -0.066606,
+        -0.087991,
+        -0.0
+      ],
+      "max": [
+        0.025013,
+        0.087992,
+        0.120009
+      ],
+      "center": [
+        -0.020797,
+        0.0,
+        0.060005
+      ],
+      "extent": [
+        0.091619,
+        0.175983,
+        0.120009
+      ]
+    },
+    "vertex_centroid_yaw_frame_m": [
+      -0.017779,
+      0.000288,
+      0.078356
+    ],
+    "aabb_center_minus_axis_xy_m": [
+      0.0,
+      0.0
+    ],
+    "aabb_center_offset_from_axis_mm": 0.0
+  },
+  "pitch_turret_only": {
+    "aabb_yaw_frame_m": {
+      "min": [
+        -0.107418,
+        -0.038,
+        0.024256
+      ],
+      "max": [
+        0.132898,
+        0.038,
+        0.232887
+      ],
+      "center": [
+        0.01274,
+        0.0,
+        0.128571
+      ],
+      "extent": [
+        0.240316,
+        0.076,
+        0.208631
+      ]
+    },
+    "vertex_centroid_yaw_frame_m": [
+      -0.011619,
+      0.000143,
+      0.120636
+    ],
+    "aabb_center_minus_axis_xy_m": [
+      0.033537,
+      0.0
+    ],
+    "aabb_center_offset_from_axis_mm": 33.537
+  },
+  "yaw_rotating_assembly": {
+    "aabb_yaw_frame_m": {
+      "min": [
+        -0.107418,
+        -0.087991,
+        -0.0
+      ],
+      "max": [
+        0.132898,
+        0.087992,
+        0.232887
+      ],
+      "center": [
+        0.01274,
+        0.0,
+        0.116444
+      ],
+      "extent": [
+        0.240316,
+        0.175983,
+        0.232887
+      ]
+    },
+    "vertex_centroid_yaw_frame_m": [
+      -0.012905,
+      0.000173,
+      0.111811
+    ],
+    "aabb_center_minus_axis_xy_m": [
+      0.033537,
+      0.0
+    ],
+    "aabb_center_offset_from_axis_mm": 33.537
+  },
+  "com": {
+    "yaw_link": {
+      "mass_kg": 0.33,
+      "com_base_frame_m": [
+        -0.026304,
+        0.0,
+        0.095
+      ],
+      "offset_from_axis_xy_mm": 5.507
+    },
+    "pitch_link": {
+      "mass_kg": 0.25,
+      "com_base_frame_m": [
+        -0.013102,
+        0.0,
+        0.131258
+      ],
+      "offset_from_axis_xy_mm": 7.695
+    },
+    "gimbal_combined": {
+      "mass_kg": 0.5800000000000001,
+      "com_base_frame_m": [
+        -0.020613,
+        0.0,
+        0.110629
+      ],
+      "offset_from_axis_xy_mm": 0.184
+    },
+    "total_mass_kg": 3.3
+  },
+  "pitch_axis": {
+    "anchor_base_frame_m": [
+      -0.028102,
+      0.0,
+      0.119258
+    ],
+    "joint_range_rad": [
+      -0.418879,
+      0.715585
+    ]
+  }
+}

@@ -1,0 +1,121 @@
+{
+  "xml": "D:\\robomaster project\\jumper-main\\jumper-main\\assets\\robomaster\\robomaster_s1_v6_yawfix.xml",
+  "tag": "after",
+  "window_title": "MuJoCo : robomaster_s1_v6_yawfix",
+  "window_bbox": [
+    321,
+    196,
+    2053,
+    1333
+  ],
+  "shots": [
+    {
+      "view": "top",
+      "yaw_deg": -90.0,
+      "file": "D:\\robomaster project\\train_runs\\yaw_fix\\shots\\top_yaw_m90_after.png",
+      "size": [
+        1732,
+        1137
+      ]
+    },
+    {
+      "view": "top",
+      "yaw_deg": 0.0,
+      "file": "D:\\robomaster project\\train_runs\\yaw_fix\\shots\\top_yaw_p0_after.png",
+      "size": [
+        1732,
+        1137
+      ]
+    },
+    {
+      "view": "top",
+      "yaw_deg": 60.0,
+      "file": "D:\\robomaster project\\train_runs\\yaw_fix\\shots\\top_yaw_p60_after.png",
+      "size": [
+        1732,
+        1137
+      ]
+    },
+    {
+      "view": "top",
+      "yaw_deg": 180.0,
+      "file": "D:\\robomaster project\\train_runs\\yaw_fix\\shots\\top_yaw_p180_after.png",
+      "size": [
+        1732,
+        1137
+      ]
+    },
+    {
+      "view": "front",
+      "yaw_deg": -90.0,
+      "file": "D:\\robomaster project\\train_runs\\yaw_fix\\shots\\front_yaw_m90_after.png",
+      "size": [
+        1732,
+        1137
+      ]
+    },
+    {
+      "view": "front",
+      "yaw_deg": 0.0,
+      "file": "D:\\robomaster project\\train_runs\\yaw_fix\\shots\\front_yaw_p0_after.png",
+      "size": [
+        1732,
+        1137
+      ]
+    },
+    {
+      "view": "front",
+      "yaw_deg": 60.0,
+      "file": "D:\\robomaster project\\train_runs\\yaw_fix\\shots\\front_yaw_p60_after.png",
+      "size": [
+        1732,
+        1137
+      ]
+    },
+    {
+      "view": "front",
+      "yaw_deg": 180.0,
+      "file": "D:\\robomaster project\\train_runs\\yaw_fix\\shots\\front_yaw_p180_after.png",
+      "size": [
+        1732,
+        1137
+      ]
+    },
+    {
+      "view": "iso",
+      "yaw_deg": -90.0,
+      "file": "D:\\robomaster project\\train_runs\\yaw_fix\\shots\\iso_yaw_m90_after.png",
+      "size": [
+        1732,
+        1137
+      ]
+    },
+    {
+      "view": "iso",
+      "yaw_deg": 0.0,
+      "file": "D:\\robomaster project\\train_runs\\yaw_fix\\shots\\iso_yaw_p0_after.png",
+      "size": [
+        1732,
+        1137
+      ]
+    },
+    {
+      "view": "iso",
+      "yaw_deg": 60.0,
+      "file": "D:\\robomaster project\\train_runs\\yaw_fix\\shots\\iso_yaw_p60_after.png",
+      "size": [
+        1732,
+        1137
+      ]
+    },
+    {
+      "view": "iso",
+      "yaw_deg": 180.0,
+      "file": "D:\\robomaster project\\train_runs\\yaw_fix\\shots\\iso_yaw_p180_after.png",
+      "size": [
+        1732,
+        1137
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1213 @@
+
+pytorch2.11.0+cu128:¨ˆ
+¸	
+img
+cnn.0.weight
+
+cnn.0.biasconv2dnode_conv2d"Conv*
+kernel_shape@@†*
+group†*
+auto_pad"NOTSET†*
+	dilations@@†*
+strides@@†*
+pads@@@@†Jò
+	namespaceä: phys_models.PhysVisionStudent/cnn: torch.nn.modules.container.Sequential/cnn.0: torch.nn.modules.conv.Conv2d/conv2d: aten.conv2d.defaultJ§
+pkg.torch.onnx.class_hierarchyÅ['phys_models.PhysVisionStudent', 'torch.nn.modules.container.Sequential', 'torch.nn.modules.conv.Conv2d', 'aten.conv2d.default']J¥
+pkg.torch.onnx.fx_nodeô%conv2d : [num_users=1] = call_function[target=torch.ops.aten.conv2d.default](args = (%img, %p_cnn_0_weight, %p_cnn_0_bias, [2, 2], [2, 2]), kwargs = {})J<
+pkg.torch.onnx.name_scopes['', 'cnn', 'cnn.0', 'conv2d']Jì
+pkg.torch.onnx.stack_traceÙFile "D:\robomaster project\jumper-main\jumper-main\tools\robomaster\world_track_phys\phys_models.py", line 119, in forward
+    fmap = self.cnn(img)
+  File "D:\robomaster project\jumper-main\jumper-main\.venv-sim\Lib\site-packages\torch\nn\modules\container.py", line 253, in forward
+    input = module(input)
+  File "D:\robomaster project\jumper-main\jumper-main\.venv-sim\Lib\site-packages\torch\nn\modules\conv.py", line 553, in forward
+    return self._conv_forward(input, self.weight, self.bias)
+≥
+conv2drelu	node_relu"ReluJò
+	namespaceä: phys_models.PhysVisionStudent/cnn: torch.nn.modules.container.Sequential/cnn.1: torch.nn.modules.activation.ReLU/relu: aten.relu.defaultJ¶
+pkg.torch.onnx.class_hierarchyÉ['phys_models.PhysVisionStudent', 'torch.nn.modules.container.Sequential', 'torch.nn.modules.activation.ReLU', 'aten.relu.default']JÉ
+pkg.torch.onnx.fx_nodei%relu : [num_users=1] = call_function[target=torch.ops.aten.relu.default](args = (%conv2d,), kwargs = {})J:
+pkg.torch.onnx.name_scopes['', 'cnn', 'cnn.1', 'relu']Jã
+pkg.torch.onnx.stack_traceÏFile "D:\robomaster project\jumper-main\jumper-main\tools\robomaster\world_track_phys\phys_models.py", line 119, in forward
+    fmap = self.cnn(img)
+  File "D:\robomaster project\jumper-main\jumper-main\.venv-sim\Lib\site-packages\torch\nn\modules\container.py", line 253, in forward
+    input = module(input)
+  File "D:\robomaster project\jumper-main\jumper-main\.venv-sim\Lib\site-packages\torch\nn\modules\activation.py", line 143, in forward
+    return F.relu(input, inplace=self.inplace)
+à
+
+relu
+cnn.2.weight
+
+cnn.2.biasconv2d_1node_conv2d_1"Conv*
+kernel_shape@@†*
+group†*
+auto_pad"NOTSET†*
+	dilations@@†*
+strides@@†*
+pads@@@@†Jö
+	namespaceå: phys_models.PhysVisionStudent/cnn: torch.nn.modules.container.Sequential/cnn.2: torch.nn.modules.conv.Conv2d/conv2d_1: aten.conv2d.defaultJ§
+pkg.torch.onnx.class_hierarchyÅ['phys_models.PhysVisionStudent', 'torch.nn.modules.container.Sequential', 'torch.nn.modules.conv.Conv2d', 'aten.conv2d.default']J∑
+pkg.torch.onnx.fx_nodeú%conv2d_1 : [num_users=1] = call_function[target=torch.ops.aten.conv2d.default](args = (%relu, %p_cnn_2_weight, %p_cnn_2_bias, [2, 2], [1, 1]), kwargs = {})J>
+pkg.torch.onnx.name_scopes ['', 'cnn', 'cnn.2', 'conv2d_1']Jì
+pkg.torch.onnx.stack_traceÙFile "D:\robomaster project\jumper-main\jumper-main\tools\robomaster\world_track_phys\phys_models.py", line 119, in forward
+    fmap = self.cnn(img)
+  File "D:\robomaster project\jumper-main\jumper-main\.venv-sim\Lib\site-packages\torch\nn\modules\container.py", line 253, in forward
+    input = module(input)
+  File "D:\robomaster project\jumper-main\jumper-main\.venv-sim\Lib\site-packages\torch\nn\modules\conv.py", line 553, in forward
+    return self._conv_forward(input, self.weight, self.bias)
+¡
+conv2d_1relu_1node_relu_1"ReluJö
+	namespaceå: phys_models.PhysVisionStudent/cnn: torch.nn.modules.container.Sequential/cnn.3: torch.nn.modules.activation.ReLU/relu_1: aten.relu.defaultJ¶
+pkg.torch.onnx.class_hierarchyÉ['phys_models.PhysVisionStudent', 'torch.nn.modules.container.Sequential', 'torch.nn.modules.activation.ReLU', 'aten.relu.default']Já
+pkg.torch.onnx.fx_nodem%relu_1 : [num_users=1] = call_function[target=torch.ops.aten.relu.default](args = (%conv2d_1,), kwargs = {})J<
+pkg.torch.onnx.name_scopes['', 'cnn', 'cnn.3', 'relu_1']Jã
+pkg.torch.onnx.stack_traceÏFile "D:\robomaster project\jumper-main\jumper-main\tools\robomaster\world_track_phys\phys_models.py", line 119, in forward
+    fmap = self.cnn(img)
+  File "D:\robomaster project\jumper-main\jumper-main\.venv-sim\Lib\site-packages\torch\nn\modules\container.py", line 253, in forward
+    input = module(input)
+  File "D:\robomaster project\jumper-main\jumper-main\.venv-sim\Lib\site-packages\torch\nn\modules\activation.py", line 143, in forward
+    return F.relu(input, inplace=self.inplace)
+å
+
+relu_1
+cnn.4.weight
+
+cnn.4.biasconv2d_2node_conv2d_2"Conv*
+kernel_shape@@†*
+group†*
+auto_pad"NOTSET†*
+	dilations@@†*
+strides@@†*
+pads@@@@†Jö
+	namespaceå: phys_models.PhysVisionStudent/cnn: torch.nn.modules.container.Sequential/cnn.4: torch.nn.modules.conv.Conv2d/conv2d_2: aten.conv2d.defaultJ§
+pkg.torch.onnx.class_hierarchyÅ['phys_models.PhysVisionStudent', 'torch.nn.modules.container.Sequential', 'torch.nn.modules.conv.Conv2d', 'aten.conv2d.default']Jπ
+pkg.torch.onnx.fx_nodeû%conv2d_2 : [num_users=1] = call_function[target=torch.ops.aten.conv2d.default](args = (%relu_1, %p_cnn_4_weight, %p_cnn_4_bias, [2, 2], [1, 1]), kwargs = {})J>
+pkg.torch.onnx.name_scopes ['', 'cnn', 'cnn.4', 'conv2d_2']Jì
+pkg.torch.onnx.stack_traceÙFile "D:\robomaster project\jumper-main\jumper-main\tools\robomaster\world_track_phys\phys_models.py", line 119, in forward
+    fmap = self.cnn(img)
+  File "D:\robomaster project\jumper-main\jumper-main\.venv-sim\Lib\site-packages\torch\nn\modules\container.py", line 253, in forward
+    input = module(input)
+  File "D:\robomaster project\jumper-main\jumper-main\.venv-sim\Lib\site-packages\torch\nn\modules\conv.py", line 553, in forward
+    return self._conv_forward(input, self.weight, self.bias)
+¡
+conv2d_2relu_2node_relu_2"ReluJö
+	namespaceå: phys_models.PhysVisionStudent/cnn: torch.nn.modules.container.Sequential/cnn.5: torch.nn.modules.activation.ReLU/relu_2: aten.relu.defaultJ¶
+pkg.torch.onnx.class_hierarchyÉ['phys_models.PhysVisionStudent', 'torch.nn.modules.container.Sequential', 'torch.nn.modules.activation.ReLU', 'aten.relu.default']Já
+pkg.torch.onnx.fx_nodem%relu_2 : [num_users=1] = call_function[target=torch.ops.aten.relu.default](args = (%conv2d_2,), kwargs = {})J<
+pkg.torch.onnx.name_scopes['', 'cnn', 'cnn.5', 'relu_2']Jã
+pkg.torch.onnx.stack_traceÏFile "D:\robomaster project\jumper-main\jumper-main\tools\robomaster\world_track_phys\phys_models.py", line 119, in forward
+    fmap = self.cnn(img)
+  File "D:\robomaster project\jumper-main\jumper-main\.venv-sim\Lib\site-packages\torch\nn\modules\container.py", line 253, in forward
+    input = module(input)
+  File "D:\robomaster project\jumper-main\jumper-main\.venv-sim\Lib\site-packages\torch\nn\modules\activation.py", line 143, in forward
+    return F.relu(input, inplace=self.inplace)
+å
+
+relu_2
+cnn.6.weight
+
+cnn.6.biasconv2d_3node_conv2d_3"Conv*
+kernel_shape@@†*
+group†*
+auto_pad"NOTSET†*
+	dilations@@†*
+strides@@†*
+pads@@@@†Jö
+	namespaceå: phys_models.PhysVisionStudent/cnn: torch.nn.modules.container.Sequential/cnn.6: torch.nn.modules.conv.Conv2d/conv2d_3: aten.conv2d.defaultJ§
+pkg.torch.onnx.class_hierarchyÅ['phys_models.PhysVisionStudent', 'torch.nn.modules.container.Sequential', 'torch.nn.modules.conv.Conv2d', 'aten.conv2d.default']Jπ
+pkg.torch.onnx.fx_nodeû%conv2d_3 : [num_users=1] = call_function[target=torch.ops.aten.conv2d.default](args = (%relu_2, %p_cnn_6_weight, %p_cnn_6_bias, [2, 2], [1, 1]), kwargs = {})J>
+pkg.torch.onnx.name_scopes ['', 'cnn', 'cnn.6', 'conv2d_3']Jì
+pkg.torch.onnx.stack_traceÙFile "D:\robomaster project\jumper-main\jumper-main\tools\robomaster\world_track_phys\phys_models.py", line 119, in forward
+    fmap = self.cnn(img)
+  File "D:\robomaster project\jumper-main\jumper-main\.venv-sim\Lib\site-packages\torch\nn\modules\container.py", line 253, in forward
+    input = module(input)
+  File "D:\robomaster project\jumper-main\jumper-main\.venv-sim\Lib\site-packages\torch\nn\modules\conv.py", line 553, in forward
+    return self._conv_forward(input, self.weight, self.bias)
+¡
+conv2d_3relu_3node_relu_3"ReluJö
+	namespaceå: phys_models.PhysVisionStudent/cnn: torch.nn.modules.container.Sequential/cnn.7: torch.nn.modules.activation.ReLU/relu_3: aten.relu.defaultJ¶
+pkg.torch.onnx.class_hierarchyÉ['phys_models.PhysVisionStudent', 'torch.nn.modules.container.Sequential', 'torch.nn.modules.activation.ReLU', 'aten.relu.default']Já
+pkg.torch.onnx.fx_nodem%relu_3 : [num_users=1] = call_function[target=torch.ops.aten.relu.default](args = (%conv2d_3,), kwargs = {})J<
+pkg.torch.onnx.name_scopes['', 'cnn', 'cnn.7', 'relu_3']Jã
+pkg.torch.onnx.stack_traceÏFile "D:\robomaster project\jumper-main\jumper-main\tools\robomaster\world_track_phys\phys_models.py", line 119, in forward
+    fmap = self.cnn(img)
+  File "D:\robomaster project\jumper-main\jumper-main\.venv-sim\Lib\site-packages\torch\nn\modules\container.py", line 253, in forward
+    input = module(input)
+  File "D:\robomaster project\jumper-main\jumper-main\.venv-sim\Lib\site-packages\torch\nn\modules\activation.py", line 143, in forward
+    return F.relu(input, inplace=self.inplace)
+à
+proto
+proto_proj.weight
+proto_proj.biaslinearnode_linear"Gemm*
+transA †*
+transB†*
+alpha  Ä?†*
+beta  Ä?†Js
+	namespacef: phys_models.PhysVisionStudent/proto_proj: torch.nn.modules.linear.Linear/linear: aten.linear.defaultJ|
+pkg.torch.onnx.class_hierarchyZ['phys_models.PhysVisionStudent', 'torch.nn.modules.linear.Linear', 'aten.linear.default']J∞
+pkg.torch.onnx.fx_nodeï%linear : [num_users=1] = call_function[target=torch.ops.aten.linear.default](args = (%proto, %p_proto_proj_weight, %p_proto_proj_bias), kwargs = {})J:
+pkg.torch.onnx.name_scopes['', 'proto_proj', 'linear']Jû
+pkg.torch.onnx.stack_traceˇFile "D:\robomaster project\jumper-main\jumper-main\tools\robomaster\world_track_phys\phys_models.py", line 120, in forward
+    gate = torch.sigmoid(self.proto_proj(proto)).unsqueeze(-1).unsqueeze(-1)
+  File "D:\robomaster project\jumper-main\jumper-main\.venv-sim\Lib\site-packages\torch\nn\modules\linear.py", line 134, in forward
+    return F.linear(input, self.weight, self.bias)
+ˆ
+linearsigmoidnode_sigmoid"SigmoidJJ
+	namespace=: phys_models.PhysVisionStudent/sigmoid: aten.sigmoid.defaultJ[
+pkg.torch.onnx.class_hierarchy9['phys_models.PhysVisionStudent', 'aten.sigmoid.default']Jâ
+pkg.torch.onnx.fx_nodeo%sigmoid : [num_users=1] = call_function[target=torch.ops.aten.sigmoid.default](args = (%linear,), kwargs = {})J-
+pkg.torch.onnx.name_scopes['', 'sigmoid']JÁ
+pkg.torch.onnx.stack_trace»File "D:\robomaster project\jumper-main\jumper-main\tools\robomaster\world_track_phys\phys_models.py", line 120, in forward
+    gate = torch.sigmoid(self.proto_proj(proto)).unsqueeze(-1).unsqueeze(-1)
+î
+sigmoid
+val_0	unsqueezenode_unsqueeze"	UnsqueezeJN
+	namespaceA: phys_models.PhysVisionStudent/unsqueeze: aten.unsqueeze.defaultJ]
+pkg.torch.onnx.class_hierarchy;['phys_models.PhysVisionStudent', 'aten.unsqueeze.default']Jë
+pkg.torch.onnx.fx_nodew%unsqueeze : [num_users=1] = call_function[target=torch.ops.aten.unsqueeze.default](args = (%sigmoid, -1), kwargs = {})J/
+pkg.torch.onnx.name_scopes['', 'unsqueeze']JÁ
+pkg.torch.onnx.stack_trace»File "D:\robomaster project\jumper-main\jumper-main\tools\robomaster\world_track_phys\phys_models.py", line 120, in forward
+    gate = torch.sigmoid(self.proto_proj(proto)).unsqueeze(-1).unsqueeze(-1)
+¢
+	unsqueeze
+val_0unsqueeze_1node_unsqueeze_1"	UnsqueezeJP
+	namespaceC: phys_models.PhysVisionStudent/unsqueeze_1: aten.unsqueeze.defaultJ]
+pkg.torch.onnx.class_hierarchy;['phys_models.PhysVisionStudent', 'aten.unsqueeze.default']Jï
+pkg.torch.onnx.fx_node{%unsqueeze_1 : [num_users=1] = call_function[target=torch.ops.aten.unsqueeze.default](args = (%unsqueeze, -1), kwargs = {})J1
+pkg.torch.onnx.name_scopes['', 'unsqueeze_1']JÁ
+pkg.torch.onnx.stack_trace»File "D:\robomaster project\jumper-main\jumper-main\tools\robomaster\world_track_phys\phys_models.py", line 120, in forward
+    gate = torch.sigmoid(self.proto_proj(proto)).unsqueeze(-1).unsqueeze(-1)
+∂
+unsqueeze_1
+val_1addnode_add"AddJA
+	namespace4: phys_models.PhysVisionStudent/add: aten.add.TensorJV
+pkg.torch.onnx.class_hierarchy4['phys_models.PhysVisionStudent', 'aten.add.Tensor']Jâ
+pkg.torch.onnx.fx_nodeo%add : [num_users=1] = call_function[target=torch.ops.aten.add.Tensor](args = (%unsqueeze_1, 0.5), kwargs = {})J)
+pkg.torch.onnx.name_scopes['', 'add']Jπ
+pkg.torch.onnx.stack_traceöFile "D:\robomaster project\jumper-main\jumper-main\tools\robomaster\world_track_phys\phys_models.py", line 121, in forward
+    fmap = fmap * (0.5 + gate)
+´
+relu_3
+addmulnode_mul"MulJA
+	namespace4: phys_models.PhysVisionStudent/mul: aten.mul.TensorJV
+pkg.torch.onnx.class_hierarchy4['phys_models.PhysVisionStudent', 'aten.mul.Tensor']JÖ
+pkg.torch.onnx.fx_nodek%mul : [num_users=1] = call_function[target=torch.ops.aten.mul.Tensor](args = (%relu_3, %add), kwargs = {})J)
+pkg.torch.onnx.name_scopes['', 'mul']Jπ
+pkg.torch.onnx.stack_traceöFile "D:\robomaster project\jumper-main\jumper-main\tools\robomaster\world_track_phys\phys_models.py", line 121, in forward
+    fmap = fmap * (0.5 + gate)
+“	
+mulval_49node_Transpose_49"	Transpose*
+perm@@@ @†Jµ
+	namespaceß: phys_models.PhysVisionStudent/spatial_pool: torch.nn.modules.container.Sequential/spatial_pool.0: torch.nn.modules.pooling.AdaptiveAvgPool2d/index: aten.index.TensorJ∞
+pkg.torch.onnx.class_hierarchyç['phys_models.PhysVisionStudent', 'torch.nn.modules.container.Sequential', 'torch.nn.modules.pooling.AdaptiveAvgPool2d', 'aten.index.Tensor']J©
+pkg.torch.onnx.fx_nodeé%index : [num_users=1] = call_function[target=torch.ops.aten.index.Tensor](args = (%mul, [None, None, %unsqueeze_5, %minimum_1]), kwargs = {})JM
+pkg.torch.onnx.name_scopes/['', 'spatial_pool', 'spatial_pool.0', 'index']J´
+pkg.torch.onnx.stack_traceåFile "D:\robomaster project\jumper-main\jumper-main\tools\robomaster\world_track_phys\phys_models.py", line 122, in forward
+    vis = self.feat_fc(self.spatial_pool(fmap))
+  File "D:\robomaster project\jumper-main\jumper-main\.venv-sim\Lib\site-packages\torch\nn\modules\container.py", line 253, in forward
+    input = module(input)
+  File "D:\robomaster project\jumper-main\jumper-main\.venv-sim\Lib\site-packages\torch\nn\modules\pooling.py", line 1510, in forward
+    return F.adaptive_avg_pool2d(input, self.output_size)
+€	
+val_49
+val_56val_57node_GatherND_57"GatherND*
+
+batch_dims †Jµ
+	namespaceß: phys_models.PhysVisionStudent/spatial_pool: torch.nn.modules.container.Sequential/spatial_pool.0: torch.nn.modules.pooling.AdaptiveAvgPool2d/index: aten.index.TensorJ∞
+pkg.torch.onnx.class_hierarchyç['phys_models.PhysVisionStudent', 'torch.nn.modules.container.Sequential', 'torch.nn.modules.pooling.AdaptiveAvgPool2d', 'aten.index.Tensor']J©
+pkg.torch.onnx.fx_nodeé%index : [num_users=1] = call_function[target=torch.ops.aten.index.Tensor](args = (%mul, [None, None, %unsqueeze_5, %minimum_1]), kwargs = {})JM
+pkg.torch.onnx.name_scopes/['', 'spatial_pool', 'spatial_pool.0', 'index']J´
+pkg.torch.onnx.stack_traceåFile "D:\robomaster project\jumper-main\jumper-main\tools\robomaster\world_track_phys\phys_models.py", line 122, in forward
+    vis = self.feat_fc(self.spatial_pool(fmap))
+  File "D:\robomaster project\jumper-main\jumper-main\.venv-sim\Lib\site-packages\torch\nn\modules\container.py", line 253, in forward
+    input = module(input)
+  File "D:\robomaster project\jumper-main\jumper-main\.venv-sim\Lib\site-packages\torch\nn\modules\pooling.py", line 1510, in forward
+    return F.adaptive_avg_pool2d(input, self.output_size)
+—	
+val_57index
+node_index"	Transpose*
+perm@@@ @@@†Jµ
+	namespaceß: phys_models.PhysVisionStudent/spatial_pool: torch.nn.modules.container.Sequential/spatial_pool.0: torch.nn.modules.pooling.AdaptiveAvgPool2d/index: aten.index.TensorJ∞
+pkg.torch.onnx.class_hierarchyç['phys_models.PhysVisionStudent', 'torch.nn.modules.container.Sequential', 'torch.nn.modules.pooling.AdaptiveAvgPool2d', 'aten.index.Tensor']J©
+pkg.torch.onnx.fx_nodeé%index : [num_users=1] = call_function[target=torch.ops.aten.index.Tensor](args = (%mul, [None, None, %unsqueeze_5, %minimum_1]), kwargs = {})JM
+pkg.torch.onnx.name_scopes/['', 'spatial_pool', 'spatial_pool.0', 'index']J´
+pkg.torch.onnx.stack_traceåFile "D:\robomaster project\jumper-main\jumper-main\tools\robomaster\world_track_phys\phys_models.py", line 122, in forward
+    vis = self.feat_fc(self.spatial_pool(fmap))
+  File "D:\robomaster project\jumper-main\jumper-main\.venv-sim\Lib\site-packages\torch\nn\modules\container.py", line 253, in forward
+    input = module(input)
+  File "D:\robomaster project\jumper-main\jumper-main\.venv-sim\Lib\site-packages\torch\nn\modules\pooling.py", line 1510, in forward
+    return F.adaptive_avg_pool2d(input, self.output_size)
+Á	
+unsqueeze_8
+val_59
+indexmasked_fillnode_masked_fill"WhereJ¡
+	namespace≥: phys_models.PhysVisionStudent/spatial_pool: torch.nn.modules.container.Sequential/spatial_pool.0: torch.nn.modules.pooling.AdaptiveAvgPool2d/masked_fill: aten.masked_fill.ScalarJ∂
+pkg.torch.onnx.class_hierarchyì['phys_models.PhysVisionStudent', 'torch.nn.modules.container.Sequential', 'torch.nn.modules.pooling.AdaptiveAvgPool2d', 'aten.masked_fill.Scalar']J¢
+pkg.torch.onnx.fx_nodeá%masked_fill : [num_users=1] = call_function[target=torch.ops.aten.masked_fill.Scalar](args = (%index, %unsqueeze_8, 0.0), kwargs = {})JS
+pkg.torch.onnx.name_scopes5['', 'spatial_pool', 'spatial_pool.0', 'masked_fill']J´
+pkg.torch.onnx.stack_traceåFile "D:\robomaster project\jumper-main\jumper-main\tools\robomaster\world_track_phys\phys_models.py", line 122, in forward
+    vis = self.feat_fc(self.spatial_pool(fmap))
+  File "D:\robomaster project\jumper-main\jumper-main\.venv-sim\Lib\site-packages\torch\nn\modules\container.py", line 253, in forward
+    input = module(input)
+  File "D:\robomaster project\jumper-main\jumper-main\.venv-sim\Lib\site-packages\torch\nn\modules\pooling.py", line 1510, in forward
+    return F.adaptive_avg_pool2d(input, self.output_size)
+Ô	
+ge_1
+val_59
+masked_fillmasked_fill_1node_masked_fill_1"WhereJ√
+	namespaceµ: phys_models.PhysVisionStudent/spatial_pool: torch.nn.modules.container.Sequential/spatial_pool.0: torch.nn.modules.pooling.AdaptiveAvgPool2d/masked_fill_1: aten.masked_fill.ScalarJ∂
+pkg.torch.onnx.class_hierarchyì['phys_models.PhysVisionStudent', 'torch.nn.modules.container.Sequential', 'torch.nn.modules.pooling.AdaptiveAvgPool2d', 'aten.masked_fill.Scalar']J£
+pkg.torch.onnx.fx_nodeà%masked_fill_1 : [num_users=9] = call_function[target=torch.ops.aten.masked_fill.Scalar](args = (%masked_fill, %ge_1, 0.0), kwargs = {})JU
+pkg.torch.onnx.name_scopes7['', 'spatial_pool', 'spatial_pool.0', 'masked_fill_1']J´
+pkg.torch.onnx.stack_traceåFile "D:\robomaster project\jumper-main\jumper-main\tools\robomaster\world_track_phys\phys_models.py", line 122, in forward
+    vis = self.feat_fc(self.spatial_pool(fmap))
+  File "D:\robomaster project\jumper-main\jumper-main\.venv-sim\Lib\site-packages\torch\nn\modules\container.py", line 253, in forward
+    input = module(input)
+  File "D:\robomaster project\jumper-main\jumper-main\.venv-sim\Lib\site-packages\torch\nn\modules\pooling.py", line 1510, in forward
+    return F.adaptive_avg_pool2d(input, self.output_size)
+∏	
+masked_fill_1
+val_4selectnode_select"Gather*
+axis†J¥
+	namespace¶: phys_models.PhysVisionStudent/spatial_pool: torch.nn.modules.container.Sequential/spatial_pool.0: torch.nn.modules.pooling.AdaptiveAvgPool2d/select: aten.select.intJÆ
+pkg.torch.onnx.class_hierarchyã['phys_models.PhysVisionStudent', 'torch.nn.modules.container.Sequential', 'torch.nn.modules.pooling.AdaptiveAvgPool2d', 'aten.select.int']Jè
+pkg.torch.onnx.fx_nodeu%select : [num_users=1] = call_function[target=torch.ops.aten.select.int](args = (%masked_fill_1, 3, 0), kwargs = {})JN
+pkg.torch.onnx.name_scopes0['', 'spatial_pool', 'spatial_pool.0', 'select']J´
+pkg.torch.onnx.stack_traceåFile "D:\robomaster project\jumper-main\jumper-main\tools\robomaster\world_track_phys\phys_models.py", line 122, in forward
+    vis = self.feat_fc(self.spatial_pool(fmap))
+  File "D:\robomaster project\jumper-main\jumper-main\.venv-sim\Lib\site-packages\torch\nn\modules\container.py", line 253, in forward
+    input = module(input)
+  File "D:\robomaster project\jumper-main\jumper-main\.venv-sim\Lib\site-packages\torch\nn\modules\pooling.py", line 1510, in forward
+    return F.adaptive_avg_pool2d(input, self.output_size)
+¥	
+select
+val_4select_1node_select_1"Gather*
+axis†J∂
+	namespace®: phys_models.PhysVisionStudent/spatial_pool: torch.nn.modules.container.Sequential/spatial_pool.0: torch.nn.modules.pooling.AdaptiveAvgPool2d/select_1: aten.select.intJÆ
+pkg.torch.onnx.class_hierarchyã['phys_models.PhysVisionStudent', 'torch.nn.modules.container.Sequential', 'torch.nn.modules.pooling.AdaptiveAvgPool2d', 'aten.select.int']Jä
+pkg.torch.onnx.fx_nodep%select_1 : [num_users=1] = call_function[target=torch.ops.aten.select.int](args = (%select, 4, 0), kwargs = {})JP
+pkg.torch.onnx.name_scopes2['', 'spatial_pool', 'spatial_pool.0', 'select_1']J´
+pkg.torch.onnx.stack_traceåFile "D:\robomaster project\jumper-main\jumper-main\tools\robomaster\world_track_phys\phys_models.py", line 122, in forward
+    vis = self.feat_fc(self.spatial_pool(fmap))
+  File "D:\robomaster project\jumper-main\jumper-main\.venv-sim\Lib\site-packages\torch\nn\modules\container.py", line 253, in forward
+    input = module(input)
+  File "D:\robomaster project\jumper-main\jumper-main\.venv-sim\Lib\site-packages\torch\nn\modules\pooling.py", line 1510, in forward
+    return F.adaptive_avg_pool2d(input, self.output_size)
+∂	
+select
+val_6select_3node_select_3"Gather*
+axis†J∂
+	namespace®: phys_models.PhysVisionStudent/spatial_pool: torch.nn.modules.container.Sequential/spatial_pool.0: torch.nn.modules.pooling.AdaptiveAvgPool2d/select_3: aten.select.intJÆ
+pkg.torch.onnx.class_hierarchyã['phys_models.PhysVisionStudent', 'torch.nn.modules.container.Sequential', 'torch.nn.modules.pooling.AdaptiveAvgPool2d', 'aten.select.int']Jå
+pkg.torch.onnx.fx_noder%select_3 : [num_users=1] = call_function[target=torch.ops.aten.select.int](args = (%select_2, 4, 1), kwargs = {})JP
+pkg.torch.onnx.name_scopes2['', 'spatial_pool', 'spatial_pool.0', 'select_3']J´
+pkg.torch.onnx.stack_traceåFile "D:\robomaster project\jumper-main\jumper-main\tools\robomaster\world_track_phys\phys_models.py", line 122, in forward
+    vis = self.feat_fc(self.spatial_pool(fmap))
+  File "D:\robomaster project\jumper-main\jumper-main\.venv-sim\Lib\site-packages\torch\nn\modules\container.py", line 253, in forward
+    input = module(input)
+  File "D:\robomaster project\jumper-main\jumper-main\.venv-sim\Lib\site-packages\torch\nn\modules\pooling.py", line 1510, in forward
+    return F.adaptive_avg_pool2d(input, self.output_size)
+°	
+select_1
+select_3add_7
+node_add_7"AddJ≥
+	namespace•: phys_models.PhysVisionStudent/spatial_pool: torch.nn.modules.container.Sequential/spatial_pool.0: torch.nn.modules.pooling.AdaptiveAvgPool2d/add_7: aten.add.TensorJÆ
+pkg.torch.onnx.class_hierarchyã['phys_models.PhysVisionStudent', 'torch.nn.modules.container.Sequential', 'torch.nn.modules.pooling.AdaptiveAvgPool2d', 'aten.add.Tensor']Jé
+pkg.torch.onnx.fx_nodet%add_7 : [num_users=1] = call_function[target=torch.ops.aten.add.Tensor](args = (%select_1, %select_3), kwargs = {})JM
+pkg.torch.onnx.name_scopes/['', 'spatial_pool', 'spatial_pool.0', 'add_7']J´
+pkg.torch.onnx.stack_traceåFile "D:\robomaster project\jumper-main\jumper-main\tools\robomaster\world_track_phys\phys_models.py", line 122, in forward
+    vis = self.feat_fc(self.spatial_pool(fmap))
+  File "D:\robomaster project\jumper-main\jumper-main\.venv-sim\Lib\site-packages\torch\nn\modules\container.py", line 253, in forward
+    input = module(input)
+  File "D:\robomaster project\jumper-main\jumper-main\.venv-sim\Lib\site-packages\torch\nn\modules\pooling.py", line 1510, in forward
+    return F.adaptive_avg_pool2d(input, self.output_size)
+∑	
+select
+val_61select_5node_select_5"Gather*
+axis†J∂
+	namespace®: phys_models.PhysVisionStudent/spatial_pool: torch.nn.modules.container.Sequential/spatial_pool.0: torch.nn.modules.pooling.AdaptiveAvgPool2d/select_5: aten.select.intJÆ
+pkg.torch.onnx.class_hierarchyã['phys_models.PhysVisionStudent', 'torch.nn.modules.container.Sequential', 'torch.nn.modules.pooling.AdaptiveAvgPool2d', 'aten.select.int']Jå
+pkg.torch.onnx.fx_noder%select_5 : [num_users=1] = call_function[target=torch.ops.aten.select.int](args = (%select_4, 4, 2), kwargs = {})JP
+pkg.torch.onnx.name_scopes2['', 'spatial_pool', 'spatial_pool.0', 'select_5']J´
+pkg.torch.onnx.stack_traceåFile "D:\robomaster project\jumper-main\jumper-main\tools\robomaster\world_track_phys\phys_models.py", line 122, in forward
+    vis = self.feat_fc(self.spatial_pool(fmap))
+  File "D:\robomaster project\jumper-main\jumper-main\.venv-sim\Lib\site-packages\torch\nn\modules\container.py", line 253, in forward
+    input = module(input)
+  File "D:\robomaster project\jumper-main\jumper-main\.venv-sim\Lib\site-packages\torch\nn\modules\pooling.py", line 1510, in forward
+    return F.adaptive_avg_pool2d(input, self.output_size)
+õ	
+add_7
+select_5add_8
+node_add_8"AddJ≥
+	namespace•: phys_models.PhysVisionStudent/spatial_pool: torch.nn.modules.container.Sequential/spatial_pool.0: torch.nn.modules.pooling.AdaptiveAvgPool2d/add_8: aten.add.TensorJÆ
+pkg.torch.onnx.class_hierarchyã['phys_models.PhysVisionStudent', 'torch.nn.modules.container.Sequential', 'torch.nn.modules.pooling.AdaptiveAvgPool2d', 'aten.add.Tensor']Jã
+pkg.torch.onnx.fx_nodeq%add_8 : [num_users=1] = call_function[target=torch.ops.aten.add.Tensor](args = (%add_7, %select_5), kwargs = {})JM
+pkg.torch.onnx.name_scopes/['', 'spatial_pool', 'spatial_pool.0', 'add_8']J´
+pkg.torch.onnx.stack_traceåFile "D:\robomaster project\jumper-main\jumper-main\tools\robomaster\world_track_phys\phys_models.py", line 122, in forward
+    vis = self.feat_fc(self.spatial_pool(fmap))
+  File "D:\robomaster project\jumper-main\jumper-main\.venv-sim\Lib\site-packages\torch\nn\modules\container.py", line 253, in forward
+    input = module(input)
+  File "D:\robomaster project\jumper-main\jumper-main\.venv-sim\Lib\site-packages\torch\nn\modules\pooling.py", line 1510, in forward
+    return F.adaptive_avg_pool2d(input, self.output_size)
+¬	
+masked_fill_1
+val_6select_6node_select_6"Gather*
+axis†J∂
+	namespace®: phys_models.PhysVisionStudent/spatial_pool: torch.nn.modules.container.Sequential/spatial_pool.0: torch.nn.modules.pooling.AdaptiveAvgPool2d/select_6: aten.select.intJÆ
+pkg.torch.onnx.class_hierarchyã['phys_models.PhysVisionStudent', 'torch.nn.modules.container.Sequential', 'torch.nn.modules.pooling.AdaptiveAvgPool2d', 'aten.select.int']Jë
+pkg.torch.onnx.fx_nodew%select_6 : [num_users=1] = call_function[target=torch.ops.aten.select.int](args = (%masked_fill_1, 3, 1), kwargs = {})JP
+pkg.torch.onnx.name_scopes2['', 'spatial_pool', 'spatial_pool.0', 'select_6']J´
+pkg.torch.onnx.stack_traceåFile "D:\robomaster project\jumper-main\jumper-main\tools\robomaster\world_track_phys\phys_models.py", line 122, in forward
+    vis = self.feat_fc(self.spatial_pool(fmap))
+  File "D:\robomaster project\jumper-main\jumper-main\.venv-sim\Lib\site-packages\torch\nn\modules\container.py", line 253, in forward
+    input = module(input)
+  File "D:\robomaster project\jumper-main\jumper-main\.venv-sim\Lib\site-packages\torch\nn\modules\pooling.py", line 1510, in forward
+    return F.adaptive_avg_pool2d(input, self.output_size)
+∏	
+select_6
+val_4select_7node_select_7"Gather*
+axis†J∂
+	namespace®: phys_models.PhysVisionStudent/spatial_pool: torch.nn.modules.container.Sequential/spatial_pool.0: torch.nn.modules.pooling.AdaptiveAvgPool2d/select_7: aten.select.intJÆ
+pkg.torch.onnx.class_hierarchyã['phys_models.PhysVisionStudent', 'torch.nn.modules.container.Sequential', 'torch.nn.modules.pooling.AdaptiveAvgPool2d', 'aten.select.int']Jå
+pkg.torch.onnx.fx_noder%select_7 : [num_users=1] = call_function[target=torch.ops.aten.select.int](args = (%select_6, 4, 0), kwargs = {})JP
+pkg.torch.onnx.name_scopes2['', 'spatial_pool', 'spatial_pool.0', 'select_7']J´
+pkg.torch.onnx.stack_traceåFile "D:\robomaster project\jumper-main\jumper-main\tools\robomaster\world_track_phys\phys_models.py", line 122, in forward
+    vis = self.feat_fc(self.spatial_pool(fmap))
+  File "D:\robomaster project\jumper-main\jumper-main\.venv-sim\Lib\site-packages\torch\nn\modules\container.py", line 253, in forward
+    input = module(input)
+  File "D:\robomaster project\jumper-main\jumper-main\.venv-sim\Lib\site-packages\torch\nn\modules\pooling.py", line 1510, in forward
+    return F.adaptive_avg_pool2d(input, self.output_size)
+õ	
+add_8
+select_7add_9
+node_add_9"AddJ≥
+	namespace•: phys_models.PhysVisionStudent/spatial_pool: torch.nn.modules.container.Sequential/spatial_pool.0: torch.nn.modules.pooling.AdaptiveAvgPool2d/add_9: aten.add.TensorJÆ
+pkg.torch.onnx.class_hierarchyã['phys_models.PhysVisionStudent', 'torch.nn.modules.container.Sequential', 'torch.nn.modules.pooling.AdaptiveAvgPool2d', 'aten.add.Tensor']Jã
+pkg.torch.onnx.fx_nodeq%add_9 : [num_users=1] = call_function[target=torch.ops.aten.add.Tensor](args = (%add_8, %select_7), kwargs = {})JM
+pkg.torch.onnx.name_scopes/['', 'spatial_pool', 'spatial_pool.0', 'add_9']J´
+pkg.torch.onnx.stack_traceåFile "D:\robomaster project\jumper-main\jumper-main\tools\robomaster\world_track_phys\phys_models.py", line 122, in forward
+    vis = self.feat_fc(self.spatial_pool(fmap))
+  File "D:\robomaster project\jumper-main\jumper-main\.venv-sim\Lib\site-packages\torch\nn\modules\container.py", line 253, in forward
+    input = module(input)
+  File "D:\robomaster project\jumper-main\jumper-main\.venv-sim\Lib\site-packages\torch\nn\modules\pooling.py", line 1510, in forward
+    return F.adaptive_avg_pool2d(input, self.output_size)
+∏	
+select_6
+val_6select_9node_select_9"Gather*
+axis†J∂
+	namespace®: phys_models.PhysVisionStudent/spatial_pool: torch.nn.modules.container.Sequential/spatial_pool.0: torch.nn.modules.pooling.AdaptiveAvgPool2d/select_9: aten.select.intJÆ
+pkg.torch.onnx.class_hierarchyã['phys_models.PhysVisionStudent', 'torch.nn.modules.container.Sequential', 'torch.nn.modules.pooling.AdaptiveAvgPool2d', 'aten.select.int']Jå
+pkg.torch.onnx.fx_noder%select_9 : [num_users=1] = call_function[target=torch.ops.aten.select.int](args = (%select_8, 4, 1), kwargs = {})JP
+pkg.torch.onnx.name_scopes2['', 'spatial_pool', 'spatial_pool.0', 'select_9']J´
+pkg.torch.onnx.stack_traceåFile "D:\robomaster project\jumper-main\jumper-main\tools\robomaster\world_track_phys\phys_models.py", line 122, in forward
+    vis = self.feat_fc(self.spatial_pool(fmap))
+  File "D:\robomaster project\jumper-main\jumper-main\.venv-sim\Lib\site-packages\torch\nn\modules\container.py", line 253, in forward
+    input = module(input)
+  File "D:\robomaster project\jumper-main\jumper-main\.venv-sim\Lib\site-packages\torch\nn\modules\pooling.py", line 1510, in forward
+    return F.adaptive_avg_pool2d(input, self.output_size)
+†	
+add_9
+select_9add_10node_add_10"AddJ¥
+	namespace¶: phys_models.PhysVisionStudent/spatial_pool: torch.nn.modules.container.Sequential/spatial_pool.0: torch.nn.modules.pooling.AdaptiveAvgPool2d/add_10: aten.add.TensorJÆ
+pkg.torch.onnx.class_hierarchyã['phys_models.PhysVisionStudent', 'torch.nn.modules.container.Sequential', 'torch.nn.modules.pooling.AdaptiveAvgPool2d', 'aten.add.Tensor']Jå
+pkg.torch.onnx.fx_noder%add_10 : [num_users=1] = call_function[target=torch.ops.aten.add.Tensor](args = (%add_9, %select_9), kwargs = {})JN
+pkg.torch.onnx.name_scopes0['', 'spatial_pool', 'spatial_pool.0', 'add_10']J´
+pkg.torch.onnx.stack_traceåFile "D:\robomaster project\jumper-main\jumper-main\tools\robomaster\world_track_phys\phys_models.py", line 122, in forward
+    vis = self.feat_fc(self.spatial_pool(fmap))
+  File "D:\robomaster project\jumper-main\jumper-main\.venv-sim\Lib\site-packages\torch\nn\modules\container.py", line 253, in forward
+    input = module(input)
+  File "D:\robomaster project\jumper-main\jumper-main\.venv-sim\Lib\site-packages\torch\nn\modules\pooling.py", line 1510, in forward
+    return F.adaptive_avg_pool2d(input, self.output_size)
+ø	
+select_6
+val_61	select_11node_select_11"Gather*
+axis†J∑
+	namespace©: phys_models.PhysVisionStudent/spatial_pool: torch.nn.modules.container.Sequential/spatial_pool.0: torch.nn.modules.pooling.AdaptiveAvgPool2d/select_11: aten.select.intJÆ
+pkg.torch.onnx.class_hierarchyã['phys_models.PhysVisionStudent', 'torch.nn.modules.container.Sequential', 'torch.nn.modules.pooling.AdaptiveAvgPool2d', 'aten.select.int']Jé
+pkg.torch.onnx.fx_nodet%select_11 : [num_users=1] = call_function[target=torch.ops.aten.select.int](args = (%select_10, 4, 2), kwargs = {})JQ
+pkg.torch.onnx.name_scopes3['', 'spatial_pool', 'spatial_pool.0', 'select_11']J´
+pkg.torch.onnx.stack_traceåFile "D:\robomaster project\jumper-main\jumper-main\tools\robomaster\world_track_phys\phys_models.py", line 122, in forward
+    vis = self.feat_fc(self.spatial_pool(fmap))
+  File "D:\robomaster project\jumper-main\jumper-main\.venv-sim\Lib\site-packages\torch\nn\modules\container.py", line 253, in forward
+    input = module(input)
+  File "D:\robomaster project\jumper-main\jumper-main\.venv-sim\Lib\site-packages\torch\nn\modules\pooling.py", line 1510, in forward
+    return F.adaptive_avg_pool2d(input, self.output_size)
+§	
+add_10
+	select_11add_11node_add_11"AddJ¥
+	namespace¶: phys_models.PhysVisionStudent/spatial_pool: torch.nn.modules.container.Sequential/spatial_pool.0: torch.nn.modules.pooling.AdaptiveAvgPool2d/add_11: aten.add.TensorJÆ
+pkg.torch.onnx.class_hierarchyã['phys_models.PhysVisionStudent', 'torch.nn.modules.container.Sequential', 'torch.nn.modules.pooling.AdaptiveAvgPool2d', 'aten.add.Tensor']Jé
+pkg.torch.onnx.fx_nodet%add_11 : [num_users=1] = call_function[target=torch.ops.aten.add.Tensor](args = (%add_10, %select_11), kwargs = {})JN
+pkg.torch.onnx.name_scopes0['', 'spatial_pool', 'spatial_pool.0', 'add_11']J´
+pkg.torch.onnx.stack_traceåFile "D:\robomaster project\jumper-main\jumper-main\tools\robomaster\world_track_phys\phys_models.py", line 122, in forward
+    vis = self.feat_fc(self.spatial_pool(fmap))
+  File "D:\robomaster project\jumper-main\jumper-main\.venv-sim\Lib\site-packages\torch\nn\modules\container.py", line 253, in forward
+    input = module(input)
+  File "D:\robomaster project\jumper-main\jumper-main\.venv-sim\Lib\site-packages\torch\nn\modules\pooling.py", line 1510, in forward
+    return F.adaptive_avg_pool2d(input, self.output_size)
+»	
+masked_fill_1
+val_61	select_12node_select_12"Gather*
+axis†J∑
+	namespace©: phys_models.PhysVisionStudent/spatial_pool: torch.nn.modules.container.Sequential/spatial_pool.0: torch.nn.modules.pooling.AdaptiveAvgPool2d/select_12: aten.select.intJÆ
+pkg.torch.onnx.class_hierarchyã['phys_models.PhysVisionStudent', 'torch.nn.modules.container.Sequential', 'torch.nn.modules.pooling.AdaptiveAvgPool2d', 'aten.select.int']Jí
+pkg.torch.onnx.fx_nodex%select_12 : [num_users=1] = call_function[target=torch.ops.aten.select.int](args = (%masked_fill_1, 3, 2), kwargs = {})JQ
+pkg.torch.onnx.name_scopes3['', 'spatial_pool', 'spatial_pool.0', 'select_12']J´
+pkg.torch.onnx.stack_traceåFile "D:\robomaster project\jumper-main\jumper-main\tools\robomaster\world_track_phys\phys_models.py", line 122, in forward
+    vis = self.feat_fc(self.spatial_pool(fmap))
+  File "D:\robomaster project\jumper-main\jumper-main\.venv-sim\Lib\site-packages\torch\nn\modules\container.py", line 253, in forward
+    input = module(input)
+  File "D:\robomaster project\jumper-main\jumper-main\.venv-sim\Lib\site-packages\torch\nn\modules\pooling.py", line 1510, in forward
+    return F.adaptive_avg_pool2d(input, self.output_size)
+ø	
+	select_12
+val_4	select_13node_select_13"Gather*
+axis†J∑
+	namespace©: phys_models.PhysVisionStudent/spatial_pool: torch.nn.modules.container.Sequential/spatial_pool.0: torch.nn.modules.pooling.AdaptiveAvgPool2d/select_13: aten.select.intJÆ
+pkg.torch.onnx.class_hierarchyã['phys_models.PhysVisionStudent', 'torch.nn.modules.container.Sequential', 'torch.nn.modules.pooling.AdaptiveAvgPool2d', 'aten.select.int']Jé
+pkg.torch.onnx.fx_nodet%select_13 : [num_users=1] = call_function[target=torch.ops.aten.select.int](args = (%select_12, 4, 0), kwargs = {})JQ
+pkg.torch.onnx.name_scopes3['', 'spatial_pool', 'spatial_pool.0', 'select_13']J´
+pkg.torch.onnx.stack_traceåFile "D:\robomaster project\jumper-main\jumper-main\tools\robomaster\world_track_phys\phys_models.py", line 122, in forward
+    vis = self.feat_fc(self.spatial_pool(fmap))
+  File "D:\robomaster project\jumper-main\jumper-main\.venv-sim\Lib\site-packages\torch\nn\modules\container.py", line 253, in forward
+    input = module(input)
+  File "D:\robomaster project\jumper-main\jumper-main\.venv-sim\Lib\site-packages\torch\nn\modules\pooling.py", line 1510, in forward
+    return F.adaptive_avg_pool2d(input, self.output_size)
+§	
+add_11
+	select_13add_12node_add_12"AddJ¥
+	namespace¶: phys_models.PhysVisionStudent/spatial_pool: torch.nn.modules.container.Sequential/spatial_pool.0: torch.nn.modules.pooling.AdaptiveAvgPool2d/add_12: aten.add.TensorJÆ
+pkg.torch.onnx.class_hierarchyã['phys_models.PhysVisionStudent', 'torch.nn.modules.container.Sequential', 'torch.nn.modules.pooling.AdaptiveAvgPool2d', 'aten.add.Tensor']Jé
+pkg.torch.onnx.fx_nodet%add_12 : [num_users=1] = call_function[target=torch.ops.aten.add.Tensor](args = (%add_11, %select_13), kwargs = {})JN
+pkg.torch.onnx.name_scopes0['', 'spatial_pool', 'spatial_pool.0', 'add_12']J´
+pkg.torch.onnx.stack_traceåFile "D:\robomaster project\jumper-main\jumper-main\tools\robomaster\world_track_phys\phys_models.py", line 122, in forward
+    vis = self.feat_fc(self.spatial_pool(fmap))
+  File "D:\robomaster project\jumper-main\jumper-main\.venv-sim\Lib\site-packages\torch\nn\modules\container.py", line 253, in forward
+    input = module(input)
+  File "D:\robomaster project\jumper-main\jumper-main\.venv-sim\Lib\site-packages\torch\nn\modules\pooling.py", line 1510, in forward
+    return F.adaptive_avg_pool2d(input, self.output_size)
+ø	
+	select_12
+val_6	select_15node_select_15"Gather*
+axis†J∑
+	namespace©: phys_models.PhysVisionStudent/spatial_pool: torch.nn.modules.container.Sequential/spatial_pool.0: torch.nn.modules.pooling.AdaptiveAvgPool2d/select_15: aten.select.intJÆ
+pkg.torch.onnx.class_hierarchyã['phys_models.PhysVisionStudent', 'torch.nn.modules.container.Sequential', 'torch.nn.modules.pooling.AdaptiveAvgPool2d', 'aten.select.int']Jé
+pkg.torch.onnx.fx_nodet%select_15 : [num_users=1] = call_function[target=torch.ops.aten.select.int](args = (%select_14, 4, 1), kwargs = {})JQ
+pkg.torch.onnx.name_scopes3['', 'spatial_pool', 'spatial_pool.0', 'select_15']J´
+pkg.torch.onnx.stack_traceåFile "D:\robomaster project\jumper-main\jumper-main\tools\robomaster\world_track_phys\phys_models.py", line 122, in forward
+    vis = self.feat_fc(self.spatial_pool(fmap))
+  File "D:\robomaster project\jumper-main\jumper-main\.venv-sim\Lib\site-packages\torch\nn\modules\container.py", line 253, in forward
+    input = module(input)
+  File "D:\robomaster project\jumper-main\jumper-main\.venv-sim\Lib\site-packages\torch\nn\modules\pooling.py", line 1510, in forward
+    return F.adaptive_avg_pool2d(input, self.output_size)
+§	
+add_12
+	select_15add_13node_add_13"AddJ¥
+	namespace¶: phys_models.PhysVisionStudent/spatial_pool: torch.nn.modules.container.Sequential/spatial_pool.0: torch.nn.modules.pooling.AdaptiveAvgPool2d/add_13: aten.add.TensorJÆ
+pkg.torch.onnx.class_hierarchyã['phys_models.PhysVisionStudent', 'torch.nn.modules.container.Sequential', 'torch.nn.modules.pooling.AdaptiveAvgPool2d', 'aten.add.Tensor']Jé
+pkg.torch.onnx.fx_nodet%add_13 : [num_users=1] = call_function[target=torch.ops.aten.add.Tensor](args = (%add_12, %select_15), kwargs = {})JN
+pkg.torch.onnx.name_scopes0['', 'spatial_pool', 'spatial_pool.0', 'add_13']J´
+pkg.torch.onnx.stack_traceåFile "D:\robomaster project\jumper-main\jumper-main\tools\robomaster\world_track_phys\phys_models.py", line 122, in forward
+    vis = self.feat_fc(self.spatial_pool(fmap))
+  File "D:\robomaster project\jumper-main\jumper-main\.venv-sim\Lib\site-packages\torch\nn\modules\container.py", line 253, in forward
+    input = module(input)
+  File "D:\robomaster project\jumper-main\jumper-main\.venv-sim\Lib\site-packages\torch\nn\modules\pooling.py", line 1510, in forward
+    return F.adaptive_avg_pool2d(input, self.output_size)
+¿	
+	select_12
+val_61	select_17node_select_17"Gather*
+axis†J∑
+	namespace©: phys_models.PhysVisionStudent/spatial_pool: torch.nn.modules.container.Sequential/spatial_pool.0: torch.nn.modules.pooling.AdaptiveAvgPool2d/select_17: aten.select.intJÆ
+pkg.torch.onnx.class_hierarchyã['phys_models.PhysVisionStudent', 'torch.nn.modules.container.Sequential', 'torch.nn.modules.pooling.AdaptiveAvgPool2d', 'aten.select.int']Jé
+pkg.torch.onnx.fx_nodet%select_17 : [num_users=1] = call_function[target=torch.ops.aten.select.int](args = (%select_16, 4, 2), kwargs = {})JQ
+pkg.torch.onnx.name_scopes3['', 'spatial_pool', 'spatial_pool.0', 'select_17']J´
+pkg.torch.onnx.stack_traceåFile "D:\robomaster project\jumper-main\jumper-main\tools\robomaster\world_track_phys\phys_models.py", line 122, in forward
+    vis = self.feat_fc(self.spatial_pool(fmap))
+  File "D:\robomaster project\jumper-main\jumper-main\.venv-sim\Lib\site-packages\torch\nn\modules\container.py", line 253, in forward
+    input = module(input)
+  File "D:\robomaster project\jumper-main\jumper-main\.venv-sim\Lib\site-packages\torch\nn\modules\pooling.py", line 1510, in forward
+    return F.adaptive_avg_pool2d(input, self.output_size)
+§	
+add_13
+	select_17add_14node_add_14"AddJ¥
+	namespace¶: phys_models.PhysVisionStudent/spatial_pool: torch.nn.modules.container.Sequential/spatial_pool.0: torch.nn.modules.pooling.AdaptiveAvgPool2d/add_14: aten.add.TensorJÆ
+pkg.torch.onnx.class_hierarchyã['phys_models.PhysVisionStudent', 'torch.nn.modules.container.Sequential', 'torch.nn.modules.pooling.AdaptiveAvgPool2d', 'aten.add.Tensor']Jé
+pkg.torch.onnx.fx_nodet%add_14 : [num_users=1] = call_function[target=torch.ops.aten.add.Tensor](args = (%add_13, %select_17), kwargs = {})JN
+pkg.torch.onnx.name_scopes0['', 'spatial_pool', 'spatial_pool.0', 'add_14']J´
+pkg.torch.onnx.stack_traceåFile "D:\robomaster project\jumper-main\jumper-main\tools\robomaster\world_track_phys\phys_models.py", line 122, in forward
+    vis = self.feat_fc(self.spatial_pool(fmap))
+  File "D:\robomaster project\jumper-main\jumper-main\.venv-sim\Lib\site-packages\torch\nn\modules\container.py", line 253, in forward
+    input = module(input)
+  File "D:\robomaster project\jumper-main\jumper-main\.venv-sim\Lib\site-packages\torch\nn\modules\pooling.py", line 1510, in forward
+    return F.adaptive_avg_pool2d(input, self.output_size)
+∆	
+add_14
+convert_element_type_defaultdiv_4
+node_div_4"DivJ≥
+	namespace•: phys_models.PhysVisionStudent/spatial_pool: torch.nn.modules.container.Sequential/spatial_pool.0: torch.nn.modules.pooling.AdaptiveAvgPool2d/div_4: aten.div.TensorJÆ
+pkg.torch.onnx.class_hierarchyã['phys_models.PhysVisionStudent', 'torch.nn.modules.container.Sequential', 'torch.nn.modules.pooling.AdaptiveAvgPool2d', 'aten.div.Tensor']J°
+pkg.torch.onnx.fx_nodeÜ%div_4 : [num_users=1] = call_function[target=torch.ops.aten.div.Tensor](args = (%add_14, %convert_element_type_default), kwargs = {})JM
+pkg.torch.onnx.name_scopes/['', 'spatial_pool', 'spatial_pool.0', 'div_4']J´
+pkg.torch.onnx.stack_traceåFile "D:\robomaster project\jumper-main\jumper-main\tools\robomaster\world_track_phys\phys_models.py", line 122, in forward
+    vis = self.feat_fc(self.spatial_pool(fmap))
+  File "D:\robomaster project\jumper-main\jumper-main\.venv-sim\Lib\site-packages\torch\nn\modules\container.py", line 253, in forward
+    input = module(input)
+  File "D:\robomaster project\jumper-main\jumper-main\.venv-sim\Lib\site-packages\torch\nn\modules\pooling.py", line 1510, in forward
+    return F.adaptive_avg_pool2d(input, self.output_size)
+ñ	
+div_4
+val_65view	node_view"Reshape*
+	allowzero†J™
+	namespaceú: phys_models.PhysVisionStudent/spatial_pool: torch.nn.modules.container.Sequential/spatial_pool.1: torch.nn.modules.flatten.Flatten/view: aten.view.defaultJ¶
+pkg.torch.onnx.class_hierarchyÉ['phys_models.PhysVisionStudent', 'torch.nn.modules.container.Sequential', 'torch.nn.modules.flatten.Flatten', 'aten.view.default']Jã
+pkg.torch.onnx.fx_nodeq%view : [num_users=1] = call_function[target=torch.ops.aten.view.default](args = (%div_4, [1, 960]), kwargs = {})JL
+pkg.torch.onnx.name_scopes.['', 'spatial_pool', 'spatial_pool.1', 'view']J¶
+pkg.torch.onnx.stack_traceáFile "D:\robomaster project\jumper-main\jumper-main\tools\robomaster\world_track_phys\phys_models.py", line 122, in forward
+    vis = self.feat_fc(self.spatial_pool(fmap))
+  File "D:\robomaster project\jumper-main\jumper-main\.venv-sim\Lib\site-packages\torch\nn\modules\container.py", line 253, in forward
+    input = module(input)
+  File "D:\robomaster project\jumper-main\jumper-main\.venv-sim\Lib\site-packages\torch\nn\modules\flatten.py", line 55, in forward
+    return input.flatten(self.start_dim, self.end_dim)
+ı	
+view
+feat_fc.0.weight
+feat_fc.0.biaslinear_1node_linear_1"Gemm*
+transA †*
+transB†*
+alpha  Ä?†*
+beta  Ä?†J§
+	namespaceñ: phys_models.PhysVisionStudent/feat_fc: torch.nn.modules.container.Sequential/feat_fc.0: torch.nn.modules.linear.Linear/linear_1: aten.linear.defaultJ¶
+pkg.torch.onnx.class_hierarchyÉ['phys_models.PhysVisionStudent', 'torch.nn.modules.container.Sequential', 'torch.nn.modules.linear.Linear', 'aten.linear.default']JØ
+pkg.torch.onnx.fx_nodeî%linear_1 : [num_users=1] = call_function[target=torch.ops.aten.linear.default](args = (%view, %p_feat_fc_0_weight, %p_feat_fc_0_bias), kwargs = {})JF
+pkg.torch.onnx.name_scopes(['', 'feat_fc', 'feat_fc.0', 'linear_1']J¢
+pkg.torch.onnx.stack_traceÉFile "D:\robomaster project\jumper-main\jumper-main\tools\robomaster\world_track_phys\phys_models.py", line 122, in forward
+    vis = self.feat_fc(self.spatial_pool(fmap))
+  File "D:\robomaster project\jumper-main\jumper-main\.venv-sim\Lib\site-packages\torch\nn\modules\container.py", line 253, in forward
+    input = module(input)
+  File "D:\robomaster project\jumper-main\jumper-main\.venv-sim\Lib\site-packages\torch\nn\modules\linear.py", line 134, in forward
+    return F.linear(input, self.weight, self.bias)
+Ò
+linear_1val_70node_Elu_70"Elu*
+alpha  Ä?†Jù
+	namespaceè: phys_models.PhysVisionStudent/feat_fc: torch.nn.modules.container.Sequential/feat_fc.1: torch.nn.modules.activation.ELU/elu: aten.elu.defaultJ§
+pkg.torch.onnx.class_hierarchyÅ['phys_models.PhysVisionStudent', 'torch.nn.modules.container.Sequential', 'torch.nn.modules.activation.ELU', 'aten.elu.default']Já
+pkg.torch.onnx.fx_nodem%elu : [num_users=1] = call_function[target=torch.ops.aten.elu.default](args = (%linear_1, 1.0), kwargs = {})JA
+pkg.torch.onnx.name_scopes#['', 'feat_fc', 'feat_fc.1', 'elu']J•
+pkg.torch.onnx.stack_traceÜFile "D:\robomaster project\jumper-main\jumper-main\tools\robomaster\world_track_phys\phys_models.py", line 122, in forward
+    vis = self.feat_fc(self.spatial_pool(fmap))
+  File "D:\robomaster project\jumper-main\jumper-main\.venv-sim\Lib\site-packages\torch\nn\modules\container.py", line 253, in forward
+    input = module(input)
+  File "D:\robomaster project\jumper-main\jumper-main\.venv-sim\Lib\site-packages\torch\nn\modules\activation.py", line 619, in forward
+    return F.elu(input, self.alpha, self.inplace)
+Û
+val_70
+proto
+propriocatnode_cat"Concat*
+axisˇˇˇˇˇˇˇˇˇ†JB
+	namespace5: phys_models.PhysVisionStudent/cat: aten.cat.defaultJW
+pkg.torch.onnx.class_hierarchy5['phys_models.PhysVisionStudent', 'aten.cat.default']Jï
+pkg.torch.onnx.fx_node{%cat : [num_users=1] = call_function[target=torch.ops.aten.cat.default](args = ([%elu, %proto, %proprio], -1), kwargs = {})J)
+pkg.torch.onnx.name_scopes['', 'cat']JÀ
+pkg.torch.onnx.stack_trace¨File "D:\robomaster project\jumper-main\jumper-main\tools\robomaster\world_track_phys\phys_models.py", line 123, in forward
+    h = torch.cat([vis, proto, proprio], dim=-1)
+œ	
+cat
+head.0.weight
+head.0.biaslinear_2node_linear_2"Gemm*
+transA †*
+transB†*
+alpha  Ä?†*
+beta  Ä?†Jû
+	namespaceê: phys_models.PhysVisionStudent/head: torch.nn.modules.container.Sequential/head.0: torch.nn.modules.linear.Linear/linear_2: aten.linear.defaultJ¶
+pkg.torch.onnx.class_hierarchyÉ['phys_models.PhysVisionStudent', 'torch.nn.modules.container.Sequential', 'torch.nn.modules.linear.Linear', 'aten.linear.default']J®
+pkg.torch.onnx.fx_nodeç%linear_2 : [num_users=1] = call_function[target=torch.ops.aten.linear.default](args = (%cat, %p_head_0_weight, %p_head_0_bias), kwargs = {})J@
+pkg.torch.onnx.name_scopes"['', 'head', 'head.0', 'linear_2']Jñ
+pkg.torch.onnx.stack_trace˜File "D:\robomaster project\jumper-main\jumper-main\tools\robomaster\world_track_phys\phys_models.py", line 124, in forward
+    return torch.tanh(self.head(h))
+  File "D:\robomaster project\jumper-main\jumper-main\.venv-sim\Lib\site-packages\torch\nn\modules\container.py", line 253, in forward
+    input = module(input)
+  File "D:\robomaster project\jumper-main\jumper-main\.venv-sim\Lib\site-packages\torch\nn\modules\linear.py", line 134, in forward
+    return F.linear(input, self.weight, self.bias)
+ﬂ
+linear_2val_74node_Elu_74"Elu*
+alpha  Ä?†Jô
+	namespaceã: phys_models.PhysVisionStudent/head: torch.nn.modules.container.Sequential/head.1: torch.nn.modules.activation.ELU/elu_1: aten.elu.defaultJ§
+pkg.torch.onnx.class_hierarchyÅ['phys_models.PhysVisionStudent', 'torch.nn.modules.container.Sequential', 'torch.nn.modules.activation.ELU', 'aten.elu.default']Jâ
+pkg.torch.onnx.fx_nodeo%elu_1 : [num_users=1] = call_function[target=torch.ops.aten.elu.default](args = (%linear_2, 1.0), kwargs = {})J=
+pkg.torch.onnx.name_scopes['', 'head', 'head.1', 'elu_1']Jô
+pkg.torch.onnx.stack_trace˙File "D:\robomaster project\jumper-main\jumper-main\tools\robomaster\world_track_phys\phys_models.py", line 124, in forward
+    return torch.tanh(self.head(h))
+  File "D:\robomaster project\jumper-main\jumper-main\.venv-sim\Lib\site-packages\torch\nn\modules\container.py", line 253, in forward
+    input = module(input)
+  File "D:\robomaster project\jumper-main\jumper-main\.venv-sim\Lib\site-packages\torch\nn\modules\activation.py", line 619, in forward
+    return F.elu(input, self.alpha, self.inplace)
+‘	
+val_74
+head.2.weight
+head.2.biaslinear_3node_linear_3"Gemm*
+transA †*
+transB†*
+alpha  Ä?†*
+beta  Ä?†Jû
+	namespaceê: phys_models.PhysVisionStudent/head: torch.nn.modules.container.Sequential/head.2: torch.nn.modules.linear.Linear/linear_3: aten.linear.defaultJ¶
+pkg.torch.onnx.class_hierarchyÉ['phys_models.PhysVisionStudent', 'torch.nn.modules.container.Sequential', 'torch.nn.modules.linear.Linear', 'aten.linear.default']J™
+pkg.torch.onnx.fx_nodeè%linear_3 : [num_users=1] = call_function[target=torch.ops.aten.linear.default](args = (%elu_1, %p_head_2_weight, %p_head_2_bias), kwargs = {})J@
+pkg.torch.onnx.name_scopes"['', 'head', 'head.2', 'linear_3']Jñ
+pkg.torch.onnx.stack_trace˜File "D:\robomaster project\jumper-main\jumper-main\tools\robomaster\world_track_phys\phys_models.py", line 124, in forward
+    return torch.tanh(self.head(h))
+  File "D:\robomaster project\jumper-main\jumper-main\.venv-sim\Lib\site-packages\torch\nn\modules\container.py", line 253, in forward
+    input = module(input)
+  File "D:\robomaster project\jumper-main\jumper-main\.venv-sim\Lib\site-packages\torch\nn\modules\linear.py", line 134, in forward
+    return F.linear(input, self.weight, self.bias)
+ﬂ
+linear_3val_78node_Elu_78"Elu*
+alpha  Ä?†Jô
+	namespaceã: phys_models.PhysVisionStudent/head: torch.nn.modules.container.Sequential/head.3: torch.nn.modules.activation.ELU/elu_2: aten.elu.defaultJ§
+pkg.torch.onnx.class_hierarchyÅ['phys_models.PhysVisionStudent', 'torch.nn.modules.container.Sequential', 'torch.nn.modules.activation.ELU', 'aten.elu.default']Jâ
+pkg.torch.onnx.fx_nodeo%elu_2 : [num_users=1] = call_function[target=torch.ops.aten.elu.default](args = (%linear_3, 1.0), kwargs = {})J=
+pkg.torch.onnx.name_scopes['', 'head', 'head.3', 'elu_2']Jô
+pkg.torch.onnx.stack_trace˙File "D:\robomaster project\jumper-main\jumper-main\tools\robomaster\world_track_phys\phys_models.py", line 124, in forward
+    return torch.tanh(self.head(h))
+  File "D:\robomaster project\jumper-main\jumper-main\.venv-sim\Lib\site-packages\torch\nn\modules\container.py", line 253, in forward
+    input = module(input)
+  File "D:\robomaster project\jumper-main\jumper-main\.venv-sim\Lib\site-packages\torch\nn\modules\activation.py", line 619, in forward
+    return F.elu(input, self.alpha, self.inplace)
+‘	
+val_78
+head.4.weight
+head.4.biaslinear_4node_linear_4"Gemm*
+transA †*
+transB†*
+alpha  Ä?†*
+beta  Ä?†Jû
+	namespaceê: phys_models.PhysVisionStudent/head: torch.nn.modules.container.Sequential/head.4: torch.nn.modules.linear.Linear/linear_4: aten.linear.defaultJ¶
+pkg.torch.onnx.class_hierarchyÉ['phys_models.PhysVisionStudent', 'torch.nn.modules.container.Sequential', 'torch.nn.modules.linear.Linear', 'aten.linear.default']J™
+pkg.torch.onnx.fx_nodeè%linear_4 : [num_users=1] = call_function[target=torch.ops.aten.linear.default](args = (%elu_2, %p_head_4_weight, %p_head_4_bias), kwargs = {})J@
+pkg.torch.onnx.name_scopes"['', 'head', 'head.4', 'linear_4']Jñ
+pkg.torch.onnx.stack_trace˜File "D:\robomaster project\jumper-main\jumper-main\tools\robomaster\world_track_phys\phys_models.py", line 124, in forward
+    return torch.tanh(self.head(h))
+  File "D:\robomaster project\jumper-main\jumper-main\.venv-sim\Lib\site-packages\torch\nn\modules\container.py", line 253, in forward
+    input = module(input)
+  File "D:\robomaster project\jumper-main\jumper-main\.venv-sim\Lib\site-packages\torch\nn\modules\linear.py", line 134, in forward
+    return F.linear(input, self.weight, self.bias)
+∏
+linear_4action	node_tanh"TanhJD
+	namespace7: phys_models.PhysVisionStudent/tanh: aten.tanh.defaultJX
+pkg.torch.onnx.class_hierarchy6['phys_models.PhysVisionStudent', 'aten.tanh.default']JÖ
+pkg.torch.onnx.fx_nodek%tanh : [num_users=1] = call_function[target=torch.ops.aten.tanh.default](args = (%linear_4,), kwargs = {})J*
+pkg.torch.onnx.name_scopes['', 'tanh']Jæ
+pkg.torch.onnx.stack_traceüFile "D:\robomaster project\jumper-main\jumper-main\tools\robomaster\world_track_phys\phys_models.py", line 124, in forward
+    return torch.tanh(self.head(h))
+main_graph*RB
+cnn.0.biasJ@$◊h=)q…=¨l6=œÒÜΩ~F~Ωˆ<[íÈ=–ÊG=øÓÁº]w‘<«≤Êºfê˘="'∑ºœSªΩS’=„ˇª<*ì B
+cnn.2.biasJÄƒ/ùΩcÁåº0ºΩdöΩ$Ñ£=«X»<˜_•=^ kº:Ü|ΩâÇ:=AÄº=b±ª]ÑÄΩÅG<å2â=g<Ûºöªj>'<?Ω]Ç=‡Õ=∏ﬂR=â_=ˇ£=S=êΩl¶ô=VñºZk?=%=ø<ÇO“;#E ΩåB≤ª*”0B
+cnn.4.biasJ¿céº◊)K=9I ;çmÅºÿG7</‹Ωå#=?ÏΩƒvΩæd'< yP=z$<˛iq=<õ¡ºÜ¶<œ>aº^ë÷<≥ù˜º„nΩudΩ+Du<ı¨=‰æZ<Í?â<^¯:8πNΩé§-=iz[=◊5=Œ•€<?Úﬂº~Ωt={áX="ÓhΩ#“ºÿÛ=5öº7Ñ´<≥gª1…•ªùc=z>eΩ [nº$Üt<»ª¥ªs."º-Ä=*R@B
+cnn.6.biasj"
+locationactor_dynamo.onnx.dataj
+offset0j
+length256p*Y@Bproto_proj.biasj"
+locationactor_dynamo.onnx.dataj
+offset256j
+length256p*YÄBfeat_fc.0.biasj"
+locationactor_dynamo.onnx.dataj
+offset512j
+length512p*WÄBhead.0.biasj"
+locationactor_dynamo.onnx.dataj
+offset1024j
+length512p*V@Bhead.2.biasj"
+locationactor_dynamo.onnx.dataj
+offset1536j
+length256p*[@Bhead.4.weightj"
+locationactor_dynamo.onnx.dataj
+offset1792j
+length1280p*'Bhead.4.biasJ®Oˆ=ÕøµΩ—'à<ÿ„|;mIÍΩ*^Bcnn.0.weightj"
+locationactor_dynamo.onnx.dataj
+offset3072j
+length4800p*_ Bcnn.2.weightj"
+locationactor_dynamo.onnx.dataj
+offset7872j
+length18432p*`0 Bcnn.4.weightj"
+locationactor_dynamo.onnx.dataj
+offset26304j
+length55296p*a@0Bcnn.6.weightj"
+locationactor_dynamo.onnx.dataj
+offset81600j
+length110592p*a@ Bproto_proj.weightj"
+locationactor_dynamo.onnx.dataj
+offset192192j
+length8192p*dÄ¿Bfeat_fc.0.weightj"
+locationactor_dynamo.onnx.dataj
+offset200384j
+length491520p*`Ä¨Bhead.0.weightj"
+locationactor_dynamo.onnx.dataj
+offset691904j
+length88064p*_@ÄBhead.2.weightj"
+locationactor_dynamo.onnx.dataj
+offset779968j
+length32768p*\Bval_56j"
+locationactor_dynamo.onnx.dataj
+offset812736j
+length2160p*"	Bunsqueeze_8J	       *Bval_59J    *	Bge_1J            *bBconvert_element_type_defaultJ<  Ä@  ¿@  Ä@  ¿@  Ä@  ¿@  A  ¿@  A  ¿@  Ä@  ¿@  Ä@  ¿@  Ä@*Bval_65J       ¿      *Bval_0Jˇˇˇˇˇˇˇˇ*Bval_1J   ?*Bval_4J        *Bval_6J       *Bval_61J       ZH
+img
+
+
+
+H
+Ä"(
+!pkg.torch.onnx.original_node_nameimgZC
+proto
+
+
+ "*
+!pkg.torch.onnx.original_node_nameprotoZG
+proprio
+
+
+",
+!pkg.torch.onnx.original_node_namepropriobC
+action
+
+
+")
+!pkg.torch.onnx.original_node_nametanhj
+
+cnn.0.bias
+
+
+j
+
+cnn.2.bias
+
+
+ j
+
+cnn.4.bias
+
+
+0j
+
+cnn.6.bias
+
+
+@j
+proto_proj.bias
+
+
+@j
+feat_fc.0.bias
+	
+Äj
+head.0.bias
+	
+Äj
+head.2.bias
+
+
+@j
+head.4.weight
+
+
+@j
+head.4.bias
+
+
+j&
+cnn.0.weight
+
+
+
+
+j&
+cnn.2.weight
+
+ 
+
+
+j&
+cnn.4.weight
+
+0
+ 
+
+j&
+cnn.6.weight
+
+@
+0
+
+j#
+proto_proj.weight
+
+@
+ j$
+feat_fc.0.weight
+
+
+Ä
+¿j!
+head.0.weight
+
+
+Ä
+¨j 
+head.2.weight
+	
+@
+Äj±
+val_56
+
+
+
+
+
+"ä
+$pkg.onnxscript.optimizer.folded_from·['add_1', 'add_4', 'arange', 'arange_1', 'arange_2', 'arange_3', 'div', 'div_2', 'minimum', 'minimum_1', 'mul_1', 'mul_3', 'scalar_tensor', 'scalar_tensor_1', 'unsqueeze_2', 'unsqueeze_3', 'unsqueeze_4', 'unsqueeze_5', 'val_0', 'val_10', 'val_11', 'val_12', 'val_13', 'val_14', 'val_15', 'val_16', 'val_17', 'val_18', 'val_19', 'val_2', 'val_27', 'val_28', 'val_29', 'val_3', 'val_30', 'val_31', 'val_32', 'val_33', 'val_34', 'val_35', 'val_36', 'val_37', 'val_38', 'val_39', 'val_4', 'val_40', 'val_41', 'val_5', 'val_50', 'val_51', 'val_52', 'val_53', 'val_54', 'val_55', 'val_6', 'val_7', 'val_8', 'val_9']j¿
+unsqueeze_8
+	
+
+
+
+"ò
+$pkg.onnxscript.optimizer.folded_fromÔ['add_2', 'add_3', 'arange', 'arange_1', 'div', 'div_1', 'ge', 'mul_1', 'mul_2', 'sub', 'sub_1', 'unsqueeze_6', 'unsqueeze_7', 'val_0', 'val_10', 'val_11', 'val_12', 'val_13', 'val_14', 'val_15', 'val_16', 'val_17', 'val_18', 'val_2', 'val_20', 'val_21', 'val_22', 'val_23', 'val_24', 'val_25', 'val_26', 'val_3', 'val_4', 'val_5', 'val_6', 'val_7', 'val_8', 'val_9']jD
+val_59
+ "2
+$pkg.onnxscript.optimizer.folded_from
+['val_58']j±
+ge_1
+	
+
+"ò
+$pkg.onnxscript.optimizer.folded_fromÔ['add_5', 'add_6', 'arange_2', 'arange_3', 'div_2', 'div_3', 'mul_3', 'mul_4', 'sub_2', 'sub_3', 'unsqueeze_10', 'val_0', 'val_2', 'val_27', 'val_28', 'val_29', 'val_30', 'val_31', 'val_32', 'val_33', 'val_34', 'val_35', 'val_36', 'val_37', 'val_38', 'val_39', 'val_4', 'val_40', 'val_42', 'val_43', 'val_44', 'val_45', 'val_46', 'val_47', 'val_48', 'val_6', 'val_8']jõ
+convert_element_type_default
+
+
+"Í
+$pkg.onnxscript.optimizer.folded_from¡['add_2', 'add_3', 'add_5', 'add_6', 'arange', 'arange_2', 'div', 'div_1', 'div_2', 'div_3', 'mul_1', 'mul_2', 'mul_3', 'mul_4', 'mul_5', 'sub', 'sub_1', 'sub_2', 'sub_3', 'unsqueeze_9', 'val_0', 'val_10', 'val_11', 'val_12', 'val_13', 'val_14', 'val_15', 'val_2', 'val_20', 'val_21', 'val_22', 'val_23', 'val_24', 'val_25', 'val_26', 'val_27', 'val_28', 'val_29', 'val_3', 'val_30', 'val_31', 'val_32', 'val_33', 'val_34', 'val_35', 'val_36', 'val_37', 'val_4', 'val_42', 'val_43', 'val_44', 'val_45', 'val_46', 'val_47', 'val_48', 'val_5', 'val_6', 'val_7', 'val_8', 'val_9']jR
+val_65
+
+
+"<
+$pkg.onnxscript.optimizer.folded_from['val_63', 'val_64']j
+val_0
+
+
+j
+val_1
+ j
+val_4
+ j
+val_6
+ j
+val_61
+ j 
+conv2d
+
+
+
+$
+@j
+relu
+
+
+
+$
+@j"
+conv2d_1
+
+
+ 
+
+ j 
+relu_1
+
+
+ 
+
+ j"
+conv2d_2
+
+
+0
+	
+j 
+relu_2
+
+
+0
+	
+j"
+conv2d_3
+
+
+@
+
+j 
+relu_3
+
+
+@
+
+j
+linear
+
+
+@j
+sigmoid
+
+
+@j
+	unsqueeze
+
+
+@
+j%
+unsqueeze_1
+
+
+@
+
+j
+add
+
+
+@
+
+j
+mul
+
+
+@
+
+j 
+val_49
+
+
+
+
+@j(
+val_57
+
+
+
+
+
+
+@j'
+index
+
+
+@
+
+
+
+j-
+masked_fill
+
+
+@
+
+
+
+j/
+masked_fill_1
+
+
+@
+
+
+
+j$
+select
+
+
+@
+
+
+j"
+select_1
+
+
+@
+
+j"
+select_3
+
+
+@
+
+j
+add_7
+
+
+@
+
+j"
+select_5
+
+
+@
+
+j
+add_8
+
+
+@
+
+j&
+select_6
+
+
+@
+
+
+j"
+select_7
+
+
+@
+
+j
+add_9
+
+
+@
+
+j"
+select_9
+
+
+@
+
+j 
+add_10
+
+
+@
+
+j#
+	select_11
+
+
+@
+
+j 
+add_11
+
+
+@
+
+j'
+	select_12
+
+
+@
+
+
+j#
+	select_13
+
+
+@
+
+j 
+add_12
+
+
+@
+
+j#
+	select_15
+
+
+@
+
+j 
+add_13
+
+
+@
+
+j#
+	select_17
+
+
+@
+
+j 
+add_14
+
+
+@
+
+j
+div_4
+
+
+@
+
+j
+view
+	
+
+¿j
+linear_1
+	
+
+Äj
+val_70
+	
+
+Äj
+cat
+	
+
+¨j
+linear_2
+	
+
+Äj
+val_74
+	
+
+Äj
+linear_3
+
+
+@j
+val_78
+
+
+@j
+linear_4
+
+
+Ç˛
+0pkg.torch.export.ExportedProgram.graph_signature…
+# inputs
+p_cnn_0_weight: PARAMETER target='cnn.0.weight'
+p_cnn_0_bias: PARAMETER target='cnn.0.bias'
+p_cnn_2_weight: PARAMETER target='cnn.2.weight'
+p_cnn_2_bias: PARAMETER target='cnn.2.bias'
+p_cnn_4_weight: PARAMETER target='cnn.4.weight'
+p_cnn_4_bias: PARAMETER target='cnn.4.bias'
+p_cnn_6_weight: PARAMETER target='cnn.6.weight'
+p_cnn_6_bias: PARAMETER target='cnn.6.bias'
+p_proto_proj_weight: PARAMETER target='proto_proj.weight'
+p_proto_proj_bias: PARAMETER target='proto_proj.bias'
+p_feat_fc_0_weight: PARAMETER target='feat_fc.0.weight'
+p_feat_fc_0_bias: PARAMETER target='feat_fc.0.bias'
+p_head_0_weight: PARAMETER target='head.0.weight'
+p_head_0_bias: PARAMETER target='head.0.bias'
+p_head_2_weight: PARAMETER target='head.2.weight'
+p_head_2_bias: PARAMETER target='head.2.bias'
+p_head_4_weight: PARAMETER target='head.4.weight'
+p_head_4_bias: PARAMETER target='head.4.bias'
+img: USER_INPUT
+proto: USER_INPUT
+proprio: USER_INPUT
+
+# outputs
+tanh: USER_OUTPUT
+Ç8
+2pkg.torch.export.ExportedProgram.range_constraints{}B
+ 

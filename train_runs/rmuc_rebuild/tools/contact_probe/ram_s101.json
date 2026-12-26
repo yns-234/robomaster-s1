@@ -1,0 +1,308 @@
+{
+  "scene": 101,
+  "steps_per_ram": 150,
+  "verdict": "PASS",
+  "fail_reasons": [],
+  "worst_obstacle_penetration_mm": 0.9424,
+  "rams": [
+    {
+      "ram": "fence_north",
+      "start_xy": [
+        2.0,
+        6.6
+      ],
+      "end_xy": [
+        1.998,
+        7.332
+      ],
+      "end_z_m": 0.0725,
+      "travel_m": 0.732,
+      "expected_obstacle": "fence",
+      "obstacles_touched": [
+        "fence_north"
+      ],
+      "hit_expected": true,
+      "max_penetration_obstacle_mm": 0.217,
+      "max_penetration_ground_mm": 0.0684,
+      "worst_pair": [
+        "bumper_front_col",
+        "fence_north"
+      ],
+      "persistent_embedding_events": 1,
+      "deep_penetration_events": 0,
+      "persistent_beyond_1mm_events": 0,
+      "ended_inside_obstacle": [],
+      "passed_through": []
+    },
+    {
+      "ram": "fence_east",
+      "start_xy": [
+        12.8,
+        3.02
+      ],
+      "end_xy": [
+        13.832,
+        3.033
+      ],
+      "end_z_m": 0.0725,
+      "travel_m": 1.032,
+      "expected_obstacle": "fence",
+      "obstacles_touched": [
+        "fence_east"
+      ],
+      "hit_expected": true,
+      "max_penetration_obstacle_mm": 0.3891,
+      "max_penetration_ground_mm": 0.07,
+      "worst_pair": [
+        "bumper_front_col",
+        "fence_east"
+      ],
+      "persistent_embedding_events": 2,
+      "deep_penetration_events": 0,
+      "persistent_beyond_1mm_events": 0,
+      "ended_inside_obstacle": [],
+      "passed_through": []
+    },
+    {
+      "ram": "central_platform",
+      "start_xy": [
+        -6.0,
+        -0.0
+      ],
+      "end_xy": [
+        -4.633,
+        0.003
+      ],
+      "end_z_m": 0.0725,
+      "travel_m": 1.367,
+      "expected_obstacle": "central_platform",
+      "obstacles_touched": [
+        "central_platform"
+      ],
+      "hit_expected": true,
+      "max_penetration_obstacle_mm": 0.8803,
+      "max_penetration_ground_mm": 0.0676,
+      "worst_pair": [
+        "bumper_front_col",
+        "central_platform"
+      ],
+      "persistent_embedding_events": 2,
+      "deep_penetration_events": 0,
+      "persistent_beyond_1mm_events": 0,
+      "ended_inside_obstacle": [],
+      "passed_through": []
+    },
+    {
+      "ram": "central_ramp_pos",
+      "start_xy": [
+        2.023,
+        4.999
+      ],
+      "end_xy": [
+        0.845,
+        4.961
+      ],
+      "end_z_m": 0.0726,
+      "travel_m": 1.179,
+      "expected_obstacle": "central_ramp_pos",
+      "obstacles_touched": [
+        "central_ramp_pos"
+      ],
+      "hit_expected": true,
+      "max_penetration_obstacle_mm": 0.9424,
+      "max_penetration_ground_mm": 0.1787,
+      "worst_pair": [
+        "turret_col",
+        "central_ramp_pos"
+      ],
+      "persistent_embedding_events": 1,
+      "deep_penetration_events": 0,
+      "persistent_beyond_1mm_events": 0,
+      "ended_inside_obstacle": [],
+      "passed_through": []
+    },
+    {
+      "ram": "flyramp",
+      "start_xy": [
+        -0.024,
+        7.003
+      ],
+      "end_xy": [
+        -0.141,
+        6.44
+      ],
+      "end_z_m": 0.0725,
+      "travel_m": 0.575,
+      "expected_obstacle": "flyramp_body",
+      "obstacles_touched": [
+        "flyramp_body"
+      ],
+      "hit_expected": true,
+      "max_penetration_obstacle_mm": 0.2611,
+      "max_penetration_ground_mm": 0.1407,
+      "worst_pair": [
+        "bumper_front_col",
+        "flyramp_body"
+      ],
+      "persistent_embedding_events": 2,
+      "deep_penetration_events": 0,
+      "persistent_beyond_1mm_events": 0,
+      "ended_inside_obstacle": [],
+      "passed_through": []
+    },
+    {
+      "ram": "trap_high_red",
+      "start_xy": [
+        -9.5,
+        2.86
+      ],
+      "end_xy": [
+        -8.59,
+        3.653
+      ],
+      "end_z_m": 0.0814,
+      "travel_m": 1.207,
+      "expected_obstacle": "trap_red",
+      "obstacles_touched": [
+        "fort_red_plinth",
+        "trap_red_frustum"
+      ],
+      "hit_expected": true,
+      "max_penetration_obstacle_mm": 0.7449,
+      "max_penetration_ground_mm": 0.9148,
+      "worst_pair": [
+        "wheel_rr_col",
+        "fort_red_plinth"
+      ],
+      "persistent_embedding_events": 6,
+      "deep_penetration_events": 0,
+      "persistent_beyond_1mm_events": 0,
+      "ended_inside_obstacle": [],
+      "passed_through": []
+    },
+    {
+      "ram": "road_bumps",
+      "start_xy": [
+        -1.574,
+        -6.857
+      ],
+      "end_xy": [
+        1.422,
+        -6.205
+      ],
+      "end_z_m": 0.0725,
+      "travel_m": 3.066,
+      "expected_obstacle": "road_bump",
+      "obstacles_touched": [
+        "road_bump_00",
+        "road_bump_01",
+        "road_bump_02",
+        "road_bump_03",
+        "road_bump_04",
+        "road_bump_05"
+      ],
+      "hit_expected": true,
+      "max_penetration_obstacle_mm": 0.532,
+      "max_penetration_ground_mm": 0.6223,
+      "worst_pair": [
+        "wheel_rl_col",
+        "road_bump_05"
+      ],
+      "persistent_embedding_events": 24,
+      "deep_penetration_events": 0,
+      "persistent_beyond_1mm_events": 0,
+      "ended_inside_obstacle": [],
+      "passed_through": []
+    },
+    {
+      "ram": "fort_red",
+      "start_xy": [
+        -8.0,
+        1.0
+      ],
+      "end_xy": [
+        -8.184,
+        2.267
+      ],
+      "end_z_m": 0.0725,
+      "travel_m": 1.28,
+      "expected_obstacle": "fort_red",
+      "obstacles_touched": [
+        "fort_red_plinth",
+        "fort_red_ramp_neg"
+      ],
+      "hit_expected": true,
+      "max_penetration_obstacle_mm": 0.2507,
+      "max_penetration_ground_mm": 0.0823,
+      "worst_pair": [
+        "wheel_fr_col",
+        "fort_red_ramp_neg"
+      ],
+      "persistent_embedding_events": 3,
+      "deep_penetration_events": 0,
+      "persistent_beyond_1mm_events": 0,
+      "ended_inside_obstacle": [
+        "fort_red_ramp_neg"
+      ],
+      "passed_through": []
+    },
+    {
+      "ram": "base_red",
+      "start_xy": [
+        -12.8,
+        -2.2
+      ],
+      "end_xy": [
+        -12.792,
+        -0.713
+      ],
+      "end_z_m": 0.0725,
+      "travel_m": 1.487,
+      "expected_obstacle": "base_red",
+      "obstacles_touched": [
+        "base_red_plinth"
+      ],
+      "hit_expected": true,
+      "max_penetration_obstacle_mm": 0.5289,
+      "max_penetration_ground_mm": 0.0684,
+      "worst_pair": [
+        "bumper_front_col",
+        "base_red_plinth"
+      ],
+      "persistent_embedding_events": 2,
+      "deep_penetration_events": 0,
+      "persistent_beyond_1mm_events": 0,
+      "ended_inside_obstacle": [],
+      "passed_through": []
+    },
+    {
+      "ram": "radar_column_red",
+      "start_xy": [
+        -12.2,
+        6.4
+      ],
+      "end_xy": [
+        -13.057,
+        6.392
+      ],
+      "end_z_m": 0.0725,
+      "travel_m": 0.857,
+      "expected_obstacle": "radar_red",
+      "obstacles_touched": [
+        "radar_red_column"
+      ],
+      "hit_expected": true,
+      "max_penetration_obstacle_mm": 0.341,
+      "max_penetration_ground_mm": 0.0502,
+      "worst_pair": [
+        "bumper_front_col",
+        "radar_red_column"
+      ],
+      "persistent_embedding_events": 1,
+      "deep_penetration_events": 0,
+      "persistent_beyond_1mm_events": 0,
+      "ended_inside_obstacle": [],
+      "passed_through": []
+    }
+  ]
+}

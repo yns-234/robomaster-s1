@@ -1,0 +1,379 @@
+# -*- coding: utf-8 -*-
+"""
+module_ground_paint.py
+======================
+参数化地面涂装子模块（RMUC 2025 合并版战场重建）。
+
+职责：把战场的红蓝分区、白色标线、引导线、启动区框、各高地/建筑占地范围
+等地面图案烘焙成一张整幅 2D 贴图，挂到 floor plane 的 material 上。
+
+硬约束（与 CONTRACT.md 第 3 节一致）：
+- 本模块 **不 emit 任何地面几何**（无 geom / body），地面碰撞仍是单一 plane；
+- 只产出 texture / material 资产行与一张 PNG 贴图；
+- 不打开 MuJoCo 可视窗口；离屏验证由自检脚本用 headless mujoco.Renderer 完成。
+
+坐标约定（全体一致）：
+- 原点 = 战场中心；+x = 蓝方，-x = 红方；+y = 宽边方向；z 向上，地面 z=0；
+- 战场范围 x ∈ [-14, 14]，y ∈ [-7.5, 7.5]，单位米。
+
+贴图像素 ↔ 世界米映射（PNG 左上角为 px=0, py=0）：
+    px = (x + len_x/2) * px_per_m
+    py = (wid_y/2 - y) * px_per_m
+    反查：x_m = (px - w/2)/px_per_m ; y_m = (h/2 - py)/px_per_m
+"""
+
+import os
+from PIL import Image, ImageDraw
+
+# ---------------------------------------------------------------------------
+# 可配置默认值（spec 未给色值时使用；颜色为 assumption，待官方色值覆盖）
+# ---------------------------------------------------------------------------
+DEFAULT_COLORS = {
+    "red":    [0.80, 0.16, 0.16],   # 红方分区 / 占地描边
+    "blue":   [0.12, 0.32, 0.80],   # 蓝方分区 / 占地描边
+    "white":  [0.95, 0.95, 0.95],   # 白色标线 / 启动区框
+    "yellow": [0.95, 0.80, 0.10],   # 引导线（任务候选线）
+    "neutral": [0.35, 0.35, 0.37],  # 中立设施（中央高地/公路区/飞坡/资源岛）描边
+}
+
+DEFAULTS = {
+    "zone_alpha": 0.18,          # 半场淡底纹透明度
+    "side_fill_alpha": 0.10,      # 红/蓝方设施占地填充透明度
+    "neutral_fill_alpha": 0.08,   # 中立设施占地填充透明度
+    "outline_width_m": 0.08,      # 设施占地描边线宽（米）
+    "perimeter_width_m": 0.15,   # 外围边界线宽（米）
+    "centerline_width_m": 0.10,   # 中线宽（米）
+    "startzone_width_m": 0.12,    # 启动区框线宽（米）
+    "taskline_width_m": 0.10,     # 任务候选引导线宽（米）
+}
+
+# 按中心坐标判定为中立设施的模块（与红蓝分区无关的公共区域）
+NEUTRAL_MODULES = {"central_high", "road_zone", "fly_ramp", "resource_island"}
+
+# 占地尺寸候选键（按优先级回退）
+FOOTPRINT_KEYS = ("size_xy", "platform_xy", "base_plate", "slide_xy")
+
+
+def _field_dims(spec: dict):
+    """从 spec 读取战场长/宽（米）。"""
+    field = spec.get("field", {}) or {}
+    lx = float(field.get("len_x", 28.0))
+    ly = float(field.get("wid_y", 15.0))
+    return lx, ly
+
+
+def _resolve_color(color, fallback_name: str = "white"):
+    """允许图元用命名色（DEFAULT_COLORS）或显式 [r,g,b]（0~1）。"""
+    if isinstance(color, (list, tuple)):
+        return [float(v) for v in color[:3]]
+    return list(DEFAULT_COLORS.get(color or fallback_name, DEFAULT_COLORS["white"]))
+
+
+def _side_of(name: str, cx: float):
+    """按模块名后缀 / 中心 x 判定红 / 蓝 / 中立。"""
+    if "_red" in name:
+        return "red"
+    if "_blue" in name:
+        return "blue"
+    if cx < -1e-6:
+        return "red"
+    if cx > 1e-6:
+        return "blue"
+    return None
+
+
+def _footprint(mod: dict):
+    """从模块字典回退读取占地 [sx, sy]（米）；读不到返回 None。"""
+    for key in FOOTPRINT_KEYS:
+        val = mod.get(key)
+        if isinstance(val, (list, tuple)) and len(val) == 2:
+            return [float(val[0]), float(val[1])]
+    if "top_width" in mod:
+        return [float(mod["top_width"]), float(mod["top_width"])]
+    if "diameter" in mod:
+        return [float(mod["diameter"]), float(mod["diameter"])]
+    return None
+
+
+def paint_spec(spec: dict) -> dict:
+    """把 spec 中的分区 / 标线 / 启动区 / 设施占地 / 任务线整理成绘图图元列表。
+
+    返回::
+
+        {
+          "field": {"len_x": 28.0, "wid_y": 15.0},
+          "primitives": [
+            {"kind": "rect_fill" | "rect_outline" | "line", ...},
+            ...
+          ],
+          "skipped": [{"module": <key>, "reason": <str>}, ...],
+        }
+
+    健壮性：读取不到必要键的模块不会抛异常，记入 ``skipped`` 并跳过。
+    每个图元带 ``source``（``official`` / ``assumption``）；本模块所有**定位中心**
+    按 spec `_meta.layout_rule` 均为 assumption，占地尺寸来源见报告对照表。
+    """
+    lx, ly = _field_dims(spec)
+    xmin, xmax = -lx / 2.0, lx / 2.0
+    ymin, ymax = -ly / 2.0, ly / 2.0
+    mods = spec.get("modules", {}) or {}
+    task = spec.get("task", {}) or {}
+    prim: list[dict] = []
+    skipped: list[dict] = []
+
+    # 1) 半场分区：红 -x，蓝 +x（淡底纹，保证标线仍可见）
+    prim.append({
+        "kind": "rect_fill", "name": "red_half",
+        "x_range": [xmin, 0.0], "y_range": [ymin, ymax],
+        "color": "red", "alpha": DEFAULTS["zone_alpha"],
+        "source": "assumption",
+        "note": "红方半场淡红底纹；半场边界/色值待官方图纸复核",
+    })
+    prim.append({
+        "kind": "rect_fill", "name": "blue_half",
+        "x_range": [0.0, xmax], "y_range": [ymin, ymax],
+        "color": "blue", "alpha": DEFAULTS["zone_alpha"],
+        "source": "assumption",
+        "note": "蓝方半场淡蓝底纹；半场边界/色值待官方图纸复核",
+    })
+
+    # 2) 各设施 / 高地 / 建筑占地范围
+    for key, mod in mods.items():
+        if not isinstance(mod, dict):
+            skipped.append({"module": key, "reason": "模块条目不是 dict，跳过"})
+            continue
+        if key == "sentry_rail" and not mod.get("enabled", True):
+            skipped.append({"module": key, "reason": "enabled=false，手册无实体哨兵轨道，不画"})
+            continue
+        center = mod.get("center")
+        if not isinstance(center, (list, tuple)) or len(center) < 2:
+            skipped.append({"module": key, "reason": "缺少 center，跳过"})
+            continue
+        cx, cy = float(center[0]), float(center[1])
+        footprint = _footprint(mod)
+        if footprint is None:
+            skipped.append({
+                "module": key,
+                "reason": "无可用占地键（size_xy/platform_xy/base_plate/slide_xy/top_width/diameter），跳过",
+            })
+            continue
+        sx, sy = footprint
+        xr = [cx - sx / 2.0, cx + sx / 2.0]
+        yr = [cy - sy / 2.0, cy + sy / 2.0]
+        side = _side_of(key, cx)
+
+        if mod.get("paint_only"):
+            # 启动区：白色描边框（官方尺寸，不画实体几何）
+            prim.append({
+                "kind": "rect_outline", "name": key,
+                "x_range": xr, "y_range": yr, "color": "white",
+                "width_m": DEFAULTS["startzone_width_m"],
+                "source": "assumption",
+                "note": "启动区框；中心 assumption，尺寸 4.185×3.906 m 来自 2025/2026 图4-8",
+            })
+            continue
+
+        if key in NEUTRAL_MODULES or side is None:
+            prim.append({
+                "kind": "rect_fill", "name": key + "_fill",
+                "x_range": xr, "y_range": yr, "color": "neutral",
+                "alpha": DEFAULTS["neutral_fill_alpha"],
+                "source": "assumption",
+                "note": "中立设施占地填充；中心 assumption，尺寸来源见报告对照表",
+            })
+            prim.append({
+                "kind": "rect_outline", "name": key + "_outline",
+                "x_range": xr, "y_range": yr, "color": "neutral",
+                "width_m": DEFAULTS["outline_width_m"],
+                "source": "assumption",
+                "note": "中立设施占地描边",
+            })
+        else:
+            prim.append({
+                "kind": "rect_fill", "name": key + "_fill",
+                "x_range": xr, "y_range": yr, "color": side,
+                "alpha": DEFAULTS["side_fill_alpha"],
+                "source": "assumption",
+                "note": f"{side}方设施占地填充；中心 assumption，尺寸来源见报告对照表",
+            })
+            prim.append({
+                "kind": "rect_outline", "name": key + "_outline",
+                "x_range": xr, "y_range": yr, "color": side,
+                "width_m": DEFAULTS["outline_width_m"],
+                "source": "assumption",
+                "note": f"{side}方设施占地描边",
+            })
+
+    # 3) 外围白色边界线
+    prim.append({
+        "kind": "rect_outline", "name": "perimeter",
+        "x_range": [xmin, xmax], "y_range": [ymin, ymax],
+        "color": "white", "width_m": DEFAULTS["perimeter_width_m"],
+        "source": "assumption",
+    })
+
+    # 4) 中线（白色，x = 0）
+    prim.append({
+        "kind": "line", "name": "center_line",
+        "p0": [0.0, ymin], "p1": [0.0, ymax],
+        "color": "white", "width_m": DEFAULTS["centerline_width_m"],
+        "source": "assumption",
+    })
+
+    # 5) 任务候选引导线（黄色；最终任务线由 Organizer 集成时确定）
+    for cl in (task.get("candidate_lines") or []):
+        if not isinstance(cl, dict):
+            continue
+        y = float(cl.get("y", 0.0))
+        x0 = float(cl.get("x0", -6.0))
+        x1 = float(cl.get("x1", 6.0))
+        prim.append({
+            "kind": "line", "name": cl.get("name", "candidate_line"),
+            "p0": [x0, y], "p1": [x1, y],
+            "color": "yellow", "width_m": DEFAULTS["taskline_width_m"],
+            "source": "assumption",
+            "note": "任务候选线（provisional，最终任务线待 Organizer 确定）",
+        })
+    # 旧版单任务线字段兼容（若存在则补画）
+    if "line_x0" in task and "line_x1" in task:
+        y = float(task.get("line_y", 0.0))
+        prim.append({
+            "kind": "line", "name": "task_line",
+            "p0": [float(task["line_x0"]), y], "p1": [float(task["line_x1"]), y],
+            "color": "yellow", "width_m": DEFAULTS["taskline_width_m"],
+            "source": "assumption",
+        })
+
+    return {"field": {"len_x": lx, "wid_y": ly},
+            "primitives": prim, "skipped": skipped}
+
+
+# ---------------------------------------------------------------------------
+# 坐标换算
+# ---------------------------------------------------------------------------
+def world_to_pixel(x: float, y: float, w: int, h: int, ppm: int):
+    """世界坐标 (米) -> 贴图像素坐标 (px, py)，py=0 为贴图顶行。"""
+    px = (x + w / (2.0 * ppm)) * ppm
+    py = (h / (2.0 * ppm) - y) * ppm
+    return px, py
+
+
+def pixel_to_world(px: float, py: float, w: int, h: int, ppm: int):
+    """贴图像素坐标 -> 世界坐标 (米)，与 world_to_pixel 互逆。"""
+    return (px - w / 2.0) / ppm, (h / 2.0 - py) / ppm
+
+
+def build_texture(spec: dict, out_png: str, px_per_m: int = 128) -> dict:
+    """按 spec 生成整幅战场贴图 PNG。
+
+    参数:
+        spec: field_spec.json 解析后的 dict（只读）。
+        out_png: 输出 PNG 绝对/相对路径。
+        px_per_m: 每米像素数；默认 128 → 28 m × 15 m 对应 3584 × 1920。
+
+    返回::
+
+        {
+          "png": "<绝对路径>",
+          "px_per_m": 128,
+          "size_px": [3584, 1920],
+          "mapping": "x_m = (px - w/2)/px_per_m",
+          "skipped": [...],
+        }
+    """
+    lx, ly = _field_dims(spec)
+    ppm = int(px_per_m)
+    w = int(round(lx * ppm))
+    h = int(round(ly * ppm))
+
+    floor_rgba = (spec.get("field", {}) or {}).get(
+        "floor_rgba", [0.74, 0.77, 0.80, 1.0])
+    bg = tuple(int(round(c * 255)) for c in floor_rgba[:3])
+
+    img = Image.new("RGB", (w, h), bg)
+    draw = ImageDraw.Draw(img, "RGBA")
+    plan = paint_spec(spec)
+
+    for pr in plan["primitives"]:
+        col = _resolve_color(pr.get("color"), pr.get("color", "white"))
+        rgba = [int(round(c * 255)) for c in col]
+
+        if pr["kind"] == "rect_fill":
+            x0, x1 = pr["x_range"]
+            y0, y1 = pr["y_range"]
+            a = float(pr.get("alpha", 1.0))
+            px0, py1 = world_to_pixel(x0, y0, w, h, ppm)
+            px1, py0 = world_to_pixel(x1, y1, w, h, ppm)
+            rgba.append(int(round(a * 255)))
+            draw.rectangle([px0, py0, px1, py1], fill=tuple(rgba))
+
+        elif pr["kind"] == "rect_outline":
+            x0, x1 = pr["x_range"]
+            y0, y1 = pr["y_range"]
+            px0, py1 = world_to_pixel(x0, y0, w, h, ppm)
+            px1, py0 = world_to_pixel(x1, y1, w, h, ppm)
+            width = max(1, int(round(float(pr["width_m"]) * ppm)))
+            rgba.append(255)
+            fill = tuple(rgba)
+            # 四条居中粗线（线宽跨在边界两侧），避免 PIL 矩形描边向内收缩导致边界落空
+            draw.line([(px0, py0), (px1, py0)], fill=fill, width=width)
+            draw.line([(px0, py1), (px1, py1)], fill=fill, width=width)
+            draw.line([(px0, py0), (px0, py1)], fill=fill, width=width)
+            draw.line([(px1, py0), (px1, py1)], fill=fill, width=width)
+
+        elif pr["kind"] == "line":
+            ax, ay = pr["p0"]
+            bx, by = pr["p1"]
+            ax_, ay_ = world_to_pixel(ax, ay, w, h, ppm)
+            bx_, by_ = world_to_pixel(bx, by, w, h, ppm)
+            width = max(1, int(round(float(pr["width_m"]) * ppm)))
+            rgba.append(255)
+            draw.line([ax_, ay_, bx_, by_], fill=tuple(rgba), width=width)
+
+    out_png = os.path.abspath(out_png)
+    os.makedirs(os.path.dirname(out_png), exist_ok=True)
+    img.save(out_png, "PNG")
+
+    return {
+        "png": out_png,
+        "px_per_m": ppm,
+        "size_px": [w, h],
+        "mapping": "x_m = (px - w/2)/px_per_m, y_m = (h/2 - py)/px_per_m",
+        "skipped": plan["skipped"],
+    }
+
+
+def _default_png_path() -> str:
+    """模块目录下的默认贴图绝对路径。"""
+    return os.path.join(os.path.dirname(os.path.abspath(__file__)), "ground_rmuc.png")
+
+
+def emit_assets(spec: dict, png_path: str | None = None) -> list[str]:
+    """返回 ``<asset>`` 下的 ``<texture>`` 与 ``<material>`` XML 行。
+
+    注意：本函数 **只返回资产行**，不返回任何 geom / body（地面涂装不走几何体）。
+    集成时 floor plane 的 geom 用 ``material="rmuc_floor_mat"`` 挂接本贴图。
+
+    参数:
+        spec: 字段 spec（本函数当前未直接读取，保留以对齐模块接口）。
+        png_path: 贴图路径；缺省取模块目录下的 ``ground_rmuc.png``。
+    """
+    if not png_path:
+        png_path = _default_png_path()
+    tex_name = "rmuc_floor_tex"
+    mat_name = "rmuc_floor_mat"
+    return [
+        f'<texture name="{tex_name}" type="2d" file="{png_path}"/>',
+        f'<material name="{mat_name}" texture="{tex_name}" texrepeat="1 1" '
+        f'reflectance="0.0"/>',
+    ]
+
+
+def emit(spec: dict) -> dict:
+    """标准模块接口：地面涂装为纯贴图，无实体几何。
+
+    返回 ``{"geoms": [], "bodies": [], "assets": [], "lights": []}``；
+    贴图资产由 :func:`emit_assets` 钩子提供（避免在集成方重复登记同名
+    texture / material 导致编译报 “repeated name”）。
+    """
+    return {"geoms": [], "bodies": [], "assets": [], "lights": []}

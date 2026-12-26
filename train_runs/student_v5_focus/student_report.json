@@ -1,0 +1,101 @@
+{
+  "config": {
+    "teacher_ckpt": "D:\\robomaster project\\train_runs\\teacher_v4_mixed\\teacher_s1\\teacher_best.pt",
+    "student_ckpt": "D:\\robomaster project\\train_runs\\student_v4_hard\\student_best.pt",
+    "encoder_ckpt": "D:\\robomaster project\\exports\\robomaster_world_track\\appearance_encoder\\encoder.pt",
+    "out": "D:\\robomaster project\\train_runs\\student_v5_focus",
+    "scene_v2": 5,
+    "mixed_scenes": [
+      4,
+      5,
+      6
+    ],
+    "envs_per_scene": 4,
+    "num_envs": 12,
+    "seed": 2026,
+    "device": "cuda:0",
+    "rounds": 8,
+    "collect_steps": 80,
+    "train_steps": 160,
+    "buffer_size": 10000,
+    "beta_start": 0.5,
+    "lr": 0.0001,
+    "eval_steps": 180,
+    "view_lanes": 1,
+    "shot_every": 20.0,
+    "visual_dr": true,
+    "sensor_dr": true,
+    "motor_dr": true,
+    "camera_dr": true
+  },
+  "rounds": [
+    {
+      "round": 1,
+      "beta": 0.5,
+      "buffer": 960,
+      "mse": 0.00534,
+      "wall_s": 20.4
+    },
+    {
+      "round": 2,
+      "beta": 0.43,
+      "buffer": 1920,
+      "mse": 0.00602,
+      "wall_s": 40.9
+    },
+    {
+      "round": 3,
+      "beta": 0.36,
+      "buffer": 2880,
+      "mse": 0.00602,
+      "wall_s": 60.8
+    },
+    {
+      "round": 4,
+      "beta": 0.29,
+      "buffer": 3840,
+      "mse": 0.00578,
+      "wall_s": 81.0
+    },
+    {
+      "round": 5,
+      "beta": 0.21,
+      "buffer": 4800,
+      "mse": 0.00576,
+      "wall_s": 101.5
+    },
+    {
+      "round": 6,
+      "beta": 0.14,
+      "buffer": 5760,
+      "mse": 0.00576,
+      "wall_s": 121.7
+    },
+    {
+      "round": 7,
+      "beta": 0.07,
+      "buffer": 6720,
+      "mse": 0.00568,
+      "wall_s": 141.7
+    },
+    {
+      "round": 8,
+      "beta": 0.0,
+      "buffer": 7680,
+      "mse": 0.00613,
+      "wall_s": 161.9
+    }
+  ],
+  "eval": {
+    "num_envs": 12,
+    "steps": 180,
+    "progress_mean_m": 1.339,
+    "progress_min_m": 0.495,
+    "err_mean_deg": 19.463,
+    "err_median_deg": 15.275,
+    "err_p95_deg": 36.852,
+    "worst_env_err_deg": 57.323,
+    "wall_hit_steps": 956,
+    "tip_events": 0
+  }
+}

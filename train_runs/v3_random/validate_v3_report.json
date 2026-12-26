@@ -1,0 +1,754 @@
+{
+  "tool": "validate_v3_random.py",
+  "mode": "cpu_no_render",
+  "python": "3.12.16",
+  "mujoco": "3.11.0",
+  "scenes": [
+    {
+      "static": {
+        "sid": 201,
+        "key": "v3_s201_rolling_hills_marathon",
+        "perimeter_m": 48.34,
+        "L": 16.0,
+        "R": 2.6,
+        "width": 1.6,
+        "terrain_kinds": [
+          "gravel",
+          "hfield",
+          "ice",
+          "narrow",
+          "pillars",
+          "ramp_down",
+          "ramp_up",
+          "rough"
+        ],
+        "n_kinds": 8,
+        "max_slope_deg": 5.0,
+        "min_narrow_clearance_m": 0.1,
+        "n_movers": 1,
+        "segments": {
+          "bottom": [
+            {
+              "kind": "flat",
+              "u0": 0.0,
+              "u1": 1.2,
+              "ln": 1.2
+            },
+            {
+              "kind": "hfield",
+              "u0": 1.2,
+              "u1": 6.2,
+              "ln": 5.0
+            },
+            {
+              "kind": "ramp_up",
+              "u0": 6.2,
+              "u1": 7.0,
+              "ln": 0.8
+            },
+            {
+              "kind": "ramp_down",
+              "u0": 7.0,
+              "u1": 7.8,
+              "ln": 0.8
+            },
+            {
+              "kind": "gravel",
+              "u0": 7.8,
+              "u1": 11.0,
+              "ln": 3.2
+            },
+            {
+              "kind": "rough",
+              "u0": 11.0,
+              "u1": 14.0,
+              "ln": 3.0
+            },
+            {
+              "kind": "flat",
+              "u0": 14.0,
+              "u1": 16.0,
+              "ln": 2.0
+            }
+          ],
+          "top": [
+            {
+              "kind": "flat",
+              "u0": 0.0,
+              "u1": 1.0,
+              "ln": 1.0
+            },
+            {
+              "kind": "ice",
+              "u0": 1.0,
+              "u1": 3.0,
+              "ln": 2.0
+            },
+            {
+              "kind": "pillars",
+              "u0": 3.0,
+              "u1": 6.5,
+              "ln": 3.5
+            },
+            {
+              "kind": "hfield",
+              "u0": 6.5,
+              "u1": 11.0,
+              "ln": 4.5
+            },
+            {
+              "kind": "narrow",
+              "u0": 11.5,
+              "u1": 14.0,
+              "ln": 2.5
+            },
+            {
+              "kind": "flat",
+              "u0": 14.0,
+              "u1": 16.0,
+              "ln": 2.0
+            }
+          ]
+        }
+      },
+      "build": {
+        "compile_s": 0.087,
+        "nbody": 10,
+        "ngeom": 99,
+        "nq": 14,
+        "nu": 7,
+        "drive_x_delta_m": 0.01,
+        "drive_z_m": 0.0725,
+        "roll_deg": -0.0,
+        "pitch_deg": 0.0
+      }
+    },
+    {
+      "static": {
+        "sid": 202,
+        "key": "v3_s202_step_terrace_canyon",
+        "perimeter_m": 53.59,
+        "L": 18.0,
+        "R": 2.8,
+        "width": 1.5,
+        "terrain_kinds": [
+          "gravel",
+          "hfield",
+          "ice",
+          "narrow",
+          "pillars",
+          "platform",
+          "ramp_down",
+          "ramp_up",
+          "rough",
+          "stairs",
+          "trench"
+        ],
+        "n_kinds": 11,
+        "max_slope_deg": 5.08,
+        "min_narrow_clearance_m": 0.09,
+        "n_movers": 2,
+        "segments": {
+          "bottom": [
+            {
+              "kind": "flat",
+              "u0": 0.0,
+              "u1": 1.2,
+              "ln": 1.2
+            },
+            {
+              "kind": "stairs",
+              "u0": 1.2,
+              "u1": 2.0,
+              "ln": 0.8
+            },
+            {
+              "kind": "narrow",
+              "u0": 2.4,
+              "u1": 5.2,
+              "ln": 2.8
+            },
+            {
+              "kind": "hfield",
+              "u0": 5.2,
+              "u1": 9.5,
+              "ln": 4.3
+            },
+            {
+              "kind": "ramp_up",
+              "u0": 9.5,
+              "u1": 10.4,
+              "ln": 0.9
+            },
+            {
+              "kind": "platform",
+              "u0": 10.4,
+              "u1": 11.2,
+              "ln": 0.8
+            },
+            {
+              "kind": "ramp_down",
+              "u0": 11.2,
+              "u1": 12.1,
+              "ln": 0.9
+            },
+            {
+              "kind": "gravel",
+              "u0": 12.1,
+              "u1": 15.0,
+              "ln": 2.9
+            },
+            {
+              "kind": "flat",
+              "u0": 15.0,
+              "u1": 18.0,
+              "ln": 3.0
+            }
+          ],
+          "top": [
+            {
+              "kind": "flat",
+              "u0": 0.0,
+              "u1": 1.0,
+              "ln": 1.0
+            },
+            {
+              "kind": "trench",
+              "u0": 1.0,
+              "u1": 1.9,
+              "ln": 0.9
+            },
+            {
+              "kind": "rough",
+              "u0": 1.9,
+              "u1": 4.5,
+              "ln": 2.6
+            },
+            {
+              "kind": "pillars",
+              "u0": 4.5,
+              "u1": 8.5,
+              "ln": 4.0
+            },
+            {
+              "kind": "ice",
+              "u0": 8.5,
+              "u1": 10.5,
+              "ln": 2.0
+            },
+            {
+              "kind": "gravel",
+              "u0": 10.5,
+              "u1": 13.5,
+              "ln": 3.0
+            },
+            {
+              "kind": "narrow",
+              "u0": 13.8,
+              "u1": 16.0,
+              "ln": 2.2
+            },
+            {
+              "kind": "flat",
+              "u0": 16.0,
+              "u1": 18.0,
+              "ln": 2.0
+            }
+          ]
+        }
+      },
+      "build": {
+        "compile_s": 0.037,
+        "nbody": 11,
+        "ngeom": 127,
+        "nq": 15,
+        "nu": 8,
+        "drive_x_delta_m": 0.01,
+        "drive_z_m": 0.0725,
+        "roll_deg": -0.0,
+        "pitch_deg": 0.0
+      }
+    },
+    {
+      "static": {
+        "sid": 203,
+        "key": "v3_s203_trench_gravel_endurance",
+        "perimeter_m": 50.11,
+        "L": 15.0,
+        "R": 3.2,
+        "width": 1.5,
+        "terrain_kinds": [
+          "gravel",
+          "hfield",
+          "ice",
+          "narrow",
+          "pillars",
+          "rough",
+          "stairs",
+          "trench"
+        ],
+        "n_kinds": 8,
+        "max_slope_deg": 0.0,
+        "min_narrow_clearance_m": 0.09,
+        "n_movers": 2,
+        "segments": {
+          "bottom": [
+            {
+              "kind": "flat",
+              "u0": 0.0,
+              "u1": 1.2,
+              "ln": 1.2
+            },
+            {
+              "kind": "trench",
+              "u0": 1.2,
+              "u1": 2.1,
+              "ln": 0.9
+            },
+            {
+              "kind": "gravel",
+              "u0": 2.1,
+              "u1": 5.5,
+              "ln": 3.4
+            },
+            {
+              "kind": "hfield",
+              "u0": 5.5,
+              "u1": 9.0,
+              "ln": 3.5
+            },
+            {
+              "kind": "stairs",
+              "u0": 9.0,
+              "u1": 9.8,
+              "ln": 0.8
+            },
+            {
+              "kind": "rough",
+              "u0": 9.8,
+              "u1": 12.5,
+              "ln": 2.7
+            },
+            {
+              "kind": "flat",
+              "u0": 12.5,
+              "u1": 15.0,
+              "ln": 2.5
+            }
+          ],
+          "top": [
+            {
+              "kind": "flat",
+              "u0": 0.0,
+              "u1": 1.0,
+              "ln": 1.0
+            },
+            {
+              "kind": "ice",
+              "u0": 1.0,
+              "u1": 2.8,
+              "ln": 1.8
+            },
+            {
+              "kind": "pillars",
+              "u0": 2.8,
+              "u1": 6.8,
+              "ln": 4.0
+            },
+            {
+              "kind": "trench",
+              "u0": 6.8,
+              "u1": 7.7,
+              "ln": 0.9
+            },
+            {
+              "kind": "hfield",
+              "u0": 7.7,
+              "u1": 11.5,
+              "ln": 3.8
+            },
+            {
+              "kind": "narrow",
+              "u0": 11.8,
+              "u1": 14.0,
+              "ln": 2.2
+            },
+            {
+              "kind": "flat",
+              "u0": 14.0,
+              "u1": 15.0,
+              "ln": 1.0
+            }
+          ]
+        }
+      },
+      "build": {
+        "compile_s": 0.034,
+        "nbody": 11,
+        "ngeom": 114,
+        "nq": 15,
+        "nu": 8,
+        "drive_x_delta_m": 0.01,
+        "drive_z_m": 0.0725,
+        "roll_deg": -0.0,
+        "pitch_deg": 0.0
+      }
+    },
+    {
+      "static": {
+        "sid": 204,
+        "key": "v3_s204_highland_big_loop",
+        "perimeter_m": 58.85,
+        "L": 20.0,
+        "R": 3.0,
+        "width": 1.6,
+        "terrain_kinds": [
+          "gravel",
+          "hfield",
+          "ice",
+          "narrow",
+          "pillars",
+          "platform",
+          "ramp_down",
+          "ramp_up",
+          "rough",
+          "stairs",
+          "trench"
+        ],
+        "n_kinds": 11,
+        "max_slope_deg": 5.08,
+        "min_narrow_clearance_m": 0.08,
+        "n_movers": 3,
+        "segments": {
+          "bottom": [
+            {
+              "kind": "flat",
+              "u0": 0.0,
+              "u1": 1.2,
+              "ln": 1.2
+            },
+            {
+              "kind": "hfield",
+              "u0": 1.2,
+              "u1": 6.0,
+              "ln": 4.8
+            },
+            {
+              "kind": "ramp_up",
+              "u0": 6.0,
+              "u1": 6.9,
+              "ln": 0.9
+            },
+            {
+              "kind": "platform",
+              "u0": 6.9,
+              "u1": 7.7,
+              "ln": 0.8
+            },
+            {
+              "kind": "ramp_down",
+              "u0": 7.7,
+              "u1": 8.6,
+              "ln": 0.9
+            },
+            {
+              "kind": "stairs",
+              "u0": 8.6,
+              "u1": 9.4,
+              "ln": 0.8
+            },
+            {
+              "kind": "gravel",
+              "u0": 9.4,
+              "u1": 13.0,
+              "ln": 3.6
+            },
+            {
+              "kind": "rough",
+              "u0": 13.0,
+              "u1": 16.5,
+              "ln": 3.5
+            },
+            {
+              "kind": "flat",
+              "u0": 16.5,
+              "u1": 20.0,
+              "ln": 3.5
+            }
+          ],
+          "top": [
+            {
+              "kind": "flat",
+              "u0": 0.0,
+              "u1": 1.0,
+              "ln": 1.0
+            },
+            {
+              "kind": "narrow",
+              "u0": 1.0,
+              "u1": 3.8,
+              "ln": 2.8
+            },
+            {
+              "kind": "pillars",
+              "u0": 3.8,
+              "u1": 7.8,
+              "ln": 4.0
+            },
+            {
+              "kind": "ice",
+              "u0": 7.8,
+              "u1": 10.0,
+              "ln": 2.2
+            },
+            {
+              "kind": "trench",
+              "u0": 10.0,
+              "u1": 10.9,
+              "ln": 0.9
+            },
+            {
+              "kind": "hfield",
+              "u0": 10.9,
+              "u1": 15.5,
+              "ln": 4.6
+            },
+            {
+              "kind": "gravel",
+              "u0": 15.5,
+              "u1": 18.5,
+              "ln": 3.0
+            },
+            {
+              "kind": "flat",
+              "u0": 18.5,
+              "u1": 20.0,
+              "ln": 1.5
+            }
+          ]
+        }
+      },
+      "build": {
+        "compile_s": 0.035,
+        "nbody": 12,
+        "ngeom": 131,
+        "nq": 16,
+        "nu": 9,
+        "drive_x_delta_m": 0.01,
+        "drive_z_m": 0.0725,
+        "roll_deg": -0.0,
+        "pitch_deg": 0.0
+      }
+    },
+    {
+      "static": {
+        "sid": 205,
+        "key": "v3_s205_all_terrain_boss",
+        "perimeter_m": 55.99,
+        "L": 17.0,
+        "R": 3.5,
+        "width": 1.6,
+        "terrain_kinds": [
+          "gravel",
+          "hfield",
+          "ice",
+          "narrow",
+          "pillars",
+          "platform",
+          "ramp_down",
+          "ramp_up",
+          "rough",
+          "stairs",
+          "trench"
+        ],
+        "n_kinds": 11,
+        "max_slope_deg": 5.08,
+        "min_narrow_clearance_m": 0.09,
+        "n_movers": 4,
+        "segments": {
+          "bottom": [
+            {
+              "kind": "flat",
+              "u0": 0.0,
+              "u1": 1.2,
+              "ln": 1.2
+            },
+            {
+              "kind": "hfield",
+              "u0": 1.2,
+              "u1": 4.8,
+              "ln": 3.6
+            },
+            {
+              "kind": "stairs",
+              "u0": 4.8,
+              "u1": 5.6,
+              "ln": 0.8
+            },
+            {
+              "kind": "trench",
+              "u0": 5.6,
+              "u1": 6.5,
+              "ln": 0.9
+            },
+            {
+              "kind": "gravel",
+              "u0": 6.5,
+              "u1": 9.5,
+              "ln": 3.0
+            },
+            {
+              "kind": "ramp_up",
+              "u0": 9.5,
+              "u1": 10.4,
+              "ln": 0.9
+            },
+            {
+              "kind": "platform",
+              "u0": 10.4,
+              "u1": 11.0,
+              "ln": 0.6
+            },
+            {
+              "kind": "ramp_down",
+              "u0": 11.0,
+              "u1": 11.9,
+              "ln": 0.9
+            },
+            {
+              "kind": "rough",
+              "u0": 11.9,
+              "u1": 14.5,
+              "ln": 2.6
+            },
+            {
+              "kind": "flat",
+              "u0": 14.5,
+              "u1": 17.0,
+              "ln": 2.5
+            }
+          ],
+          "top": [
+            {
+              "kind": "flat",
+              "u0": 0.0,
+              "u1": 1.0,
+              "ln": 1.0
+            },
+            {
+              "kind": "narrow",
+              "u0": 1.0,
+              "u1": 3.4,
+              "ln": 2.4
+            },
+            {
+              "kind": "pillars",
+              "u0": 3.4,
+              "u1": 7.0,
+              "ln": 3.6
+            },
+            {
+              "kind": "ice",
+              "u0": 7.0,
+              "u1": 9.0,
+              "ln": 2.0
+            },
+            {
+              "kind": "hfield",
+              "u0": 9.0,
+              "u1": 12.5,
+              "ln": 3.5
+            },
+            {
+              "kind": "gravel",
+              "u0": 12.5,
+              "u1": 15.0,
+              "ln": 2.5
+            },
+            {
+              "kind": "narrow",
+              "u0": 15.3,
+              "u1": 16.8,
+              "ln": 1.5
+            },
+            {
+              "kind": "flat",
+              "u0": 16.8,
+              "u1": 17.0,
+              "ln": 0.2
+            }
+          ]
+        }
+      },
+      "build": {
+        "compile_s": 0.035,
+        "nbody": 13,
+        "ngeom": 132,
+        "nq": 17,
+        "nu": 10,
+        "drive_x_delta_m": 0.01,
+        "drive_z_m": 0.0725,
+        "roll_deg": -0.0,
+        "pitch_deg": 0.0
+      }
+    }
+  ],
+  "batch20": [
+    {
+      "sid": 201,
+      "key": "v3_s201_rolling_hills_marathon",
+      "n_lanes": 20,
+      "build_s": 0.79,
+      "base_link_bodies": 20,
+      "target_bodies": 20,
+      "worst_roll_deg": 0.01,
+      "worst_pitch_deg": 0.01,
+      "steps_per_lane": 5
+    },
+    {
+      "sid": 202,
+      "key": "v3_s202_step_terrace_canyon",
+      "n_lanes": 20,
+      "build_s": 0.736,
+      "base_link_bodies": 20,
+      "target_bodies": 20,
+      "worst_roll_deg": 0.01,
+      "worst_pitch_deg": 0.01,
+      "steps_per_lane": 5
+    },
+    {
+      "sid": 203,
+      "key": "v3_s203_trench_gravel_endurance",
+      "n_lanes": 20,
+      "build_s": 0.609,
+      "base_link_bodies": 20,
+      "target_bodies": 20,
+      "worst_roll_deg": 0.01,
+      "worst_pitch_deg": 0.01,
+      "steps_per_lane": 5
+    },
+    {
+      "sid": 204,
+      "key": "v3_s204_highland_big_loop",
+      "n_lanes": 20,
+      "build_s": 0.55,
+      "base_link_bodies": 20,
+      "target_bodies": 20,
+      "worst_roll_deg": 0.01,
+      "worst_pitch_deg": 0.01,
+      "steps_per_lane": 5
+    },
+    {
+      "sid": 205,
+      "key": "v3_s205_all_terrain_boss",
+      "n_lanes": 20,
+      "build_s": 0.526,
+      "base_link_bodies": 20,
+      "target_bodies": 20,
+      "worst_roll_deg": 0.01,
+      "worst_pitch_deg": 0.03,
+      "steps_per_lane": 5
+    }
+  ],
+  "total_s": 8.288
+}

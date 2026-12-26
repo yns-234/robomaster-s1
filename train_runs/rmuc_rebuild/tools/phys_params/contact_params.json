@@ -1,0 +1,238 @@
+{
+  "_meta": {
+    "title": "RMUC 战场重建 · 机器人-场地接触物理标定参数表",
+    "scope": "仅接触参数（friction / solref / solimp / margin / condim / contype / conaffinity）；几何尺寸见 spec/field_spec.json，本表不改写既有建模代码。",
+    "units": "SI: 米 / 弧度；friction 三系数顺序 = [滑动 sliding, 滚动 rolling, 扭转 torsional]（与项目既有代码及 CONTRACT §3 一致）。",
+    "sim_basis": {
+      "engine": "MuJoCo",
+      "mujoco_version_tested": "3.11.0",
+      "dt": 0.002,
+      "gravity": "0 0 -9.81",
+      "integrator": "implicitfast",
+      "microtest_script": "tools/phys_params/penetration_microtest.py",
+      "microtest_results": "tools/phys_params/microtest_results.json"
+    },
+    "official_doc_urls": {
+      "xml_reference_geom": "https://mujoco.readthedocs.io/en/stable/XMLreference.html#geom",
+      "modeling_solver_parameters": "https://mujoco.readthedocs.io/en/stable/modeling.html",
+      "xml_reference_margin_gap": "https://mujoco.readthedocs.io/en/stable/XMLreference.html#body-geom-margin"
+    },
+    "existing_code_refs": {
+      "s1_xml": "jumper-main/assets/robomaster/robomaster_s1_v5_phys.xml",
+      "scenes": "jumper-main/tools/robomaster/world_track_phys/phys_scenes_v2.py",
+      "mecanum": "jumper-main/tasks/robomaster/common/mecanum_physics.py"
+    },
+    "recommended_policy": {
+      "id": "P_static_C6",
+      "label": "静态场地表面推荐策略（实测最紧穿透、无悬空/下陷）",
+      "solref": [0.008, 1.0],
+      "solimp": [0.95, 0.99, 0.001, 0.5, 2],
+      "margin": 0.0,
+      "condim": 3,
+      "measured_rest": {
+        "rigid_peak_penetration_mm": 0.063,
+        "rigid_steady_penetration_mm": 0.009,
+        "chassis4_peak_penetration_mm": 0.061,
+        "chassis4_steady_penetration_mm": 0.010,
+        "sink_mm": 0.013,
+        "steady_dist_std_mm": 0.0,
+        "note": "rest 场景（标称高度零速出生）；drop 场景的 1.2–3.4 mm 为落地冲击尖峰，warmup 后回落至上述稳态值，无持续嵌入。"
+      }
+    },
+    "proven_alternative_policy": {
+      "id": "P_wheel_C2",
+      "label": "既有 S1 麦轮策略（生产环境已验证）",
+      "solref": [0.015, 1.0],
+      "solimp": [0.95, 0.99, 0.001],
+      "margin": 0.0,
+      "condim": 3,
+      "measured_rest": {
+        "rigid_steady_penetration_mm": 0.000,
+        "chassis4_steady_penetration_mm": 0.000,
+        "sink_mm": 0.003,
+        "steady_dist_std_mm": 0.0
+      }
+    },
+    "banned_policy": {
+      "id": "B_soft_C5",
+      "label": "禁止使用的软接触反例",
+      "solref": [0.04, 1.0],
+      "solimp": [0.5, 0.6, 0.001, 0.5, 2],
+      "measured_rest": {
+        "chassis4_steady_penetration_mm": 1.817,
+        "sink_mm": 1.820,
+        "persistent_embed": true,
+        "note": "长 timeconst + 低阻抗导致车体内陷、持续嵌入 >1 mm；即‘把接触调软让车陷地’的取巧做法，实测不达标。"
+      }
+    },
+    "key_measured_findings": [
+      "稳态穿透深度随 solref timeconst² 与 (1−阻抗 d_w) 增大（MuJoCo 软接触弹簧模型）；提高 d_w、缩短 timeconst 可减小稳态穿透。",
+      "margin>0 会让接触在间隙等于 margin 时提前激活，实测 C3(margin=1 mm) 车体悬空约 1.99 mm、C7(margin=0.5 mm) 悬空约 0.97 mm；平地/地面表面 margin 必须取 0。",
+      "全部推荐组合在稳态窗口内 contact.dist 标准差为 0、垂直速度标准差为 0，未观察到接触抖动/ chatter。",
+      "timeconst 必须 ≥ 2·dt = 0.004 s（refsafe 钳制）；推荐值 0.008 留有余量。"
+    ]
+  },
+
+  "surfaces": {
+    "ground_plane": {
+      "label": "基准大地板（实验室/仿真默认 plane）",
+      "role": "全场碰撞基准面，z=0；所有离地判断的参照。",
+      "friction": {
+        "value": [0.9, 0.005, 0.0001],
+        "rationale": "橡胶轮对涂层水泥/环氧地坪的滑动 μ 取 0.9（工程保守值，既有场景地面用 1.0）；滚动/扭转阻力取 MuJoCo 默认小量。",
+        "source": "assumption（材料摩擦系数无官方手册数值）；量级参照 existing_code scenes 地面 friction=1.0 0.005 0.0001"
+      },
+      "solref": {"value": [0.008, 1.0], "rationale": "P_static_C6：timeconst 0.008 ≥ 2·dt，临界阻尼；实测稳态穿透 0.009–0.010 mm。", "source": "microtest_results.json C6_stiff_margin0"},
+      "solimp": {"value": [0.95, 0.99, 0.001, 0.5, 2], "rationale": "高阻抗 d_w=0.99 使约束近刚性；宽度/中点/功率取 MuJoCo 默认光滑曲线。", "source": "microtest_results.json C6；docs modeling"},
+      "margin": {"value": 0.0, "rationale": "平地不预留接触壳，避免车体悬空（见 C3/C7 实测 standoff）。", "source": "microtest_results.json C3/C7"},
+      "condim": {"value": 3, "rationale": "法向 + 两切向摩擦；麦轮平面牵引由驱动层按接触力施加，无需扭转/滚动约束维。", "source": "docs XML reference geom condim；existing_code s1_xml condim=3"},
+      "contype": {"value": 1, "rationale": "实体参与碰撞。", "source": "CONTRACT §3"},
+      "conaffinity": {"value": 1, "rationale": "与所有实体 geom 可碰撞。", "source": "CONTRACT §3"},
+      "xml_attrs": "type=\"plane\" contype=\"1\" conaffinity=\"1\" condim=\"3\" friction=\"0.9 0.005 0.0001\" solref=\"0.008 1\" solimp=\"0.95 0.99 0.001 0.5 2\" margin=\"0\""
+    },
+
+    "field_floor_mat": {
+      "label": "官方地胶（RMUC 赛场 PVC/防滑地坪）",
+      "role": "机器人主要行驶表面；与 ground_plane 同策略，摩擦按地胶材质微调。",
+      "friction": {
+        "value": [0.85, 0.005, 0.0001],
+        "rationale": "PVC 地胶对橡胶 μ 略低于环氧地坪，取 0.85；低速场景区分地面与高地/坡道的牵引差异。",
+        "source": "assumption（官方手册未给摩擦系数）"
+      },
+      "solref": {"value": [0.008, 1.0], "rationale": "同 P_static_C6。", "source": "microtest_results.json C6"},
+      "solimp": {"value": [0.95, 0.99, 0.001, 0.5, 2], "rationale": "同 P_static_C6。", "source": "microtest_results.json C6"},
+      "margin": {"value": 0.0, "rationale": "行驶面不留接触壳，防止悬空/拖滑偏差。", "source": "microtest_results.json C3/C7"},
+      "condim": {"value": 3, "rationale": "平面摩擦足矣。", "source": "docs XML reference"},
+      "contype": {"value": 1, "rationale": "实体碰撞面。", "source": "CONTRACT §3"},
+      "conaffinity": {"value": 1, "rationale": "可与所有实体碰撞。", "source": "CONTRACT §3"},
+      "xml_attrs": "contype=\"1\" conaffinity=\"1\" condim=\"3\" friction=\"0.85 0.005 0.0001\" solref=\"0.008 1\" solimp=\"0.95 0.99 0.001 0.5 2\" margin=\"0\""
+    },
+
+    "steel_fence": {
+      "label": "钢板围挡（2.4 m 黑色钢围栏）",
+      "role": "场地边界硬障碍；车体/轮子与其侧向碰撞。",
+      "friction": {
+        "value": [0.5, 0.005, 0.0001],
+        "rationale": "喷涂钢板对橡胶/塑料的滑动 μ 约 0.5；既有围栏代码用 0.6、移动箱体用 0.45，取中值。",
+        "source": "assumption；参照 existing_code scenes fence friction=0.6 0.005 0.0001、mover 0.45 0.005 0.0001"
+      },
+      "solref": {"value": [0.008, 1.0], "rationale": "障碍接触宜偏硬，避免碰撞时车体嵌入围挡；同 C6 实测策略。", "source": "microtest_results.json C6"},
+      "solimp": {"value": [0.95, 0.99, 0.001, 0.5, 2], "rationale": "高阻抗硬约束。", "source": "microtest_results.json C6"},
+      "margin": {"value": 0.0, "rationale": "竖向/侧向障碍不留壳，避免贴墙时被外推悬空。", "source": "microtest_results.json C3/C7"},
+      "condim": {"value": 3, "rationale": "侧向碰撞法向 + 平面摩擦。", "source": "docs XML reference"},
+      "contype": {"value": 1, "rationale": "实体障碍。", "source": "CONTRACT §3"},
+      "conaffinity": {"value": 1, "rationale": "可碰撞。", "source": "CONTRACT §3"},
+      "xml_attrs": "contype=\"1\" conaffinity=\"1\" condim=\"3\" friction=\"0.5 0.005 0.0001\" solref=\"0.008 1\" solimp=\"0.95 0.99 0.001 0.5 2\" margin=\"0\""
+    },
+
+    "high_ground": {
+      "label": "高地表面（中央/陷阱高地顶面）",
+      "role": "S1 爬不上的 0.4 m 级障碍顶面；按真实尺寸建为不可越障实体。",
+      "friction": {
+        "value": [0.7, 0.005, 0.0001],
+        "rationale": "硬质复合/水泥顶面，滑动 μ 0.7；高于地胶、低于坡道防滑面。",
+        "source": "assumption"
+      },
+      "solref": {"value": [0.008, 1.0], "rationale": "硬障碍接触策略。", "source": "microtest_results.json C6"},
+      "solimp": {"value": [0.95, 0.99, 0.001, 0.5, 2], "rationale": "高阻抗。", "source": "microtest_results.json C6"},
+      "margin": {"value": 0.0, "rationale": "不留壳。", "source": "microtest_results.json C3/C7"},
+      "condim": {"value": 3, "rationale": "平面摩擦。", "source": "docs XML reference"},
+      "contype": {"value": 1, "rationale": "实体障碍。", "source": "CONTRACT §3"},
+      "conaffinity": {"value": 1, "rationale": "可碰撞。", "source": "CONTRACT §3"},
+      "xml_attrs": "contype=\"1\" conaffinity=\"1\" condim=\"3\" friction=\"0.7 0.005 0.0001\" solref=\"0.008 1\" solimp=\"0.95 0.99 0.001 0.5 2\" margin=\"0\""
+    },
+
+    "ramp_surface": {
+      "label": "坡道面（爬坡/飞坡斜面）",
+      "role": "缓坡斜面；S1 仅应对低缓坡，高坡按障碍处理。",
+      "friction": {
+        "value": [0.8, 0.005, 0.0001],
+        "rationale": "防滑涂层表面，滑动 μ 0.8，保证低速爬坡牵引；滚动/扭转取默认小量。",
+        "source": "assumption"
+      },
+      "solref": {"value": [0.008, 1.0], "rationale": "斜面接触偏硬，防止车轮陷进坡面。", "source": "microtest_results.json C6"},
+      "solimp": {"value": [0.95, 0.99, 0.001, 0.5, 2], "rationale": "高阻抗。", "source": "microtest_results.json C6"},
+      "margin": {"value": 0.0, "rationale": "斜面不留壳，避免轮底悬空。", "source": "microtest_results.json C3/C7"},
+      "condim": {"value": 3, "rationale": "平面摩擦。", "source": "docs XML reference"},
+      "contype": {"value": 1, "rationale": "实体。", "source": "CONTRACT §3"},
+      "conaffinity": {"value": 1, "rationale": "可碰撞。", "source": "CONTRACT §3"},
+      "xml_attrs": "contype=\"1\" conaffinity=\"1\" condim=\"3\" friction=\"0.8 0.005 0.0001\" solref=\"0.008 1\" solimp=\"0.95 0.99 0.001 0.5 2\" margin=\"0\""
+    },
+
+    "building_shell": {
+      "label": "建筑外壳（基地/前哨/堡垒/雷达基座/飞镖站）",
+      "role": "静态建筑实体；车体侧向触碰即判碰障失败（场景规则）。",
+      "friction": {
+        "value": [0.5, 0.005, 0.0001],
+        "rationale": "ABS/复合装甲外壳对橡胶 μ 约 0.5。",
+        "source": "assumption"
+      },
+      "solref": {"value": [0.008, 1.0], "rationale": "硬障碍接触，防嵌入。", "source": "microtest_results.json C6"},
+      "solimp": {"value": [0.95, 0.99, 0.001, 0.5, 2], "rationale": "高阻抗。", "source": "microtest_results.json C6"},
+      "margin": {"value": 0.0, "rationale": "不留壳。", "source": "microtest_results.json C3/C7"},
+      "condim": {"value": 3, "rationale": "平面摩擦。", "source": "docs XML reference"},
+      "contype": {"value": 1, "rationale": "实体障碍。", "source": "CONTRACT §3"},
+      "conaffinity": {"value": 1, "rationale": "可碰撞。", "source": "CONTRACT §3"},
+      "xml_attrs": "contype=\"1\" conaffinity=\"1\" condim=\"3\" friction=\"0.5 0.005 0.0001\" solref=\"0.008 1\" solimp=\"0.95 0.99 0.001 0.5 2\" margin=\"0\""
+    },
+
+    "mover_prop": {
+      "label": "可移动道具（动态箱体）",
+      "role": "有限质量、沿滑轨往复的动态障碍；与车体双向碰撞。",
+      "friction": {
+        "value": [0.45, 0.005, 0.0001],
+        "rationale": "塑料箱体对地面/车体 μ 0.45，与既有 MoverSpec 取值一致。",
+        "source": "existing_code scenes _emit_mover friction=0.45 0.005 0.0001"
+      },
+      "solref": {"value": [0.008, 1.0], "rationale": "动态障碍接触偏硬，避免穿插。", "source": "microtest_results.json C6"},
+      "solimp": {"value": [0.95, 0.99, 0.001, 0.5, 2], "rationale": "高阻抗。", "source": "microtest_results.json C6"},
+      "margin": {"value": 0.0, "rationale": "动态件不留壳；若需 speculative contact 仅可在高速件上试 0.0005，并复核悬空。", "source": "microtest_results.json C3/C7"},
+      "condim": {"value": 3, "rationale": "平面摩擦。", "source": "docs XML reference"},
+      "contype": {"value": 1, "rationale": "实体动态障碍。", "source": "CONTRACT §3"},
+      "conaffinity": {"value": 1, "rationale": "可碰撞。", "source": "CONTRACT §3"},
+      "xml_attrs": "contype=\"1\" conaffinity=\"1\" condim=\"3\" friction=\"0.45 0.005 0.0001\" solref=\"0.008 1\" solimp=\"0.95 0.99 0.001 0.5 2\" margin=\"0\""
+    },
+
+    "robot_wheel": {
+      "label": "机器人麦轮（4 个碰撞圆柱）",
+      "role": "S1 四个被动滚子麦轮；牵引由 MecanumMuJoCoDriver 按接触法向力在滚子方向施加，geom 本身滑动摩擦刻意取低。",
+      "friction": {
+        "value": [0.01, 0.0005, 0.0001],
+        "rationale": "极低滑动 μ 让被动滚子可自由横摆，不锁死侧移；真实牵引来自驱动层的滚子方向力（见 mecanum_physics.py）。滚动/扭转阻力取小量。",
+        "source": "existing_code s1_xml wheel_*_col friction=0.01 0.0005 0.0001；mecanum_physics.py 接触力锥约束"
+      },
+      "solref": {"value": [0.015, 1.0], "rationale": "P_wheel_C2：既有生产值，实测稳态穿透 0.000 mm、无下陷；timeconst 0.015 ≥ 2·dt。", "source": "existing_code s1_xml；microtest_results.json C2_s1_wheel"},
+      "solimp": {"value": [0.95, 0.99, 0.001], "rationale": "高阻抗；后两项宽度/中点/功率由 MuJoCo 补默认。", "source": "existing_code s1_xml；microtest_results.json C2"},
+      "margin": {"value": 0.0, "rationale": "轮底不留壳。", "source": "microtest_results.json C3/C7"},
+      "condim": {"value": 3, "rationale": "法向 + 平面摩擦；滚子牵引由驱动层处理。", "source": "existing_code s1_xml condim=3"},
+      "contype": {"value": 1, "rationale": "实体碰撞轮。", "source": "CONTRACT §3"},
+      "conaffinity": {"value": 1, "rationale": "可碰撞。", "source": "CONTRACT §3"},
+      "extra": {"priority": 2, "rationale": "与既有模型一致：轮接触优先于车体包络接触。", "source": "existing_code s1_xml"},
+      "xml_attrs": "priority=\"2\" contype=\"1\" conaffinity=\"1\" condim=\"3\" friction=\"0.01 0.0005 0.0001\" solref=\"0.015 1\" solimp=\"0.95 0.99 0.001\" margin=\"0\""
+    },
+
+    "robot_chassis": {
+      "label": "机器人车体包络（base / bumper / turret 碰撞体）",
+      "role": "除轮以外的车体碰撞包络；与障碍/围挡侧向接触。",
+      "friction": {
+        "value": [0.4, 0.005, 0.0001],
+        "rationale": "车体塑料/装甲外壳 μ 0.4，与既有 base_col/bumper 取值一致。",
+        "source": "existing_code s1_xml base_col/bumper friction=0.4 0.005 0.0001"
+      },
+      "solref": {"value": [0.015, 1.0], "rationale": "与轮策略同档（C2 实测 0 稳态穿透）；既有车体 geom 未覆盖 solref 而走 MuJoCo 默认，集成时建议显式声明。", "source": "microtest_results.json C2；existing_code s1_xml"},
+      "solimp": {"value": [0.95, 0.99, 0.001, 0.5, 2], "rationale": "高阻抗硬包络。", "source": "microtest_results.json C2/C6"},
+      "margin": {"value": 0.0, "rationale": "不留壳。", "source": "microtest_results.json C3/C7"},
+      "condim": {"value": 3, "rationale": "平面摩擦。", "source": "docs XML reference"},
+      "contype": {"value": 1, "rationale": "实体碰撞包络。", "source": "CONTRACT §3"},
+      "conaffinity": {"value": 1, "rationale": "可碰撞。", "source": "CONTRACT §3"},
+      "xml_attrs": "contype=\"1\" conaffinity=\"1\" condim=\"3\" friction=\"0.4 0.005 0.0001\" solref=\"0.015 1\" solimp=\"0.95 0.99 0.001 0.5 2\" margin=\"0\""
+    }
+  },
+
+  "source_legend": {
+    "official": "MuJoCo 官方文档（URL 见 _meta.official_doc_urls）。",
+    "existing_code": "只读参照既有 S1 XML / 场景 / 麦轮物理代码，未做修改。",
+    "microtest": "本目录 penetration_microtest.py headless 实测，数字见 microtest_results.json。",
+    "assumption": "规则手册未给数值，按材料工程经验估计；集成后如需精调应换真实材质摩擦标定。"
+  }
+}

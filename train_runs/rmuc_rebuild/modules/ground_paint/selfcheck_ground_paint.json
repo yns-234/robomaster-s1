@@ -1,0 +1,262 @@
+{
+  "texture": {
+    "png": "D:\\robomaster project\\train_runs\\rmuc_rebuild\\modules\\ground_paint\\ground_rmuc.png",
+    "px_per_m": 128,
+    "size_px": [
+      3584,
+      1920
+    ],
+    "mapping": "x_m = (px - w/2)/px_per_m, y_m = (h/2 - py)/px_per_m",
+    "skipped": [
+      {
+        "module": "sentry_rail",
+        "reason": "enabled=false，手册无实体哨兵轨道，不画"
+      }
+    ]
+  },
+  "checks": [
+    {
+      "name": "size",
+      "expect_px": [
+        3584,
+        1920
+      ],
+      "actual_px": [
+        3584,
+        1920
+      ],
+      "pass": true
+    },
+    {
+      "name": "ratio",
+      "expect": 1.8667,
+      "actual": 1.8667,
+      "pass": true
+    },
+    {
+      "name": "red_half_tint",
+      "point": [
+        -7.0,
+        0.0
+      ],
+      "rgb": [
+        192.0,
+        168.0,
+        175.0
+      ],
+      "pass": true
+    },
+    {
+      "name": "blue_half_tint",
+      "point": [
+        7.0,
+        0.0
+      ],
+      "rgb": [
+        160.0,
+        175.0,
+        204.0
+      ],
+      "pass": true
+    },
+    {
+      "name": "mirror_half",
+      "point": [
+        [
+          -7.0,
+          3.0
+        ],
+        [
+          7.0,
+          3.0
+        ]
+      ],
+      "red_rgb": [
+        192.0,
+        168.0,
+        175.0
+      ],
+      "blue_rgb": [
+        160.0,
+        175.0,
+        204.0
+      ],
+      "pass": true
+    },
+    {
+      "name": "center_line_white",
+      "point": [
+        0.0,
+        3.0
+      ],
+      "rgb": [
+        242.0,
+        242.0,
+        242.0
+      ],
+      "pass": true
+    },
+    {
+      "name": "task_line_yellow",
+      "point": [
+        3.0,
+        2.2
+      ],
+      "rgb": [
+        242.0,
+        204.0,
+        26.0
+      ],
+      "pass": true
+    },
+    {
+      "name": "perimeter_white",
+      "point": [
+        13.93,
+        7.43
+      ],
+      "rgb": [
+        242.0,
+        242.0,
+        242.0
+      ],
+      "pass": true
+    },
+    {
+      "name": "start_zone_red_edge",
+      "point": [
+        -12.8,
+        -1.953
+      ],
+      "rgb": [
+        242.0,
+        242.0,
+        242.0
+      ],
+      "pass": true
+    },
+    {
+      "name": "start_zone_blue_edge",
+      "point": [
+        12.8,
+        1.953
+      ],
+      "rgb": [
+        242.0,
+        242.0,
+        242.0
+      ],
+      "pass": true
+    },
+    {
+      "name": "no_geom_emitted",
+      "pass": true
+    },
+    {
+      "name": "emit_empty_geometry",
+      "pass": true
+    },
+    {
+      "name": "emit_assets_default_path",
+      "default_png": "D:\\robomaster project\\train_runs\\rmuc_rebuild\\modules\\ground_paint\\ground_rmuc.png",
+      "pass": true
+    }
+  ],
+  "render": {
+    "ok": true,
+    "method": "headless mujoco.Renderer (no desktop window)",
+    "shape": [
+      360,
+      640,
+      3
+    ],
+    "image": "D:\\robomaster project\\train_runs\\rmuc_rebuild\\tools\\ground_paint\\render_topdown.png",
+    "red_half_mean_rgb": [
+      73.17,
+      63.16,
+      64.81
+    ],
+    "blue_half_mean_rgb": [
+      60.3,
+      65.91,
+      76.61
+    ],
+    "red_warmer": true,
+    "blue_cooler": true
+  },
+  "primitives": [
+    "red_half",
+    "blue_half",
+    "central_high_fill",
+    "central_high_outline",
+    "trap_high_red_fill",
+    "trap_high_red_outline",
+    "trap_high_blue_fill",
+    "trap_high_blue_outline",
+    "base_red_fill",
+    "base_red_outline",
+    "base_blue_fill",
+    "base_blue_outline",
+    "outpost_red_fill",
+    "outpost_red_outline",
+    "outpost_blue_fill",
+    "outpost_blue_outline",
+    "fort_red_fill",
+    "fort_red_outline",
+    "fort_blue_fill",
+    "fort_blue_outline",
+    "resource_island_fill",
+    "resource_island_outline",
+    "radar_base_red_fill",
+    "radar_base_red_outline",
+    "radar_base_blue_fill",
+    "radar_base_blue_outline",
+    "dart_station_red_fill",
+    "dart_station_red_outline",
+    "dart_station_blue_fill",
+    "dart_station_blue_outline",
+    "road_zone_fill",
+    "road_zone_outline",
+    "fly_ramp_fill",
+    "fly_ramp_outline",
+    "energy_mechanism_red_fill",
+    "energy_mechanism_red_outline",
+    "energy_mechanism_blue_fill",
+    "energy_mechanism_blue_outline",
+    "start_zone_red",
+    "start_zone_blue",
+    "perimeter",
+    "center_line",
+    "tunnel_y_pos",
+    "tunnel_y_neg",
+    "red_open"
+  ],
+  "skipped": [
+    {
+      "module": "sentry_rail",
+      "reason": "enabled=false，手册无实体哨兵轨道，不画"
+    }
+  ],
+  "samples": {
+    "central_high_outline": [
+      242.0,
+      242.0,
+      242.0
+    ],
+    "trap_high_red_outline": [
+      204.0,
+      41.0,
+      41.0
+    ],
+    "road_zone_outline": [
+      242.0,
+      242.0,
+      242.0
+    ]
+  },
+  "assets": [
+    "<texture name=\"rmuc_floor_tex\" type=\"2d\" file=\"D:\\robomaster project\\train_runs\\rmuc_rebuild\\modules\\ground_paint\\ground_rmuc.png\"/>",
+    "<material name=\"rmuc_floor_mat\" texture=\"rmuc_floor_tex\" texrepeat=\"1 1\" reflectance=\"0.0\"/>"
+  ],
+  "pass": true
+}

@@ -1,0 +1,220 @@
+{
+  "_meta": {
+    "module": "d_highland（Wave-3 A4：高地/坡道/公路区/飞坡 增量细节件）",
+    "season": "RMUC 2025（规则手册 V2.1.0）",
+    "coord": "原点=战场中心, +x=蓝方, -x=红方, +y=宽边, z 向上, 地面 z=0, 单位米",
+    "source_legend": "official=规则手册/图纸给定（经 spec/field_spec.json 或 reports/01_rules_params.md 复核）；assumption=手册未给数值，按工程经验/参考图比例设定；derived=由 official 数值几何推导。",
+    "scope_note": "本模块只贴装细节件，不重建既有模块；不新增隧道/穿廊/顶板/隧道墙，不在平台内部开洞；公路区为地面层，不引入 deck。"
+  },
+
+  "base_referenced/central_platform_size_xy": {
+    "value": [8.930, 7.740],
+    "unit": "m",
+    "source": "official",
+    "ref": "2025 图4-29 中央高地 8930×7740 mm；spec/modules/central_high.size_xy；既有 geom central_platform 快照 AABB x[-4.465,4.465] y[-3.870,3.870]"
+  },
+  "base_referenced/central_platform_height": {
+    "value": 0.400,
+    "unit": "m",
+    "source": "official",
+    "ref": "2025 图4-29 断面平台高 350–400 mm，取 0.400 m；既有 geom central_platform z[0,0.400]"
+  },
+  "base_referenced/ramp_angle_deg": {
+    "value": 10.5,
+    "unit": "deg",
+    "source": "official",
+    "ref": "2025 §4.3.2 / 2026 §4.3.2 中央高地坡道坡角 10.5°；既有 geom central_ramp_pos/neg"
+  },
+  "base_referenced/ramp_width": {
+    "value": 1.600,
+    "unit": "m",
+    "source": "assumption",
+    "ref": "手册未给坡道宽度，沿用既有 central_high 模块取值 1.600 m（待图4-29 断面复核）"
+  },
+  "base_referenced/trap_size_xy": {
+    "value": [5.201, 2.500],
+    "unit": "m",
+    "source": "official",
+    "ref": "2025 图4-25 梯形高地 5201×2500 mm；既有 geom trap_red/blue_frustum"
+  },
+  "base_referenced/trap_height": {
+    "value": 0.400,
+    "unit": "m",
+    "source": "assumption",
+    "ref": "手册给区间 200–600 mm（2025）/200–400 mm（2026），取 0.400 m；沿用既有 trap_road 模块"
+  },
+  "base_referenced/trap_slope_deg": {
+    "value": {"back_neg_x": 43.0, "front_pos_x": 10.0, "flank_pm_y": 20.0},
+    "unit": "deg",
+    "source": "official",
+    "ref": "2025 图4-25 断面坡角 43°/10°/20°"
+  },
+  "base_referenced/road_bump_count": {
+    "value": 6,
+    "unit": "count",
+    "source": "official",
+    "ref": "2025 §4.4.1 / 2026 §4.4.1：公路区 6 处凸起"
+  },
+  "base_referenced/road_bump_spacing": {
+    "value": 0.240,
+    "unit": "m",
+    "source": "official",
+    "ref": "2025 图4-36 凸起间距 240 mm"
+  },
+  "base_referenced/road_bump_height": {
+    "value": 0.011,
+    "unit": "m",
+    "source": "official",
+    "ref": "2025 断面：高 11±2 mm（取 0.011 m）"
+  },
+  "base_referenced/fly_footprint": {
+    "value": [1.143, 1.145],
+    "unit": "m",
+    "source": "official",
+    "ref": "2025/2026 图4-37 飞坡 footprint 1143×1145 mm"
+  },
+  "base_referenced/fly_slope_deg": {
+    "value": 17.0,
+    "unit": "deg",
+    "source": "official",
+    "ref": "2025/2026 图4-37 坡角 17°"
+  },
+  "base_referenced/fly_slope_len": {
+    "value": 0.650,
+    "unit": "m",
+    "source": "official",
+    "ref": "2025/2026 图4-37 坡长 650 mm"
+  },
+  "base_referenced/fly_platform_h": {
+    "value": 0.200,
+    "unit": "m",
+    "source": "official",
+    "ref": "2025/2026 图4-37 平台高 200 mm"
+  },
+  "base_referenced/fly_top_h": {
+    "value": 0.553,
+    "unit": "m",
+    "source": "official",
+    "ref": "2025/2026 图4-37 顶高 553 mm"
+  },
+
+  "detail_dims/rib_thickness": {
+    "value": 0.012,
+    "unit": "m",
+    "source": "assumption",
+    "note": "防滑条/压条竖向厚度，手册未给；取 12 mm 贴装扁条，低于机器人底盘越障阈值，不形成新的障碍高度"
+  },
+  "detail_dims/rib_width": {
+    "value": 0.050,
+    "unit": "m",
+    "source": "assumption",
+    "note": "平台顶面防滑条宽度 50 mm，间距 0.55 m；手册未给防滑条尺寸，按场地防滑筋常见工程取值"
+  },
+  "detail_dims/deck_inset": {
+    "value": 0.165,
+    "unit": "m",
+    "source": "assumption",
+    "note": "顶面条/护栏立柱距平台边缘内缩 165 mm，避免压条与护栏越出平台投影"
+  },
+  "detail_dims/rail_height": {
+    "value": 0.300,
+    "unit": "m",
+    "source": "assumption",
+    "note": "护栏高出平台顶面 300 mm；平台本身 0.400 m 不可越障，机器人到不了顶面，护栏为视觉/围挡细节，不参与地面通行约束"
+  },
+  "detail_dims/rail_post_size": {
+    "value": 0.060,
+    "unit": "m",
+    "source": "assumption",
+    "note": "护栏角柱截面 60×60 mm"
+  },
+  "detail_dims/rail_bar_size": {
+    "value": 0.050,
+    "unit": "m",
+    "source": "assumption",
+    "note": "护栏横杆截面 50×50 mm"
+  },
+  "detail_dims/edge_pad_width": {
+    "value": 0.070,
+    "unit": "m",
+    "source": "assumption",
+    "note": "平台边缘压条径向宽 70 mm"
+  },
+  "detail_dims/edge_pad_height": {
+    "value": 0.030,
+    "unit": "m",
+    "source": "assumption",
+    "note": "平台边缘压条竖向高 30 mm"
+  },
+  "detail_dims/ramp_rib_count": {
+    "value": 5,
+    "unit": "count",
+    "source": "assumption",
+    "note": "每条中央坡道坡面 5 道横向防滑条；数量按坡长 2.195 m 均布"
+  },
+  "detail_dims/trap_strip_width": {
+    "value": 0.040,
+    "unit": "m",
+    "source": "assumption",
+    "note": "梯形高地顶面边缘条/坡面防滑条宽 40 mm"
+  },
+  "detail_dims/trap_strip_thickness": {
+    "value": 0.010,
+    "unit": "m",
+    "source": "assumption",
+    "note": "梯形高地细节条厚度 10 mm"
+  },
+  "detail_dims/fly_slope_rib_count": {
+    "value": 3,
+    "unit": "count",
+    "source": "assumption",
+    "note": "飞坡 17° 坡面 3 道防滑条，沿坡长均布"
+  },
+
+  "derived/ramp_run": {
+    "value": 2.158,
+    "unit": "m",
+    "source": "derived",
+    "note": "坡道水平投影 = h/tan10.5° = 0.400/0.18534 = 2.158 m；坡长 = h/sin10.5° = 2.195 m"
+  },
+  "derived/ramp_slope_len": {
+    "value": 2.195,
+    "unit": "m",
+    "source": "derived",
+    "note": "坡道斜长 = 0.400/sin10.5° = 2.195 m"
+  },
+  "derived/trap_top_face": {
+    "value": {"x_len": 2.503, "y_wid": 0.302},
+    "unit": "m",
+    "source": "derived",
+    "note": "顶面矩形：退距 rb=0.400/tan43°=0.429, rf=0.400/tan10°=2.269, rs=0.400/tan20°=1.099；顶面 x 长 2.503 m、y 宽 0.302 m（与既有 trap_frustum 网格同一公式）"
+  },
+  "derived/fly_lip": {
+    "value": {"lip_x": 0.170, "lip_z": 0.390, "run": 0.621, "rise": 0.190},
+    "unit": "m",
+    "source": "derived",
+    "note": "斜坡水平投影 0.650·cos17°=0.621 m，升高 0.650·sin17°=0.190 m；lip 高 0.390 m（=0.200+0.190），后侧竖墙到 0.553 m"
+  },
+
+  "contact": {
+    "platform_deck": {"surface": "high_ground", "friction": [0.7, 0.005, 0.0001], "source": "contact_params.json"},
+    "ramp": {"surface": "ramp_surface", "friction": [0.8, 0.005, 0.0001], "source": "contact_params.json"},
+    "road": {"surface": "field_floor_mat", "friction": [0.85, 0.005, 0.0001], "source": "contact_params.json"},
+    "rail": {"surface": "building_shell", "friction": [0.5, 0.005, 0.0001], "source": "contact_params.json"},
+    "shared": {
+      "solref": [0.008, 1.0], "solimp": [0.95, 0.99, 0.001, 0.5, 2],
+      "margin": 0.0, "condim": 3, "contype": 1, "conaffinity": 1
+    }
+  },
+
+  "excluded_by_keep_clear": {
+    "road_south_end_cap": {
+      "built": false,
+      "reason": "凸起南侧端头 y=-7.350 m 处于 Z2 南侧公路走廊 x[-12.2,12.2] y[-7.45,-6.55] z[0,0.60] 内，按 C4 规则不建任何端头件；仅保留北侧端头件。"
+    },
+    "tunnel_through_corridor": {
+      "built": false,
+      "reason": "2026-12-22 用户硬性纠正：中央高地为实心抬升平台，无隧道/穿廊/顶板/隧道墙；本模块不建任何此类几何。"
+    }
+  }
+}

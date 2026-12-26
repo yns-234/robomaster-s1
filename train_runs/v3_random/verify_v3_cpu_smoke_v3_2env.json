@@ -1,0 +1,424 @@
+{
+  "tool": "verify_v3_cpu.py",
+  "generated_at": "2026-12-22T18:41:00+08:00",
+  "scene_source": "v3",
+  "num_envs": 2,
+  "steps": 30,
+  "seed": 2026,
+  "cpu_only": true,
+  "render": false,
+  "window": false,
+  "gpu": false,
+  "status": "passed",
+  "exit_code": 0,
+  "scenes": [
+    {
+      "sid": 201,
+      "key": "v3_s201_rolling_hills_marathon",
+      "title": "V3 201: long rolling-hills loop, ramp pair, gravel, rough, ice, bollards, narrow, 1 mover",
+      "track_L_m": 16.0,
+      "track_R_m": 2.6,
+      "track_width_m": 1.6,
+      "path_length_m": 48.336,
+      "path_length_source": "module scene_perimeter_m",
+      "compile_s": 0.124,
+      "copies_built": 2,
+      "build_errors": [],
+      "per_copy": [
+        {
+          "nbody": 10,
+          "ngeom": 99,
+          "njnt": 8,
+          "nu": 7,
+          "nq": 14,
+          "nv": 13,
+          "robot_bodies": 7,
+          "robot_joints": 7,
+          "robot_actuators": 2,
+          "target_present": true,
+          "target_geom_present": true
+        },
+        {
+          "nbody": 10,
+          "ngeom": 99,
+          "njnt": 8,
+          "nu": 7,
+          "nq": 14,
+          "nv": 13,
+          "robot_bodies": 7,
+          "robot_joints": 7,
+          "robot_actuators": 2,
+          "target_present": true,
+          "target_geom_present": true
+        }
+      ],
+      "totals": {
+        "copies": 2,
+        "robot_bodies": 14,
+        "robot_joints": 14,
+        "robot_actuators": 4,
+        "targets": 2,
+        "ngeom": 198,
+        "nbody": 20
+      },
+      "rollout": {
+        "mean_step_ms": 0.0489,
+        "max_step_ms": 0.0531,
+        "per_copy": [
+          {
+            "forward_finite": true,
+            "steps_run": 30,
+            "steps_requested": 30,
+            "nan_detected": false,
+            "divergent": false,
+            "mean_step_ms": 0.05308999874008199,
+            "max_step_ms": 0.10760000441223383
+          },
+          {
+            "forward_finite": true,
+            "steps_run": 30,
+            "steps_requested": 30,
+            "nan_detected": false,
+            "divergent": false,
+            "mean_step_ms": 0.04469333362067118,
+            "max_step_ms": 0.06970000686123967
+          }
+        ]
+      },
+      "memory_mb": {
+        "before": 57.375,
+        "after_build": 143.34375,
+        "after_rollout": 143.40625
+      },
+      "ok": true,
+      "issues": []
+    },
+    {
+      "sid": 202,
+      "key": "v3_s202_step_terrace_canyon",
+      "title": "V3 202: step terrace, narrow canyon, hfield, ramp-platform-ramp, trench, gravel, 2 movers",
+      "track_L_m": 18.0,
+      "track_R_m": 2.8,
+      "track_width_m": 1.5,
+      "path_length_m": 53.593,
+      "path_length_source": "module scene_perimeter_m",
+      "compile_s": 0.076,
+      "copies_built": 2,
+      "build_errors": [],
+      "per_copy": [
+        {
+          "nbody": 11,
+          "ngeom": 127,
+          "njnt": 9,
+          "nu": 8,
+          "nq": 15,
+          "nv": 14,
+          "robot_bodies": 7,
+          "robot_joints": 7,
+          "robot_actuators": 2,
+          "target_present": true,
+          "target_geom_present": true
+        },
+        {
+          "nbody": 11,
+          "ngeom": 127,
+          "njnt": 9,
+          "nu": 8,
+          "nq": 15,
+          "nv": 14,
+          "robot_bodies": 7,
+          "robot_joints": 7,
+          "robot_actuators": 2,
+          "target_present": true,
+          "target_geom_present": true
+        }
+      ],
+      "totals": {
+        "copies": 2,
+        "robot_bodies": 14,
+        "robot_joints": 14,
+        "robot_actuators": 4,
+        "targets": 2,
+        "ngeom": 254,
+        "nbody": 22
+      },
+      "rollout": {
+        "mean_step_ms": 0.0245,
+        "max_step_ms": 0.0252,
+        "per_copy": [
+          {
+            "forward_finite": true,
+            "steps_run": 30,
+            "steps_requested": 30,
+            "nan_detected": false,
+            "divergent": false,
+            "mean_step_ms": 0.02520666797257339,
+            "max_step_ms": 0.055199998314492404
+          },
+          {
+            "forward_finite": true,
+            "steps_run": 30,
+            "steps_requested": 30,
+            "nan_detected": false,
+            "divergent": false,
+            "mean_step_ms": 0.023766666708979756,
+            "max_step_ms": 0.03229999856557697
+          }
+        ]
+      },
+      "memory_mb": {
+        "before": 107.95703125,
+        "after_build": 143.2421875,
+        "after_rollout": 143.28515625
+      },
+      "ok": true,
+      "issues": []
+    },
+    {
+      "sid": 203,
+      "key": "v3_s203_trench_gravel_endurance",
+      "title": "V3 203: trench x2, long gravel, hfield, stairs, rough, ice, bollards, narrow, 2 movers",
+      "track_L_m": 15.0,
+      "track_R_m": 3.2,
+      "track_width_m": 1.5,
+      "path_length_m": 50.106,
+      "path_length_source": "module scene_perimeter_m",
+      "compile_s": 0.08,
+      "copies_built": 2,
+      "build_errors": [],
+      "per_copy": [
+        {
+          "nbody": 11,
+          "ngeom": 114,
+          "njnt": 9,
+          "nu": 8,
+          "nq": 15,
+          "nv": 14,
+          "robot_bodies": 7,
+          "robot_joints": 7,
+          "robot_actuators": 2,
+          "target_present": true,
+          "target_geom_present": true
+        },
+        {
+          "nbody": 11,
+          "ngeom": 114,
+          "njnt": 9,
+          "nu": 8,
+          "nq": 15,
+          "nv": 14,
+          "robot_bodies": 7,
+          "robot_joints": 7,
+          "robot_actuators": 2,
+          "target_present": true,
+          "target_geom_present": true
+        }
+      ],
+      "totals": {
+        "copies": 2,
+        "robot_bodies": 14,
+        "robot_joints": 14,
+        "robot_actuators": 4,
+        "targets": 2,
+        "ngeom": 228,
+        "nbody": 22
+      },
+      "rollout": {
+        "mean_step_ms": 0.057,
+        "max_step_ms": 0.0717,
+        "per_copy": [
+          {
+            "forward_finite": true,
+            "steps_run": 30,
+            "steps_requested": 30,
+            "nan_detected": false,
+            "divergent": false,
+            "mean_step_ms": 0.07173666623809065,
+            "max_step_ms": 0.21899999410379678
+          },
+          {
+            "forward_finite": true,
+            "steps_run": 30,
+            "steps_requested": 30,
+            "nan_detected": false,
+            "divergent": false,
+            "mean_step_ms": 0.042353333750118814,
+            "max_step_ms": 0.10140000085812062
+          }
+        ]
+      },
+      "memory_mb": {
+        "before": 107.90234375,
+        "after_build": 143.48828125,
+        "after_rollout": 143.51953125
+      },
+      "ok": true,
+      "issues": []
+    },
+    {
+      "sid": 204,
+      "key": "v3_s204_highland_big_loop",
+      "title": "V3 204: longest 59 m loop, hfield, ramp plateau, stairs, gravel, rough, pillars, trench, 3 movers",
+      "track_L_m": 20.0,
+      "track_R_m": 3.0,
+      "track_width_m": 1.6,
+      "path_length_m": 58.85,
+      "path_length_source": "module scene_perimeter_m",
+      "compile_s": 0.087,
+      "copies_built": 2,
+      "build_errors": [],
+      "per_copy": [
+        {
+          "nbody": 12,
+          "ngeom": 131,
+          "njnt": 10,
+          "nu": 9,
+          "nq": 16,
+          "nv": 15,
+          "robot_bodies": 7,
+          "robot_joints": 7,
+          "robot_actuators": 2,
+          "target_present": true,
+          "target_geom_present": true
+        },
+        {
+          "nbody": 12,
+          "ngeom": 131,
+          "njnt": 10,
+          "nu": 9,
+          "nq": 16,
+          "nv": 15,
+          "robot_bodies": 7,
+          "robot_joints": 7,
+          "robot_actuators": 2,
+          "target_present": true,
+          "target_geom_present": true
+        }
+      ],
+      "totals": {
+        "copies": 2,
+        "robot_bodies": 14,
+        "robot_joints": 14,
+        "robot_actuators": 4,
+        "targets": 2,
+        "ngeom": 262,
+        "nbody": 24
+      },
+      "rollout": {
+        "mean_step_ms": 0.0381,
+        "max_step_ms": 0.0407,
+        "per_copy": [
+          {
+            "forward_finite": true,
+            "steps_run": 30,
+            "steps_requested": 30,
+            "nan_detected": false,
+            "divergent": false,
+            "mean_step_ms": 0.03546333318809047,
+            "max_step_ms": 0.07849998655728996
+          },
+          {
+            "forward_finite": true,
+            "steps_run": 30,
+            "steps_requested": 30,
+            "nan_detected": false,
+            "divergent": false,
+            "mean_step_ms": 0.04069666853562618,
+            "max_step_ms": 0.1804000057745725
+          }
+        ]
+      },
+      "memory_mb": {
+        "before": 108.04296875,
+        "after_build": 143.5703125,
+        "after_rollout": 143.6015625
+      },
+      "ok": true,
+      "issues": []
+    },
+    {
+      "sid": 205,
+      "key": "v3_s205_all_terrain_boss",
+      "title": "V3 205 boss: all terrain classes, 56 m loop, hfield, stairs, trench, gravel, ramp, rough, pillars, 4 movers",
+      "track_L_m": 17.0,
+      "track_R_m": 3.5,
+      "track_width_m": 1.6,
+      "path_length_m": 55.991,
+      "path_length_source": "module scene_perimeter_m",
+      "compile_s": 0.078,
+      "copies_built": 2,
+      "build_errors": [],
+      "per_copy": [
+        {
+          "nbody": 13,
+          "ngeom": 132,
+          "njnt": 11,
+          "nu": 10,
+          "nq": 17,
+          "nv": 16,
+          "robot_bodies": 7,
+          "robot_joints": 7,
+          "robot_actuators": 2,
+          "target_present": true,
+          "target_geom_present": true
+        },
+        {
+          "nbody": 13,
+          "ngeom": 132,
+          "njnt": 11,
+          "nu": 10,
+          "nq": 17,
+          "nv": 16,
+          "robot_bodies": 7,
+          "robot_joints": 7,
+          "robot_actuators": 2,
+          "target_present": true,
+          "target_geom_present": true
+        }
+      ],
+      "totals": {
+        "copies": 2,
+        "robot_bodies": 14,
+        "robot_joints": 14,
+        "robot_actuators": 4,
+        "targets": 2,
+        "ngeom": 264,
+        "nbody": 26
+      },
+      "rollout": {
+        "mean_step_ms": 0.0484,
+        "max_step_ms": 0.0496,
+        "per_copy": [
+          {
+            "forward_finite": true,
+            "steps_run": 30,
+            "steps_requested": 30,
+            "nan_detected": false,
+            "divergent": false,
+            "mean_step_ms": 0.04964666489589339,
+            "max_step_ms": 0.09879999561235309
+          },
+          {
+            "forward_finite": true,
+            "steps_run": 30,
+            "steps_requested": 30,
+            "nan_detected": false,
+            "divergent": false,
+            "mean_step_ms": 0.04706000036094338,
+            "max_step_ms": 0.05319999763742089
+          }
+        ]
+      },
+      "memory_mb": {
+        "before": 107.7578125,
+        "after_build": 143.7890625,
+        "after_rollout": 143.84765625
+      },
+      "ok": true,
+      "issues": []
+    }
+  ],
+  "notes": [],
+  "source_note": "v3 random scenes (parallel module)",
+  "wall_s": 0.502
+}

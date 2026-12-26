@@ -1,0 +1,161 @@
+{
+  "_meta": {
+    "module": "d_light",
+    "scope": "Wave-3 子任务 A5：灯光与自发光增量细化。只做增量，不重建既有模块；不改名/不新增 floor 材质，不引入第二张地面贴图。",
+    "source_legend": {
+      "official": "数值来自 spec/field_spec.json 或 reports/01_rules_params.md（规则手册 M25/M26）。",
+      "assumption": "手册未给数值，按工程经验/既有模块取值，集成后待官方图纸复核。",
+      "derived": "由既有官方尺寸或 AABB 几何关系直接派生。"
+    }
+  },
+  "field_len_x": {
+    "value": 28.0,
+    "unit": "m",
+    "source": "official",
+    "ref": "spec/field_spec.json field.len_x",
+    "note": "围挡内表面 x=±14.0 m 的依据"
+  },
+  "field_wid_y": {
+    "value": 15.0,
+    "unit": "m",
+    "source": "official",
+    "ref": "spec/field_spec.json field.wid_y",
+    "note": "围挡内表面 y=±7.5 m 的依据"
+  },
+  "fence_inner_face_x": {
+    "value": [-14.0, 14.0],
+    "unit": "m",
+    "source": "derived",
+    "ref": "spec field.len_x=28.0 → 半长 14.0",
+    "note": "端墙条带贴装面 x=∓14.00"
+  },
+  "fence_inner_face_y": {
+    "value": [-7.5, 7.5],
+    "unit": "m",
+    "source": "derived",
+    "ref": "spec field.wid_y=15.0 → 半宽 7.5",
+    "note": "长边墙条带贴装面 y=∓7.50"
+  },
+  "strip_thickness": {
+    "value": 0.002,
+    "unit": "m",
+    "source": "assumption",
+    "ref": "任务约束：贴装凸出 ≤2 mm；contact_params 无灯条截面",
+    "note": "径向凸出 2 mm，与既有围挡内表面共面贴合，重叠 0 mm"
+  },
+  "strip_height": {
+    "value": 0.06,
+    "unit": "m",
+    "source": "assumption",
+    "ref": "spec/field_spec.json field.light_strip.height=0.06（既有上沿灯带同高）",
+    "note": "条带竖向高度 0.06 m"
+  },
+  "strip_z_center": {
+    "value": 1.08,
+    "unit": "m",
+    "source": "assumption",
+    "ref": "任务约束：条带最低点 z ≥ 1.00 m（机器人包络高约 0.30 m，够不到）",
+    "note": "条带带 z∈[1.05,1.11]，底 1.05 m ≥ 1.00 m；具体高位标高手册未给"
+  },
+  "strip_red_rgba": {
+    "value": [0.95, 0.35, 0.10, 1.0],
+    "unit": "rgba(0~1)",
+    "source": "assumption",
+    "ref": "spec/field_spec.json field.light_strip.red_rgba",
+    "note": "区域赛红方装饰灯色；手册未单列灯条色值，待复核"
+  },
+  "strip_blue_rgba": {
+    "value": [0.10, 0.75, 0.85, 1.0],
+    "unit": "rgba(0~1)",
+    "source": "assumption",
+    "ref": "spec/field_spec.json field.light_strip.blue_rgba",
+    "note": "区域赛蓝方装饰灯色；待复核"
+  },
+  "strip_layout": {
+    "value": "端墙整段：西(-x)红 / 东(+x)蓝；两条长边各沿 x=0 分半，-x 半红、+x 半蓝",
+    "unit": "layout",
+    "source": "assumption",
+    "ref": "沿用既有 field_skeleton 上沿灯带色序；现场布置以手册图纸为准",
+    "note": "第二排高位装饰灯带，与既有上沿灯带 z 向错开，不重叠"
+  },
+  "dart_lamp_diameter": {
+    "value": 0.055,
+    "unit": "m",
+    "source": "official",
+    "ref": "reports/01_rules_params.md §2.13：飞镖检测引导灯发光部分直径约 55 mm（M25 §4.2.2；M26 §4.2.2）",
+    "note": "飞镖站绿色发光目标直径"
+  },
+  "dart_lamp_wavelength_nm": {
+    "value": 520,
+    "unit": "nm",
+    "source": "official",
+    "ref": "reports/01_rules_params.md §2.13：520 nm 绿色可见光（M25 §4.2.2）",
+    "note": "绿色发光材质色向依据；RGB 为近似换算"
+  },
+  "dart_lamp_radius": {
+    "value": 0.0275,
+    "unit": "m",
+    "source": "derived",
+    "ref": "直径 0.055 / 2",
+    "note": "盒体半边长取半径值"
+  },
+  "dart_lamp_height": {
+    "value": 0.04,
+    "unit": "m",
+    "source": "assumption",
+    "ref": "手册只给发光直径，未给灯体厚度；按小型贴片目标取 0.04 m",
+    "note": "目标块底 z=1.00（贴装于既有 dart 平台顶面），顶 z=1.04"
+  },
+  "dart_lamp_mount_z": {
+    "value": 1.00,
+    "unit": "m",
+    "source": "derived",
+    "ref": "tools/integrate/compose_report.json dart_red/blue_platform AABB z_max=1.00",
+    "note": "目标块底面与平台顶面共面贴合，不悬空"
+  },
+  "dart_lamp_center_xy": {
+    "value": {"red": [-13.4, -6.5], "blue": [13.4, 6.5]},
+    "unit": "m",
+    "source": "derived",
+    "ref": "compose_report.json dart_red/blue_platform 中心",
+    "note": "与既有飞镖站平台中心对齐"
+  },
+  "contact_friction": {
+    "value": [0.5, 0.005, 0.0001],
+    "unit": "friction[滑动,滚动,扭转]",
+    "source": "assumption",
+    "ref": "tools/phys_params/contact_params.json surfaces.building_shell.friction",
+    "note": "建筑外壳对橡胶/塑料 μ≈0.5；手册无官方摩擦系数"
+  },
+  "contact_solref": {
+    "value": [0.008, 1.0],
+    "unit": "s, 无量纲",
+    "source": "assumption",
+    "ref": "contact_params.json building_shell.solref（P_static_C6 标定策略）",
+    "note": "timeconst 0.008 ≥ 2·dt=0.004，临界阻尼硬接触"
+  },
+  "contact_solimp": {
+    "value": [0.95, 0.99, 0.001, 0.5, 2],
+    "unit": "无量纲",
+    "source": "assumption",
+    "ref": "contact_params.json building_shell.solimp（高阻抗硬约束）",
+    "note": "d_w=0.99 近刚性，防车体嵌入"
+  },
+  "contact_margin": {
+    "value": 0.0,
+    "unit": "m",
+    "source": "assumption",
+    "ref": "contact_params.json building_shell.margin（margin>0 实测会导致贴墙外推悬空）",
+    "note": "条带/目标接触壳必须为 0"
+  },
+  "scene_lights": {
+    "value": {
+      "north_fill": {"pos": [0, 6.8, 3.2], "dir": [0, -1, -0.6], "diffuse": [0.30, 0.30, 0.32]},
+      "south_fill": {"pos": [0, -6.8, 3.2], "dir": [0, 1, -0.6], "diffuse": [0.30, 0.30, 0.32]},
+      "center_fill": {"pos": [0, 0, 4.0], "dir": [0, 0, -1], "diffuse": [0.25, 0.25, 0.25]}
+    },
+    "unit": "m / 方向向量 / diffuse",
+    "source": "assumption",
+    "note": "高位柔和补光位置、方向与强度为布置假设；仅 MuJoCo <light>，不参与碰撞；强度低于既有主光 diffuse 0.85，避免过曝"
+  }
+}

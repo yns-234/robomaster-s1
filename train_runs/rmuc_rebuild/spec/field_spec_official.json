@@ -1,0 +1,262 @@
+{
+  "_meta": {
+    "note": "官方核查版。数值对象结构: {value, unit, source, ref}; source=official 表示取自官方规则手册图纸/正文, source=assumption 表示手册未给数值或仅给区间, 已按理由标注。",
+    "status": "OFFICIAL-CHECKED —— 2025 V2.1.0 与 2026 V1.4.0 规则手册交叉核对; 手册未覆盖项保留 assumption。",
+    "coord": "原点=战场中心, +x=蓝方, -x=红方, +y=宽边, z上, 地面z=0, 单位米; 手册图纸以己方半场为基准, 镜像对称",
+    "field_bounds": {
+      "x": {"value": [-14.0, 14.0], "unit": "m", "source": "official", "ref": "2025手册V2.1.0 §4.1 / 2026手册V1.4.0 §4.1: 战场长28m; 2026手册URL: https://bbs-web-static.robomaster.com/38afa6d7914345f7bb5d496692fd429b1773977681621/RoboMaster%202026%20%E6%9C%BA%E7%94%B2%E5%A4%A7%E5%B8%88%E8%B6%85%E7%BA%A7%E5%AF%B9%E6%8A%97%E8%B5%9B%E6%AF%94%E8%B5%9B%E8%A7%84%E5%88%99%E6%89%8B%E5%86%8CV1.4.0%EF%BC%8820260320%EF%BC%89.pdf; 本地归档 docs/RMUC2026_rule_manual_V1.4.0.pdf"},
+      "y": {"value": [-7.5, 7.5], "unit": "m", "source": "official", "ref": "2025手册V2.1.0 §4.1 / 2026手册V1.4.0 §4.1: 战场宽15m; 本地归档 docs/RMUC2025_rule_manual_V2.1.0.pdf, docs/RMUC2026_rule_manual_V1.4.0.pdf"}
+    },
+    "sources": {
+      "rmuc2025": "RoboMaster 2025 机甲大师超级对抗赛比赛规则手册 V2.1.0（20250802）, 第4章 比赛场地; URL: https://terra-1-g.djicdn.com/b2a076471c6c4b72b574a977334d3e05/RM2025/RoboMaster%202025%20%E6%9C%BA%E7%94%B2%E5%A4%A7%E5%B8%88%E8%B6%85%E7%BA%A7%E5%AF%B9%E6%8A%97%E8%B5%9B%E6%AF%94%E8%B5%9B%E8%A7%84%E5%88%99%E6%89%8B%E5%86%8CV2.1.0%EF%BC%8820250802%EF%BC%89.pdf; 本地归档 docs/RMUC2025_rule_manual_V2.1.0.pdf",
+      "rmuc2026": "RoboMaster 2026 机甲大师超级对抗赛比赛规则手册 V1.4.0（20260320）, 第4章 比赛场地; URL: https://bbs-web-static.robomaster.com/38afa6d7914345f7bb5d496692fd429b1773977681621/RoboMaster%202026%20%E6%9C%BA%E7%94%B2%E5%A4%A7%E5%B8%88%E8%B6%85%E7%BA%A7%E5%AF%B9%E6%8A%97%E8%B5%9B%E6%AF%94%E8%B5%9B%E8%A7%84%E5%88%99%E6%89%8B%E5%86%8CV1.4.0%EF%BC%8820260320%EF%BC%89.pdf; 本地归档 docs/RMUC2026_rule_manual_V1.4.0.pdf"
+    }
+  },
+  "field": {
+    "len_x": {"value": 28.0, "unit": "m", "source": "official", "ref": "2025 §4.1 / 2026 §4.1: 战场长 28 m, 宽 15 m"},
+    "wid_y": {"value": 15.0, "unit": "m", "source": "official", "ref": "2025 §4.1 / 2026 §4.1: 战场宽 15 m"},
+    "fence_h": {"value": 2.4, "unit": "m", "source": "official", "ref": "2025 §4.1 / 2026 §4.1: 黑色钢制围挡, 上边沿距战场地面 2.4 m"},
+    "fence_t": {"value": 0.05, "unit": "m", "source": "assumption", "ref": "手册未给围挡壁厚; 0.05 m 取自 2025 §4.1 / 2026 §4.1: 木质结构与地面交线可能存在高度约 50 mm 的开槽。围挡壁厚本身未核实"},
+    "floor_rgba": {"value": [0.74, 0.77, 0.80, 1.0], "unit": "rgba", "source": "assumption", "ref": "手册仅说明 PVC 地胶厚度 2 mm, 未给地面 RGB; 颜色为 provisional 估算, 待实物/官方渲染图核实"},
+    "fence_rgba": {"value": [0.10, 0.10, 0.11, 1.0], "unit": "rgba", "source": "official", "ref": "2025 §4.1 / 2026 §4.1: 围挡为黑色钢制; RGB 亮度为近似取值"}
+  },
+  "modules": {
+    "central_high": {
+      "_provisional": false,
+      "center": [
+        {"value": 0.0, "unit": "m", "source": "assumption", "ref": "手册为半场图纸, 全场中心坐标按对称约定放置; 手册未给全场坐标"},
+        {"value": 0.0, "unit": "m", "source": "assumption", "ref": "同上, 坐标原点按 _meta.coord 约定"}
+      ],
+      "size_xy": [
+        {"value": 8.93, "unit": "m", "source": "official", "ref": "2025 §4.3.2 图4-29 中央高地平面图: 平台长向 8930 mm (2026 §4.3.2 图4-29 为 9939 mm)"},
+        {"value": 7.74, "unit": "m", "source": "official", "ref": "2025 §4.3.2 图4-29: 平台宽向 7740 mm (2026 图4-29 为 7700 mm)"}
+      ],
+      "height": {"value": 0.40, "unit": "m", "source": "official", "ref": "2025 图4-29 / 2026 图4-29 断面: 平台高度 350–400 mm; 取 400 mm"},
+      "ramps": {"value": [], "unit": "m", "source": "assumption", "ref": "2025 §4.3.2 / 2026 §4.3.2: 中央高地通过坡道与公路区连接; 坡道逐段尺寸见图纸断面, 本规格未逐条复刻"},
+      "tunnel": {
+        "enabled": {"value": true, "unit": "bool", "source": "official", "ref": "2025 §4.3.2: 中央高地两侧设高地隧道; 2026 §4.3.2 已取消高地隧道 (公路区改为公路隧道)"},
+        "width": {"value": 1.60, "unit": "m", "source": "official", "ref": "2025 图4-29 高地隧道宽 1600 mm"},
+        "height": {"value": 1.079, "unit": "m", "source": "official", "ref": "2025 图4-29 高地隧道高 1079 mm (另注 359 mm 隧道段尺寸)"}
+      }
+    },
+    "trap_high_red": {
+      "_provisional": false,
+      "center": [
+        {"value": -9.0, "unit": "m", "source": "assumption", "ref": "手册为半场图纸, 红方梯形高地中心坐标按对称与图纸相对位置估算, 手册未给全场坐标"},
+        {"value": 4.5, "unit": "m", "source": "assumption", "ref": "同上"}
+      ],
+      "size_xy": [
+        {"value": 6.707, "unit": "m", "source": "official", "ref": "2026 §4.3.1 图4-25 梯形高地平面图: 长向 6707 mm (2025 §4.3.1 图4-25 为 5201 mm)"},
+        {"value": 3.798, "unit": "m", "source": "official", "ref": "2026 图4-25: 宽向 3798 mm (2025 图4-25 为 2500 mm)"}
+      ],
+      "height": {"value": 0.40, "unit": "m", "source": "assumption", "ref": "2026 §4.3.1: 梯形高地相对高度 200–400 mm; 2025 §4.3.1: 200–600 mm。手册给区间未给定值, 0.40 m 取 2026 区间上限"},
+      "ramps": {"value": [], "unit": "m", "source": "assumption", "ref": "2026 图4-25 断面坡角 43°/23° (2025 为 43°/10°/20°), 逐段尺寸未逐条复刻"}
+    },
+    "trap_high_blue": {
+      "_provisional": false,
+      "center": [
+        {"value": 9.0, "unit": "m", "source": "assumption", "ref": "手册为半场图纸, 蓝方梯形高地中心坐标按对称与图纸相对位置估算, 手册未给全场坐标"},
+        {"value": -4.5, "unit": "m", "source": "assumption", "ref": "同上"}
+      ],
+      "size_xy": [
+        {"value": 6.707, "unit": "m", "source": "official", "ref": "2026 图4-25: 长向 6707 mm (2025 图4-25 为 5201 mm)"},
+        {"value": 3.798, "unit": "m", "source": "official", "ref": "2026 图4-25: 宽向 3798 mm (2025 图4-25 为 2500 mm)"}
+      ],
+      "height": {"value": 0.40, "unit": "m", "source": "assumption", "ref": "2026 相对高度 200–400 mm / 2025 200–600 mm; 0.40 m 取 2026 区间上限"},
+      "ramps": {"value": [], "unit": "m", "source": "assumption", "ref": "2026 断面坡角 43°/23°; 逐段尺寸未逐条复刻"}
+    },
+    "base_red": {
+      "_provisional": false,
+      "center": [
+        {"value": -12.6, "unit": "m", "source": "assumption", "ref": "手册为半场图纸, 红方基地中心坐标按图纸相对位置估算, 手册未给全场坐标"},
+        {"value": 0.0, "unit": "m", "source": "assumption", "ref": "同上"}
+      ],
+      "size_xy": [
+        {"value": 1.089, "unit": "m", "source": "official", "ref": "2026 §4.2.2 图4-9 基地底座: 顶宽 1089 mm (2025 图4-9 为 1090 mm)"},
+        {"value": 1.609, "unit": "m", "source": "official", "ref": "2026 图4-9: 侧边 1609 mm, 底角 120°, 总长 1881 mm; 2025 图4-9 侧边 769 mm, 总长 1611 mm, 1883 mm。注: provisional 旧值 0.779 m 与两版图纸均不符, 已按图纸更正"}
+      ],
+      "height": {"value": 1.181, "unit": "m", "source": "official", "ref": "2026 图4-10 基地护甲闭合形态: 高度 858/913/1043/1093/1150/1181 mm; 取最大闭合高度 1181 mm。护甲闭合倾角 27.5°, 展开 90.0°; 板厚 130/200 mm"}
+    },
+    "base_blue": {
+      "_provisional": false,
+      "center": [
+        {"value": 12.6, "unit": "m", "source": "assumption", "ref": "手册为半场图纸, 蓝方基地中心坐标按图纸相对位置估算, 手册未给全场坐标"},
+        {"value": 0.0, "unit": "m", "source": "assumption", "ref": "同上"}
+      ],
+      "size_xy": [
+        {"value": 1.089, "unit": "m", "source": "official", "ref": "2026 图4-9: 顶宽 1089 mm (2025 图4-9 为 1090 mm)"},
+        {"value": 1.609, "unit": "m", "source": "official", "ref": "2026 图4-9: 侧边 1609 mm, 120°, 总长 1881 mm; 2025 侧边 769 mm"}
+      ],
+      "height": {"value": 1.181, "unit": "m", "source": "official", "ref": "2026 图4-10: 闭合最大高 1181 mm; 倾角 27.5°, 展开 90.0°, 板厚 130/200 mm"}
+    },
+    "outpost_red": {
+      "_provisional": false,
+      "center": [
+        {"value": -8.0, "unit": "m", "source": "assumption", "ref": "手册为半场图纸, 红方前哨站中心坐标按图纸相对位置估算, 手册未给全场坐标"},
+        {"value": -3.0, "unit": "m", "source": "assumption", "ref": "同上"}
+      ],
+      "size_xy": [
+        {"value": 0.550, "unit": "m", "source": "official", "ref": "2025 §4.2.5 图4-33: 前哨站底座 Ø553 mm; 2026 §4.2.5 图4-33: 底座 Ø550 mm"},
+        {"value": 0.550, "unit": "m", "source": "official", "ref": "底座为圆形, 两向同径 Ø550/553 mm"}
+      ],
+      "height": {"value": 1.431, "unit": "m", "source": "official", "ref": "2025 图4-33: 高 468/907/932/1112/1234/1431/1451 mm, 底板 650×300 mm; 2026 图4-33: 高 1216/1318/1114/571/1110/1446/1496/1534/1578 mm, 底板 650×400/1878 mm"}
+    },
+    "outpost_blue": {
+      "_provisional": false,
+      "center": [
+        {"value": 8.0, "unit": "m", "source": "assumption", "ref": "手册为半场图纸, 蓝方前哨站中心坐标按图纸相对位置估算, 手册未给全场坐标"},
+        {"value": 3.0, "unit": "m", "source": "assumption", "ref": "同上"}
+      ],
+      "size_xy": [
+        {"value": 0.550, "unit": "m", "source": "official", "ref": "2025 图4-33 Ø553 mm / 2026 图4-33 Ø550 mm"},
+        {"value": 0.550, "unit": "m", "source": "official", "ref": "底座圆形, 两向同径"}
+      ],
+      "height": {"value": 1.431, "unit": "m", "source": "official", "ref": "2025 图4-33 最大高 1431/1451 mm; 2026 图4-33 最大高 1578 mm; 底板 650×300/400 mm"}
+    },
+    "fort_red": {
+      "_provisional": false,
+      "center": [
+        {"value": -8.0, "unit": "m", "source": "assumption", "ref": "手册为半场图纸, 红方堡垒中心坐标按图纸相对位置估算, 手册未给全场坐标"},
+        {"value": 3.0, "unit": "m", "source": "assumption", "ref": "同上"}
+      ],
+      "size_xy": [
+        {"value": 1.120, "unit": "m", "source": "official", "ref": "2026 §4.2.5 图4-32 堡垒: 顶宽 1120 mm (2025 图4-24 为 1129 mm)"},
+        {"value": 0.653, "unit": "m", "source": "official", "ref": "2026 图4-32: 内层宽 653 mm (2025 图4-24 同为 653 mm)"}
+      ],
+      "height": {"value": 1.939, "unit": "m", "source": "official", "ref": "2026 图4-32: 总高 1939 mm, 上台高 1131 mm, 坡角 20°, 板厚 150 mm; 2025 图4-24 总高 1956 mm, 上台 1131 mm"}
+    },
+    "fort_blue": {
+      "_provisional": false,
+      "center": [
+        {"value": 8.0, "unit": "m", "source": "assumption", "ref": "手册为半场图纸, 蓝方堡垒中心坐标按图纸相对位置估算, 手册未给全场坐标"},
+        {"value": -3.0, "unit": "m", "source": "assumption", "ref": "同上"}
+      ],
+      "size_xy": [
+        {"value": 1.120, "unit": "m", "source": "official", "ref": "2026 图4-32 顶宽 1120 mm (2025 图4-24 为 1129 mm)"},
+        {"value": 0.653, "unit": "m", "source": "official", "ref": "2026 图4-32 内层宽 653 mm"}
+      ],
+      "height": {"value": 1.939, "unit": "m", "source": "official", "ref": "2026 图4-32 总高 1939 mm, 上台 1131 mm, 坡角 20°, 板厚 150 mm"}
+    },
+    "resource_island": {
+      "_provisional": false,
+      "center": [
+        {"value": 0.0, "unit": "m", "source": "assumption", "ref": "2025 资源岛位于中央高地平台上; 中心坐标按对称约定估算, 手册未给全场坐标"},
+        {"value": 0.0, "unit": "m", "source": "assumption", "ref": "同上"}
+      ],
+      "size_xy": [
+        {"value": 2.775, "unit": "m", "source": "official", "ref": "2025 §4.3.3 图4-31 大资源岛: 底座长 2775 mm, 宽 800 mm; 内部 2060 mm"},
+        {"value": 0.800, "unit": "m", "source": "official", "ref": "2025 图4-31 大资源岛宽 800 mm"}
+      ],
+      "height": {"value": 0.530, "unit": "m", "source": "official", "ref": "2025 图4-31: 大资源岛高 530/290/300/350/250 mm; 小资源岛中段长 1600 mm, 高 210/160/55/200/100 mm, 矿石槽 270×210 mm; 大资源岛矿石槽 640×220 mm。注: 2026 §4.3.3 已取消大小资源岛/兑换站/矿石, 改为资源站/科技核心/能量单元"}
+    },
+    "radar_base": {
+      "_provisional": false,
+      "center": [
+        {"value": -3.5, "unit": "m", "source": "assumption", "ref": "手册为半场图纸, 雷达基座中心坐标按图纸相对位置估算, 手册未给全场坐标"},
+        {"value": 5.5, "unit": "m", "source": "assumption", "ref": "同上"}
+      ],
+      "size_xy": [
+        {"value": 1.200, "unit": "m", "source": "official", "ref": "2025 §4.2.6 图4-15 雷达基座: 平台 1.2 m × 1.2 m; 2026 §4.2.6 图4-15 改为平台 3.4 m × 1.16 m"},
+        {"value": 1.200, "unit": "m", "source": "official", "ref": "2025 图4-15 平台 1.2 m × 1.2 m; 2026 图4-15 平台 3.4 m × 1.16 m"}
+      ],
+      "height": {"value": 2.50, "unit": "m", "source": "official", "ref": "2025 §4.2.6 / 2026 §4.2.6: 雷达基座距地面约 2.5 m, 周边围栏高 1.1 m; 图纸立柱 Ø150, 底座定位 3600/1500/900/1000 mm"}
+    },
+    "dart_station_red": {
+      "_provisional": false,
+      "center": [
+        {"value": -13.0, "unit": "m", "source": "assumption", "ref": "手册为半场图纸, 飞镖发射站贴场地边沿, 坐标按图纸相对位置估算, 手册未给全场坐标"},
+        {"value": 6.0, "unit": "m", "source": "assumption", "ref": "同上"}
+      ],
+      "size_xy": [
+        {"value": 1.000, "unit": "m", "source": "official", "ref": "2025 §4.2.3 图4-13 飞镖发射站: 滑台平台 1000×600 mm; 2026 §4.2.3 图4-13 断面 322/287 mm"},
+        {"value": 0.600, "unit": "m", "source": "official", "ref": "2025 图4-13 滑台平台宽 600 mm; 发射站主体宽 600/890/1240 mm"}
+      ],
+      "height": {"value": 1.000, "unit": "m", "source": "official", "ref": "2025 图4-13: 发射站高 1000/205 mm; 2026 图4-13: 高 147/213±10 mm; 闸门开启约 5 s"}
+    },
+    "dart_station_blue": {
+      "_provisional": false,
+      "center": [
+        {"value": 13.0, "unit": "m", "source": "assumption", "ref": "手册为半场图纸, 飞镖发射站贴场地边沿, 坐标按图纸相对位置估算"},
+        {"value": -6.0, "unit": "m", "source": "assumption", "ref": "同上"}
+      ],
+      "size_xy": [
+        {"value": 1.000, "unit": "m", "source": "official", "ref": "2025 图4-13 滑台平台 1000×600 mm"},
+        {"value": 0.600, "unit": "m", "source": "official", "ref": "2025 图4-13 滑台平台宽 600 mm"}
+      ],
+      "height": {"value": 1.000, "unit": "m", "source": "official", "ref": "2025 图4-13 高 1000/205 mm; 2026 图4-13 高 147/213±10 mm"}
+    },
+    "road_zone": {
+      "_provisional": false,
+      "center": [
+        {"value": 0.0, "unit": "m", "source": "assumption", "ref": "手册为半场图纸, 公路区中心坐标按对称约定估算, 手册未给全场坐标"},
+        {"value": -5.5, "unit": "m", "source": "assumption", "ref": "同上"}
+      ],
+      "size_xy": [
+        {"value": 10.125, "unit": "m", "source": "official", "ref": "2025 §4.4 图4-35 公路区平面图: 长 10125 mm; 2026 §4.4 图4-35 定位 8901 mm"},
+        {"value": 4.125, "unit": "m", "source": "official", "ref": "2025 图4-35 宽 4125 mm; 断面高 1620/2000/3951/1200/550/860 mm, 坡角 10°/17°/12°"}
+      ],
+      "bumps": {"value": 6, "unit": "count", "source": "official", "ref": "2025 §4.4.1 / 2026 §4.4.1: 公路区设 6 处凸起 (起伏路段); 凸起间距 240 mm, 高 200 mm (2025 断面 166/40/10 mm, 坡度 50°, 高 11±2 mm)"}
+    },
+    "fly_ramp": {
+      "_provisional": false,
+      "center": [
+        {"value": 0.0, "unit": "m", "source": "assumption", "ref": "手册为半场图纸, 飞坡中心坐标按图纸相对位置估算, 手册未给全场坐标"},
+        {"value": 5.5, "unit": "m", "source": "assumption", "ref": "同上"}
+      ],
+      "size_xy": [
+        {"value": 1.143, "unit": "m", "source": "official", "ref": "2025 §4.4.2 图4-37 / 2026 §4.4.2 图4-37 飞坡:  footprint 1143×(1145)×860 mm"},
+        {"value": 1.145, "unit": "m", "source": "official", "ref": "2025/2026 图4-37 飞坡 footprint 1143×1145 mm, 深 860 mm"}
+      ],
+      "height": {"value": 0.553, "unit": "m", "source": "official", "ref": "2025/2026 图4-37: 坡角 17°, 坡长 650 mm, 平台高 200 mm, 顶高 553 mm (断面 151/203 mm)"}
+    },
+    "start_zone_red": {
+      "_provisional": false,
+      "center": [
+        {"value": -12.0, "unit": "m", "source": "assumption", "ref": "手册为半场图纸, 启动区环绕基地, 中心坐标按图纸相对位置估算, 手册未给全场坐标"},
+        {"value": -4.0, "unit": "m", "source": "assumption", "ref": "同上"}
+      ],
+      "size_xy": [
+        {"value": 4.185, "unit": "m", "source": "official", "ref": "2026 §4.2.1 图4-8 启动区六边形: 长向 4185 mm (2025 §4.2.1 图4-8 同为 4185 mm)"},
+        {"value": 3.906, "unit": "m", "source": "official", "ref": "2026 图4-8: 宽向 3906 mm (2025 图4-8 为 338/830/1655/2208 mm 分段)"}
+      ]
+    },
+    "start_zone_blue": {
+      "_provisional": false,
+      "center": [
+        {"value": 12.0, "unit": "m", "source": "assumption", "ref": "手册为半场图纸, 启动区环绕基地, 中心坐标按图纸相对位置估算"},
+        {"value": 4.0, "unit": "m", "source": "assumption", "ref": "同上"}
+      ],
+      "size_xy": [
+        {"value": 4.185, "unit": "m", "source": "official", "ref": "2026 图4-8 启动区长向 4185 mm"},
+        {"value": 3.906, "unit": "m", "source": "official", "ref": "2026 图4-8 启动区宽向 3906 mm"}
+      ]
+    },
+    "sentry_rail": {
+      "_provisional": true,
+      "polyline": {"value": [[-13.0, 6.5], [-13.0, -6.5]], "unit": "m", "source": "assumption", "ref": "2025/2026 规则手册第4章场地章节未定义实体哨兵轨道; RMUC 哨兵为地面自主机器人, 无轨道结构。provisional 中的轨道折线为旧赛季图纸 (2019 场地图标注‘哨兵轨道’) 沿用, 待 Organizer 确认是否保留"},
+      "width": {"value": 0.1, "unit": "m", "source": "assumption", "ref": "手册无对应数值, 0.1 m 为占位假设"}
+    }
+  },
+  "task": {
+    "note": "机器人任务线：Organizer 在集成时确定，必须绕开所有官方高地/建筑。",
+    "line_x0": {"value": -6.0, "unit": "m", "source": "assumption", "ref": "Organizer 内部任务线参数, 非官方战场尺寸"},
+    "line_x1": {"value": 6.0, "unit": "m", "source": "assumption", "ref": "同上"},
+    "line_y": {"value": 0.0, "unit": "m", "source": "assumption", "ref": "同上"}
+  },
+  "supplement": {
+    "_note": "手册中有、但 provisional schema 未单列的官方参数, 按同一对象规则追加, 供合并时参考。",
+    "lighting": {
+      "regional_guide": {"value": "红/蓝地胶引导线与装饰线", "unit": "text", "source": "official", "ref": "2025 §4.1 / 2026 §4.1: 区域赛场地以红、蓝地胶引导线/贴纸区分双方"},
+      "elimination_final_strip": {"value": "橙色 + 青色场地灯条", "unit": "text", "source": "official", "ref": "2025 §4.1 / 2026 §4.1: 复活赛、全国赛场地以橙色和青色灯条作为场地灯条装饰"}
+    },
+    "ore": {
+      "size": {"value": [0.20, 0.20, 0.20], "unit": "m", "source": "official", "ref": "2025 §4.3.3: 矿石为 200×200×200 mm EVA 块, 单块质量 550–650 g, 硬度 38±10HC (仅 2025 赛季; 2026 已取消矿石)"},
+      "mass_kg": {"value": [0.55, 0.65], "unit": "kg", "source": "official", "ref": "2025 §4.3.3: 矿石质量 550–650 g"}
+    },
+    "energy_mechanism": {
+      "diameter": {"value": 1.40, "unit": "m", "source": "official", "ref": "2025 §4.3.4 / 2026 §4.3.4 能量机关: 转盘 Ø1400 mm, 72° 分度, 5 条机械臂"},
+      "height": {"value": 2.30, "unit": "m", "source": "official", "ref": "2025/2026 能量机关: 高 2300 mm, 底座 300 mm; 机械臂目标板 308/300 mm"}
+    },
+    "radar_fence_height": {"value": 1.10, "unit": "m", "source": "official", "ref": "2025 §4.2.6 / 2026 §4.2.6: 雷达基座周边围栏高 1.1 m"}
+  }
+}

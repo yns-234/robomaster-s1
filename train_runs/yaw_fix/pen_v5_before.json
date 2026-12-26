@@ -1,0 +1,504 @@
+{
+  "created": "2026-12-22T18:37:22+08:00",
+  "xml": "D:\\robomaster project\\jumper-main\\jumper-main\\assets\\robomaster\\robomaster_s1_v5_phys.xml",
+  "chassis_meshes": {
+    "base_shell_vis": {
+      "watertight": true,
+      "faces": 21000
+    },
+    "base_trim_vis": {
+      "watertight": false,
+      "faces": 5198
+    },
+    "base_armor_front_glass": {
+      "watertight": true,
+      "faces": 144
+    },
+    "base_armor_front_led": {
+      "watertight": true,
+      "faces": 288
+    },
+    "base_armor_rear_glass": {
+      "watertight": true,
+      "faces": 144
+    },
+    "base_armor_rear_led": {
+      "watertight": true,
+      "faces": 288
+    },
+    "base_armor_side_l_glass": {
+      "watertight": true,
+      "faces": 144
+    },
+    "base_armor_side_l_led": {
+      "watertight": true,
+      "faces": 288
+    },
+    "base_armor_side_r_glass": {
+      "watertight": true,
+      "faces": 144
+    },
+    "base_armor_side_r_led": {
+      "watertight": true,
+      "faces": 288
+    },
+    "wheel_fl_rubber_vis": {
+      "watertight": true,
+      "faces": 4770
+    },
+    "wheel_fl_metal_vis": {
+      "watertight": true,
+      "faces": 8004
+    },
+    "wheel_fr_rubber_vis": {
+      "watertight": true,
+      "faces": 4800
+    },
+    "wheel_fr_metal_vis": {
+      "watertight": true,
+      "faces": 7934
+    },
+    "wheel_rl_rubber_vis": {
+      "watertight": true,
+      "faces": 4748
+    },
+    "wheel_rl_metal_vis": {
+      "watertight": true,
+      "faces": 8014
+    },
+    "wheel_rr_rubber_vis": {
+      "watertight": true,
+      "faces": 4682
+    },
+    "wheel_rr_metal_vis": {
+      "watertight": true,
+      "faces": 8048
+    }
+  },
+  "chassis_top_z_base_frame_m": 0.044964,
+  "surface_samples": 2160000,
+  "surface_sample_mean_spacing_m": 0.000373,
+  "inside_test_selfcheck": {
+    "probe_points_base_frame": [
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.12
+      ],
+      [
+        0.5,
+        0.0,
+        0.0
+      ]
+    ],
+    "inside_flags": [
+      true,
+      false,
+      false
+    ],
+    "expected": [
+      true,
+      false,
+      false
+    ]
+  },
+  "angles": [
+    {
+      "yaw_deg": 0.0,
+      "n_gimbal_sample_points": 37760,
+      "min_surface_gap_m": 3.3e-05,
+      "n_points_within_60mm": 2577,
+      "n_points_inside_chassis": 31,
+      "max_penetration_depth_m": 0.001369,
+      "worst_chassis_mesh": "base_shell_vis",
+      "per_mesh": {
+        "base_shell_vis": {
+          "n_inside": 31,
+          "max_depth_m": 0.001369
+        }
+      },
+      "wallclock_s": 1.86
+    },
+    {
+      "yaw_deg": 15.0,
+      "n_gimbal_sample_points": 37760,
+      "min_surface_gap_m": 0.000159,
+      "n_points_within_60mm": 2576,
+      "n_points_inside_chassis": 32,
+      "max_penetration_depth_m": 0.001314,
+      "worst_chassis_mesh": "base_shell_vis",
+      "per_mesh": {
+        "base_shell_vis": {
+          "n_inside": 32,
+          "max_depth_m": 0.001314
+        }
+      },
+      "wallclock_s": 1.92
+    },
+    {
+      "yaw_deg": 30.0,
+      "n_gimbal_sample_points": 37760,
+      "min_surface_gap_m": 0.000108,
+      "n_points_within_60mm": 2568,
+      "n_points_inside_chassis": 33,
+      "max_penetration_depth_m": 0.001431,
+      "worst_chassis_mesh": "base_shell_vis",
+      "per_mesh": {
+        "base_shell_vis": {
+          "n_inside": 33,
+          "max_depth_m": 0.001431
+        }
+      },
+      "wallclock_s": 2.2
+    },
+    {
+      "yaw_deg": 45.0,
+      "n_gimbal_sample_points": 37760,
+      "min_surface_gap_m": 8.4e-05,
+      "n_points_within_60mm": 2611,
+      "n_points_inside_chassis": 31,
+      "max_penetration_depth_m": 0.001476,
+      "worst_chassis_mesh": "base_shell_vis",
+      "per_mesh": {
+        "base_shell_vis": {
+          "n_inside": 31,
+          "max_depth_m": 0.001476
+        }
+      },
+      "wallclock_s": 2.33
+    },
+    {
+      "yaw_deg": 60.0,
+      "n_gimbal_sample_points": 37760,
+      "min_surface_gap_m": 5.7e-05,
+      "n_points_within_60mm": 2631,
+      "n_points_inside_chassis": 33,
+      "max_penetration_depth_m": 0.001151,
+      "worst_chassis_mesh": "base_shell_vis",
+      "per_mesh": {
+        "base_shell_vis": {
+          "n_inside": 33,
+          "max_depth_m": 0.001151
+        }
+      },
+      "wallclock_s": 2.39
+    },
+    {
+      "yaw_deg": 75.0,
+      "n_gimbal_sample_points": 37760,
+      "min_surface_gap_m": 2.8e-05,
+      "n_points_within_60mm": 2686,
+      "n_points_inside_chassis": 30,
+      "max_penetration_depth_m": 0.001191,
+      "worst_chassis_mesh": "base_shell_vis",
+      "per_mesh": {
+        "base_shell_vis": {
+          "n_inside": 30,
+          "max_depth_m": 0.001191
+        }
+      },
+      "wallclock_s": 2.66
+    },
+    {
+      "yaw_deg": 90.0,
+      "n_gimbal_sample_points": 37760,
+      "min_surface_gap_m": 3.4e-05,
+      "n_points_within_60mm": 2717,
+      "n_points_inside_chassis": 32,
+      "max_penetration_depth_m": 0.001413,
+      "worst_chassis_mesh": "base_shell_vis",
+      "per_mesh": {
+        "base_shell_vis": {
+          "n_inside": 32,
+          "max_depth_m": 0.001413
+        }
+      },
+      "wallclock_s": 2.88
+    },
+    {
+      "yaw_deg": 105.0,
+      "n_gimbal_sample_points": 37760,
+      "min_surface_gap_m": 0.000101,
+      "n_points_within_60mm": 2712,
+      "n_points_inside_chassis": 33,
+      "max_penetration_depth_m": 0.001487,
+      "worst_chassis_mesh": "base_shell_vis",
+      "per_mesh": {
+        "base_shell_vis": {
+          "n_inside": 33,
+          "max_depth_m": 0.001487
+        }
+      },
+      "wallclock_s": 2.58
+    },
+    {
+      "yaw_deg": 120.0,
+      "n_gimbal_sample_points": 37760,
+      "min_surface_gap_m": 7.1e-05,
+      "n_points_within_60mm": 2662,
+      "n_points_inside_chassis": 31,
+      "max_penetration_depth_m": 0.00139,
+      "worst_chassis_mesh": "base_shell_vis",
+      "per_mesh": {
+        "base_shell_vis": {
+          "n_inside": 31,
+          "max_depth_m": 0.00139
+        }
+      },
+      "wallclock_s": 2.24
+    },
+    {
+      "yaw_deg": 135.0,
+      "n_gimbal_sample_points": 37760,
+      "min_surface_gap_m": 0.000115,
+      "n_points_within_60mm": 2637,
+      "n_points_inside_chassis": 31,
+      "max_penetration_depth_m": 0.001543,
+      "worst_chassis_mesh": "base_shell_vis",
+      "per_mesh": {
+        "base_shell_vis": {
+          "n_inside": 31,
+          "max_depth_m": 0.001543
+        }
+      },
+      "wallclock_s": 2.08
+    },
+    {
+      "yaw_deg": 150.0,
+      "n_gimbal_sample_points": 37760,
+      "min_surface_gap_m": 3e-05,
+      "n_points_within_60mm": 2579,
+      "n_points_inside_chassis": 31,
+      "max_penetration_depth_m": 0.001477,
+      "worst_chassis_mesh": "base_shell_vis",
+      "per_mesh": {
+        "base_shell_vis": {
+          "n_inside": 31,
+          "max_depth_m": 0.001477
+        }
+      },
+      "wallclock_s": 1.88
+    },
+    {
+      "yaw_deg": 165.0,
+      "n_gimbal_sample_points": 37760,
+      "min_surface_gap_m": 9.5e-05,
+      "n_points_within_60mm": 2582,
+      "n_points_inside_chassis": 32,
+      "max_penetration_depth_m": 0.001131,
+      "worst_chassis_mesh": "base_shell_vis",
+      "per_mesh": {
+        "base_shell_vis": {
+          "n_inside": 32,
+          "max_depth_m": 0.001131
+        }
+      },
+      "wallclock_s": 1.75
+    },
+    {
+      "yaw_deg": 180.0,
+      "n_gimbal_sample_points": 37760,
+      "min_surface_gap_m": 4.7e-05,
+      "n_points_within_60mm": 2573,
+      "n_points_inside_chassis": 31,
+      "max_penetration_depth_m": 0.001568,
+      "worst_chassis_mesh": "base_shell_vis",
+      "per_mesh": {
+        "base_shell_vis": {
+          "n_inside": 31,
+          "max_depth_m": 0.001568
+        }
+      },
+      "wallclock_s": 1.77
+    },
+    {
+      "yaw_deg": 195.0,
+      "n_gimbal_sample_points": 37760,
+      "min_surface_gap_m": 6.1e-05,
+      "n_points_within_60mm": 2579,
+      "n_points_inside_chassis": 32,
+      "max_penetration_depth_m": 0.001223,
+      "worst_chassis_mesh": "base_shell_vis",
+      "per_mesh": {
+        "base_shell_vis": {
+          "n_inside": 32,
+          "max_depth_m": 0.001223
+        }
+      },
+      "wallclock_s": 1.75
+    },
+    {
+      "yaw_deg": 210.0,
+      "n_gimbal_sample_points": 37760,
+      "min_surface_gap_m": 2.8e-05,
+      "n_points_within_60mm": 2578,
+      "n_points_inside_chassis": 33,
+      "max_penetration_depth_m": 0.001451,
+      "worst_chassis_mesh": "base_shell_vis",
+      "per_mesh": {
+        "base_shell_vis": {
+          "n_inside": 33,
+          "max_depth_m": 0.001451
+        }
+      },
+      "wallclock_s": 1.8
+    },
+    {
+      "yaw_deg": 225.0,
+      "n_gimbal_sample_points": 37760,
+      "min_surface_gap_m": 0.00015,
+      "n_points_within_60mm": 2636,
+      "n_points_inside_chassis": 31,
+      "max_penetration_depth_m": 0.001418,
+      "worst_chassis_mesh": "base_shell_vis",
+      "per_mesh": {
+        "base_shell_vis": {
+          "n_inside": 31,
+          "max_depth_m": 0.001418
+        }
+      },
+      "wallclock_s": 2.04
+    },
+    {
+      "yaw_deg": 240.0,
+      "n_gimbal_sample_points": 37760,
+      "min_surface_gap_m": 3.8e-05,
+      "n_points_within_60mm": 2666,
+      "n_points_inside_chassis": 32,
+      "max_penetration_depth_m": 0.001367,
+      "worst_chassis_mesh": "base_shell_vis",
+      "per_mesh": {
+        "base_shell_vis": {
+          "n_inside": 32,
+          "max_depth_m": 0.001367
+        }
+      },
+      "wallclock_s": 2.14
+    },
+    {
+      "yaw_deg": 255.0,
+      "n_gimbal_sample_points": 37760,
+      "min_surface_gap_m": 6.4e-05,
+      "n_points_within_60mm": 2716,
+      "n_points_inside_chassis": 31,
+      "max_penetration_depth_m": 0.001243,
+      "worst_chassis_mesh": "base_shell_vis",
+      "per_mesh": {
+        "base_shell_vis": {
+          "n_inside": 31,
+          "max_depth_m": 0.001243
+        }
+      },
+      "wallclock_s": 2.41
+    },
+    {
+      "yaw_deg": 270.0,
+      "n_gimbal_sample_points": 37760,
+      "min_surface_gap_m": 6.8e-05,
+      "n_points_within_60mm": 2717,
+      "n_points_inside_chassis": 32,
+      "max_penetration_depth_m": 0.001562,
+      "worst_chassis_mesh": "base_shell_vis",
+      "per_mesh": {
+        "base_shell_vis": {
+          "n_inside": 32,
+          "max_depth_m": 0.001562
+        }
+      },
+      "wallclock_s": 2.66
+    },
+    {
+      "yaw_deg": 285.0,
+      "n_gimbal_sample_points": 37760,
+      "min_surface_gap_m": 3.3e-05,
+      "n_points_within_60mm": 2683,
+      "n_points_inside_chassis": 32,
+      "max_penetration_depth_m": 0.001896,
+      "worst_chassis_mesh": "base_shell_vis",
+      "per_mesh": {
+        "base_shell_vis": {
+          "n_inside": 32,
+          "max_depth_m": 0.001896
+        }
+      },
+      "wallclock_s": 2.56
+    },
+    {
+      "yaw_deg": 300.0,
+      "n_gimbal_sample_points": 37760,
+      "min_surface_gap_m": 0.000108,
+      "n_points_within_60mm": 2625,
+      "n_points_inside_chassis": 32,
+      "max_penetration_depth_m": 0.001496,
+      "worst_chassis_mesh": "base_shell_vis",
+      "per_mesh": {
+        "base_shell_vis": {
+          "n_inside": 32,
+          "max_depth_m": 0.001496
+        }
+      },
+      "wallclock_s": 2.13
+    },
+    {
+      "yaw_deg": 315.0,
+      "n_gimbal_sample_points": 37760,
+      "min_surface_gap_m": 2.9e-05,
+      "n_points_within_60mm": 2614,
+      "n_points_inside_chassis": 31,
+      "max_penetration_depth_m": 0.001548,
+      "worst_chassis_mesh": "base_shell_vis",
+      "per_mesh": {
+        "base_shell_vis": {
+          "n_inside": 31,
+          "max_depth_m": 0.001548
+        }
+      },
+      "wallclock_s": 2.2
+    },
+    {
+      "yaw_deg": 330.0,
+      "n_gimbal_sample_points": 37760,
+      "min_surface_gap_m": 0.000109,
+      "n_points_within_60mm": 2568,
+      "n_points_inside_chassis": 31,
+      "max_penetration_depth_m": 0.001967,
+      "worst_chassis_mesh": "base_shell_vis",
+      "per_mesh": {
+        "base_shell_vis": {
+          "n_inside": 31,
+          "max_depth_m": 0.001967
+        }
+      },
+      "wallclock_s": 2.15
+    },
+    {
+      "yaw_deg": 345.0,
+      "n_gimbal_sample_points": 37760,
+      "min_surface_gap_m": 7.1e-05,
+      "n_points_within_60mm": 2576,
+      "n_points_inside_chassis": 32,
+      "max_penetration_depth_m": 0.002135,
+      "worst_chassis_mesh": "base_shell_vis",
+      "per_mesh": {
+        "base_shell_vis": {
+          "n_inside": 32,
+          "max_depth_m": 0.002135
+        }
+      },
+      "wallclock_s": 1.94
+    }
+  ],
+  "summary": {
+    "worst_penetration_depth_m": 0.002135,
+    "worst_yaw_deg": 345.0,
+    "worst_chassis_mesh": "base_shell_vis",
+    "any_penetration": true,
+    "min_surface_gap_m": 2.8e-05,
+    "note": "inside test uses only watertight chassis meshes; depth is measured against a dense surface point cloud (see surface_sample_mean_spacing_m)."
+  }
+}

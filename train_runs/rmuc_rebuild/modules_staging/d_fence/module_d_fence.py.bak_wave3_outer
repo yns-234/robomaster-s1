@@ -1,0 +1,231 @@
+# -*- coding: utf-8 -*-
+"""
+module_d_fence.py
+=================
+Wave-3 A1 · 围挡（fence）结构件增量细化子模块。
+
+职责（只做增量，不重建既有模块）：
+- 沿四面既有围挡等距布置立柱（贴墙面、略凸出墙面）；
+- 上横梁 / 下横梁（贴墙面，分段嵌于相邻立柱之间，端部贴立柱侧面）；
+- 踢脚板（贴墙面分段，嵌于相邻立柱之间，落地）；
+- 四角角部连接件（外角钢角块，同时贴合两面围挡外表面）；
+- 灯带固定耳片（贴墙面，分段布置，兼作灯带分段固定点）。
+
+既有围挡（fence_north/south/east/west）与 6 段灯带（lightstrip_*）由
+``modules/field_skeleton`` 提供，本模块不重复生成、不修改它们。
+
+分层与避让原则：
+- 立柱截面 0.06×0.06，贴既有围挡外表面；横梁/踢脚板/耳片进深 ≤0.05，
+  同贴墙面、嵌在立柱空档内，端部与立柱侧面共面贴合，不与立柱体积重叠；
+- 全部细节位于墙体外侧带 |x|∈[14.05,14.17]、|y|∈[7.55,7.67]，不向净空凸出；
+- 既有雷达柱占用区（NW/SE 角）在墙轴线上分段避让。
+
+硬约束（WAVE3_CONTRACT §1）：
+- 全部真实碰撞实体：``contype="1" conaffinity="1" condim="3" margin="0"``；
+- 接触参数取自 ``tools/phys_params/contact_params.json``（building_shell /
+  steel_fence，两者同值）：friction 0.5 0.005 0.0001，solref 0.008 1，
+  solimp 0.95 0.99 0.001 0.5 2；
+- 不进入 keep-clear Z1/Z2；与既有 geom 重叠 ≤1 mm；不造 <0.30 m 窄缝；落地；
+  全部在 |x|≤14.17、|y|≤7.67、z∈[0,4.0] 包络内。
+
+数值出处见同目录 ``PARAMS_d_fence.json``（official / assumption / derived + ref）。
+"""
+
+from __future__ import annotations
+
+import json
+from pathlib import Path
+
+_PARAMS_PATH = Path(__file__).with_name("PARAMS_d_fence.json")
+
+# 既有围挡事实（来自 tools/integrate/compose_report.json，未改动）：
+#   内表面 x=±14.000 / y=±7.500，壁厚 0.050，外表面 x=±14.050 / y=±7.550，高 2.400。
+_DEFAULT_CONTACT = {
+    "friction": "0.5 0.005 0.0001",
+    "solref": "0.008 1",
+    "solimp": "0.95 0.99 0.001 0.5 2",
+    "margin": "0",
+    "condim": "3",
+}
+
+
+def _load_params() -> dict:
+    try:
+        return json.loads(_PARAMS_PATH.read_text(encoding="utf-8"))
+    except Exception:
+        return {}
+
+
+def _pf(params: dict, key: str, default):
+    entry = params.get(key) or {}
+    return entry.get("value", default)
+
+
+def _runs(extent: tuple[float, float], excl: tuple[float, float]) -> list[tuple[float, float]]:
+    """墙轴线上除去避让区间后的布置段。"""
+    a, b = extent
+    e0, e1 = excl
+    if e1 <= a or e0 >= b:
+        return [(a, b)]
+    out: list[tuple[float, float]] = []
+    if e0 > a:
+        out.append((a, e0))
+    if e1 < b:
+        out.append((e1, b))
+    return out
+
+
+def _grid(extent: tuple[float, float], spacing: float) -> list[float]:
+    """沿墙轴线的等距网格点（不含两端角点；角部由连接件处理）。"""
+    a, b = extent
+    pts: list[float] = []
+    k = 1
+    while True:
+        v = a + k * spacing
+        if v >= b - 1e-9:
+            break
+        pts.append(round(v, 6))
+        k += 1
+    return pts
+
+
+def _gaps(run: tuple[float, float], posts: list[float], post_half: float) -> list[tuple[float, float]]:
+    """一段墙内，相邻立柱之间（含两端到墙段端点）的空档区间。"""
+    r0, r1 = run
+    inside = [c for c in posts if r0 - 1e-9 <= c <= r1 + 1e-9]
+    bounds = [r0] + inside + [r1]
+    segs: list[tuple[float, float]] = []
+    for k in range(len(bounds) - 1):
+        a, b = bounds[k], bounds[k + 1]
+        a2 = a + (post_half if a in inside else 0.0)
+        b2 = b - (post_half if b in inside else 0.0)
+        if b2 - a2 > 1e-6:
+            segs.append((a2, b2))
+    return segs
+
+
+def emit(spec: dict) -> dict:
+    """标准模块接口：返回 ``{"geoms", "bodies", "assets", "lights"}``。"""
+    params = _load_params()
+    field = spec.get("field", {}) or {}
+
+    lx = float(field.get("len_x", 28.0))
+    ly = float(field.get("wid_y", 15.0))
+    h = float(field.get("fence_h", 2.4))
+    half_x = lx / 2.0
+    half_y = ly / 2.0
+    t = float(field.get("fence_t", 0.05))
+
+    # ---- 尺寸（取值与出处见 PARAMS_d_fence.json） --------------------------- #
+    post_s = float(_pf(params, "post_section", 0.06))
+    post_h = float(_pf(params, "post_height", h))
+    spacing = float(_pf(params, "post_spacing", 2.0))
+    rail_d = float(_pf(params, "rail_depth", 0.05))
+    rail_h = float(_pf(params, "rail_height", 0.08))
+    rail_top = tuple(float(v) for v in _pf(params, "rail_top_z", [2.26, 2.34]))
+    rail_bot = tuple(float(v) for v in _pf(params, "rail_bottom_z", [0.12, 0.20]))
+    kick_d = float(_pf(params, "kick_depth", 0.02))
+    kick_h = float(_pf(params, "kick_height", 0.12))
+    conn_s = float(_pf(params, "connector_size", 0.10))
+    conn_h = float(_pf(params, "connector_height", 0.12))
+    br_w = float(_pf(params, "bracket_width", 0.06))
+    br_d = float(_pf(params, "bracket_depth", 0.05))
+    br_h = float(_pf(params, "bracket_height", 0.06))
+    br_z = tuple(float(v) for v in _pf(params, "bracket_z", [2.16, 2.24]))
+
+    rgba = " ".join(str(v) for v in _pf(params, "fence_rgba", [0.10, 0.10, 0.11, 1.0]))
+    contact = {}
+    for k, v in _DEFAULT_CONTACT.items():
+        val = _pf(params, f"contact_{k}", v)
+        contact[k] = " ".join(str(x) for x in val) if isinstance(val, (list, tuple)) else str(val)
+
+    # 四面墙定义：axis=x 表示墙沿 x 方向延伸（南/北长边）；axis=y 为东/西端墙。
+    # outer = 围挡外表面轴线坐标；side 指向外侧。
+    walls = {
+        "north": dict(axis="x", side=+1, outer=half_y + t,
+                      extent=(-half_x - t, half_x + t), excl=(-14.19, -12.09)),
+        "south": dict(axis="x", side=-1, outer=-half_y - t,
+                      extent=(-half_x - t, half_x + t), excl=(12.09, 14.19)),
+        "east":  dict(axis="y", side=+1, outer=half_x + t,
+                      extent=(-half_y - t, half_y + t), excl=(-7.71, -5.09)),
+        "west":  dict(axis="y", side=-1, outer=-half_x - t,
+                      extent=(-half_y - t, half_y + t), excl=(5.09, 7.71)),
+    }
+
+    geoms: list[str] = []
+
+    def _box(name: str, c: float, normal_center: float, z0: float, z1: float,
+             along_half: float, depth: float) -> None:
+        zc = (z0 + z1) / 2.0
+        zh = (z1 - z0) / 2.0
+        if w["axis"] == "x":
+            pos = f"{c:.4f} {normal_center:.4f} {zc:.4f}"
+            size = f"{along_half:.4f} {depth / 2.0:.4f} {zh:.4f}"
+        else:
+            pos = f"{normal_center:.4f} {c:.4f} {zc:.4f}"
+            size = f"{depth / 2.0:.4f} {along_half:.4f} {zh:.4f}"
+        geoms.append(
+            f'    <geom name="{name}" type="box" pos="{pos}" size="{size}" '
+            f'contype="1" conaffinity="1" condim="{contact["condim"]}" '
+            f'friction="{contact["friction"]}" solref="{contact["solref"]}" '
+            f'solimp="{contact["solimp"]}" margin="{contact["margin"]}" rgba="{rgba}"/>'
+        )
+
+    def _in_excl(c: float, excl: tuple[float, float]) -> bool:
+        return excl[0] - 1e-9 <= c <= excl[1] + 1e-9
+
+    for wname, w in walls.items():
+        excl = w["excl"]
+        post_half = post_s / 2.0
+        # 贴墙面各层中心（进深都从墙面外表面起算，不凸出净空）
+        post_n = w["outer"] + w["side"] * post_half
+        flush_n = w["outer"] + w["side"] * (rail_d / 2.0)
+        kick_n = w["outer"] + w["side"] * (kick_d / 2.0)
+
+        # ---- 1) 立柱（落地，通高） ---------------------------------------- #
+        post_positions = [c for c in _grid(w["extent"], spacing) if not _in_excl(c, excl)]
+        for i, c in enumerate(post_positions):
+            _box(f"dfence_post_{wname}_{i:02d}", c, post_n, 0.0, post_h,
+                 post_half, post_s)
+
+        # 各墙段内的立柱空档（横梁 / 踢脚板 / 耳片共用）
+        runs = _runs(w["extent"], excl)
+        gap_segs: list[tuple[float, float]] = []
+        for run in runs:
+            gap_segs.extend(_gaps(run, post_positions, post_half))
+
+        # ---- 2) 上 / 下横梁（贴墙面，空档内分段） ------------------------- #
+        for rail_tag, (z0, z1) in (("top", rail_top), ("bottom", rail_bot)):
+            for j, (a, b) in enumerate(gap_segs):
+                _box(f"dfence_rail_{rail_tag}_{wname}_{j:02d}",
+                     (a + b) / 2.0, flush_n, z0, z1, (b - a) / 2.0, rail_d)
+
+        # ---- 3) 踢脚板（贴墙面，落地，空档内分段） ------------------------- #
+        for i, (a, b) in enumerate(gap_segs):
+            _box(f"dfence_kick_{wname}_{i:02d}", (a + b) / 2.0, kick_n,
+                 0.0, kick_h, (b - a) / 2.0, kick_d)
+
+        # ---- 4) 灯带固定耳片（贴墙面，空档内分段） ------------------------- #
+        for i, (a, b) in enumerate(gap_segs):
+            c = (a + b) / 2.0
+            _box(f"dfence_bracket_{wname}_{i:02d}", c, flush_n, br_z[0], br_z[1],
+                 br_w / 2.0, br_d)
+
+    # ---- 5) 四角角部连接件（外角，贴合两面围挡外表面，落地） ---------------- #
+    corners = {
+        "NE": (half_x + t + conn_s / 2.0, half_y + t + conn_s / 2.0),
+        "NW": (-half_x - t - conn_s / 2.0, half_y + t + conn_s / 2.0),
+        "SE": (half_x + t + conn_s / 2.0, -half_y - t - conn_s / 2.0),
+        "SW": (-half_x - t - conn_s / 2.0, -half_y - t - conn_s / 2.0),
+    }
+    for cname, (cx, cy) in corners.items():
+        geoms.append(
+            f'    <geom name="dfence_corner_{cname}" type="box" '
+            f'pos="{cx:.4f} {cy:.4f} {conn_h / 2.0:.4f}" '
+            f'size="{conn_s / 2.0:.4f} {conn_s / 2.0:.4f} {conn_h / 2.0:.4f}" '
+            f'contype="1" conaffinity="1" condim="{contact["condim"]}" '
+            f'friction="{contact["friction"]}" solref="{contact["solref"]}" '
+            f'solimp="{contact["solimp"]}" margin="{contact["margin"]}" rgba="{rgba}"/>'
+        )
+
+    return {"geoms": geoms, "bodies": [], "assets": [], "lights": []}

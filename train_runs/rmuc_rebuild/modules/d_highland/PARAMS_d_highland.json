@@ -1,0 +1,151 @@
+{
+ "_meta": {
+  "module": "d_highland（Wave-3 A4 · 高地/公路细节 · 边缘 LED 灯带版 R2）",
+  "revision": "2026-12-23 R2：按用户拍板改为“边缘 LED 灯带”增量，去掉护栏/防滑条/压条；旧版备份为 module_d_highland.py.bak_wave3_v1 / PARAMS_d_highland.json.bak_wave3_v1",
+  "note": "本模块只在既有中央高地平台与两侧梯形高地顶面做贴装增量，不重建既有模块、不修改既有 geom；所有数值标 official / assumption / derived + 出处。",
+  "coordinate": "原点=战场中心，+x=蓝方，-x=红方，+y=宽边，z 向上，地面 z=0，单位米。",
+  "source_legend": {
+   "official": "数值出自 RMUC 2025 规则手册正文/图纸（ref 标注章节或图号）",
+   "assumption": "手册未给该细节尺寸，按工程经验/官方 2025 截图观感取值；集成后应以官方图纸复核",
+   "derived": "由 official 几何尺寸或既有几何实测 AABB/网格顶点经几何关系推导"
+  }
+ },
+ "central_size_xy": {
+  "value": [
+   8.93,
+   7.74
+  ],
+  "unit": "m",
+  "source": "official",
+  "ref": "spec/field_spec.json modules.central_high.size_xy（2025 §4.3.2 图 4-29 中央高地平面图：8930 mm × 7740 mm）",
+  "note": "中央高地平台顶面 x∈[-4.465,4.465]、y∈[-3.870,3.870]"
+ },
+ "central_height": {
+  "value": 0.4,
+  "unit": "m",
+  "source": "official",
+  "ref": "spec/field_spec.json modules.central_high.height（2025 图 4-29：平台高度 350–400 mm，取 400 mm）",
+  "note": "平台顶面 z=0.400；灯带贴装在顶面上"
+ },
+ "ramp_width": {
+  "value": 1.6,
+  "unit": "m",
+  "source": "assumption",
+  "ref": "spec/field_spec.json modules.central_high.ramps[].width（手册未给坡道宽，1.600 m 为 assumption）",
+  "note": "两条中央坡道沿 x 占 [-0.800,0.800]；南北灯带在此处断开"
+ },
+ "strip_width": {
+  "value": 0.04,
+  "unit": "m",
+  "source": "assumption",
+  "ref": "手册未给灯带截面；按官方 2025 截图（ref_images/RMUC2025_user_screenshot_20261222.png）里平台/高地边缘灯带的相对粗细取值",
+  "note": "灯带在贴装面内的宽度"
+ },
+ "strip_height": {
+  "value": 0.02,
+  "unit": "m",
+  "source": "assumption",
+  "ref": "手册未给；取 20 mm 高，使灯带顶面 z=0.420（低于机器人包络高 0.30 m 的上沿，不遮挡相机）",
+  "note": "灯带竖向高度"
+ },
+ "edge_inset": {
+  "value": 0.02,
+  "unit": "m",
+  "source": "derived",
+  "ref": "灯带外缘距平台/高地顶面边缘 0.020 m，避免与既有 geom 的侧面共面（否则 mj_geomDistance 判定为贴合而非贴装，C5/C3 语义不清）",
+  "note": "四边灯带统一内缩量"
+ },
+ "ramp_gap": {
+  "value": 0.4,
+  "unit": "m",
+  "source": "derived",
+  "ref": "tools/detail_check/detail_check.py C6：间隙 <0.30 m 判失败、<0.40 m 判警告。既有 central_ramp_pos/neg 为倾斜 box，其顶端 AABB 角点伸到 y=±3.863、z=0.439，与贴装在平台顶面 y≤3.850 的南北灯带三维间距仅 0.013 m；取 0.400 m 使断开后实测间隙 0.4006 m，高于警告阈值，不再产生 warn_pairs",
+  "note": "南北灯带在坡道 x 范围两侧各留 0.400 m 断开"
+ },
+ "trap_red_top": {
+  "value": {
+   "x": [
+    -11.672,
+    -9.168
+   ],
+   "y": [
+    4.849,
+    5.151
+   ],
+   "z": 0.4
+  },
+  "unit": "m",
+  "source": "derived",
+  "ref": "既有 trap_red_frustum 网格顶点实测（tools/detail_check/detail_check.py world_aabb 口径）：底面 x[-12.101,-6.899] y[3.750,6.250] z=0；顶面 4 顶点 x[-11.672,-9.168] y[4.849,5.151] z=0.400",
+  "note": "红方梯形高地顶面只有 2.504×0.302 m；因顶面太窄，两条长边灯带会相距 <0.30 m 触发 C6 失败，故只沿顶面中线建一条灯带"
+ },
+ "trap_blue_top": {
+  "value": {
+   "x": [
+    7.328,
+    9.832
+   ],
+   "y": [
+    -5.151,
+    -4.849
+   ],
+   "z": 0.4
+  },
+  "unit": "m",
+  "source": "derived",
+  "ref": "既有 trap_blue_frustum 网格顶点实测：底面 x[6.899,12.101] y[-6.250,-3.750] z=0；顶面 4 顶点 x[7.328,9.832] y[-5.151,-4.849] z=0.400",
+  "note": "蓝方梯形高地顶面，同上只建一条中线灯带"
+ },
+ "strip_rgba_red": {
+  "value": [
+   0.95,
+   0.35,
+   0.1,
+   1.0
+  ],
+  "unit": "rgba",
+  "source": "official",
+  "ref": "spec/field_spec.json field.light_strip.red_rgba（2025 §4.1 红方灯带颜色）",
+  "note": "红方（-x 半）灯带颜色"
+ },
+ "strip_rgba_blue": {
+  "value": [
+   0.1,
+   0.75,
+   0.85,
+   1.0
+  ],
+  "unit": "rgba",
+  "source": "official",
+  "ref": "spec/field_spec.json field.light_strip.blue_rgba（2025 §4.1 蓝方灯带颜色）",
+  "note": "蓝方（+x 半）灯带颜色"
+ },
+ "strip_emission": {
+  "value": 0.55,
+  "unit": "-",
+  "source": "assumption",
+  "ref": "手册未给发光强度；与 modules/d_light（A5）自发光材质取值一致，保证两侧灯带观感统一",
+  "note": "material emission"
+ },
+ "contact": {
+  "value": {
+   "friction": "0.7 0.005 0.0001",
+   "solref": "0.008 1",
+   "solimp": "0.95 0.99 0.001 0.5 2",
+   "margin": "0",
+   "condim": "3"
+  },
+  "unit": "mujoco attrs",
+  "source": "derived",
+  "ref": "tools/phys_params/contact_params.json → surfaces.high_ground（高地表面：friction 0.7 0.005 0.0001、solref 0.008 1、solimp 0.95 0.99 0.001 0.5 2、margin 0、condim 3）",
+  "note": "灯带贴装在高地顶面，按高地表面取接触参数"
+ },
+ "_not_modeled": {
+  "guard_rail": "平台/高地边缘护栏不建：官方 2025 截图里平台与高地顶面没有任何护栏或立柱（reports/16 §1.1-4）",
+  "anti_slip_strip": "顶面防滑条不建：截图里平台与高地顶面是带地面标识的光滑面，未见防滑条",
+  "ramp_edge_strip": "两条中央坡道侧缘灯带不建：坡道是倾斜 box，需复刻其姿态才能保证贴合，偏差会触发 C3 悬空或 C5 重叠；本轮不做",
+  "fly_ramp_strip": "飞坡边缘灯带不建：截图中未能确认飞坡边缘是否有灯带",
+  "road_zone_edge": "公路区两侧不建实体护栏：用户 2026-12-23 确认截图中那两条带灯带的长条结构是中央高地的边/坡道，不是公路区护栏",
+  "trap_top_outline": "梯形高地顶面只建一条中线灯带，不建四边描边：顶面仅 0.302 m 宽，两条长边灯带相距 <0.30 m 会触发 C6 失败"
+ }
+}

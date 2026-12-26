@@ -1,0 +1,61 @@
+{
+  "_meta": {
+    "note": "Organizer 独占文件。子智能体只读，需要改动请写 spec_patch_<name>.json。",
+    "status": "PROVISIONAL —— 数值待规则核查子任务产出 official 值后由 Organizer 合并覆盖。",
+    "coord": "原点=战场中心, +x=蓝方, -x=红方, +y=宽边, z上, 地面z=0, 单位米",
+    "field_bounds": {"x": [-14.0, 14.0], "y": [-7.5, 7.5]}
+  },
+  "field": {
+    "len_x": 28.0,
+    "wid_y": 15.0,
+    "fence_h": 2.4,
+    "fence_t": 0.05,
+    "floor_rgba": [0.74, 0.77, 0.80, 1.0],
+    "fence_rgba": [0.10, 0.10, 0.11, 1.0]
+  },
+  "modules": {
+    "central_high": {
+      "_provisional": true,
+      "center": [0.0, 0.0],
+      "size_xy": [4.0, 3.0],
+      "height": 0.4,
+      "ramps": [],
+      "tunnel": {"enabled": true, "width": 1.2, "height": 0.25}
+    },
+    "trap_high_red": {
+      "_provisional": true,
+      "center": [-9.0, 4.5],
+      "size_xy": [3.0, 2.0],
+      "height": 0.4,
+      "ramps": []
+    },
+    "trap_high_blue": {
+      "_provisional": true,
+      "center": [9.0, -4.5],
+      "size_xy": [3.0, 2.0],
+      "height": 0.4,
+      "ramps": []
+    },
+    "base_red":  {"_provisional": true, "center": [-12.6, 0.0], "size_xy": [1.09, 0.779], "height": 1.0},
+    "base_blue": {"_provisional": true, "center": [12.6, 0.0],  "size_xy": [1.09, 0.779], "height": 1.0},
+    "outpost_red":  {"_provisional": true, "center": [-8.0, -3.0], "size_xy": [0.8, 0.8], "height": 1.0},
+    "outpost_blue": {"_provisional": true, "center": [8.0, 3.0],   "size_xy": [0.8, 0.8], "height": 1.0},
+    "fort_red":  {"_provisional": true, "center": [-8.0, 3.0],  "size_xy": [1.5, 1.0], "height": 1.0},
+    "fort_blue": {"_provisional": true, "center": [8.0, -3.0],  "size_xy": [1.5, 1.0], "height": 1.0},
+    "resource_island": {"_provisional": true, "center": [0.0, 0.0], "size_xy": [1.2, 1.2], "height": 0.35},
+    "radar_base": {"_provisional": true, "center": [-3.5, 5.5], "size_xy": [1.2, 1.2], "height": 2.5},
+    "dart_station_red":  {"_provisional": true, "center": [-13.0, 6.0], "size_xy": [1.0, 1.0], "height": 1.2},
+    "dart_station_blue": {"_provisional": true, "center": [13.0, -6.0], "size_xy": [1.0, 1.0], "height": 1.2},
+    "road_zone": {"_provisional": true, "center": [0.0, -5.5], "size_xy": [10.0, 2.0], "bumps": 6},
+    "fly_ramp": {"_provisional": true, "center": [0.0, 5.5], "size_xy": [4.0, 1.5], "height": 0.3},
+    "start_zone_red":  {"_provisional": true, "center": [-12.0, -4.0], "size_xy": [2.0, 2.0]},
+    "start_zone_blue": {"_provisional": true, "center": [12.0, 4.0],  "size_xy": [2.0, 2.0]},
+    "sentry_rail": {"_provisional": true, "polyline": [[-13.0, 6.5], [-13.0, -6.5]], "width": 0.1}
+  },
+  "task": {
+    "note": "机器人任务线：Organizer 在集成时确定，必须绕开所有官方高地/建筑。",
+    "line_x0": -6.0,
+    "line_x1": 6.0,
+    "line_y": 0.0
+  }
+}

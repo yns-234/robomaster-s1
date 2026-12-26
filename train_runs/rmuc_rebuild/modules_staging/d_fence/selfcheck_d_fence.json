@@ -1,0 +1,7315 @@
+{
+  "module": "d_fence",
+  "module_path": "D:\\robomaster project\\train_runs\\rmuc_rebuild\\modules_staging\\d_fence\\module_d_fence.py",
+  "modules_used": [
+    "central_high",
+    "field_skeleton",
+    "ground_paint",
+    "structures",
+    "trap_road",
+    "d_fence"
+  ],
+  "n_geom_total": 289,
+  "n_geom_existing": 74,
+  "n_new_geoms": 215,
+  "new_geom_names": [
+    "dfence_bracket_east_00",
+    "dfence_bracket_east_01",
+    "dfence_bracket_east_02",
+    "dfence_bracket_east_03",
+    "dfence_bracket_east_04",
+    "dfence_bracket_east_05",
+    "dfence_bracket_east_06",
+    "dfence_bracket_north_00",
+    "dfence_bracket_north_01",
+    "dfence_bracket_north_02",
+    "dfence_bracket_north_03",
+    "dfence_bracket_north_04",
+    "dfence_bracket_north_05",
+    "dfence_bracket_north_06",
+    "dfence_bracket_north_07",
+    "dfence_bracket_north_08",
+    "dfence_bracket_north_09",
+    "dfence_bracket_north_10",
+    "dfence_bracket_north_11",
+    "dfence_bracket_north_12",
+    "dfence_bracket_north_13",
+    "dfence_bracket_north_14",
+    "dfence_bracket_south_00",
+    "dfence_bracket_south_01",
+    "dfence_bracket_south_02",
+    "dfence_bracket_south_03",
+    "dfence_bracket_south_04",
+    "dfence_bracket_south_05",
+    "dfence_bracket_south_06",
+    "dfence_bracket_south_07",
+    "dfence_bracket_south_08",
+    "dfence_bracket_south_09",
+    "dfence_bracket_south_10",
+    "dfence_bracket_south_11",
+    "dfence_bracket_south_12",
+    "dfence_bracket_south_13",
+    "dfence_bracket_west_00",
+    "dfence_bracket_west_01",
+    "dfence_bracket_west_02",
+    "dfence_bracket_west_03",
+    "dfence_bracket_west_04",
+    "dfence_bracket_west_05",
+    "dfence_bracket_west_06",
+    "dfence_corner_NE",
+    "dfence_corner_NW",
+    "dfence_corner_SE",
+    "dfence_corner_SW",
+    "dfence_kick_east_00",
+    "dfence_kick_east_01",
+    "dfence_kick_east_02",
+    "dfence_kick_east_03",
+    "dfence_kick_east_04",
+    "dfence_kick_east_05",
+    "dfence_kick_east_06",
+    "dfence_kick_north_00",
+    "dfence_kick_north_01",
+    "dfence_kick_north_02",
+    "dfence_kick_north_03",
+    "dfence_kick_north_04",
+    "dfence_kick_north_05",
+    "dfence_kick_north_06",
+    "dfence_kick_north_07",
+    "dfence_kick_north_08",
+    "dfence_kick_north_09",
+    "dfence_kick_north_10",
+    "dfence_kick_north_11",
+    "dfence_kick_north_12",
+    "dfence_kick_north_13",
+    "dfence_kick_north_14",
+    "dfence_kick_south_00",
+    "dfence_kick_south_01",
+    "dfence_kick_south_02",
+    "dfence_kick_south_03",
+    "dfence_kick_south_04",
+    "dfence_kick_south_05",
+    "dfence_kick_south_06",
+    "dfence_kick_south_07",
+    "dfence_kick_south_08",
+    "dfence_kick_south_09",
+    "dfence_kick_south_10",
+    "dfence_kick_south_11",
+    "dfence_kick_south_12",
+    "dfence_kick_south_13",
+    "dfence_kick_west_00",
+    "dfence_kick_west_01",
+    "dfence_kick_west_02",
+    "dfence_kick_west_03",
+    "dfence_kick_west_04",
+    "dfence_kick_west_05",
+    "dfence_kick_west_06",
+    "dfence_post_east_00",
+    "dfence_post_east_01",
+    "dfence_post_east_02",
+    "dfence_post_east_03",
+    "dfence_post_east_04",
+    "dfence_post_east_05",
+    "dfence_post_north_00",
+    "dfence_post_north_01",
+    "dfence_post_north_02",
+    "dfence_post_north_03",
+    "dfence_post_north_04",
+    "dfence_post_north_05",
+    "dfence_post_north_06",
+    "dfence_post_north_07",
+    "dfence_post_north_08",
+    "dfence_post_north_09",
+    "dfence_post_north_10",
+    "dfence_post_north_11",
+    "dfence_post_north_12",
+    "dfence_post_north_13",
+    "dfence_post_south_00",
+    "dfence_post_south_01",
+    "dfence_post_south_02",
+    "dfence_post_south_03",
+    "dfence_post_south_04",
+    "dfence_post_south_05",
+    "dfence_post_south_06",
+    "dfence_post_south_07",
+    "dfence_post_south_08",
+    "dfence_post_south_09",
+    "dfence_post_south_10",
+    "dfence_post_south_11",
+    "dfence_post_south_12",
+    "dfence_post_west_00",
+    "dfence_post_west_01",
+    "dfence_post_west_02",
+    "dfence_post_west_03",
+    "dfence_post_west_04",
+    "dfence_post_west_05",
+    "dfence_rail_bottom_east_00",
+    "dfence_rail_bottom_east_01",
+    "dfence_rail_bottom_east_02",
+    "dfence_rail_bottom_east_03",
+    "dfence_rail_bottom_east_04",
+    "dfence_rail_bottom_east_05",
+    "dfence_rail_bottom_east_06",
+    "dfence_rail_bottom_north_00",
+    "dfence_rail_bottom_north_01",
+    "dfence_rail_bottom_north_02",
+    "dfence_rail_bottom_north_03",
+    "dfence_rail_bottom_north_04",
+    "dfence_rail_bottom_north_05",
+    "dfence_rail_bottom_north_06",
+    "dfence_rail_bottom_north_07",
+    "dfence_rail_bottom_north_08",
+    "dfence_rail_bottom_north_09",
+    "dfence_rail_bottom_north_10",
+    "dfence_rail_bottom_north_11",
+    "dfence_rail_bottom_north_12",
+    "dfence_rail_bottom_north_13",
+    "dfence_rail_bottom_north_14",
+    "dfence_rail_bottom_south_00",
+    "dfence_rail_bottom_south_01",
+    "dfence_rail_bottom_south_02",
+    "dfence_rail_bottom_south_03",
+    "dfence_rail_bottom_south_04",
+    "dfence_rail_bottom_south_05",
+    "dfence_rail_bottom_south_06",
+    "dfence_rail_bottom_south_07",
+    "dfence_rail_bottom_south_08",
+    "dfence_rail_bottom_south_09",
+    "dfence_rail_bottom_south_10",
+    "dfence_rail_bottom_south_11",
+    "dfence_rail_bottom_south_12",
+    "dfence_rail_bottom_south_13",
+    "dfence_rail_bottom_west_00",
+    "dfence_rail_bottom_west_01",
+    "dfence_rail_bottom_west_02",
+    "dfence_rail_bottom_west_03",
+    "dfence_rail_bottom_west_04",
+    "dfence_rail_bottom_west_05",
+    "dfence_rail_bottom_west_06",
+    "dfence_rail_top_east_00",
+    "dfence_rail_top_east_01",
+    "dfence_rail_top_east_02",
+    "dfence_rail_top_east_03",
+    "dfence_rail_top_east_04",
+    "dfence_rail_top_east_05",
+    "dfence_rail_top_east_06",
+    "dfence_rail_top_north_00",
+    "dfence_rail_top_north_01",
+    "dfence_rail_top_north_02",
+    "dfence_rail_top_north_03",
+    "dfence_rail_top_north_04",
+    "dfence_rail_top_north_05",
+    "dfence_rail_top_north_06",
+    "dfence_rail_top_north_07",
+    "dfence_rail_top_north_08",
+    "dfence_rail_top_north_09",
+    "dfence_rail_top_north_10",
+    "dfence_rail_top_north_11",
+    "dfence_rail_top_north_12",
+    "dfence_rail_top_north_13",
+    "dfence_rail_top_north_14",
+    "dfence_rail_top_south_00",
+    "dfence_rail_top_south_01",
+    "dfence_rail_top_south_02",
+    "dfence_rail_top_south_03",
+    "dfence_rail_top_south_04",
+    "dfence_rail_top_south_05",
+    "dfence_rail_top_south_06",
+    "dfence_rail_top_south_07",
+    "dfence_rail_top_south_08",
+    "dfence_rail_top_south_09",
+    "dfence_rail_top_south_10",
+    "dfence_rail_top_south_11",
+    "dfence_rail_top_south_12",
+    "dfence_rail_top_south_13",
+    "dfence_rail_top_west_00",
+    "dfence_rail_top_west_01",
+    "dfence_rail_top_west_02",
+    "dfence_rail_top_west_03",
+    "dfence_rail_top_west_04",
+    "dfence_rail_top_west_05",
+    "dfence_rail_top_west_06"
+  ],
+  "n_lights": 4,
+  "declarations_file": null,
+  "checks": {
+    "C9_existing_field_untouched": {
+      "pass": true,
+      "changed": []
+    },
+    "C7_naming": {
+      "pass": true,
+      "required_prefix": "dfence_",
+      "bad_names": [],
+      "n_new_geoms": 215
+    },
+    "C1_collision": {
+      "pass": true,
+      "bad": [],
+      "snapshot": {
+        "dfence_bracket_east_00": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ]
+        },
+        "dfence_bracket_east_01": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ]
+        },
+        "dfence_bracket_east_02": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ]
+        },
+        "dfence_bracket_east_03": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ]
+        },
+        "dfence_bracket_east_04": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ]
+        },
+        "dfence_bracket_east_05": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ]
+        },
+        "dfence_bracket_east_06": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ]
+        },
+        "dfence_bracket_north_00": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ]
+        },
+        "dfence_bracket_north_01": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ]
+        },
+        "dfence_bracket_north_02": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ]
+        },
+        "dfence_bracket_north_03": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ]
+        },
+        "dfence_bracket_north_04": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ]
+        },
+        "dfence_bracket_north_05": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ]
+        },
+        "dfence_bracket_north_06": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ]
+        },
+        "dfence_bracket_north_07": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ]
+        },
+        "dfence_bracket_north_08": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ]
+        },
+        "dfence_bracket_north_09": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ]
+        },
+        "dfence_bracket_north_10": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ]
+        },
+        "dfence_bracket_north_11": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ]
+        },
+        "dfence_bracket_north_12": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ]
+        },
+        "dfence_bracket_north_13": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ]
+        },
+        "dfence_bracket_north_14": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ]
+        },
+        "dfence_bracket_south_00": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ]
+        },
+        "dfence_bracket_south_01": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ]
+        },
+        "dfence_bracket_south_02": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ]
+        },
+        "dfence_bracket_south_03": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ]
+        },
+        "dfence_bracket_south_04": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ]
+        },
+        "dfence_bracket_south_05": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ]
+        },
+        "dfence_bracket_south_06": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ]
+        },
+        "dfence_bracket_south_07": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ]
+        },
+        "dfence_bracket_south_08": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ]
+        },
+        "dfence_bracket_south_09": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ]
+        },
+        "dfence_bracket_south_10": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ]
+        },
+        "dfence_bracket_south_11": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ]
+        },
+        "dfence_bracket_south_12": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ]
+        },
+        "dfence_bracket_south_13": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ]
+        },
+        "dfence_bracket_west_00": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ]
+        },
+        "dfence_bracket_west_01": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ]
+        },
+        "dfence_bracket_west_02": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ]
+        },
+        "dfence_bracket_west_03": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ]
+        },
+        "dfence_bracket_west_04": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ]
+        },
+        "dfence_bracket_west_05": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ]
+        },
+        "dfence_bracket_west_06": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ]
+        },
+        "dfence_corner_NE": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ]
+        },
+        "dfence_corner_NW": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ]
+        },
+        "dfence_corner_SE": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ]
+        },
+        "dfence_corner_SW": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ]
+        },
+        "dfence_kick_east_00": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ]
+        },
+        "dfence_kick_east_01": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ]
+        },
+        "dfence_kick_east_02": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ]
+        },
+        "dfence_kick_east_03": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ]
+        },
+        "dfence_kick_east_04": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ]
+        },
+        "dfence_kick_east_05": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ]
+        },
+        "dfence_kick_east_06": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ]
+        },
+        "dfence_kick_north_00": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ]
+        },
+        "dfence_kick_north_01": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ]
+        },
+        "dfence_kick_north_02": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ]
+        },
+        "dfence_kick_north_03": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ]
+        },
+        "dfence_kick_north_04": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ]
+        },
+        "dfence_kick_north_05": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ]
+        },
+        "dfence_kick_north_06": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ]
+        },
+        "dfence_kick_north_07": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ]
+        },
+        "dfence_kick_north_08": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ]
+        },
+        "dfence_kick_north_09": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ]
+        },
+        "dfence_kick_north_10": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ]
+        },
+        "dfence_kick_north_11": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ]
+        },
+        "dfence_kick_north_12": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ]
+        },
+        "dfence_kick_north_13": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ]
+        },
+        "dfence_kick_north_14": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ]
+        },
+        "dfence_kick_south_00": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ]
+        },
+        "dfence_kick_south_01": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ]
+        },
+        "dfence_kick_south_02": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ]
+        },
+        "dfence_kick_south_03": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ]
+        },
+        "dfence_kick_south_04": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ]
+        },
+        "dfence_kick_south_05": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ]
+        },
+        "dfence_kick_south_06": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ]
+        },
+        "dfence_kick_south_07": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ]
+        },
+        "dfence_kick_south_08": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ]
+        },
+        "dfence_kick_south_09": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ]
+        },
+        "dfence_kick_south_10": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ]
+        },
+        "dfence_kick_south_11": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ]
+        },
+        "dfence_kick_south_12": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ]
+        },
+        "dfence_kick_south_13": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ]
+        },
+        "dfence_kick_west_00": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ]
+        },
+        "dfence_kick_west_01": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ]
+        },
+        "dfence_kick_west_02": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ]
+        },
+        "dfence_kick_west_03": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ]
+        },
+        "dfence_kick_west_04": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ]
+        },
+        "dfence_kick_west_05": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ]
+        },
+        "dfence_kick_west_06": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ]
+        },
+        "dfence_post_east_00": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ]
+        },
+        "dfence_post_east_01": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ]
+        },
+        "dfence_post_east_02": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ]
+        },
+        "dfence_post_east_03": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ]
+        },
+        "dfence_post_east_04": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ]
+        },
+        "dfence_post_east_05": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ]
+        },
+        "dfence_post_north_00": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ]
+        },
+        "dfence_post_north_01": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ]
+        },
+        "dfence_post_north_02": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ]
+        },
+        "dfence_post_north_03": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ]
+        },
+        "dfence_post_north_04": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ]
+        },
+        "dfence_post_north_05": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ]
+        },
+        "dfence_post_north_06": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ]
+        },
+        "dfence_post_north_07": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ]
+        },
+        "dfence_post_north_08": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ]
+        },
+        "dfence_post_north_09": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ]
+        },
+        "dfence_post_north_10": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ]
+        },
+        "dfence_post_north_11": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ]
+        },
+        "dfence_post_north_12": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ]
+        },
+        "dfence_post_north_13": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ]
+        },
+        "dfence_post_south_00": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ]
+        },
+        "dfence_post_south_01": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ]
+        },
+        "dfence_post_south_02": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ]
+        },
+        "dfence_post_south_03": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ]
+        },
+        "dfence_post_south_04": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ]
+        },
+        "dfence_post_south_05": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ]
+        },
+        "dfence_post_south_06": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ]
+        },
+        "dfence_post_south_07": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ]
+        },
+        "dfence_post_south_08": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ]
+        },
+        "dfence_post_south_09": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ]
+        },
+        "dfence_post_south_10": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ]
+        },
+        "dfence_post_south_11": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ]
+        },
+        "dfence_post_south_12": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ]
+        },
+        "dfence_post_west_00": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ]
+        },
+        "dfence_post_west_01": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ]
+        },
+        "dfence_post_west_02": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ]
+        },
+        "dfence_post_west_03": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ]
+        },
+        "dfence_post_west_04": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ]
+        },
+        "dfence_post_west_05": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ]
+        },
+        "dfence_rail_bottom_east_00": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ]
+        },
+        "dfence_rail_bottom_east_01": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ]
+        },
+        "dfence_rail_bottom_east_02": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ]
+        },
+        "dfence_rail_bottom_east_03": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ]
+        },
+        "dfence_rail_bottom_east_04": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ]
+        },
+        "dfence_rail_bottom_east_05": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ]
+        },
+        "dfence_rail_bottom_east_06": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ]
+        },
+        "dfence_rail_bottom_north_00": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ]
+        },
+        "dfence_rail_bottom_north_01": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ]
+        },
+        "dfence_rail_bottom_north_02": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ]
+        },
+        "dfence_rail_bottom_north_03": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ]
+        },
+        "dfence_rail_bottom_north_04": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ]
+        },
+        "dfence_rail_bottom_north_05": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ]
+        },
+        "dfence_rail_bottom_north_06": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ]
+        },
+        "dfence_rail_bottom_north_07": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ]
+        },
+        "dfence_rail_bottom_north_08": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ]
+        },
+        "dfence_rail_bottom_north_09": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ]
+        },
+        "dfence_rail_bottom_north_10": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ]
+        },
+        "dfence_rail_bottom_north_11": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ]
+        },
+        "dfence_rail_bottom_north_12": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ]
+        },
+        "dfence_rail_bottom_north_13": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ]
+        },
+        "dfence_rail_bottom_north_14": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ]
+        },
+        "dfence_rail_bottom_south_00": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ]
+        },
+        "dfence_rail_bottom_south_01": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ]
+        },
+        "dfence_rail_bottom_south_02": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ]
+        },
+        "dfence_rail_bottom_south_03": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ]
+        },
+        "dfence_rail_bottom_south_04": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ]
+        },
+        "dfence_rail_bottom_south_05": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ]
+        },
+        "dfence_rail_bottom_south_06": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ]
+        },
+        "dfence_rail_bottom_south_07": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ]
+        },
+        "dfence_rail_bottom_south_08": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ]
+        },
+        "dfence_rail_bottom_south_09": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ]
+        },
+        "dfence_rail_bottom_south_10": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ]
+        },
+        "dfence_rail_bottom_south_11": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ]
+        },
+        "dfence_rail_bottom_south_12": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ]
+        },
+        "dfence_rail_bottom_south_13": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ]
+        },
+        "dfence_rail_bottom_west_00": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ]
+        },
+        "dfence_rail_bottom_west_01": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ]
+        },
+        "dfence_rail_bottom_west_02": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ]
+        },
+        "dfence_rail_bottom_west_03": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ]
+        },
+        "dfence_rail_bottom_west_04": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ]
+        },
+        "dfence_rail_bottom_west_05": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ]
+        },
+        "dfence_rail_bottom_west_06": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ]
+        },
+        "dfence_rail_top_east_00": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ]
+        },
+        "dfence_rail_top_east_01": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ]
+        },
+        "dfence_rail_top_east_02": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ]
+        },
+        "dfence_rail_top_east_03": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ]
+        },
+        "dfence_rail_top_east_04": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ]
+        },
+        "dfence_rail_top_east_05": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ]
+        },
+        "dfence_rail_top_east_06": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ]
+        },
+        "dfence_rail_top_north_00": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ]
+        },
+        "dfence_rail_top_north_01": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ]
+        },
+        "dfence_rail_top_north_02": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ]
+        },
+        "dfence_rail_top_north_03": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ]
+        },
+        "dfence_rail_top_north_04": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ]
+        },
+        "dfence_rail_top_north_05": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ]
+        },
+        "dfence_rail_top_north_06": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ]
+        },
+        "dfence_rail_top_north_07": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ]
+        },
+        "dfence_rail_top_north_08": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ]
+        },
+        "dfence_rail_top_north_09": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ]
+        },
+        "dfence_rail_top_north_10": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ]
+        },
+        "dfence_rail_top_north_11": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ]
+        },
+        "dfence_rail_top_north_12": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ]
+        },
+        "dfence_rail_top_north_13": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ]
+        },
+        "dfence_rail_top_north_14": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ]
+        },
+        "dfence_rail_top_south_00": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ]
+        },
+        "dfence_rail_top_south_01": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ]
+        },
+        "dfence_rail_top_south_02": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ]
+        },
+        "dfence_rail_top_south_03": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ]
+        },
+        "dfence_rail_top_south_04": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ]
+        },
+        "dfence_rail_top_south_05": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ]
+        },
+        "dfence_rail_top_south_06": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ]
+        },
+        "dfence_rail_top_south_07": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ]
+        },
+        "dfence_rail_top_south_08": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ]
+        },
+        "dfence_rail_top_south_09": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ]
+        },
+        "dfence_rail_top_south_10": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ]
+        },
+        "dfence_rail_top_south_11": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ]
+        },
+        "dfence_rail_top_south_12": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ]
+        },
+        "dfence_rail_top_south_13": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ]
+        },
+        "dfence_rail_top_west_00": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ]
+        },
+        "dfence_rail_top_west_01": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ]
+        },
+        "dfence_rail_top_west_02": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ]
+        },
+        "dfence_rail_top_west_03": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ]
+        },
+        "dfence_rail_top_west_04": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ]
+        },
+        "dfence_rail_top_west_05": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ]
+        },
+        "dfence_rail_top_west_06": {
+          "contype": 1,
+          "conaffinity": 1,
+          "margin": 0.0,
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ]
+        }
+      }
+    },
+    "C2_envelope": {
+      "pass": true,
+      "envelope": {
+        "x": 14.17,
+        "y": 7.67,
+        "zmax": 4.0
+      },
+      "bad": []
+    },
+    "C3_support": {
+      "pass": true,
+      "floating": []
+    },
+    "C4_keep_clear": {
+      "pass": true,
+      "zones": [
+        {
+          "name": "Z1_north_corridor",
+          "lo": [
+            -12.2,
+            6.55,
+            0.0
+          ],
+          "hi": [
+            12.2,
+            7.45,
+            0.6
+          ]
+        },
+        {
+          "name": "Z2_south_corridor",
+          "lo": [
+            -12.2,
+            -7.45,
+            0.0
+          ],
+          "hi": [
+            12.2,
+            -6.55,
+            0.6
+          ]
+        }
+      ],
+      "hits": []
+    },
+    "C5_no_overlap": {
+      "pass": false,
+      "overlaps": [
+        {
+          "a": "dfence_bracket_north_00",
+          "b": "dfence_post_north_00",
+          "penetration_m": 0.025,
+          "approximate": false
+        }
+      ],
+      "declared_surface_mounts": []
+    },
+    "C6_narrow_gap": {
+      "pass": false,
+      "fail_pairs": [
+        {
+          "a": "dfence_bracket_west_06",
+          "b": "dfence_post_west_05",
+          "gap_m": 0.275,
+          "approximate": false
+        },
+        {
+          "a": "dfence_corner_NE",
+          "b": "dfence_kick_north_13",
+          "gap_m": 0.13,
+          "approximate": false
+        },
+        {
+          "a": "dfence_corner_NE",
+          "b": "dfence_post_north_13",
+          "gap_m": 0.07,
+          "approximate": false
+        },
+        {
+          "a": "dfence_corner_NE",
+          "b": "dfence_rail_bottom_north_13",
+          "gap_m": 0.13,
+          "approximate": false
+        },
+        {
+          "a": "dfence_kick_east_00",
+          "b": "dfence_kick_east_01",
+          "gap_m": 0.06,
+          "approximate": false
+        },
+        {
+          "a": "dfence_kick_east_00",
+          "b": "dfence_rail_bottom_east_01",
+          "gap_m": 0.06,
+          "approximate": false
+        },
+        {
+          "a": "dfence_kick_east_01",
+          "b": "dfence_kick_east_02",
+          "gap_m": 0.06,
+          "approximate": false
+        },
+        {
+          "a": "dfence_kick_east_01",
+          "b": "dfence_rail_bottom_east_00",
+          "gap_m": 0.06,
+          "approximate": false
+        },
+        {
+          "a": "dfence_kick_east_01",
+          "b": "dfence_rail_bottom_east_02",
+          "gap_m": 0.06,
+          "approximate": false
+        },
+        {
+          "a": "dfence_kick_east_02",
+          "b": "dfence_kick_east_03",
+          "gap_m": 0.06,
+          "approximate": false
+        },
+        {
+          "a": "dfence_kick_east_02",
+          "b": "dfence_rail_bottom_east_01",
+          "gap_m": 0.06,
+          "approximate": false
+        },
+        {
+          "a": "dfence_kick_east_02",
+          "b": "dfence_rail_bottom_east_03",
+          "gap_m": 0.06,
+          "approximate": false
+        },
+        {
+          "a": "dfence_kick_east_03",
+          "b": "dfence_kick_east_04",
+          "gap_m": 0.06,
+          "approximate": false
+        },
+        {
+          "a": "dfence_kick_east_03",
+          "b": "dfence_rail_bottom_east_02",
+          "gap_m": 0.06,
+          "approximate": false
+        },
+        {
+          "a": "dfence_kick_east_03",
+          "b": "dfence_rail_bottom_east_04",
+          "gap_m": 0.06,
+          "approximate": false
+        },
+        {
+          "a": "dfence_kick_east_04",
+          "b": "dfence_kick_east_05",
+          "gap_m": 0.06,
+          "approximate": false
+        },
+        {
+          "a": "dfence_kick_east_04",
+          "b": "dfence_rail_bottom_east_03",
+          "gap_m": 0.06,
+          "approximate": false
+        },
+        {
+          "a": "dfence_kick_east_04",
+          "b": "dfence_rail_bottom_east_05",
+          "gap_m": 0.06,
+          "approximate": false
+        },
+        {
+          "a": "dfence_kick_east_05",
+          "b": "dfence_kick_east_06",
+          "gap_m": 0.06,
+          "approximate": false
+        },
+        {
+          "a": "dfence_kick_east_05",
+          "b": "dfence_rail_bottom_east_04",
+          "gap_m": 0.06,
+          "approximate": false
+        },
+        {
+          "a": "dfence_kick_east_05",
+          "b": "dfence_rail_bottom_east_06",
+          "gap_m": 0.06,
+          "approximate": false
+        },
+        {
+          "a": "dfence_kick_east_06",
+          "b": "dfence_kick_north_13",
+          "gap_m": 0.1315,
+          "approximate": false
+        },
+        {
+          "a": "dfence_kick_east_06",
+          "b": "dfence_post_north_13",
+          "gap_m": 0.07,
+          "approximate": false
+        },
+        {
+          "a": "dfence_kick_east_06",
+          "b": "dfence_rail_bottom_east_05",
+          "gap_m": 0.06,
+          "approximate": false
+        },
+        {
+          "a": "dfence_kick_east_06",
+          "b": "dfence_rail_bottom_north_13",
+          "gap_m": 0.1606,
+          "approximate": false
+        },
+        {
+          "a": "dfence_kick_north_00",
+          "b": "dfence_kick_north_01",
+          "gap_m": 0.06,
+          "approximate": false
+        },
+        {
+          "a": "dfence_kick_north_00",
+          "b": "dfence_rail_bottom_north_01",
+          "gap_m": 0.06,
+          "approximate": false
+        },
+        {
+          "a": "dfence_kick_north_01",
+          "b": "dfence_kick_north_02",
+          "gap_m": 0.06,
+          "approximate": false
+        },
+        {
+          "a": "dfence_kick_north_01",
+          "b": "dfence_rail_bottom_north_00",
+          "gap_m": 0.06,
+          "approximate": false
+        },
+        {
+          "a": "dfence_kick_north_01",
+          "b": "dfence_rail_bottom_north_02",
+          "gap_m": 0.06,
+          "approximate": false
+        },
+        {
+          "a": "dfence_kick_north_02",
+          "b": "dfence_kick_north_03",
+          "gap_m": 0.06,
+          "approximate": false
+        },
+        {
+          "a": "dfence_kick_north_02",
+          "b": "dfence_rail_bottom_north_01",
+          "gap_m": 0.06,
+          "approximate": false
+        },
+        {
+          "a": "dfence_kick_north_02",
+          "b": "dfence_rail_bottom_north_03",
+          "gap_m": 0.06,
+          "approximate": false
+        },
+        {
+          "a": "dfence_kick_north_03",
+          "b": "dfence_kick_north_04",
+          "gap_m": 0.06,
+          "approximate": false
+        },
+        {
+          "a": "dfence_kick_north_03",
+          "b": "dfence_rail_bottom_north_02",
+          "gap_m": 0.06,
+          "approximate": false
+        },
+        {
+          "a": "dfence_kick_north_03",
+          "b": "dfence_rail_bottom_north_04",
+          "gap_m": 0.06,
+          "approximate": false
+        },
+        {
+          "a": "dfence_kick_north_04",
+          "b": "dfence_kick_north_05",
+          "gap_m": 0.06,
+          "approximate": false
+        },
+        {
+          "a": "dfence_kick_north_04",
+          "b": "dfence_rail_bottom_north_03",
+          "gap_m": 0.06,
+          "approximate": false
+        },
+        {
+          "a": "dfence_kick_north_04",
+          "b": "dfence_rail_bottom_north_05",
+          "gap_m": 0.06,
+          "approximate": false
+        },
+        {
+          "a": "dfence_kick_north_05",
+          "b": "dfence_kick_north_06",
+          "gap_m": 0.06,
+          "approximate": false
+        },
+        {
+          "a": "dfence_kick_north_05",
+          "b": "dfence_rail_bottom_north_04",
+          "gap_m": 0.06,
+          "approximate": false
+        },
+        {
+          "a": "dfence_kick_north_05",
+          "b": "dfence_rail_bottom_north_06",
+          "gap_m": 0.06,
+          "approximate": false
+        },
+        {
+          "a": "dfence_kick_north_06",
+          "b": "dfence_kick_north_07",
+          "gap_m": 0.06,
+          "approximate": false
+        },
+        {
+          "a": "dfence_kick_north_06",
+          "b": "dfence_rail_bottom_north_05",
+          "gap_m": 0.06,
+          "approximate": false
+        },
+        {
+          "a": "dfence_kick_north_06",
+          "b": "dfence_rail_bottom_north_07",
+          "gap_m": 0.06,
+          "approximate": false
+        },
+        {
+          "a": "dfence_kick_north_07",
+          "b": "dfence_kick_north_08",
+          "gap_m": 0.06,
+          "approximate": false
+        },
+        {
+          "a": "dfence_kick_north_07",
+          "b": "dfence_rail_bottom_north_06",
+          "gap_m": 0.06,
+          "approximate": false
+        },
+        {
+          "a": "dfence_kick_north_07",
+          "b": "dfence_rail_bottom_north_08",
+          "gap_m": 0.06,
+          "approximate": false
+        },
+        {
+          "a": "dfence_kick_north_08",
+          "b": "dfence_kick_north_09",
+          "gap_m": 0.06,
+          "approximate": false
+        },
+        {
+          "a": "dfence_kick_north_08",
+          "b": "dfence_rail_bottom_north_07",
+          "gap_m": 0.06,
+          "approximate": false
+        },
+        {
+          "a": "dfence_kick_north_08",
+          "b": "dfence_rail_bottom_north_09",
+          "gap_m": 0.06,
+          "approximate": false
+        },
+        {
+          "a": "dfence_kick_north_09",
+          "b": "dfence_kick_north_10",
+          "gap_m": 0.06,
+          "approximate": false
+        },
+        {
+          "a": "dfence_kick_north_09",
+          "b": "dfence_rail_bottom_north_08",
+          "gap_m": 0.06,
+          "approximate": false
+        },
+        {
+          "a": "dfence_kick_north_09",
+          "b": "dfence_rail_bottom_north_10",
+          "gap_m": 0.06,
+          "approximate": false
+        },
+        {
+          "a": "dfence_kick_north_10",
+          "b": "dfence_kick_north_11",
+          "gap_m": 0.06,
+          "approximate": false
+        },
+        {
+          "a": "dfence_kick_north_10",
+          "b": "dfence_rail_bottom_north_09",
+          "gap_m": 0.06,
+          "approximate": false
+        },
+        {
+          "a": "dfence_kick_north_10",
+          "b": "dfence_rail_bottom_north_11",
+          "gap_m": 0.06,
+          "approximate": false
+        },
+        {
+          "a": "dfence_kick_north_11",
+          "b": "dfence_kick_north_12",
+          "gap_m": 0.06,
+          "approximate": false
+        },
+        {
+          "a": "dfence_kick_north_11",
+          "b": "dfence_rail_bottom_north_10",
+          "gap_m": 0.06,
+          "approximate": false
+        },
+        {
+          "a": "dfence_kick_north_11",
+          "b": "dfence_rail_bottom_north_12",
+          "gap_m": 0.06,
+          "approximate": false
+        },
+        {
+          "a": "dfence_kick_north_12",
+          "b": "dfence_kick_north_13",
+          "gap_m": 0.06,
+          "approximate": false
+        },
+        {
+          "a": "dfence_kick_north_12",
+          "b": "dfence_rail_bottom_north_11",
+          "gap_m": 0.06,
+          "approximate": false
+        },
+        {
+          "a": "dfence_kick_north_12",
+          "b": "dfence_rail_bottom_north_13",
+          "gap_m": 0.06,
+          "approximate": false
+        },
+        {
+          "a": "dfence_kick_north_13",
+          "b": "fence_east",
+          "gap_m": 0.08,
+          "approximate": false
+        },
+        {
+          "a": "dfence_kick_north_13",
+          "b": "dfence_kick_north_14",
+          "gap_m": 0.06,
+          "approximate": false
+        },
+        {
+          "a": "dfence_kick_north_13",
+          "b": "dfence_rail_bottom_east_06",
+          "gap_m": 0.1539,
+          "approximate": false
+        },
+        {
+          "a": "dfence_kick_north_13",
+          "b": "dfence_rail_bottom_north_12",
+          "gap_m": 0.06,
+          "approximate": false
+        },
+        {
+          "a": "dfence_kick_north_13",
+          "b": "dfence_rail_bottom_north_14",
+          "gap_m": 0.06,
+          "approximate": false
+        },
+        {
+          "a": "dfence_kick_north_14",
+          "b": "dfence_rail_bottom_north_13",
+          "gap_m": 0.06,
+          "approximate": false
+        },
+        {
+          "a": "dfence_kick_south_00",
+          "b": "dfence_kick_south_01",
+          "gap_m": 0.06,
+          "approximate": false
+        },
+        {
+          "a": "dfence_kick_south_00",
+          "b": "dfence_rail_bottom_south_01",
+          "gap_m": 0.06,
+          "approximate": false
+        },
+        {
+          "a": "dfence_kick_south_01",
+          "b": "dfence_kick_south_02",
+          "gap_m": 0.06,
+          "approximate": false
+        },
+        {
+          "a": "dfence_kick_south_01",
+          "b": "dfence_rail_bottom_south_00",
+          "gap_m": 0.06,
+          "approximate": false
+        },
+        {
+          "a": "dfence_kick_south_01",
+          "b": "dfence_rail_bottom_south_02",
+          "gap_m": 0.06,
+          "approximate": false
+        },
+        {
+          "a": "dfence_kick_south_02",
+          "b": "dfence_kick_south_03",
+          "gap_m": 0.06,
+          "approximate": false
+        },
+        {
+          "a": "dfence_kick_south_02",
+          "b": "dfence_rail_bottom_south_01",
+          "gap_m": 0.06,
+          "approximate": false
+        },
+        {
+          "a": "dfence_kick_south_02",
+          "b": "dfence_rail_bottom_south_03",
+          "gap_m": 0.06,
+          "approximate": false
+        },
+        {
+          "a": "dfence_kick_south_03",
+          "b": "dfence_kick_south_04",
+          "gap_m": 0.06,
+          "approximate": false
+        },
+        {
+          "a": "dfence_kick_south_03",
+          "b": "dfence_rail_bottom_south_02",
+          "gap_m": 0.06,
+          "approximate": false
+        },
+        {
+          "a": "dfence_kick_south_03",
+          "b": "dfence_rail_bottom_south_04",
+          "gap_m": 0.06,
+          "approximate": false
+        },
+        {
+          "a": "dfence_kick_south_04",
+          "b": "dfence_kick_south_05",
+          "gap_m": 0.06,
+          "approximate": false
+        },
+        {
+          "a": "dfence_kick_south_04",
+          "b": "dfence_rail_bottom_south_03",
+          "gap_m": 0.06,
+          "approximate": false
+        },
+        {
+          "a": "dfence_kick_south_04",
+          "b": "dfence_rail_bottom_south_05",
+          "gap_m": 0.06,
+          "approximate": false
+        },
+        {
+          "a": "dfence_kick_south_05",
+          "b": "dfence_kick_south_06",
+          "gap_m": 0.06,
+          "approximate": false
+        },
+        {
+          "a": "dfence_kick_south_05",
+          "b": "dfence_rail_bottom_south_04",
+          "gap_m": 0.06,
+          "approximate": false
+        },
+        {
+          "a": "dfence_kick_south_05",
+          "b": "dfence_rail_bottom_south_06",
+          "gap_m": 0.06,
+          "approximate": false
+        },
+        {
+          "a": "dfence_kick_south_06",
+          "b": "dfence_kick_south_07",
+          "gap_m": 0.06,
+          "approximate": false
+        },
+        {
+          "a": "dfence_kick_south_06",
+          "b": "dfence_rail_bottom_south_05",
+          "gap_m": 0.06,
+          "approximate": false
+        },
+        {
+          "a": "dfence_kick_south_06",
+          "b": "dfence_rail_bottom_south_07",
+          "gap_m": 0.06,
+          "approximate": false
+        },
+        {
+          "a": "dfence_kick_south_07",
+          "b": "dfence_kick_south_08",
+          "gap_m": 0.06,
+          "approximate": false
+        },
+        {
+          "a": "dfence_kick_south_07",
+          "b": "dfence_rail_bottom_south_06",
+          "gap_m": 0.06,
+          "approximate": false
+        },
+        {
+          "a": "dfence_kick_south_07",
+          "b": "dfence_rail_bottom_south_08",
+          "gap_m": 0.06,
+          "approximate": false
+        },
+        {
+          "a": "dfence_kick_south_08",
+          "b": "dfence_kick_south_09",
+          "gap_m": 0.06,
+          "approximate": false
+        },
+        {
+          "a": "dfence_kick_south_08",
+          "b": "dfence_rail_bottom_south_07",
+          "gap_m": 0.06,
+          "approximate": false
+        },
+        {
+          "a": "dfence_kick_south_08",
+          "b": "dfence_rail_bottom_south_09",
+          "gap_m": 0.06,
+          "approximate": false
+        },
+        {
+          "a": "dfence_kick_south_09",
+          "b": "dfence_kick_south_10",
+          "gap_m": 0.06,
+          "approximate": false
+        },
+        {
+          "a": "dfence_kick_south_09",
+          "b": "dfence_rail_bottom_south_08",
+          "gap_m": 0.06,
+          "approximate": false
+        },
+        {
+          "a": "dfence_kick_south_09",
+          "b": "dfence_rail_bottom_south_10",
+          "gap_m": 0.06,
+          "approximate": false
+        },
+        {
+          "a": "dfence_kick_south_10",
+          "b": "dfence_kick_south_11",
+          "gap_m": 0.06,
+          "approximate": false
+        },
+        {
+          "a": "dfence_kick_south_10",
+          "b": "dfence_rail_bottom_south_09",
+          "gap_m": 0.06,
+          "approximate": false
+        },
+        {
+          "a": "dfence_kick_south_10",
+          "b": "dfence_rail_bottom_south_11",
+          "gap_m": 0.06,
+          "approximate": false
+        },
+        {
+          "a": "dfence_kick_south_11",
+          "b": "dfence_kick_south_12",
+          "gap_m": 0.06,
+          "approximate": false
+        },
+        {
+          "a": "dfence_kick_south_11",
+          "b": "dfence_rail_bottom_south_10",
+          "gap_m": 0.06,
+          "approximate": false
+        },
+        {
+          "a": "dfence_kick_south_11",
+          "b": "dfence_rail_bottom_south_12",
+          "gap_m": 0.06,
+          "approximate": false
+        },
+        {
+          "a": "dfence_kick_south_12",
+          "b": "dfence_kick_south_13",
+          "gap_m": 0.06,
+          "approximate": false
+        },
+        {
+          "a": "dfence_kick_south_12",
+          "b": "dfence_rail_bottom_south_11",
+          "gap_m": 0.06,
+          "approximate": false
+        },
+        {
+          "a": "dfence_kick_south_12",
+          "b": "dfence_rail_bottom_south_13",
+          "gap_m": 0.06,
+          "approximate": false
+        },
+        {
+          "a": "dfence_kick_south_13",
+          "b": "dfence_rail_bottom_south_12",
+          "gap_m": 0.06,
+          "approximate": false
+        },
+        {
+          "a": "dfence_kick_west_00",
+          "b": "dfence_kick_west_01",
+          "gap_m": 0.06,
+          "approximate": false
+        },
+        {
+          "a": "dfence_kick_west_00",
+          "b": "dfence_rail_bottom_west_01",
+          "gap_m": 0.06,
+          "approximate": false
+        },
+        {
+          "a": "dfence_kick_west_01",
+          "b": "dfence_kick_west_02",
+          "gap_m": 0.06,
+          "approximate": false
+        },
+        {
+          "a": "dfence_kick_west_01",
+          "b": "dfence_rail_bottom_west_00",
+          "gap_m": 0.06,
+          "approximate": false
+        },
+        {
+          "a": "dfence_kick_west_01",
+          "b": "dfence_rail_bottom_west_02",
+          "gap_m": 0.06,
+          "approximate": false
+        },
+        {
+          "a": "dfence_kick_west_02",
+          "b": "dfence_kick_west_03",
+          "gap_m": 0.06,
+          "approximate": false
+        },
+        {
+          "a": "dfence_kick_west_02",
+          "b": "dfence_rail_bottom_west_01",
+          "gap_m": 0.06,
+          "approximate": false
+        },
+        {
+          "a": "dfence_kick_west_02",
+          "b": "dfence_rail_bottom_west_03",
+          "gap_m": 0.06,
+          "approximate": false
+        },
+        {
+          "a": "dfence_kick_west_03",
+          "b": "dfence_kick_west_04",
+          "gap_m": 0.06,
+          "approximate": false
+        },
+        {
+          "a": "dfence_kick_west_03",
+          "b": "dfence_rail_bottom_west_02",
+          "gap_m": 0.06,
+          "approximate": false
+        },
+        {
+          "a": "dfence_kick_west_03",
+          "b": "dfence_rail_bottom_west_04",
+          "gap_m": 0.06,
+          "approximate": false
+        },
+        {
+          "a": "dfence_kick_west_04",
+          "b": "dfence_kick_west_05",
+          "gap_m": 0.06,
+          "approximate": false
+        },
+        {
+          "a": "dfence_kick_west_04",
+          "b": "dfence_rail_bottom_west_03",
+          "gap_m": 0.06,
+          "approximate": false
+        },
+        {
+          "a": "dfence_kick_west_04",
+          "b": "dfence_rail_bottom_west_05",
+          "gap_m": 0.06,
+          "approximate": false
+        },
+        {
+          "a": "dfence_kick_west_05",
+          "b": "dfence_kick_west_06",
+          "gap_m": 0.06,
+          "approximate": false
+        },
+        {
+          "a": "dfence_kick_west_05",
+          "b": "dfence_rail_bottom_west_04",
+          "gap_m": 0.06,
+          "approximate": false
+        },
+        {
+          "a": "dfence_kick_west_05",
+          "b": "dfence_rail_bottom_west_06",
+          "gap_m": 0.06,
+          "approximate": false
+        },
+        {
+          "a": "dfence_kick_west_06",
+          "b": "dfence_rail_bottom_west_05",
+          "gap_m": 0.06,
+          "approximate": false
+        },
+        {
+          "a": "dfence_post_east_00",
+          "b": "lightstrip_east_blue",
+          "gap_m": 0.03,
+          "approximate": false
+        },
+        {
+          "a": "dfence_post_east_01",
+          "b": "lightstrip_east_blue",
+          "gap_m": 0.03,
+          "approximate": false
+        },
+        {
+          "a": "dfence_post_east_02",
+          "b": "lightstrip_east_blue",
+          "gap_m": 0.03,
+          "approximate": false
+        },
+        {
+          "a": "dfence_post_east_02",
+          "b": "base_blue_armor_x_pos",
+          "gap_m": 0.256,
+          "approximate": false
+        },
+        {
+          "a": "dfence_post_east_03",
+          "b": "lightstrip_east_blue",
+          "gap_m": 0.03,
+          "approximate": false
+        },
+        {
+          "a": "dfence_post_east_04",
+          "b": "lightstrip_east_blue",
+          "gap_m": 0.03,
+          "approximate": false
+        },
+        {
+          "a": "dfence_post_east_05",
+          "b": "lightstrip_east_blue",
+          "gap_m": 0.03,
+          "approximate": false
+        },
+        {
+          "a": "dfence_post_north_00",
+          "b": "lightstrip_north_red",
+          "gap_m": 0.03,
+          "approximate": false
+        },
+        {
+          "a": "dfence_post_north_01",
+          "b": "lightstrip_north_red",
+          "gap_m": 0.03,
+          "approximate": false
+        },
+        {
+          "a": "dfence_post_north_02",
+          "b": "lightstrip_north_red",
+          "gap_m": 0.03,
+          "approximate": false
+        },
+        {
+          "a": "dfence_post_north_03",
+          "b": "lightstrip_north_red",
+          "gap_m": 0.03,
+          "approximate": false
+        },
+        {
+          "a": "dfence_post_north_04",
+          "b": "lightstrip_north_red",
+          "gap_m": 0.03,
+          "approximate": false
+        },
+        {
+          "a": "dfence_post_north_06",
+          "b": "lightstrip_north_red",
+          "gap_m": 0.03,
+          "approximate": false
+        },
+        {
+          "a": "dfence_post_north_06",
+          "b": "lightstrip_north_blue",
+          "gap_m": 0.0361,
+          "approximate": false
+        },
+        {
+          "a": "dfence_post_north_08",
+          "b": "lightstrip_north_blue",
+          "gap_m": 0.03,
+          "approximate": false
+        },
+        {
+          "a": "dfence_post_north_09",
+          "b": "lightstrip_north_blue",
+          "gap_m": 0.03,
+          "approximate": false
+        },
+        {
+          "a": "dfence_post_north_10",
+          "b": "lightstrip_north_blue",
+          "gap_m": 0.03,
+          "approximate": false
+        },
+        {
+          "a": "dfence_post_north_11",
+          "b": "lightstrip_north_blue",
+          "gap_m": 0.03,
+          "approximate": false
+        },
+        {
+          "a": "dfence_post_north_12",
+          "b": "lightstrip_north_blue",
+          "gap_m": 0.03,
+          "approximate": false
+        },
+        {
+          "a": "dfence_post_north_13",
+          "b": "fence_east",
+          "gap_m": 0.0632,
+          "approximate": false
+        },
+        {
+          "a": "dfence_post_north_13",
+          "b": "lightstrip_east_blue",
+          "gap_m": 0.02,
+          "approximate": false
+        },
+        {
+          "a": "dfence_post_north_13",
+          "b": "lightstrip_north_blue",
+          "gap_m": 0.03,
+          "approximate": false
+        },
+        {
+          "a": "dfence_post_north_13",
+          "b": "dfence_rail_bottom_east_06",
+          "gap_m": 0.07,
+          "approximate": false
+        },
+        {
+          "a": "dfence_post_north_13",
+          "b": "dfence_rail_top_east_06",
+          "gap_m": 0.07,
+          "approximate": false
+        },
+        {
+          "a": "dfence_post_south_00",
+          "b": "lightstrip_south_red",
+          "gap_m": 0.03,
+          "approximate": false
+        },
+        {
+          "a": "dfence_post_south_01",
+          "b": "lightstrip_south_red",
+          "gap_m": 0.03,
+          "approximate": false
+        },
+        {
+          "a": "dfence_post_south_02",
+          "b": "lightstrip_south_red",
+          "gap_m": 0.03,
+          "approximate": false
+        },
+        {
+          "a": "dfence_post_south_03",
+          "b": "lightstrip_south_red",
+          "gap_m": 0.03,
+          "approximate": false
+        },
+        {
+          "a": "dfence_post_south_04",
+          "b": "lightstrip_south_red",
+          "gap_m": 0.03,
+          "approximate": false
+        },
+        {
+          "a": "dfence_post_south_06",
+          "b": "lightstrip_south_red",
+          "gap_m": 0.03,
+          "approximate": false
+        },
+        {
+          "a": "dfence_post_south_06",
+          "b": "lightstrip_south_blue",
+          "gap_m": 0.0361,
+          "approximate": false
+        },
+        {
+          "a": "dfence_post_south_08",
+          "b": "lightstrip_south_blue",
+          "gap_m": 0.03,
+          "approximate": false
+        },
+        {
+          "a": "dfence_post_south_09",
+          "b": "lightstrip_south_blue",
+          "gap_m": 0.03,
+          "approximate": false
+        },
+        {
+          "a": "dfence_post_south_10",
+          "b": "lightstrip_south_blue",
+          "gap_m": 0.03,
+          "approximate": false
+        },
+        {
+          "a": "dfence_post_south_11",
+          "b": "lightstrip_south_blue",
+          "gap_m": 0.03,
+          "approximate": false
+        },
+        {
+          "a": "dfence_post_south_12",
+          "b": "lightstrip_south_blue",
+          "gap_m": 0.03,
+          "approximate": false
+        },
+        {
+          "a": "dfence_post_west_00",
+          "b": "lightstrip_west_red",
+          "gap_m": 0.03,
+          "approximate": false
+        },
+        {
+          "a": "dfence_post_west_01",
+          "b": "lightstrip_west_red",
+          "gap_m": 0.03,
+          "approximate": false
+        },
+        {
+          "a": "dfence_post_west_02",
+          "b": "lightstrip_west_red",
+          "gap_m": 0.03,
+          "approximate": false
+        },
+        {
+          "a": "dfence_post_west_03",
+          "b": "lightstrip_west_red",
+          "gap_m": 0.03,
+          "approximate": false
+        },
+        {
+          "a": "dfence_post_west_03",
+          "b": "base_red_armor_x_neg",
+          "gap_m": 0.256,
+          "approximate": false
+        },
+        {
+          "a": "dfence_post_west_04",
+          "b": "lightstrip_west_red",
+          "gap_m": 0.03,
+          "approximate": false
+        },
+        {
+          "a": "dfence_post_west_05",
+          "b": "lightstrip_west_red",
+          "gap_m": 0.03,
+          "approximate": false
+        },
+        {
+          "a": "dfence_rail_bottom_east_00",
+          "b": "dfence_rail_bottom_east_01",
+          "gap_m": 0.06,
+          "approximate": false
+        },
+        {
+          "a": "dfence_rail_bottom_east_01",
+          "b": "dfence_rail_bottom_east_02",
+          "gap_m": 0.06,
+          "approximate": false
+        },
+        {
+          "a": "dfence_rail_bottom_east_02",
+          "b": "dfence_rail_bottom_east_03",
+          "gap_m": 0.06,
+          "approximate": false
+        },
+        {
+          "a": "dfence_rail_bottom_east_03",
+          "b": "dfence_rail_bottom_east_04",
+          "gap_m": 0.06,
+          "approximate": false
+        },
+        {
+          "a": "dfence_rail_bottom_east_04",
+          "b": "dfence_rail_bottom_east_05",
+          "gap_m": 0.06,
+          "approximate": false
+        },
+        {
+          "a": "dfence_rail_bottom_east_05",
+          "b": "dfence_rail_bottom_east_06",
+          "gap_m": 0.06,
+          "approximate": false
+        },
+        {
+          "a": "dfence_rail_bottom_east_06",
+          "b": "dfence_rail_bottom_north_13",
+          "gap_m": 0.1393,
+          "approximate": false
+        },
+        {
+          "a": "dfence_rail_bottom_north_00",
+          "b": "dfence_rail_bottom_north_01",
+          "gap_m": 0.06,
+          "approximate": false
+        },
+        {
+          "a": "dfence_rail_bottom_north_01",
+          "b": "dfence_rail_bottom_north_02",
+          "gap_m": 0.06,
+          "approximate": false
+        },
+        {
+          "a": "dfence_rail_bottom_north_02",
+          "b": "dfence_rail_bottom_north_03",
+          "gap_m": 0.06,
+          "approximate": false
+        },
+        {
+          "a": "dfence_rail_bottom_north_03",
+          "b": "dfence_rail_bottom_north_04",
+          "gap_m": 0.06,
+          "approximate": false
+        },
+        {
+          "a": "dfence_rail_bottom_north_04",
+          "b": "dfence_rail_bottom_north_05",
+          "gap_m": 0.06,
+          "approximate": false
+        },
+        {
+          "a": "dfence_rail_bottom_north_05",
+          "b": "dfence_rail_bottom_north_06",
+          "gap_m": 0.06,
+          "approximate": false
+        },
+        {
+          "a": "dfence_rail_bottom_north_06",
+          "b": "dfence_rail_bottom_north_07",
+          "gap_m": 0.06,
+          "approximate": false
+        },
+        {
+          "a": "dfence_rail_bottom_north_07",
+          "b": "dfence_rail_bottom_north_08",
+          "gap_m": 0.06,
+          "approximate": false
+        },
+        {
+          "a": "dfence_rail_bottom_north_08",
+          "b": "dfence_rail_bottom_north_09",
+          "gap_m": 0.06,
+          "approximate": false
+        },
+        {
+          "a": "dfence_rail_bottom_north_09",
+          "b": "dfence_rail_bottom_north_10",
+          "gap_m": 0.06,
+          "approximate": false
+        },
+        {
+          "a": "dfence_rail_bottom_north_10",
+          "b": "dfence_rail_bottom_north_11",
+          "gap_m": 0.06,
+          "approximate": false
+        },
+        {
+          "a": "dfence_rail_bottom_north_11",
+          "b": "dfence_rail_bottom_north_12",
+          "gap_m": 0.06,
+          "approximate": false
+        },
+        {
+          "a": "dfence_rail_bottom_north_12",
+          "b": "dfence_rail_bottom_north_13",
+          "gap_m": 0.06,
+          "approximate": false
+        },
+        {
+          "a": "dfence_rail_bottom_north_13",
+          "b": "fence_east",
+          "gap_m": 0.08,
+          "approximate": false
+        },
+        {
+          "a": "dfence_rail_bottom_north_13",
+          "b": "dfence_rail_bottom_north_14",
+          "gap_m": 0.06,
+          "approximate": false
+        },
+        {
+          "a": "dfence_rail_bottom_south_00",
+          "b": "dfence_rail_bottom_south_01",
+          "gap_m": 0.06,
+          "approximate": false
+        },
+        {
+          "a": "dfence_rail_bottom_south_01",
+          "b": "dfence_rail_bottom_south_02",
+          "gap_m": 0.06,
+          "approximate": false
+        },
+        {
+          "a": "dfence_rail_bottom_south_02",
+          "b": "dfence_rail_bottom_south_03",
+          "gap_m": 0.06,
+          "approximate": false
+        },
+        {
+          "a": "dfence_rail_bottom_south_03",
+          "b": "dfence_rail_bottom_south_04",
+          "gap_m": 0.06,
+          "approximate": false
+        },
+        {
+          "a": "dfence_rail_bottom_south_04",
+          "b": "dfence_rail_bottom_south_05",
+          "gap_m": 0.06,
+          "approximate": false
+        },
+        {
+          "a": "dfence_rail_bottom_south_05",
+          "b": "dfence_rail_bottom_south_06",
+          "gap_m": 0.06,
+          "approximate": false
+        },
+        {
+          "a": "dfence_rail_bottom_south_06",
+          "b": "dfence_rail_bottom_south_07",
+          "gap_m": 0.06,
+          "approximate": false
+        },
+        {
+          "a": "dfence_rail_bottom_south_07",
+          "b": "dfence_rail_bottom_south_08",
+          "gap_m": 0.06,
+          "approximate": false
+        },
+        {
+          "a": "dfence_rail_bottom_south_08",
+          "b": "dfence_rail_bottom_south_09",
+          "gap_m": 0.06,
+          "approximate": false
+        },
+        {
+          "a": "dfence_rail_bottom_south_09",
+          "b": "dfence_rail_bottom_south_10",
+          "gap_m": 0.06,
+          "approximate": false
+        },
+        {
+          "a": "dfence_rail_bottom_south_10",
+          "b": "dfence_rail_bottom_south_11",
+          "gap_m": 0.06,
+          "approximate": false
+        },
+        {
+          "a": "dfence_rail_bottom_south_11",
+          "b": "dfence_rail_bottom_south_12",
+          "gap_m": 0.06,
+          "approximate": false
+        },
+        {
+          "a": "dfence_rail_bottom_south_12",
+          "b": "dfence_rail_bottom_south_13",
+          "gap_m": 0.06,
+          "approximate": false
+        },
+        {
+          "a": "dfence_rail_bottom_west_00",
+          "b": "dfence_rail_bottom_west_01",
+          "gap_m": 0.06,
+          "approximate": false
+        },
+        {
+          "a": "dfence_rail_bottom_west_01",
+          "b": "dfence_rail_bottom_west_02",
+          "gap_m": 0.06,
+          "approximate": false
+        },
+        {
+          "a": "dfence_rail_bottom_west_02",
+          "b": "dfence_rail_bottom_west_03",
+          "gap_m": 0.06,
+          "approximate": false
+        },
+        {
+          "a": "dfence_rail_bottom_west_03",
+          "b": "dfence_rail_bottom_west_04",
+          "gap_m": 0.06,
+          "approximate": false
+        },
+        {
+          "a": "dfence_rail_bottom_west_04",
+          "b": "dfence_rail_bottom_west_05",
+          "gap_m": 0.06,
+          "approximate": false
+        },
+        {
+          "a": "dfence_rail_bottom_west_05",
+          "b": "dfence_rail_bottom_west_06",
+          "gap_m": 0.06,
+          "approximate": false
+        },
+        {
+          "a": "dfence_rail_top_north_13",
+          "b": "fence_east",
+          "gap_m": 0.08,
+          "approximate": false
+        }
+      ],
+      "warn_pairs": [
+        {
+          "a": "dfence_bracket_east_00",
+          "b": "lightstrip_east_blue",
+          "gap_m": 0.1044,
+          "approximate": false
+        },
+        {
+          "a": "dfence_bracket_east_00",
+          "b": "dfence_rail_top_east_00",
+          "gap_m": 0.02,
+          "approximate": false
+        },
+        {
+          "a": "dfence_bracket_east_01",
+          "b": "lightstrip_east_blue",
+          "gap_m": 0.1044,
+          "approximate": false
+        },
+        {
+          "a": "dfence_bracket_east_01",
+          "b": "dfence_rail_top_east_01",
+          "gap_m": 0.02,
+          "approximate": false
+        },
+        {
+          "a": "dfence_bracket_east_02",
+          "b": "lightstrip_east_blue",
+          "gap_m": 0.1044,
+          "approximate": false
+        },
+        {
+          "a": "dfence_bracket_east_02",
+          "b": "dfence_rail_top_east_02",
+          "gap_m": 0.02,
+          "approximate": false
+        },
+        {
+          "a": "dfence_bracket_east_03",
+          "b": "lightstrip_east_blue",
+          "gap_m": 0.1044,
+          "approximate": false
+        },
+        {
+          "a": "dfence_bracket_east_03",
+          "b": "dfence_rail_top_east_03",
+          "gap_m": 0.02,
+          "approximate": false
+        },
+        {
+          "a": "dfence_bracket_east_04",
+          "b": "lightstrip_east_blue",
+          "gap_m": 0.1044,
+          "approximate": false
+        },
+        {
+          "a": "dfence_bracket_east_04",
+          "b": "dfence_rail_top_east_04",
+          "gap_m": 0.02,
+          "approximate": false
+        },
+        {
+          "a": "dfence_bracket_east_05",
+          "b": "lightstrip_east_blue",
+          "gap_m": 0.1044,
+          "approximate": false
+        },
+        {
+          "a": "dfence_bracket_east_05",
+          "b": "dfence_rail_top_east_05",
+          "gap_m": 0.02,
+          "approximate": false
+        },
+        {
+          "a": "dfence_bracket_east_06",
+          "b": "lightstrip_east_blue",
+          "gap_m": 0.1044,
+          "approximate": false
+        },
+        {
+          "a": "dfence_bracket_east_06",
+          "b": "dfence_rail_top_east_06",
+          "gap_m": 0.02,
+          "approximate": false
+        },
+        {
+          "a": "dfence_bracket_north_00",
+          "b": "lightstrip_north_red",
+          "gap_m": 0.1044,
+          "approximate": false
+        },
+        {
+          "a": "dfence_bracket_north_00",
+          "b": "dfence_rail_top_north_00",
+          "gap_m": 0.02,
+          "approximate": false
+        },
+        {
+          "a": "dfence_bracket_north_00",
+          "b": "dfence_rail_top_north_01",
+          "gap_m": 0.0403,
+          "approximate": false
+        },
+        {
+          "a": "dfence_bracket_north_01",
+          "b": "lightstrip_north_red",
+          "gap_m": 0.1044,
+          "approximate": false
+        },
+        {
+          "a": "dfence_bracket_north_01",
+          "b": "dfence_rail_top_north_01",
+          "gap_m": 0.02,
+          "approximate": false
+        },
+        {
+          "a": "dfence_bracket_north_02",
+          "b": "lightstrip_north_red",
+          "gap_m": 0.1044,
+          "approximate": false
+        },
+        {
+          "a": "dfence_bracket_north_02",
+          "b": "dfence_rail_top_north_02",
+          "gap_m": 0.02,
+          "approximate": false
+        },
+        {
+          "a": "dfence_bracket_north_03",
+          "b": "lightstrip_north_red",
+          "gap_m": 0.1044,
+          "approximate": false
+        },
+        {
+          "a": "dfence_bracket_north_03",
+          "b": "dfence_rail_top_north_03",
+          "gap_m": 0.02,
+          "approximate": false
+        },
+        {
+          "a": "dfence_bracket_north_04",
+          "b": "lightstrip_north_red",
+          "gap_m": 0.1044,
+          "approximate": false
+        },
+        {
+          "a": "dfence_bracket_north_04",
+          "b": "dfence_rail_top_north_04",
+          "gap_m": 0.02,
+          "approximate": false
+        },
+        {
+          "a": "dfence_bracket_north_05",
+          "b": "lightstrip_north_red",
+          "gap_m": 0.1044,
+          "approximate": false
+        },
+        {
+          "a": "dfence_bracket_north_05",
+          "b": "dfence_rail_top_north_05",
+          "gap_m": 0.02,
+          "approximate": false
+        },
+        {
+          "a": "dfence_bracket_north_06",
+          "b": "lightstrip_north_red",
+          "gap_m": 0.1044,
+          "approximate": false
+        },
+        {
+          "a": "dfence_bracket_north_06",
+          "b": "dfence_rail_top_north_06",
+          "gap_m": 0.02,
+          "approximate": false
+        },
+        {
+          "a": "dfence_bracket_north_07",
+          "b": "lightstrip_north_blue",
+          "gap_m": 0.1044,
+          "approximate": false
+        },
+        {
+          "a": "dfence_bracket_north_07",
+          "b": "dfence_rail_top_north_07",
+          "gap_m": 0.02,
+          "approximate": false
+        },
+        {
+          "a": "dfence_bracket_north_08",
+          "b": "lightstrip_north_blue",
+          "gap_m": 0.1044,
+          "approximate": false
+        },
+        {
+          "a": "dfence_bracket_north_08",
+          "b": "dfence_rail_top_north_08",
+          "gap_m": 0.02,
+          "approximate": false
+        },
+        {
+          "a": "dfence_bracket_north_09",
+          "b": "lightstrip_north_blue",
+          "gap_m": 0.1044,
+          "approximate": false
+        },
+        {
+          "a": "dfence_bracket_north_09",
+          "b": "dfence_rail_top_north_09",
+          "gap_m": 0.02,
+          "approximate": false
+        },
+        {
+          "a": "dfence_bracket_north_10",
+          "b": "lightstrip_north_blue",
+          "gap_m": 0.1044,
+          "approximate": false
+        },
+        {
+          "a": "dfence_bracket_north_10",
+          "b": "dfence_rail_top_north_10",
+          "gap_m": 0.02,
+          "approximate": false
+        },
+        {
+          "a": "dfence_bracket_north_11",
+          "b": "lightstrip_north_blue",
+          "gap_m": 0.1044,
+          "approximate": false
+        },
+        {
+          "a": "dfence_bracket_north_11",
+          "b": "dfence_rail_top_north_11",
+          "gap_m": 0.02,
+          "approximate": false
+        },
+        {
+          "a": "dfence_bracket_north_12",
+          "b": "lightstrip_north_blue",
+          "gap_m": 0.1044,
+          "approximate": false
+        },
+        {
+          "a": "dfence_bracket_north_12",
+          "b": "dfence_rail_top_north_12",
+          "gap_m": 0.02,
+          "approximate": false
+        },
+        {
+          "a": "dfence_bracket_north_13",
+          "b": "lightstrip_north_blue",
+          "gap_m": 0.1044,
+          "approximate": false
+        },
+        {
+          "a": "dfence_bracket_north_13",
+          "b": "dfence_rail_top_north_13",
+          "gap_m": 0.02,
+          "approximate": false
+        },
+        {
+          "a": "dfence_bracket_north_14",
+          "b": "lightstrip_east_blue",
+          "gap_m": 0.1,
+          "approximate": false
+        },
+        {
+          "a": "dfence_bracket_north_14",
+          "b": "lightstrip_north_blue",
+          "gap_m": 0.1044,
+          "approximate": false
+        },
+        {
+          "a": "dfence_bracket_north_14",
+          "b": "dfence_rail_top_east_06",
+          "gap_m": 0.0541,
+          "approximate": false
+        },
+        {
+          "a": "dfence_bracket_north_14",
+          "b": "dfence_rail_top_north_13",
+          "gap_m": 0.068,
+          "approximate": false
+        },
+        {
+          "a": "dfence_bracket_north_14",
+          "b": "dfence_rail_top_north_14",
+          "gap_m": 0.02,
+          "approximate": false
+        },
+        {
+          "a": "dfence_bracket_south_00",
+          "b": "lightstrip_south_red",
+          "gap_m": 0.1044,
+          "approximate": false
+        },
+        {
+          "a": "dfence_bracket_south_00",
+          "b": "dfence_rail_top_south_00",
+          "gap_m": 0.02,
+          "approximate": false
+        },
+        {
+          "a": "dfence_bracket_south_01",
+          "b": "lightstrip_south_red",
+          "gap_m": 0.1044,
+          "approximate": false
+        },
+        {
+          "a": "dfence_bracket_south_01",
+          "b": "dfence_rail_top_south_01",
+          "gap_m": 0.02,
+          "approximate": false
+        },
+        {
+          "a": "dfence_bracket_south_02",
+          "b": "lightstrip_south_red",
+          "gap_m": 0.1044,
+          "approximate": false
+        },
+        {
+          "a": "dfence_bracket_south_02",
+          "b": "dfence_rail_top_south_02",
+          "gap_m": 0.02,
+          "approximate": false
+        },
+        {
+          "a": "dfence_bracket_south_03",
+          "b": "lightstrip_south_red",
+          "gap_m": 0.1044,
+          "approximate": false
+        },
+        {
+          "a": "dfence_bracket_south_03",
+          "b": "dfence_rail_top_south_03",
+          "gap_m": 0.02,
+          "approximate": false
+        },
+        {
+          "a": "dfence_bracket_south_04",
+          "b": "lightstrip_south_red",
+          "gap_m": 0.1044,
+          "approximate": false
+        },
+        {
+          "a": "dfence_bracket_south_04",
+          "b": "dfence_rail_top_south_04",
+          "gap_m": 0.02,
+          "approximate": false
+        },
+        {
+          "a": "dfence_bracket_south_05",
+          "b": "lightstrip_south_red",
+          "gap_m": 0.1044,
+          "approximate": false
+        },
+        {
+          "a": "dfence_bracket_south_05",
+          "b": "dfence_rail_top_south_05",
+          "gap_m": 0.02,
+          "approximate": false
+        },
+        {
+          "a": "dfence_bracket_south_06",
+          "b": "lightstrip_south_red",
+          "gap_m": 0.1044,
+          "approximate": false
+        },
+        {
+          "a": "dfence_bracket_south_06",
+          "b": "dfence_rail_top_south_06",
+          "gap_m": 0.02,
+          "approximate": false
+        },
+        {
+          "a": "dfence_bracket_south_07",
+          "b": "lightstrip_south_blue",
+          "gap_m": 0.1044,
+          "approximate": false
+        },
+        {
+          "a": "dfence_bracket_south_07",
+          "b": "dfence_rail_top_south_07",
+          "gap_m": 0.02,
+          "approximate": false
+        },
+        {
+          "a": "dfence_bracket_south_08",
+          "b": "lightstrip_south_blue",
+          "gap_m": 0.1044,
+          "approximate": false
+        },
+        {
+          "a": "dfence_bracket_south_08",
+          "b": "dfence_rail_top_south_08",
+          "gap_m": 0.02,
+          "approximate": false
+        },
+        {
+          "a": "dfence_bracket_south_09",
+          "b": "lightstrip_south_blue",
+          "gap_m": 0.1044,
+          "approximate": false
+        },
+        {
+          "a": "dfence_bracket_south_09",
+          "b": "dfence_rail_top_south_09",
+          "gap_m": 0.02,
+          "approximate": false
+        },
+        {
+          "a": "dfence_bracket_south_10",
+          "b": "lightstrip_south_blue",
+          "gap_m": 0.1044,
+          "approximate": false
+        },
+        {
+          "a": "dfence_bracket_south_10",
+          "b": "dfence_rail_top_south_10",
+          "gap_m": 0.02,
+          "approximate": false
+        },
+        {
+          "a": "dfence_bracket_south_11",
+          "b": "lightstrip_south_blue",
+          "gap_m": 0.1044,
+          "approximate": false
+        },
+        {
+          "a": "dfence_bracket_south_11",
+          "b": "dfence_rail_top_south_11",
+          "gap_m": 0.02,
+          "approximate": false
+        },
+        {
+          "a": "dfence_bracket_south_12",
+          "b": "lightstrip_south_blue",
+          "gap_m": 0.1044,
+          "approximate": false
+        },
+        {
+          "a": "dfence_bracket_south_12",
+          "b": "dfence_rail_top_south_12",
+          "gap_m": 0.02,
+          "approximate": false
+        },
+        {
+          "a": "dfence_bracket_south_13",
+          "b": "lightstrip_south_blue",
+          "gap_m": 0.1044,
+          "approximate": false
+        },
+        {
+          "a": "dfence_bracket_south_13",
+          "b": "dfence_rail_top_south_12",
+          "gap_m": 0.0873,
+          "approximate": false
+        },
+        {
+          "a": "dfence_bracket_south_13",
+          "b": "dfence_rail_top_south_13",
+          "gap_m": 0.02,
+          "approximate": false
+        },
+        {
+          "a": "dfence_bracket_west_00",
+          "b": "lightstrip_west_red",
+          "gap_m": 0.1044,
+          "approximate": false
+        },
+        {
+          "a": "dfence_bracket_west_00",
+          "b": "dfence_rail_top_west_00",
+          "gap_m": 0.02,
+          "approximate": false
+        },
+        {
+          "a": "dfence_bracket_west_01",
+          "b": "lightstrip_west_red",
+          "gap_m": 0.1044,
+          "approximate": false
+        },
+        {
+          "a": "dfence_bracket_west_01",
+          "b": "dfence_rail_top_west_01",
+          "gap_m": 0.02,
+          "approximate": false
+        },
+        {
+          "a": "dfence_bracket_west_02",
+          "b": "lightstrip_west_red",
+          "gap_m": 0.1044,
+          "approximate": false
+        },
+        {
+          "a": "dfence_bracket_west_02",
+          "b": "dfence_rail_top_west_02",
+          "gap_m": 0.02,
+          "approximate": false
+        },
+        {
+          "a": "dfence_bracket_west_03",
+          "b": "lightstrip_west_red",
+          "gap_m": 0.1044,
+          "approximate": false
+        },
+        {
+          "a": "dfence_bracket_west_03",
+          "b": "dfence_rail_top_west_03",
+          "gap_m": 0.02,
+          "approximate": false
+        },
+        {
+          "a": "dfence_bracket_west_04",
+          "b": "lightstrip_west_red",
+          "gap_m": 0.1044,
+          "approximate": false
+        },
+        {
+          "a": "dfence_bracket_west_04",
+          "b": "dfence_rail_top_west_04",
+          "gap_m": 0.02,
+          "approximate": false
+        },
+        {
+          "a": "dfence_bracket_west_05",
+          "b": "lightstrip_west_red",
+          "gap_m": 0.1044,
+          "approximate": false
+        },
+        {
+          "a": "dfence_bracket_west_05",
+          "b": "dfence_rail_top_west_05",
+          "gap_m": 0.02,
+          "approximate": false
+        },
+        {
+          "a": "dfence_bracket_west_06",
+          "b": "lightstrip_west_red",
+          "gap_m": 0.1044,
+          "approximate": false
+        },
+        {
+          "a": "dfence_bracket_west_06",
+          "b": "dfence_rail_top_west_05",
+          "gap_m": 0.3356,
+          "approximate": false
+        },
+        {
+          "a": "dfence_bracket_west_06",
+          "b": "dfence_rail_top_west_06",
+          "gap_m": 0.02,
+          "approximate": false
+        },
+        {
+          "a": "dfence_kick_south_06",
+          "b": "road_bump_00",
+          "gap_m": 0.2,
+          "approximate": false
+        },
+        {
+          "a": "dfence_kick_south_06",
+          "b": "road_bump_01",
+          "gap_m": 0.2,
+          "approximate": false
+        },
+        {
+          "a": "dfence_kick_south_06",
+          "b": "road_bump_02",
+          "gap_m": 0.2,
+          "approximate": false
+        },
+        {
+          "a": "dfence_kick_south_06",
+          "b": "road_bump_03",
+          "gap_m": 0.2764,
+          "approximate": false
+        },
+        {
+          "a": "dfence_kick_south_07",
+          "b": "road_bump_01",
+          "gap_m": 0.3865,
+          "approximate": false
+        },
+        {
+          "a": "dfence_kick_south_07",
+          "b": "road_bump_02",
+          "gap_m": 0.2196,
+          "approximate": false
+        },
+        {
+          "a": "dfence_kick_south_07",
+          "b": "road_bump_03",
+          "gap_m": 0.2,
+          "approximate": false
+        },
+        {
+          "a": "dfence_kick_south_07",
+          "b": "road_bump_04",
+          "gap_m": 0.2,
+          "approximate": false
+        },
+        {
+          "a": "dfence_kick_south_07",
+          "b": "road_bump_05",
+          "gap_m": 0.2,
+          "approximate": false
+        },
+        {
+          "a": "dfence_post_south_06",
+          "b": "road_bump_01",
+          "gap_m": 0.3366,
+          "approximate": false
+        },
+        {
+          "a": "dfence_post_south_06",
+          "b": "road_bump_02",
+          "gap_m": 0.2024,
+          "approximate": false
+        },
+        {
+          "a": "dfence_post_south_06",
+          "b": "road_bump_03",
+          "gap_m": 0.2389,
+          "approximate": false
+        },
+        {
+          "a": "dfence_rail_bottom_south_06",
+          "b": "road_bump_00",
+          "gap_m": 0.2278,
+          "approximate": false
+        },
+        {
+          "a": "dfence_rail_bottom_south_06",
+          "b": "road_bump_01",
+          "gap_m": 0.2278,
+          "approximate": false
+        },
+        {
+          "a": "dfence_rail_bottom_south_06",
+          "b": "road_bump_02",
+          "gap_m": 0.2278,
+          "approximate": false
+        },
+        {
+          "a": "dfence_rail_bottom_south_06",
+          "b": "road_bump_03",
+          "gap_m": 0.3013,
+          "approximate": false
+        },
+        {
+          "a": "dfence_rail_bottom_south_07",
+          "b": "road_bump_02",
+          "gap_m": 0.2488,
+          "approximate": false
+        },
+        {
+          "a": "dfence_rail_bottom_south_07",
+          "b": "road_bump_03",
+          "gap_m": 0.2278,
+          "approximate": false
+        },
+        {
+          "a": "dfence_rail_bottom_south_07",
+          "b": "road_bump_04",
+          "gap_m": 0.2278,
+          "approximate": false
+        },
+        {
+          "a": "dfence_rail_bottom_south_07",
+          "b": "road_bump_05",
+          "gap_m": 0.2278,
+          "approximate": false
+        },
+        {
+          "a": "dfence_rail_top_east_00",
+          "b": "lightstrip_east_blue",
+          "gap_m": 0.03,
+          "approximate": false
+        },
+        {
+          "a": "dfence_rail_top_east_00",
+          "b": "dfence_rail_top_east_01",
+          "gap_m": 0.06,
+          "approximate": false
+        },
+        {
+          "a": "dfence_rail_top_east_01",
+          "b": "lightstrip_east_blue",
+          "gap_m": 0.03,
+          "approximate": false
+        },
+        {
+          "a": "dfence_rail_top_east_01",
+          "b": "dfence_rail_top_east_02",
+          "gap_m": 0.06,
+          "approximate": false
+        },
+        {
+          "a": "dfence_rail_top_east_02",
+          "b": "lightstrip_east_blue",
+          "gap_m": 0.03,
+          "approximate": false
+        },
+        {
+          "a": "dfence_rail_top_east_02",
+          "b": "dfence_rail_top_east_03",
+          "gap_m": 0.06,
+          "approximate": false
+        },
+        {
+          "a": "dfence_rail_top_east_03",
+          "b": "lightstrip_east_blue",
+          "gap_m": 0.03,
+          "approximate": false
+        },
+        {
+          "a": "dfence_rail_top_east_03",
+          "b": "dfence_rail_top_east_04",
+          "gap_m": 0.06,
+          "approximate": false
+        },
+        {
+          "a": "dfence_rail_top_east_04",
+          "b": "lightstrip_east_blue",
+          "gap_m": 0.03,
+          "approximate": false
+        },
+        {
+          "a": "dfence_rail_top_east_04",
+          "b": "dfence_rail_top_east_05",
+          "gap_m": 0.06,
+          "approximate": false
+        },
+        {
+          "a": "dfence_rail_top_east_05",
+          "b": "lightstrip_east_blue",
+          "gap_m": 0.03,
+          "approximate": false
+        },
+        {
+          "a": "dfence_rail_top_east_05",
+          "b": "dfence_rail_top_east_06",
+          "gap_m": 0.06,
+          "approximate": false
+        },
+        {
+          "a": "dfence_rail_top_east_06",
+          "b": "lightstrip_east_blue",
+          "gap_m": 0.03,
+          "approximate": false
+        },
+        {
+          "a": "dfence_rail_top_east_06",
+          "b": "lightstrip_north_blue",
+          "gap_m": 0.05,
+          "approximate": false
+        },
+        {
+          "a": "dfence_rail_top_east_06",
+          "b": "dfence_rail_top_north_13",
+          "gap_m": 0.1393,
+          "approximate": false
+        },
+        {
+          "a": "dfence_rail_top_north_00",
+          "b": "lightstrip_north_red",
+          "gap_m": 0.03,
+          "approximate": false
+        },
+        {
+          "a": "dfence_rail_top_north_00",
+          "b": "dfence_rail_top_north_01",
+          "gap_m": 0.06,
+          "approximate": false
+        },
+        {
+          "a": "dfence_rail_top_north_01",
+          "b": "lightstrip_north_red",
+          "gap_m": 0.03,
+          "approximate": false
+        },
+        {
+          "a": "dfence_rail_top_north_01",
+          "b": "dfence_rail_top_north_02",
+          "gap_m": 0.06,
+          "approximate": false
+        },
+        {
+          "a": "dfence_rail_top_north_02",
+          "b": "lightstrip_north_red",
+          "gap_m": 0.03,
+          "approximate": false
+        },
+        {
+          "a": "dfence_rail_top_north_02",
+          "b": "dfence_rail_top_north_03",
+          "gap_m": 0.06,
+          "approximate": false
+        },
+        {
+          "a": "dfence_rail_top_north_03",
+          "b": "lightstrip_north_red",
+          "gap_m": 0.03,
+          "approximate": false
+        },
+        {
+          "a": "dfence_rail_top_north_03",
+          "b": "dfence_rail_top_north_04",
+          "gap_m": 0.06,
+          "approximate": false
+        },
+        {
+          "a": "dfence_rail_top_north_04",
+          "b": "lightstrip_north_red",
+          "gap_m": 0.03,
+          "approximate": false
+        },
+        {
+          "a": "dfence_rail_top_north_04",
+          "b": "dfence_rail_top_north_05",
+          "gap_m": 0.06,
+          "approximate": false
+        },
+        {
+          "a": "dfence_rail_top_north_05",
+          "b": "lightstrip_north_red",
+          "gap_m": 0.03,
+          "approximate": false
+        },
+        {
+          "a": "dfence_rail_top_north_05",
+          "b": "dfence_rail_top_north_06",
+          "gap_m": 0.06,
+          "approximate": false
+        },
+        {
+          "a": "dfence_rail_top_north_06",
+          "b": "lightstrip_north_red",
+          "gap_m": 0.03,
+          "approximate": false
+        },
+        {
+          "a": "dfence_rail_top_north_06",
+          "b": "lightstrip_north_blue",
+          "gap_m": 0.0854,
+          "approximate": false
+        },
+        {
+          "a": "dfence_rail_top_north_06",
+          "b": "dfence_rail_top_north_07",
+          "gap_m": 0.06,
+          "approximate": false
+        },
+        {
+          "a": "dfence_rail_top_north_07",
+          "b": "lightstrip_north_red",
+          "gap_m": 0.03,
+          "approximate": false
+        },
+        {
+          "a": "dfence_rail_top_north_07",
+          "b": "lightstrip_north_blue",
+          "gap_m": 0.03,
+          "approximate": false
+        },
+        {
+          "a": "dfence_rail_top_north_07",
+          "b": "dfence_rail_top_north_08",
+          "gap_m": 0.06,
+          "approximate": false
+        },
+        {
+          "a": "dfence_rail_top_north_08",
+          "b": "lightstrip_north_blue",
+          "gap_m": 0.03,
+          "approximate": false
+        },
+        {
+          "a": "dfence_rail_top_north_08",
+          "b": "dfence_rail_top_north_09",
+          "gap_m": 0.06,
+          "approximate": false
+        },
+        {
+          "a": "dfence_rail_top_north_09",
+          "b": "lightstrip_north_blue",
+          "gap_m": 0.03,
+          "approximate": false
+        },
+        {
+          "a": "dfence_rail_top_north_09",
+          "b": "dfence_rail_top_north_10",
+          "gap_m": 0.06,
+          "approximate": false
+        },
+        {
+          "a": "dfence_rail_top_north_10",
+          "b": "lightstrip_north_blue",
+          "gap_m": 0.03,
+          "approximate": false
+        },
+        {
+          "a": "dfence_rail_top_north_10",
+          "b": "dfence_rail_top_north_11",
+          "gap_m": 0.06,
+          "approximate": false
+        },
+        {
+          "a": "dfence_rail_top_north_11",
+          "b": "lightstrip_north_blue",
+          "gap_m": 0.03,
+          "approximate": false
+        },
+        {
+          "a": "dfence_rail_top_north_11",
+          "b": "dfence_rail_top_north_12",
+          "gap_m": 0.06,
+          "approximate": false
+        },
+        {
+          "a": "dfence_rail_top_north_12",
+          "b": "lightstrip_north_blue",
+          "gap_m": 0.03,
+          "approximate": false
+        },
+        {
+          "a": "dfence_rail_top_north_12",
+          "b": "dfence_rail_top_north_13",
+          "gap_m": 0.06,
+          "approximate": false
+        },
+        {
+          "a": "dfence_rail_top_north_13",
+          "b": "lightstrip_east_blue",
+          "gap_m": 0.0943,
+          "approximate": false
+        },
+        {
+          "a": "dfence_rail_top_north_13",
+          "b": "lightstrip_north_blue",
+          "gap_m": 0.03,
+          "approximate": false
+        },
+        {
+          "a": "dfence_rail_top_north_13",
+          "b": "dfence_rail_top_north_14",
+          "gap_m": 0.06,
+          "approximate": false
+        },
+        {
+          "a": "dfence_rail_top_north_14",
+          "b": "lightstrip_north_blue",
+          "gap_m": 0.03,
+          "approximate": false
+        },
+        {
+          "a": "dfence_rail_top_south_00",
+          "b": "lightstrip_south_red",
+          "gap_m": 0.03,
+          "approximate": false
+        },
+        {
+          "a": "dfence_rail_top_south_00",
+          "b": "dfence_rail_top_south_01",
+          "gap_m": 0.06,
+          "approximate": false
+        },
+        {
+          "a": "dfence_rail_top_south_01",
+          "b": "lightstrip_south_red",
+          "gap_m": 0.03,
+          "approximate": false
+        },
+        {
+          "a": "dfence_rail_top_south_01",
+          "b": "dfence_rail_top_south_02",
+          "gap_m": 0.06,
+          "approximate": false
+        },
+        {
+          "a": "dfence_rail_top_south_02",
+          "b": "lightstrip_south_red",
+          "gap_m": 0.03,
+          "approximate": false
+        },
+        {
+          "a": "dfence_rail_top_south_02",
+          "b": "dfence_rail_top_south_03",
+          "gap_m": 0.06,
+          "approximate": false
+        },
+        {
+          "a": "dfence_rail_top_south_03",
+          "b": "lightstrip_south_red",
+          "gap_m": 0.03,
+          "approximate": false
+        },
+        {
+          "a": "dfence_rail_top_south_03",
+          "b": "dfence_rail_top_south_04",
+          "gap_m": 0.06,
+          "approximate": false
+        },
+        {
+          "a": "dfence_rail_top_south_04",
+          "b": "lightstrip_south_red",
+          "gap_m": 0.03,
+          "approximate": false
+        },
+        {
+          "a": "dfence_rail_top_south_04",
+          "b": "dfence_rail_top_south_05",
+          "gap_m": 0.06,
+          "approximate": false
+        },
+        {
+          "a": "dfence_rail_top_south_05",
+          "b": "lightstrip_south_red",
+          "gap_m": 0.03,
+          "approximate": false
+        },
+        {
+          "a": "dfence_rail_top_south_05",
+          "b": "dfence_rail_top_south_06",
+          "gap_m": 0.06,
+          "approximate": false
+        },
+        {
+          "a": "dfence_rail_top_south_06",
+          "b": "lightstrip_south_red",
+          "gap_m": 0.03,
+          "approximate": false
+        },
+        {
+          "a": "dfence_rail_top_south_06",
+          "b": "lightstrip_south_blue",
+          "gap_m": 0.0854,
+          "approximate": false
+        },
+        {
+          "a": "dfence_rail_top_south_06",
+          "b": "dfence_rail_top_south_07",
+          "gap_m": 0.06,
+          "approximate": false
+        },
+        {
+          "a": "dfence_rail_top_south_07",
+          "b": "lightstrip_south_red",
+          "gap_m": 0.03,
+          "approximate": false
+        },
+        {
+          "a": "dfence_rail_top_south_07",
+          "b": "lightstrip_south_blue",
+          "gap_m": 0.03,
+          "approximate": false
+        },
+        {
+          "a": "dfence_rail_top_south_07",
+          "b": "dfence_rail_top_south_08",
+          "gap_m": 0.06,
+          "approximate": false
+        },
+        {
+          "a": "dfence_rail_top_south_08",
+          "b": "lightstrip_south_blue",
+          "gap_m": 0.03,
+          "approximate": false
+        },
+        {
+          "a": "dfence_rail_top_south_08",
+          "b": "dfence_rail_top_south_09",
+          "gap_m": 0.06,
+          "approximate": false
+        },
+        {
+          "a": "dfence_rail_top_south_09",
+          "b": "lightstrip_south_blue",
+          "gap_m": 0.03,
+          "approximate": false
+        },
+        {
+          "a": "dfence_rail_top_south_09",
+          "b": "dfence_rail_top_south_10",
+          "gap_m": 0.06,
+          "approximate": false
+        },
+        {
+          "a": "dfence_rail_top_south_10",
+          "b": "lightstrip_south_blue",
+          "gap_m": 0.03,
+          "approximate": false
+        },
+        {
+          "a": "dfence_rail_top_south_10",
+          "b": "dfence_rail_top_south_11",
+          "gap_m": 0.06,
+          "approximate": false
+        },
+        {
+          "a": "dfence_rail_top_south_11",
+          "b": "lightstrip_south_blue",
+          "gap_m": 0.03,
+          "approximate": false
+        },
+        {
+          "a": "dfence_rail_top_south_11",
+          "b": "dfence_rail_top_south_12",
+          "gap_m": 0.06,
+          "approximate": false
+        },
+        {
+          "a": "dfence_rail_top_south_12",
+          "b": "lightstrip_south_blue",
+          "gap_m": 0.03,
+          "approximate": false
+        },
+        {
+          "a": "dfence_rail_top_south_12",
+          "b": "dfence_rail_top_south_13",
+          "gap_m": 0.06,
+          "approximate": false
+        },
+        {
+          "a": "dfence_rail_top_south_13",
+          "b": "lightstrip_south_blue",
+          "gap_m": 0.03,
+          "approximate": false
+        },
+        {
+          "a": "dfence_rail_top_west_00",
+          "b": "lightstrip_west_red",
+          "gap_m": 0.03,
+          "approximate": false
+        },
+        {
+          "a": "dfence_rail_top_west_00",
+          "b": "lightstrip_south_red",
+          "gap_m": 0.05,
+          "approximate": false
+        },
+        {
+          "a": "dfence_rail_top_west_00",
+          "b": "dfence_rail_top_west_01",
+          "gap_m": 0.06,
+          "approximate": false
+        },
+        {
+          "a": "dfence_rail_top_west_01",
+          "b": "lightstrip_west_red",
+          "gap_m": 0.03,
+          "approximate": false
+        },
+        {
+          "a": "dfence_rail_top_west_01",
+          "b": "dfence_rail_top_west_02",
+          "gap_m": 0.06,
+          "approximate": false
+        },
+        {
+          "a": "dfence_rail_top_west_02",
+          "b": "lightstrip_west_red",
+          "gap_m": 0.03,
+          "approximate": false
+        },
+        {
+          "a": "dfence_rail_top_west_02",
+          "b": "dfence_rail_top_west_03",
+          "gap_m": 0.06,
+          "approximate": false
+        },
+        {
+          "a": "dfence_rail_top_west_03",
+          "b": "lightstrip_west_red",
+          "gap_m": 0.03,
+          "approximate": false
+        },
+        {
+          "a": "dfence_rail_top_west_03",
+          "b": "dfence_rail_top_west_04",
+          "gap_m": 0.06,
+          "approximate": false
+        },
+        {
+          "a": "dfence_rail_top_west_04",
+          "b": "lightstrip_west_red",
+          "gap_m": 0.03,
+          "approximate": false
+        },
+        {
+          "a": "dfence_rail_top_west_04",
+          "b": "dfence_rail_top_west_05",
+          "gap_m": 0.06,
+          "approximate": false
+        },
+        {
+          "a": "dfence_rail_top_west_05",
+          "b": "lightstrip_west_red",
+          "gap_m": 0.03,
+          "approximate": false
+        },
+        {
+          "a": "dfence_rail_top_west_05",
+          "b": "dfence_rail_top_west_06",
+          "gap_m": 0.06,
+          "approximate": false
+        },
+        {
+          "a": "dfence_rail_top_west_06",
+          "b": "lightstrip_west_red",
+          "gap_m": 0.03,
+          "approximate": false
+        }
+      ],
+      "note": "warn_pairs must each be justified in the module report"
+    },
+    "C8_meshes": {
+      "pass": true,
+      "meshes": []
+    }
+  },
+  "verdict": "FAIL"
+}

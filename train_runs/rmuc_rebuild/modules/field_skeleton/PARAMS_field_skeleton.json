@@ -1,0 +1,131 @@
+{
+  "field_len_x": {
+    "value": 28.0,
+    "unit": "m",
+    "source": "official",
+    "ref": "spec/field_spec.json field.len_x（RMUC 2025 规则手册 V2.1.0 战场长边 28 m）",
+    "note": "围挡内表面 x = ±14.0 m 的依据"
+  },
+  "field_wid_y": {
+    "value": 15.0,
+    "unit": "m",
+    "source": "official",
+    "ref": "spec/field_spec.json field.wid_y（RMUC 2025 规则手册战场宽边 15 m）",
+    "note": "围挡内表面 y = ±7.5 m 的依据"
+  },
+  "fence_h": {
+    "value": 2.4,
+    "unit": "m",
+    "source": "official",
+    "ref": "RMUC 2025 规则手册：黑色钢制围挡，上边沿距战场地面 2.4 m；spec field.fence_h",
+    "note": "围挡顶高 z=2.4 m，底部落地 z=0"
+  },
+  "fence_t": {
+    "value": 0.05,
+    "unit": "m",
+    "source": "assumption",
+    "ref": "spec/field_spec.json field.fence_t",
+    "note": "规则手册未给围挡壁厚；按 spec 0.05 m 取值，向净空外侧延伸，不侵入战场内部净空"
+  },
+  "fence_rgba": {
+    "value": [0.10, 0.10, 0.11, 1.0],
+    "unit": "rgba(0~1)",
+    "source": "assumption",
+    "ref": "spec/field_spec.json field.fence_rgba（黑色钢制围挡）",
+    "note": "官方手册未给围挡表面色值，按黑色钢材近黑取值"
+  },
+  "light_strip_red_rgba": {
+    "value": [0.95, 0.35, 0.10, 1.0],
+    "unit": "rgba(0~1)",
+    "source": "assumption",
+    "ref": "spec/field_spec.json field.light_strip.red_rgba",
+    "note": "红方灯带色；手册未单列灯条色值，待规则手册官方色值复核"
+  },
+  "light_strip_blue_rgba": {
+    "value": [0.10, 0.75, 0.85, 1.0],
+    "unit": "rgba(0~1)",
+    "source": "assumption",
+    "ref": "spec/field_spec.json field.light_strip.blue_rgba",
+    "note": "蓝方灯带色；手册未单列灯条色值，待规则手册官方色值复核"
+  },
+  "light_strip_height": {
+    "value": 0.06,
+    "unit": "m",
+    "source": "assumption",
+    "ref": "spec/field_spec.json field.light_strip.height",
+    "note": "灯带竖向高度；位于围挡上沿 z∈[2.34, 2.40]，待手册官方尺寸复核"
+  },
+  "light_strip_thickness": {
+    "value": 0.02,
+    "unit": "m",
+    "source": "assumption",
+    "ref": "spec/field_spec.json field.light_strip.thickness",
+    "note": "灯带径向厚度；完全落在围挡壁厚带内，内侧与围挡内表面共面，不凸入净空"
+  },
+  "light_strip_layout": {
+    "value": "端墙整段：西(-x)红 / 东(+x)蓝；两条长边各沿 x=0 分半，-x 半红、+x 半蓝",
+    "unit": "layout",
+    "source": "assumption",
+    "ref": "任务约定 + spec light_strip；RMUC 现场红蓝灯带布置以手册图纸为准",
+    "note": "共 6 段灯带 geom：2 端墙整段 + 4 长边半段"
+  },
+  "start_zone_red_size_xy": {
+    "value": [4.185, 3.906],
+    "unit": "m",
+    "source": "official",
+    "ref": "spec/field_spec.json modules.start_zone_red.size_xy",
+    "note": "paint_only=true：本模块不建几何体，启动区框线/底纹由 ground_paint 模块地面贴图实现；尺寸仅记录备查"
+  },
+  "start_zone_blue_size_xy": {
+    "value": [4.185, 3.906],
+    "unit": "m",
+    "source": "official",
+    "ref": "spec/field_spec.json modules.start_zone_blue.size_xy",
+    "note": "paint_only=true：同上，由 ground_paint 贴图提供，本模块不 emit 任何 geom"
+  },
+  "contact_friction": {
+    "value": [0.5, 0.005, 0.0001],
+    "unit": "friction[滑动,滚动,扭转]",
+    "source": "assumption",
+    "ref": "tools/phys_params/contact_params.json surfaces.steel_fence.friction（microtest C6 策略；参照既有围栏 friction=0.6）",
+    "note": "喷涂钢板对橡胶/塑料滑动 μ≈0.5；官方手册无摩擦系数"
+  },
+  "contact_solref": {
+    "value": [0.008, 1.0],
+    "unit": "s, 无量纲",
+    "source": "assumption",
+    "ref": "tools/phys_params/contact_params.json surfaces.steel_fence.solref（P_static_C6，microtest_results.json）",
+    "note": "timeconst 0.008 ≥ 2·dt=0.004，临界阻尼硬接触"
+  },
+  "contact_solimp": {
+    "value": [0.95, 0.99, 0.001, 0.5, 2],
+    "unit": "无量纲",
+    "source": "assumption",
+    "ref": "tools/phys_params/contact_params.json surfaces.steel_fence.solimp（高阻抗硬约束）",
+    "note": "d_w=0.99 近刚性，防车体嵌入围挡"
+  },
+  "contact_margin": {
+    "value": 0.0,
+    "unit": "m",
+    "source": "assumption",
+    "ref": "tools/phys_params/contact_params.json surfaces.steel_fence.margin（C3/C7 实测：margin>0 会导致贴墙外推悬空）",
+    "note": "围挡/灯带接触壳必须为 0"
+  },
+  "contact_condim": {
+    "value": 3,
+    "unit": "维",
+    "source": "assumption",
+    "ref": "tools/phys_params/contact_params.json surfaces.steel_fence.condim",
+    "note": "法向 + 两切向摩擦"
+  },
+  "scene_lights": {
+    "value": {
+      "main": {"pos": [0, 0, 12], "dir": [0, 0, -1], "diffuse": [0.85, 0.85, 0.85]},
+      "red_fill": {"pos": [-12, 0, 5], "dir": [1, 0, -0.4], "diffuse": [0.55, 0.18, 0.12]},
+      "blue_fill": {"pos": [12, 0, 5], "dir": [-1, 0, -0.4], "diffuse": [0.12, 0.45, 0.55]}
+    },
+    "unit": "m / 方向向量 / rgba",
+    "source": "assumption",
+    "note": "氛围补光位置与色温为布置假设；仅 MuJoCo <light>，不参与碰撞，不用发光几何体冒充灯光"
+  }
+}

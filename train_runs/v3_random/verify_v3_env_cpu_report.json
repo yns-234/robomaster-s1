@@ -1,0 +1,4847 @@
+{
+  "tool": "verify_v3_env_cpu.py",
+  "generated_at": "2026-12-22T18:55:15+08:00",
+  "num_envs": 20,
+  "steps": 30,
+  "seed": 2026,
+  "cpu_only": true,
+  "render": false,
+  "window": false,
+  "gpu": false,
+  "status": "passed",
+  "exit_code": 0,
+  "scenes": [
+    {
+      "sid": 201,
+      "key": "v3_s201_rolling_hills_marathon",
+      "title": "V3 201: long rolling-hills loop, ramp pair, gravel, rough, ice, bollards, narrow, 1 mover",
+      "compile_s": 0.741,
+      "copies_built": 20,
+      "build_errors": [],
+      "per_copy": [
+        {
+          "nbody": 10,
+          "ngeom": 100,
+          "njnt": 8,
+          "nu": 7,
+          "robot_bodies": 7,
+          "robot_joints": 7,
+          "robot_actuators": 2,
+          "target_present": true,
+          "target_geom_count": 2,
+          "feature": {
+            "shape": "sphere",
+            "texture": "stripe",
+            "motion": "waypoint",
+            "radius": 0.0708,
+            "dims": {
+              "radius": 0.0708
+            },
+            "rgba": [
+              0.7756,
+              0.7109,
+              0.7086,
+              1.0
+            ],
+            "accent": [
+              0.5565,
+              0.3478,
+              0.3146,
+              1.0
+            ],
+            "n_parts": 0
+          }
+        },
+        {
+          "nbody": 10,
+          "ngeom": 101,
+          "njnt": 8,
+          "nu": 7,
+          "robot_bodies": 7,
+          "robot_joints": 7,
+          "robot_actuators": 2,
+          "target_present": true,
+          "target_geom_count": 3,
+          "feature": {
+            "shape": "composite",
+            "texture": "solid",
+            "motion": "circle",
+            "radius": 0.1097,
+            "dims": {
+              "note": "see parts[]"
+            },
+            "rgba": [
+              0.7816,
+              0.5318,
+              0.7054,
+              1.0
+            ],
+            "accent": [
+              0.9257,
+              0.7086,
+              0.8377,
+              1.0
+            ],
+            "n_parts": 3
+          }
+        },
+        {
+          "nbody": 10,
+          "ngeom": 100,
+          "njnt": 8,
+          "nu": 7,
+          "robot_bodies": 7,
+          "robot_joints": 7,
+          "robot_actuators": 2,
+          "target_present": true,
+          "target_geom_count": 2,
+          "feature": {
+            "shape": "cone",
+            "texture": "stripe",
+            "motion": "linear",
+            "radius": 0.1414,
+            "dims": {
+              "radius": 0.0587,
+              "height": 0.1287,
+              "seg": 8
+            },
+            "rgba": [
+              0.9336,
+              0.2424,
+              0.7873,
+              1.0
+            ],
+            "accent": [
+              0.4764,
+              0.8215,
+              0.5817,
+              1.0
+            ],
+            "n_parts": 0
+          }
+        },
+        {
+          "nbody": 10,
+          "ngeom": 99,
+          "njnt": 8,
+          "nu": 7,
+          "robot_bodies": 7,
+          "robot_joints": 7,
+          "robot_actuators": 2,
+          "target_present": true,
+          "target_geom_count": 1,
+          "feature": {
+            "shape": "box",
+            "texture": "checker",
+            "motion": "waypoint",
+            "radius": 0.1546,
+            "dims": {
+              "hx": 0.0856,
+              "hy": 0.0815,
+              "hz": 0.0996
+            },
+            "rgba": [
+              0.3908,
+              0.4811,
+              0.5983,
+              1.0
+            ],
+            "accent": [
+              0.2124,
+              0.5263,
+              0.5365,
+              1.0
+            ],
+            "n_parts": 0
+          }
+        },
+        {
+          "nbody": 10,
+          "ngeom": 99,
+          "njnt": 8,
+          "nu": 7,
+          "robot_bodies": 7,
+          "robot_joints": 7,
+          "robot_actuators": 2,
+          "target_present": true,
+          "target_geom_count": 1,
+          "feature": {
+            "shape": "cone",
+            "texture": "solid",
+            "motion": "sine",
+            "radius": 0.1891,
+            "dims": {
+              "radius": 0.078,
+              "height": 0.1723,
+              "seg": 11
+            },
+            "rgba": [
+              0.386,
+              0.2966,
+              0.8312,
+              1.0
+            ],
+            "accent": [
+              0.919,
+              0.8954,
+              0.6473,
+              1.0
+            ],
+            "n_parts": 0
+          }
+        },
+        {
+          "nbody": 10,
+          "ngeom": 99,
+          "njnt": 8,
+          "nu": 7,
+          "robot_bodies": 7,
+          "robot_joints": 7,
+          "robot_actuators": 2,
+          "target_present": true,
+          "target_geom_count": 1,
+          "feature": {
+            "shape": "box",
+            "texture": "gradient",
+            "motion": "sine",
+            "radius": 0.1137,
+            "dims": {
+              "hx": 0.0642,
+              "hy": 0.0779,
+              "hz": 0.0523
+            },
+            "rgba": [
+              0.4775,
+              0.5924,
+              0.8305,
+              1.0
+            ],
+            "accent": [
+              0.5956,
+              0.6513,
+              0.5103,
+              1.0
+            ],
+            "n_parts": 0
+          }
+        },
+        {
+          "nbody": 10,
+          "ngeom": 100,
+          "njnt": 8,
+          "nu": 7,
+          "robot_bodies": 7,
+          "robot_joints": 7,
+          "robot_actuators": 2,
+          "target_present": true,
+          "target_geom_count": 2,
+          "feature": {
+            "shape": "cylinder",
+            "texture": "stripe",
+            "motion": "sine",
+            "radius": 0.0908,
+            "dims": {
+              "radius": 0.0798,
+              "height": 0.0867
+            },
+            "rgba": [
+              0.8454,
+              0.4867,
+              0.7566,
+              1.0
+            ],
+            "accent": [
+              0.652,
+              0.2298,
+              0.4147,
+              1.0
+            ],
+            "n_parts": 0
+          }
+        },
+        {
+          "nbody": 10,
+          "ngeom": 99,
+          "njnt": 8,
+          "nu": 7,
+          "robot_bodies": 7,
+          "robot_joints": 7,
+          "robot_actuators": 2,
+          "target_present": true,
+          "target_geom_count": 1,
+          "feature": {
+            "shape": "torus",
+            "texture": "checker",
+            "motion": "figure8",
+            "radius": 0.1414,
+            "dims": {
+              "R": 0.1063,
+              "r": 0.0352
+            },
+            "rgba": [
+              0.3035,
+              0.5026,
+              0.5929,
+              1.0
+            ],
+            "accent": [
+              0.5553,
+              0.4741,
+              0.9258,
+              1.0
+            ],
+            "n_parts": 0
+          }
+        },
+        {
+          "nbody": 10,
+          "ngeom": 99,
+          "njnt": 8,
+          "nu": 7,
+          "robot_bodies": 7,
+          "robot_joints": 7,
+          "robot_actuators": 2,
+          "target_present": true,
+          "target_geom_count": 1,
+          "feature": {
+            "shape": "torus",
+            "texture": "solid",
+            "motion": "waypoint",
+            "radius": 0.138,
+            "dims": {
+              "R": 0.0952,
+              "r": 0.0428
+            },
+            "rgba": [
+              0.619,
+              0.6048,
+              0.2044,
+              1.0
+            ],
+            "accent": [
+              0.2923,
+              0.1726,
+              0.5358,
+              1.0
+            ],
+            "n_parts": 0
+          }
+        },
+        {
+          "nbody": 10,
+          "ngeom": 99,
+          "njnt": 8,
+          "nu": 7,
+          "robot_bodies": 7,
+          "robot_joints": 7,
+          "robot_actuators": 2,
+          "target_present": true,
+          "target_geom_count": 1,
+          "feature": {
+            "shape": "sphere",
+            "texture": "gradient",
+            "motion": "sine",
+            "radius": 0.0786,
+            "dims": {
+              "radius": 0.0786
+            },
+            "rgba": [
+              0.2881,
+              0.787,
+              0.2794,
+              1.0
+            ],
+            "accent": [
+              0.9142,
+              0.583,
+              0.3424,
+              1.0
+            ],
+            "n_parts": 0
+          }
+        },
+        {
+          "nbody": 10,
+          "ngeom": 99,
+          "njnt": 8,
+          "nu": 7,
+          "robot_bodies": 7,
+          "robot_joints": 7,
+          "robot_actuators": 2,
+          "target_present": true,
+          "target_geom_count": 1,
+          "feature": {
+            "shape": "cylinder",
+            "texture": "solid",
+            "motion": "sine",
+            "radius": 0.0914,
+            "dims": {
+              "radius": 0.0634,
+              "height": 0.1316
+            },
+            "rgba": [
+              0.2727,
+              0.369,
+              0.2912,
+              1.0
+            ],
+            "accent": [
+              0.9013,
+              0.5617,
+              0.3985,
+              1.0
+            ],
+            "n_parts": 0
+          }
+        },
+        {
+          "nbody": 10,
+          "ngeom": 99,
+          "njnt": 8,
+          "nu": 7,
+          "robot_bodies": 7,
+          "robot_joints": 7,
+          "robot_actuators": 2,
+          "target_present": true,
+          "target_geom_count": 1,
+          "feature": {
+            "shape": "cone",
+            "texture": "solid",
+            "motion": "pause_pulse",
+            "radius": 0.1626,
+            "dims": {
+              "radius": 0.063,
+              "height": 0.1499,
+              "seg": 11
+            },
+            "rgba": [
+              0.6054,
+              0.847,
+              0.467,
+              1.0
+            ],
+            "accent": [
+              0.3518,
+              0.8492,
+              0.3307,
+              1.0
+            ],
+            "n_parts": 0
+          }
+        },
+        {
+          "nbody": 10,
+          "ngeom": 99,
+          "njnt": 8,
+          "nu": 7,
+          "robot_bodies": 7,
+          "robot_joints": 7,
+          "robot_actuators": 2,
+          "target_present": true,
+          "target_geom_count": 1,
+          "feature": {
+            "shape": "cone",
+            "texture": "solid",
+            "motion": "sine",
+            "radius": 0.1429,
+            "dims": {
+              "radius": 0.0862,
+              "height": 0.114,
+              "seg": 8
+            },
+            "rgba": [
+              0.3897,
+              0.7004,
+              0.2432,
+              1.0
+            ],
+            "accent": [
+              0.8072,
+              0.6834,
+              0.4765,
+              1.0
+            ],
+            "n_parts": 0
+          }
+        },
+        {
+          "nbody": 10,
+          "ngeom": 99,
+          "njnt": 8,
+          "nu": 7,
+          "robot_bodies": 7,
+          "robot_joints": 7,
+          "robot_actuators": 2,
+          "target_present": true,
+          "target_geom_count": 1,
+          "feature": {
+            "shape": "cone",
+            "texture": "checker",
+            "motion": "linear",
+            "radius": 0.1703,
+            "dims": {
+              "radius": 0.0699,
+              "height": 0.1553,
+              "seg": 8
+            },
+            "rgba": [
+              0.2804,
+              0.8849,
+              0.5828,
+              1.0
+            ],
+            "accent": [
+              0.7066,
+              0.4667,
+              0.3298,
+              1.0
+            ],
+            "n_parts": 0
+          }
+        },
+        {
+          "nbody": 10,
+          "ngeom": 99,
+          "njnt": 8,
+          "nu": 7,
+          "robot_bodies": 7,
+          "robot_joints": 7,
+          "robot_actuators": 2,
+          "target_present": true,
+          "target_geom_count": 1,
+          "feature": {
+            "shape": "polyhedron",
+            "texture": "gradient",
+            "motion": "waypoint",
+            "radius": 0.0794,
+            "dims": {
+              "radius": 0.0794,
+              "seg": 5
+            },
+            "rgba": [
+              0.6971,
+              0.8231,
+              0.1573,
+              1.0
+            ],
+            "accent": [
+              0.5777,
+              0.714,
+              0.5931,
+              1.0
+            ],
+            "n_parts": 0
+          }
+        },
+        {
+          "nbody": 10,
+          "ngeom": 100,
+          "njnt": 8,
+          "nu": 7,
+          "robot_bodies": 7,
+          "robot_joints": 7,
+          "robot_actuators": 2,
+          "target_present": true,
+          "target_geom_count": 2,
+          "feature": {
+            "shape": "box",
+            "texture": "stripe",
+            "motion": "sine",
+            "radius": 0.1491,
+            "dims": {
+              "hx": 0.0825,
+              "hy": 0.0831,
+              "hz": 0.0922
+            },
+            "rgba": [
+              0.8724,
+              0.8487,
+              0.3873,
+              1.0
+            ],
+            "accent": [
+              0.6879,
+              0.8131,
+              0.3248,
+              1.0
+            ],
+            "n_parts": 0
+          }
+        },
+        {
+          "nbody": 10,
+          "ngeom": 99,
+          "njnt": 8,
+          "nu": 7,
+          "robot_bodies": 7,
+          "robot_joints": 7,
+          "robot_actuators": 2,
+          "target_present": true,
+          "target_geom_count": 1,
+          "feature": {
+            "shape": "sphere",
+            "texture": "solid",
+            "motion": "figure8",
+            "radius": 0.0917,
+            "dims": {
+              "radius": 0.0917
+            },
+            "rgba": [
+              0.2139,
+              0.8877,
+              0.2604,
+              1.0
+            ],
+            "accent": [
+              0.6924,
+              0.1823,
+              0.3511,
+              1.0
+            ],
+            "n_parts": 0
+          }
+        },
+        {
+          "nbody": 10,
+          "ngeom": 99,
+          "njnt": 8,
+          "nu": 7,
+          "robot_bodies": 7,
+          "robot_joints": 7,
+          "robot_actuators": 2,
+          "target_present": true,
+          "target_geom_count": 1,
+          "feature": {
+            "shape": "box",
+            "texture": "checker",
+            "motion": "linear",
+            "radius": 0.0859,
+            "dims": {
+              "hx": 0.0543,
+              "hy": 0.0441,
+              "hz": 0.0498
+            },
+            "rgba": [
+              0.3862,
+              0.5911,
+              0.2753,
+              1.0
+            ],
+            "accent": [
+              0.8917,
+              0.2166,
+              0.2543,
+              1.0
+            ],
+            "n_parts": 0
+          }
+        },
+        {
+          "nbody": 10,
+          "ngeom": 99,
+          "njnt": 8,
+          "nu": 7,
+          "robot_bodies": 7,
+          "robot_joints": 7,
+          "robot_actuators": 2,
+          "target_present": true,
+          "target_geom_count": 1,
+          "feature": {
+            "shape": "cone",
+            "texture": "gradient",
+            "motion": "figure8",
+            "radius": 0.1316,
+            "dims": {
+              "radius": 0.0617,
+              "height": 0.1162,
+              "seg": 11
+            },
+            "rgba": [
+              0.9039,
+              0.9235,
+              0.6742,
+              1.0
+            ],
+            "accent": [
+              0.362,
+              0.6414,
+              0.5056,
+              1.0
+            ],
+            "n_parts": 0
+          }
+        },
+        {
+          "nbody": 10,
+          "ngeom": 99,
+          "njnt": 8,
+          "nu": 7,
+          "robot_bodies": 7,
+          "robot_joints": 7,
+          "robot_actuators": 2,
+          "target_present": true,
+          "target_geom_count": 1,
+          "feature": {
+            "shape": "polyhedron",
+            "texture": "solid",
+            "motion": "waypoint",
+            "radius": 0.0815,
+            "dims": {
+              "radius": 0.0815,
+              "seg": 6
+            },
+            "rgba": [
+              0.497,
+              0.4456,
+              0.2325,
+              1.0
+            ],
+            "accent": [
+              0.6786,
+              0.289,
+              0.4233,
+              1.0
+            ],
+            "n_parts": 0
+          }
+        }
+      ],
+      "totals": {
+        "copies": 20,
+        "robot_bodies": 140,
+        "robot_joints": 140,
+        "robot_actuators": 40,
+        "targets": 20,
+        "ngeom": 1986,
+        "nbody": 200
+      },
+      "rollout": {
+        "mean_step_ms": 0.0368,
+        "max_step_ms": 0.0398,
+        "per_copy": [
+          {
+            "forward_finite": true,
+            "steps_run": 30,
+            "steps_requested": 30,
+            "nan_detected": false,
+            "divergent": false,
+            "mean_step_ms": 0.0372733319333444,
+            "max_step_ms": 0.057199998991563916,
+            "target_displacement_m": 0.07272,
+            "target_moved": true
+          },
+          {
+            "forward_finite": true,
+            "steps_run": 30,
+            "steps_requested": 30,
+            "nan_detected": false,
+            "divergent": false,
+            "mean_step_ms": 0.03766666729158411,
+            "max_step_ms": 0.04470000567380339,
+            "target_displacement_m": 0.08054,
+            "target_moved": true
+          },
+          {
+            "forward_finite": true,
+            "steps_run": 30,
+            "steps_requested": 30,
+            "nan_detected": false,
+            "divergent": false,
+            "mean_step_ms": 0.03631666816848641,
+            "max_step_ms": 0.043100008042529225,
+            "target_displacement_m": 0.10316,
+            "target_moved": true
+          },
+          {
+            "forward_finite": true,
+            "steps_run": 30,
+            "steps_requested": 30,
+            "nan_detected": false,
+            "divergent": false,
+            "mean_step_ms": 0.03497666669621443,
+            "max_step_ms": 0.04260000423528254,
+            "target_displacement_m": 0.03926,
+            "target_moved": true
+          },
+          {
+            "forward_finite": true,
+            "steps_run": 30,
+            "steps_requested": 30,
+            "nan_detected": false,
+            "divergent": false,
+            "mean_step_ms": 0.0370033347280696,
+            "max_step_ms": 0.04570001328829676,
+            "target_displacement_m": 0.04471,
+            "target_moved": true
+          },
+          {
+            "forward_finite": true,
+            "steps_run": 30,
+            "steps_requested": 30,
+            "nan_detected": false,
+            "divergent": false,
+            "mean_step_ms": 0.03696666632701332,
+            "max_step_ms": 0.04850000550504774,
+            "target_displacement_m": 0.07917,
+            "target_moved": true
+          },
+          {
+            "forward_finite": true,
+            "steps_run": 30,
+            "steps_requested": 30,
+            "nan_detected": false,
+            "divergent": false,
+            "mean_step_ms": 0.035436667288498334,
+            "max_step_ms": 0.04119999357499182,
+            "target_displacement_m": 0.08559,
+            "target_moved": true
+          },
+          {
+            "forward_finite": true,
+            "steps_run": 30,
+            "steps_requested": 30,
+            "nan_detected": false,
+            "divergent": false,
+            "mean_step_ms": 0.03716999926837161,
+            "max_step_ms": 0.04439998883754015,
+            "target_displacement_m": 0.09612,
+            "target_moved": true
+          },
+          {
+            "forward_finite": true,
+            "steps_run": 30,
+            "steps_requested": 30,
+            "nan_detected": false,
+            "divergent": false,
+            "mean_step_ms": 0.03603999842501556,
+            "max_step_ms": 0.04619998799171299,
+            "target_displacement_m": 0.10359,
+            "target_moved": true
+          },
+          {
+            "forward_finite": true,
+            "steps_run": 30,
+            "steps_requested": 30,
+            "nan_detected": false,
+            "divergent": false,
+            "mean_step_ms": 0.0398033342207782,
+            "max_step_ms": 0.08789999992586672,
+            "target_displacement_m": 0.08152,
+            "target_moved": true
+          },
+          {
+            "forward_finite": true,
+            "steps_run": 30,
+            "steps_requested": 30,
+            "nan_detected": false,
+            "divergent": false,
+            "mean_step_ms": 0.03882666690818345,
+            "max_step_ms": 0.06890000076964498,
+            "target_displacement_m": 0.11535,
+            "target_moved": true
+          },
+          {
+            "forward_finite": true,
+            "steps_run": 30,
+            "steps_requested": 30,
+            "nan_detected": false,
+            "divergent": false,
+            "mean_step_ms": 0.03468000213615596,
+            "max_step_ms": 0.0447999918833375,
+            "target_displacement_m": 0.0732,
+            "target_moved": true
+          },
+          {
+            "forward_finite": true,
+            "steps_run": 30,
+            "steps_requested": 30,
+            "nan_detected": false,
+            "divergent": false,
+            "mean_step_ms": 0.037993334020332746,
+            "max_step_ms": 0.04870000702794641,
+            "target_displacement_m": 0.09132,
+            "target_moved": true
+          },
+          {
+            "forward_finite": true,
+            "steps_run": 30,
+            "steps_requested": 30,
+            "nan_detected": false,
+            "divergent": false,
+            "mean_step_ms": 0.036759999056812376,
+            "max_step_ms": 0.04570001328829676,
+            "target_displacement_m": 0.09379,
+            "target_moved": true
+          },
+          {
+            "forward_finite": true,
+            "steps_run": 30,
+            "steps_requested": 30,
+            "nan_detected": false,
+            "divergent": false,
+            "mean_step_ms": 0.03616666751137624,
+            "max_step_ms": 0.04610000178217888,
+            "target_displacement_m": 0.06342,
+            "target_moved": true
+          },
+          {
+            "forward_finite": true,
+            "steps_run": 30,
+            "steps_requested": 30,
+            "nan_detected": false,
+            "divergent": false,
+            "mean_step_ms": 0.03797333192778751,
+            "max_step_ms": 0.049700000090524554,
+            "target_displacement_m": 0.07631,
+            "target_moved": true
+          },
+          {
+            "forward_finite": true,
+            "steps_run": 30,
+            "steps_requested": 30,
+            "nan_detected": false,
+            "divergent": false,
+            "mean_step_ms": 0.035969999832256384,
+            "max_step_ms": 0.044500004150904715,
+            "target_displacement_m": 0.03504,
+            "target_moved": true
+          },
+          {
+            "forward_finite": true,
+            "steps_run": 30,
+            "steps_requested": 30,
+            "nan_detected": false,
+            "divergent": false,
+            "mean_step_ms": 0.03629333465748156,
+            "max_step_ms": 0.06299999949987978,
+            "target_displacement_m": 0.05613,
+            "target_moved": true
+          },
+          {
+            "forward_finite": true,
+            "steps_run": 30,
+            "steps_requested": 30,
+            "nan_detected": false,
+            "divergent": false,
+            "mean_step_ms": 0.03627666592365131,
+            "max_step_ms": 0.046899993321858346,
+            "target_displacement_m": 0.02558,
+            "target_moved": true
+          },
+          {
+            "forward_finite": true,
+            "steps_run": 30,
+            "steps_requested": 30,
+            "nan_detected": false,
+            "divergent": false,
+            "mean_step_ms": 0.03703666588990018,
+            "max_step_ms": 0.051700000767596066,
+            "target_displacement_m": 0.04119,
+            "target_moved": true
+          }
+        ]
+      },
+      "target_distribution": {
+        "shape": {
+          "box": 4,
+          "composite": 1,
+          "cone": 6,
+          "cylinder": 2,
+          "polyhedron": 2,
+          "sphere": 3,
+          "torus": 2
+        },
+        "texture": {
+          "checker": 4,
+          "gradient": 4,
+          "solid": 8,
+          "stripe": 4
+        },
+        "motion": {
+          "circle": 1,
+          "figure8": 3,
+          "linear": 3,
+          "pause_pulse": 1,
+          "sine": 7,
+          "waypoint": 5
+        }
+      },
+      "memory_mb": {
+        "before": 56.80078125,
+        "after_build": 479.6875,
+        "after_rollout": 480.11328125
+      },
+      "ok": true,
+      "issues": []
+    },
+    {
+      "sid": 202,
+      "key": "v3_s202_step_terrace_canyon",
+      "title": "V3 202: step terrace, narrow canyon, hfield, ramp-platform-ramp, trench, gravel, 2 movers",
+      "compile_s": 0.708,
+      "copies_built": 20,
+      "build_errors": [],
+      "per_copy": [
+        {
+          "nbody": 11,
+          "ngeom": 127,
+          "njnt": 9,
+          "nu": 8,
+          "robot_bodies": 7,
+          "robot_joints": 7,
+          "robot_actuators": 2,
+          "target_present": true,
+          "target_geom_count": 1,
+          "feature": {
+            "shape": "cylinder",
+            "texture": "solid",
+            "motion": "waypoint",
+            "radius": 0.0885,
+            "dims": {
+              "radius": 0.078,
+              "height": 0.0837
+            },
+            "rgba": [
+              0.7965,
+              0.7543,
+              0.2874,
+              1.0
+            ],
+            "accent": [
+              0.2984,
+              0.8086,
+              0.2756,
+              1.0
+            ],
+            "n_parts": 0
+          }
+        },
+        {
+          "nbody": 11,
+          "ngeom": 127,
+          "njnt": 9,
+          "nu": 8,
+          "robot_bodies": 7,
+          "robot_joints": 7,
+          "robot_actuators": 2,
+          "target_present": true,
+          "target_geom_count": 1,
+          "feature": {
+            "shape": "sphere",
+            "texture": "gradient",
+            "motion": "waypoint",
+            "radius": 0.0999,
+            "dims": {
+              "radius": 0.0999
+            },
+            "rgba": [
+              0.4602,
+              0.7129,
+              0.4167,
+              1.0
+            ],
+            "accent": [
+              0.3835,
+              0.7558,
+              0.6691,
+              1.0
+            ],
+            "n_parts": 0
+          }
+        },
+        {
+          "nbody": 11,
+          "ngeom": 127,
+          "njnt": 9,
+          "nu": 8,
+          "robot_bodies": 7,
+          "robot_joints": 7,
+          "robot_actuators": 2,
+          "target_present": true,
+          "target_geom_count": 1,
+          "feature": {
+            "shape": "cone",
+            "texture": "gradient",
+            "motion": "pause_pulse",
+            "radius": 0.1681,
+            "dims": {
+              "radius": 0.0808,
+              "height": 0.1474,
+              "seg": 7
+            },
+            "rgba": [
+              0.7789,
+              0.2708,
+              0.8995,
+              1.0
+            ],
+            "accent": [
+              0.747,
+              0.5638,
+              0.581,
+              1.0
+            ],
+            "n_parts": 0
+          }
+        },
+        {
+          "nbody": 11,
+          "ngeom": 127,
+          "njnt": 9,
+          "nu": 8,
+          "robot_bodies": 7,
+          "robot_joints": 7,
+          "robot_actuators": 2,
+          "target_present": true,
+          "target_geom_count": 1,
+          "feature": {
+            "shape": "polyhedron",
+            "texture": "noise",
+            "motion": "sine",
+            "radius": 0.0631,
+            "dims": {
+              "radius": 0.0631,
+              "seg": 7
+            },
+            "rgba": [
+              0.4151,
+              0.3649,
+              0.5748,
+              1.0
+            ],
+            "accent": [
+              0.7955,
+              0.177,
+              0.4329,
+              1.0
+            ],
+            "n_parts": 0
+          }
+        },
+        {
+          "nbody": 11,
+          "ngeom": 127,
+          "njnt": 9,
+          "nu": 8,
+          "robot_bodies": 7,
+          "robot_joints": 7,
+          "robot_actuators": 2,
+          "target_present": true,
+          "target_geom_count": 1,
+          "feature": {
+            "shape": "box",
+            "texture": "gradient",
+            "motion": "circle",
+            "radius": 0.1046,
+            "dims": {
+              "hx": 0.0652,
+              "hy": 0.0489,
+              "hz": 0.0655
+            },
+            "rgba": [
+              0.2257,
+              0.6642,
+              0.5376,
+              1.0
+            ],
+            "accent": [
+              0.6139,
+              0.5554,
+              0.7345,
+              1.0
+            ],
+            "n_parts": 0
+          }
+        },
+        {
+          "nbody": 11,
+          "ngeom": 127,
+          "njnt": 9,
+          "nu": 8,
+          "robot_bodies": 7,
+          "robot_joints": 7,
+          "robot_actuators": 2,
+          "target_present": true,
+          "target_geom_count": 1,
+          "feature": {
+            "shape": "box",
+            "texture": "noise",
+            "motion": "sine",
+            "radius": 0.1079,
+            "dims": {
+              "hx": 0.0479,
+              "hy": 0.0651,
+              "hz": 0.0715
+            },
+            "rgba": [
+              0.5643,
+              0.9015,
+              0.6294,
+              1.0
+            ],
+            "accent": [
+              0.7278,
+              0.9234,
+              0.7948,
+              1.0
+            ],
+            "n_parts": 0
+          }
+        },
+        {
+          "nbody": 11,
+          "ngeom": 127,
+          "njnt": 9,
+          "nu": 8,
+          "robot_bodies": 7,
+          "robot_joints": 7,
+          "robot_actuators": 2,
+          "target_present": true,
+          "target_geom_count": 1,
+          "feature": {
+            "shape": "sphere",
+            "texture": "noise",
+            "motion": "sine",
+            "radius": 0.0952,
+            "dims": {
+              "radius": 0.0952
+            },
+            "rgba": [
+              0.5766,
+              0.2517,
+              0.2789,
+              1.0
+            ],
+            "accent": [
+              0.4308,
+              0.568,
+              0.7543,
+              1.0
+            ],
+            "n_parts": 0
+          }
+        },
+        {
+          "nbody": 11,
+          "ngeom": 127,
+          "njnt": 9,
+          "nu": 8,
+          "robot_bodies": 7,
+          "robot_joints": 7,
+          "robot_actuators": 2,
+          "target_present": true,
+          "target_geom_count": 1,
+          "feature": {
+            "shape": "sphere",
+            "texture": "noise",
+            "motion": "sine",
+            "radius": 0.1074,
+            "dims": {
+              "radius": 0.1074
+            },
+            "rgba": [
+              0.267,
+              0.5485,
+              0.3751,
+              1.0
+            ],
+            "accent": [
+              0.3641,
+              0.3525,
+              0.8059,
+              1.0
+            ],
+            "n_parts": 0
+          }
+        },
+        {
+          "nbody": 11,
+          "ngeom": 127,
+          "njnt": 9,
+          "nu": 8,
+          "robot_bodies": 7,
+          "robot_joints": 7,
+          "robot_actuators": 2,
+          "target_present": true,
+          "target_geom_count": 1,
+          "feature": {
+            "shape": "torus",
+            "texture": "solid",
+            "motion": "sine",
+            "radius": 0.1214,
+            "dims": {
+              "R": 0.0857,
+              "r": 0.0357
+            },
+            "rgba": [
+              0.2261,
+              0.2143,
+              0.4157,
+              1.0
+            ],
+            "accent": [
+              0.1663,
+              0.6751,
+              0.8908,
+              1.0
+            ],
+            "n_parts": 0
+          }
+        },
+        {
+          "nbody": 11,
+          "ngeom": 127,
+          "njnt": 9,
+          "nu": 8,
+          "robot_bodies": 7,
+          "robot_joints": 7,
+          "robot_actuators": 2,
+          "target_present": true,
+          "target_geom_count": 1,
+          "feature": {
+            "shape": "cylinder",
+            "texture": "checker",
+            "motion": "linear",
+            "radius": 0.1173,
+            "dims": {
+              "radius": 0.0791,
+              "height": 0.1731
+            },
+            "rgba": [
+              0.5383,
+              0.2392,
+              0.3842,
+              1.0
+            ],
+            "accent": [
+              0.6325,
+              0.5381,
+              0.8284,
+              1.0
+            ],
+            "n_parts": 0
+          }
+        },
+        {
+          "nbody": 11,
+          "ngeom": 127,
+          "njnt": 9,
+          "nu": 8,
+          "robot_bodies": 7,
+          "robot_joints": 7,
+          "robot_actuators": 2,
+          "target_present": true,
+          "target_geom_count": 1,
+          "feature": {
+            "shape": "box",
+            "texture": "checker",
+            "motion": "sine",
+            "radius": 0.1533,
+            "dims": {
+              "hx": 0.0913,
+              "hy": 0.0791,
+              "hz": 0.0945
+            },
+            "rgba": [
+              0.5083,
+              0.7255,
+              0.4177,
+              1.0
+            ],
+            "accent": [
+              0.8059,
+              0.9011,
+              0.4205,
+              1.0
+            ],
+            "n_parts": 0
+          }
+        },
+        {
+          "nbody": 11,
+          "ngeom": 128,
+          "njnt": 9,
+          "nu": 8,
+          "robot_bodies": 7,
+          "robot_joints": 7,
+          "robot_actuators": 2,
+          "target_present": true,
+          "target_geom_count": 2,
+          "feature": {
+            "shape": "sphere",
+            "texture": "stripe",
+            "motion": "sine",
+            "radius": 0.1089,
+            "dims": {
+              "radius": 0.1089
+            },
+            "rgba": [
+              0.7502,
+              0.6424,
+              0.6932,
+              1.0
+            ],
+            "accent": [
+              0.8146,
+              0.3826,
+              0.5233,
+              1.0
+            ],
+            "n_parts": 0
+          }
+        },
+        {
+          "nbody": 11,
+          "ngeom": 127,
+          "njnt": 9,
+          "nu": 8,
+          "robot_bodies": 7,
+          "robot_joints": 7,
+          "robot_actuators": 2,
+          "target_present": true,
+          "target_geom_count": 1,
+          "feature": {
+            "shape": "sphere",
+            "texture": "gradient",
+            "motion": "sine",
+            "radius": 0.0518,
+            "dims": {
+              "radius": 0.0518
+            },
+            "rgba": [
+              0.4647,
+              0.4239,
+              0.5473,
+              1.0
+            ],
+            "accent": [
+              0.9083,
+              0.6275,
+              0.4193,
+              1.0
+            ],
+            "n_parts": 0
+          }
+        },
+        {
+          "nbody": 11,
+          "ngeom": 127,
+          "njnt": 9,
+          "nu": 8,
+          "robot_bodies": 7,
+          "robot_joints": 7,
+          "robot_actuators": 2,
+          "target_present": true,
+          "target_geom_count": 1,
+          "feature": {
+            "shape": "cone",
+            "texture": "solid",
+            "motion": "figure8",
+            "radius": 0.1663,
+            "dims": {
+              "radius": 0.0703,
+              "height": 0.1507,
+              "seg": 11
+            },
+            "rgba": [
+              0.5139,
+              0.4334,
+              0.5476,
+              1.0
+            ],
+            "accent": [
+              0.4217,
+              0.5931,
+              0.8083,
+              1.0
+            ],
+            "n_parts": 0
+          }
+        },
+        {
+          "nbody": 11,
+          "ngeom": 127,
+          "njnt": 9,
+          "nu": 8,
+          "robot_bodies": 7,
+          "robot_joints": 7,
+          "robot_actuators": 2,
+          "target_present": true,
+          "target_geom_count": 1,
+          "feature": {
+            "shape": "cylinder",
+            "texture": "checker",
+            "motion": "waypoint",
+            "radius": 0.091,
+            "dims": {
+              "radius": 0.0548,
+              "height": 0.1453
+            },
+            "rgba": [
+              0.5839,
+              0.7518,
+              0.6927,
+              1.0
+            ],
+            "accent": [
+              0.9457,
+              0.312,
+              0.8545,
+              1.0
+            ],
+            "n_parts": 0
+          }
+        },
+        {
+          "nbody": 11,
+          "ngeom": 127,
+          "njnt": 9,
+          "nu": 8,
+          "robot_bodies": 7,
+          "robot_joints": 7,
+          "robot_actuators": 2,
+          "target_present": true,
+          "target_geom_count": 1,
+          "feature": {
+            "shape": "cylinder",
+            "texture": "solid",
+            "motion": "circle",
+            "radius": 0.0968,
+            "dims": {
+              "radius": 0.0531,
+              "height": 0.1619
+            },
+            "rgba": [
+              0.8865,
+              0.947,
+              0.6861,
+              1.0
+            ],
+            "accent": [
+              0.9204,
+              0.7804,
+              0.7609,
+              1.0
+            ],
+            "n_parts": 0
+          }
+        },
+        {
+          "nbody": 11,
+          "ngeom": 128,
+          "njnt": 9,
+          "nu": 8,
+          "robot_bodies": 7,
+          "robot_joints": 7,
+          "robot_actuators": 2,
+          "target_present": true,
+          "target_geom_count": 2,
+          "feature": {
+            "shape": "sphere",
+            "texture": "stripe",
+            "motion": "linear",
+            "radius": 0.1023,
+            "dims": {
+              "radius": 0.1023
+            },
+            "rgba": [
+              0.6149,
+              0.5812,
+              0.3914,
+              1.0
+            ],
+            "accent": [
+              0.6541,
+              0.525,
+              0.2848,
+              1.0
+            ],
+            "n_parts": 0
+          }
+        },
+        {
+          "nbody": 11,
+          "ngeom": 127,
+          "njnt": 9,
+          "nu": 8,
+          "robot_bodies": 7,
+          "robot_joints": 7,
+          "robot_actuators": 2,
+          "target_present": true,
+          "target_geom_count": 1,
+          "feature": {
+            "shape": "sphere",
+            "texture": "solid",
+            "motion": "pause_pulse",
+            "radius": 0.0961,
+            "dims": {
+              "radius": 0.0961
+            },
+            "rgba": [
+              0.3223,
+              0.5106,
+              0.4423,
+              1.0
+            ],
+            "accent": [
+              0.2004,
+              0.2688,
+              0.1555,
+              1.0
+            ],
+            "n_parts": 0
+          }
+        },
+        {
+          "nbody": 11,
+          "ngeom": 127,
+          "njnt": 9,
+          "nu": 8,
+          "robot_bodies": 7,
+          "robot_joints": 7,
+          "robot_actuators": 2,
+          "target_present": true,
+          "target_geom_count": 1,
+          "feature": {
+            "shape": "sphere",
+            "texture": "checker",
+            "motion": "linear",
+            "radius": 0.1059,
+            "dims": {
+              "radius": 0.1059
+            },
+            "rgba": [
+              0.1623,
+              0.4293,
+              0.572,
+              1.0
+            ],
+            "accent": [
+              0.2408,
+              0.7039,
+              0.7868,
+              1.0
+            ],
+            "n_parts": 0
+          }
+        },
+        {
+          "nbody": 11,
+          "ngeom": 127,
+          "njnt": 9,
+          "nu": 8,
+          "robot_bodies": 7,
+          "robot_joints": 7,
+          "robot_actuators": 2,
+          "target_present": true,
+          "target_geom_count": 1,
+          "feature": {
+            "shape": "sphere",
+            "texture": "noise",
+            "motion": "linear",
+            "radius": 0.0862,
+            "dims": {
+              "radius": 0.0862
+            },
+            "rgba": [
+              0.4363,
+              0.5312,
+              0.368,
+              1.0
+            ],
+            "accent": [
+              0.6895,
+              0.3657,
+              0.3914,
+              1.0
+            ],
+            "n_parts": 0
+          }
+        }
+      ],
+      "totals": {
+        "copies": 20,
+        "robot_bodies": 140,
+        "robot_joints": 140,
+        "robot_actuators": 40,
+        "targets": 20,
+        "ngeom": 2542,
+        "nbody": 220
+      },
+      "rollout": {
+        "mean_step_ms": 0.0223,
+        "max_step_ms": 0.0238,
+        "per_copy": [
+          {
+            "forward_finite": true,
+            "steps_run": 30,
+            "steps_requested": 30,
+            "nan_detected": false,
+            "divergent": false,
+            "mean_step_ms": 0.023753333759183686,
+            "max_step_ms": 0.03819999983534217,
+            "target_displacement_m": 0.10491,
+            "target_moved": true
+          },
+          {
+            "forward_finite": true,
+            "steps_run": 30,
+            "steps_requested": 30,
+            "nan_detected": false,
+            "divergent": false,
+            "mean_step_ms": 0.022913331728583824,
+            "max_step_ms": 0.029600007110275328,
+            "target_displacement_m": 0.05251,
+            "target_moved": true
+          },
+          {
+            "forward_finite": true,
+            "steps_run": 30,
+            "steps_requested": 30,
+            "nan_detected": false,
+            "divergent": false,
+            "mean_step_ms": 0.022510000174709905,
+            "max_step_ms": 0.027300004148855805,
+            "target_displacement_m": 0.10099,
+            "target_moved": true
+          },
+          {
+            "forward_finite": true,
+            "steps_run": 30,
+            "steps_requested": 30,
+            "nan_detected": false,
+            "divergent": false,
+            "mean_step_ms": 0.021606665783716988,
+            "max_step_ms": 0.026399997295811772,
+            "target_displacement_m": 0.04711,
+            "target_moved": true
+          },
+          {
+            "forward_finite": true,
+            "steps_run": 30,
+            "steps_requested": 30,
+            "nan_detected": false,
+            "divergent": false,
+            "mean_step_ms": 0.022099997537831467,
+            "max_step_ms": 0.026399997295811772,
+            "target_displacement_m": 0.03293,
+            "target_moved": true
+          },
+          {
+            "forward_finite": true,
+            "steps_run": 30,
+            "steps_requested": 30,
+            "nan_detected": false,
+            "divergent": false,
+            "mean_step_ms": 0.022673330386169255,
+            "max_step_ms": 0.027699992642737925,
+            "target_displacement_m": 0.08829,
+            "target_moved": true
+          },
+          {
+            "forward_finite": true,
+            "steps_run": 30,
+            "steps_requested": 30,
+            "nan_detected": false,
+            "divergent": false,
+            "mean_step_ms": 0.022293331858236343,
+            "max_step_ms": 0.027799993404187262,
+            "target_displacement_m": 0.04468,
+            "target_moved": true
+          },
+          {
+            "forward_finite": true,
+            "steps_run": 30,
+            "steps_requested": 30,
+            "nan_detected": false,
+            "divergent": false,
+            "mean_step_ms": 0.02177666222754245,
+            "max_step_ms": 0.0261999957729131,
+            "target_displacement_m": 0.08429,
+            "target_moved": true
+          },
+          {
+            "forward_finite": true,
+            "steps_run": 30,
+            "steps_requested": 30,
+            "nan_detected": false,
+            "divergent": false,
+            "mean_step_ms": 0.02232999928916494,
+            "max_step_ms": 0.030199997127056122,
+            "target_displacement_m": 0.07839,
+            "target_moved": true
+          },
+          {
+            "forward_finite": true,
+            "steps_run": 30,
+            "steps_requested": 30,
+            "nan_detected": false,
+            "divergent": false,
+            "mean_step_ms": 0.02262333194569995,
+            "max_step_ms": 0.027799993404187262,
+            "target_displacement_m": 0.08204,
+            "target_moved": true
+          },
+          {
+            "forward_finite": true,
+            "steps_run": 30,
+            "steps_requested": 30,
+            "nan_detected": false,
+            "divergent": false,
+            "mean_step_ms": 0.021620002128959943,
+            "max_step_ms": 0.027000001864507794,
+            "target_displacement_m": 0.08063,
+            "target_moved": true
+          },
+          {
+            "forward_finite": true,
+            "steps_run": 30,
+            "steps_requested": 30,
+            "nan_detected": false,
+            "divergent": false,
+            "mean_step_ms": 0.0223566642186294,
+            "max_step_ms": 0.026900001103058457,
+            "target_displacement_m": 0.05417,
+            "target_moved": true
+          },
+          {
+            "forward_finite": true,
+            "steps_run": 30,
+            "steps_requested": 30,
+            "nan_detected": false,
+            "divergent": false,
+            "mean_step_ms": 0.021559998276643455,
+            "max_step_ms": 0.025500004994682968,
+            "target_displacement_m": 0.04023,
+            "target_moved": true
+          },
+          {
+            "forward_finite": true,
+            "steps_run": 30,
+            "steps_requested": 30,
+            "nan_detected": false,
+            "divergent": false,
+            "mean_step_ms": 0.02255999861517921,
+            "max_step_ms": 0.029399991035461426,
+            "target_displacement_m": 0.12068,
+            "target_moved": true
+          },
+          {
+            "forward_finite": true,
+            "steps_run": 30,
+            "steps_requested": 30,
+            "nan_detected": false,
+            "divergent": false,
+            "mean_step_ms": 0.02226999931735918,
+            "max_step_ms": 0.029099988751113415,
+            "target_displacement_m": 0.07257,
+            "target_moved": true
+          },
+          {
+            "forward_finite": true,
+            "steps_run": 30,
+            "steps_requested": 30,
+            "nan_detected": false,
+            "divergent": false,
+            "mean_step_ms": 0.021756668381082516,
+            "max_step_ms": 0.02649999805726111,
+            "target_displacement_m": 0.01973,
+            "target_moved": true
+          },
+          {
+            "forward_finite": true,
+            "steps_run": 30,
+            "steps_requested": 30,
+            "nan_detected": false,
+            "divergent": false,
+            "mean_step_ms": 0.022273331705946475,
+            "max_step_ms": 0.028099995688535273,
+            "target_displacement_m": 0.07527,
+            "target_moved": true
+          },
+          {
+            "forward_finite": true,
+            "steps_run": 30,
+            "steps_requested": 30,
+            "nan_detected": false,
+            "divergent": false,
+            "mean_step_ms": 0.02336666463331009,
+            "max_step_ms": 0.030899987905286252,
+            "target_displacement_m": 0.06743,
+            "target_moved": true
+          },
+          {
+            "forward_finite": true,
+            "steps_run": 30,
+            "steps_requested": 30,
+            "nan_detected": false,
+            "divergent": false,
+            "mean_step_ms": 0.021966665129487712,
+            "max_step_ms": 0.02889998722821474,
+            "target_displacement_m": 0.09849,
+            "target_moved": true
+          },
+          {
+            "forward_finite": true,
+            "steps_run": 30,
+            "steps_requested": 30,
+            "nan_detected": false,
+            "divergent": false,
+            "mean_step_ms": 0.021516666553604107,
+            "max_step_ms": 0.027400004910305142,
+            "target_displacement_m": 0.0799,
+            "target_moved": true
+          }
+        ]
+      },
+      "target_distribution": {
+        "shape": {
+          "box": 3,
+          "cone": 2,
+          "cylinder": 4,
+          "polyhedron": 1,
+          "sphere": 9,
+          "torus": 1
+        },
+        "texture": {
+          "checker": 4,
+          "gradient": 4,
+          "noise": 5,
+          "solid": 5,
+          "stripe": 2
+        },
+        "motion": {
+          "circle": 2,
+          "figure8": 1,
+          "linear": 4,
+          "pause_pulse": 2,
+          "sine": 8,
+          "waypoint": 3
+        }
+      },
+      "memory_mb": {
+        "before": 108.86328125,
+        "after_build": 483.8359375,
+        "after_rollout": 484.2421875
+      },
+      "ok": true,
+      "issues": []
+    },
+    {
+      "sid": 203,
+      "key": "v3_s203_trench_gravel_endurance",
+      "title": "V3 203: trench x2, long gravel, hfield, stairs, rough, ice, bollards, narrow, 2 movers",
+      "compile_s": 0.563,
+      "copies_built": 20,
+      "build_errors": [],
+      "per_copy": [
+        {
+          "nbody": 11,
+          "ngeom": 114,
+          "njnt": 9,
+          "nu": 8,
+          "robot_bodies": 7,
+          "robot_joints": 7,
+          "robot_actuators": 2,
+          "target_present": true,
+          "target_geom_count": 1,
+          "feature": {
+            "shape": "torus",
+            "texture": "solid",
+            "motion": "figure8",
+            "radius": 0.1408,
+            "dims": {
+              "R": 0.1006,
+              "r": 0.0401
+            },
+            "rgba": [
+              0.2619,
+              0.7988,
+              0.4263,
+              1.0
+            ],
+            "accent": [
+              0.9292,
+              0.2859,
+              0.655,
+              1.0
+            ],
+            "n_parts": 0
+          }
+        },
+        {
+          "nbody": 11,
+          "ngeom": 114,
+          "njnt": 9,
+          "nu": 8,
+          "robot_bodies": 7,
+          "robot_joints": 7,
+          "robot_actuators": 2,
+          "target_present": true,
+          "target_geom_count": 1,
+          "feature": {
+            "shape": "box",
+            "texture": "checker",
+            "motion": "waypoint",
+            "radius": 0.1351,
+            "dims": {
+              "hx": 0.0893,
+              "hy": 0.0556,
+              "hz": 0.0847
+            },
+            "rgba": [
+              0.5201,
+              0.8161,
+              0.3006,
+              1.0
+            ],
+            "accent": [
+              0.5302,
+              0.7433,
+              0.408,
+              1.0
+            ],
+            "n_parts": 0
+          }
+        },
+        {
+          "nbody": 11,
+          "ngeom": 114,
+          "njnt": 9,
+          "nu": 8,
+          "robot_bodies": 7,
+          "robot_joints": 7,
+          "robot_actuators": 2,
+          "target_present": true,
+          "target_geom_count": 1,
+          "feature": {
+            "shape": "polyhedron",
+            "texture": "solid",
+            "motion": "linear",
+            "radius": 0.0821,
+            "dims": {
+              "radius": 0.0821,
+              "seg": 8
+            },
+            "rgba": [
+              0.6051,
+              0.7863,
+              0.5919,
+              1.0
+            ],
+            "accent": [
+              0.4981,
+              0.241,
+              0.2208,
+              1.0
+            ],
+            "n_parts": 0
+          }
+        },
+        {
+          "nbody": 11,
+          "ngeom": 114,
+          "njnt": 9,
+          "nu": 8,
+          "robot_bodies": 7,
+          "robot_joints": 7,
+          "robot_actuators": 2,
+          "target_present": true,
+          "target_geom_count": 1,
+          "feature": {
+            "shape": "box",
+            "texture": "solid",
+            "motion": "figure8",
+            "radius": 0.0984,
+            "dims": {
+              "hx": 0.0696,
+              "hy": 0.0443,
+              "hz": 0.0535
+            },
+            "rgba": [
+              0.6193,
+              0.7538,
+              0.3114,
+              1.0
+            ],
+            "accent": [
+              0.4,
+              0.5162,
+              0.194,
+              1.0
+            ],
+            "n_parts": 0
+          }
+        },
+        {
+          "nbody": 11,
+          "ngeom": 115,
+          "njnt": 9,
+          "nu": 8,
+          "robot_bodies": 7,
+          "robot_joints": 7,
+          "robot_actuators": 2,
+          "target_present": true,
+          "target_geom_count": 2,
+          "feature": {
+            "shape": "cylinder",
+            "texture": "stripe",
+            "motion": "circle",
+            "radius": 0.0902,
+            "dims": {
+              "radius": 0.0793,
+              "height": 0.0861
+            },
+            "rgba": [
+              0.6264,
+              0.3728,
+              0.9279,
+              1.0
+            ],
+            "accent": [
+              0.1569,
+              0.6391,
+              0.2151,
+              1.0
+            ],
+            "n_parts": 0
+          }
+        },
+        {
+          "nbody": 11,
+          "ngeom": 114,
+          "njnt": 9,
+          "nu": 8,
+          "robot_bodies": 7,
+          "robot_joints": 7,
+          "robot_actuators": 2,
+          "target_present": true,
+          "target_geom_count": 1,
+          "feature": {
+            "shape": "cone",
+            "texture": "checker",
+            "motion": "sine",
+            "radius": 0.121,
+            "dims": {
+              "radius": 0.0565,
+              "height": 0.107,
+              "seg": 7
+            },
+            "rgba": [
+              0.203,
+              0.8245,
+              0.6179,
+              1.0
+            ],
+            "accent": [
+              0.2925,
+              0.4451,
+              0.7799,
+              1.0
+            ],
+            "n_parts": 0
+          }
+        },
+        {
+          "nbody": 11,
+          "ngeom": 114,
+          "njnt": 9,
+          "nu": 8,
+          "robot_bodies": 7,
+          "robot_joints": 7,
+          "robot_actuators": 2,
+          "target_present": true,
+          "target_geom_count": 1,
+          "feature": {
+            "shape": "cone",
+            "texture": "checker",
+            "motion": "circle",
+            "radius": 0.1203,
+            "dims": {
+              "radius": 0.0557,
+              "height": 0.1066,
+              "seg": 11
+            },
+            "rgba": [
+              0.4551,
+              0.7444,
+              0.8901,
+              1.0
+            ],
+            "accent": [
+              0.8648,
+              0.7583,
+              0.5145,
+              1.0
+            ],
+            "n_parts": 0
+          }
+        },
+        {
+          "nbody": 11,
+          "ngeom": 115,
+          "njnt": 9,
+          "nu": 8,
+          "robot_bodies": 7,
+          "robot_joints": 7,
+          "robot_actuators": 2,
+          "target_present": true,
+          "target_geom_count": 2,
+          "feature": {
+            "shape": "composite",
+            "texture": "solid",
+            "motion": "pause_pulse",
+            "radius": 0.0867,
+            "dims": {
+              "note": "see parts[]"
+            },
+            "rgba": [
+              0.7303,
+              0.8689,
+              0.9017,
+              1.0
+            ],
+            "accent": [
+              0.6284,
+              0.3875,
+              0.2595,
+              1.0
+            ],
+            "n_parts": 2
+          }
+        },
+        {
+          "nbody": 11,
+          "ngeom": 114,
+          "njnt": 9,
+          "nu": 8,
+          "robot_bodies": 7,
+          "robot_joints": 7,
+          "robot_actuators": 2,
+          "target_present": true,
+          "target_geom_count": 1,
+          "feature": {
+            "shape": "sphere",
+            "texture": "noise",
+            "motion": "pause_pulse",
+            "radius": 0.0786,
+            "dims": {
+              "radius": 0.0786
+            },
+            "rgba": [
+              0.6543,
+              0.5542,
+              0.6773,
+              1.0
+            ],
+            "accent": [
+              0.5664,
+              0.8459,
+              0.1638,
+              1.0
+            ],
+            "n_parts": 0
+          }
+        },
+        {
+          "nbody": 11,
+          "ngeom": 114,
+          "njnt": 9,
+          "nu": 8,
+          "robot_bodies": 7,
+          "robot_joints": 7,
+          "robot_actuators": 2,
+          "target_present": true,
+          "target_geom_count": 1,
+          "feature": {
+            "shape": "torus",
+            "texture": "gradient",
+            "motion": "pause_pulse",
+            "radius": 0.138,
+            "dims": {
+              "R": 0.1013,
+              "r": 0.0366
+            },
+            "rgba": [
+              0.2576,
+              0.2855,
+              0.6113,
+              1.0
+            ],
+            "accent": [
+              0.2304,
+              0.7768,
+              0.3874,
+              1.0
+            ],
+            "n_parts": 0
+          }
+        },
+        {
+          "nbody": 11,
+          "ngeom": 114,
+          "njnt": 9,
+          "nu": 8,
+          "robot_bodies": 7,
+          "robot_joints": 7,
+          "robot_actuators": 2,
+          "target_present": true,
+          "target_geom_count": 1,
+          "feature": {
+            "shape": "box",
+            "texture": "solid",
+            "motion": "waypoint",
+            "radius": 0.1477,
+            "dims": {
+              "hx": 0.089,
+              "hy": 0.0975,
+              "hz": 0.0661
+            },
+            "rgba": [
+              0.4547,
+              0.5264,
+              0.2082,
+              1.0
+            ],
+            "accent": [
+              0.7472,
+              0.4173,
+              0.4865,
+              1.0
+            ],
+            "n_parts": 0
+          }
+        },
+        {
+          "nbody": 11,
+          "ngeom": 114,
+          "njnt": 9,
+          "nu": 8,
+          "robot_bodies": 7,
+          "robot_joints": 7,
+          "robot_actuators": 2,
+          "target_present": true,
+          "target_geom_count": 1,
+          "feature": {
+            "shape": "box",
+            "texture": "checker",
+            "motion": "sine",
+            "radius": 0.1101,
+            "dims": {
+              "hx": 0.0546,
+              "hy": 0.0475,
+              "hz": 0.083
+            },
+            "rgba": [
+              0.6391,
+              0.8947,
+              0.7319,
+              1.0
+            ],
+            "accent": [
+              0.483,
+              0.656,
+              0.4788,
+              1.0
+            ],
+            "n_parts": 0
+          }
+        },
+        {
+          "nbody": 11,
+          "ngeom": 114,
+          "njnt": 9,
+          "nu": 8,
+          "robot_bodies": 7,
+          "robot_joints": 7,
+          "robot_actuators": 2,
+          "target_present": true,
+          "target_geom_count": 1,
+          "feature": {
+            "shape": "polyhedron",
+            "texture": "checker",
+            "motion": "waypoint",
+            "radius": 0.0707,
+            "dims": {
+              "radius": 0.0707,
+              "seg": 7
+            },
+            "rgba": [
+              0.6931,
+              0.5068,
+              0.4286,
+              1.0
+            ],
+            "accent": [
+              0.9293,
+              0.4099,
+              0.5281,
+              1.0
+            ],
+            "n_parts": 0
+          }
+        },
+        {
+          "nbody": 11,
+          "ngeom": 114,
+          "njnt": 9,
+          "nu": 8,
+          "robot_bodies": 7,
+          "robot_joints": 7,
+          "robot_actuators": 2,
+          "target_present": true,
+          "target_geom_count": 1,
+          "feature": {
+            "shape": "cone",
+            "texture": "solid",
+            "motion": "waypoint",
+            "radius": 0.121,
+            "dims": {
+              "radius": 0.0692,
+              "height": 0.0993,
+              "seg": 7
+            },
+            "rgba": [
+              0.3244,
+              0.5001,
+              0.5326,
+              1.0
+            ],
+            "accent": [
+              0.5264,
+              0.907,
+              0.6057,
+              1.0
+            ],
+            "n_parts": 0
+          }
+        },
+        {
+          "nbody": 11,
+          "ngeom": 114,
+          "njnt": 9,
+          "nu": 8,
+          "robot_bodies": 7,
+          "robot_joints": 7,
+          "robot_actuators": 2,
+          "target_present": true,
+          "target_geom_count": 1,
+          "feature": {
+            "shape": "cone",
+            "texture": "solid",
+            "motion": "circle",
+            "radius": 0.1204,
+            "dims": {
+              "radius": 0.0608,
+              "height": 0.1039,
+              "seg": 10
+            },
+            "rgba": [
+              0.4341,
+              0.2165,
+              0.8064,
+              1.0
+            ],
+            "accent": [
+              0.8762,
+              0.9134,
+              0.1934,
+              1.0
+            ],
+            "n_parts": 0
+          }
+        },
+        {
+          "nbody": 11,
+          "ngeom": 114,
+          "njnt": 9,
+          "nu": 8,
+          "robot_bodies": 7,
+          "robot_joints": 7,
+          "robot_actuators": 2,
+          "target_present": true,
+          "target_geom_count": 1,
+          "feature": {
+            "shape": "box",
+            "texture": "solid",
+            "motion": "circle",
+            "radius": 0.1223,
+            "dims": {
+              "hx": 0.0742,
+              "hy": 0.0814,
+              "hz": 0.0531
+            },
+            "rgba": [
+              0.176,
+              0.3581,
+              0.9494,
+              1.0
+            ],
+            "accent": [
+              0.3621,
+              0.7038,
+              0.7395,
+              1.0
+            ],
+            "n_parts": 0
+          }
+        },
+        {
+          "nbody": 11,
+          "ngeom": 114,
+          "njnt": 9,
+          "nu": 8,
+          "robot_bodies": 7,
+          "robot_joints": 7,
+          "robot_actuators": 2,
+          "target_present": true,
+          "target_geom_count": 1,
+          "feature": {
+            "shape": "box",
+            "texture": "checker",
+            "motion": "linear",
+            "radius": 0.1492,
+            "dims": {
+              "hx": 0.0705,
+              "hy": 0.0857,
+              "hz": 0.0998
+            },
+            "rgba": [
+              0.7972,
+              0.7597,
+              0.873,
+              1.0
+            ],
+            "accent": [
+              0.8199,
+              0.1722,
+              0.3987,
+              1.0
+            ],
+            "n_parts": 0
+          }
+        },
+        {
+          "nbody": 11,
+          "ngeom": 114,
+          "njnt": 9,
+          "nu": 8,
+          "robot_bodies": 7,
+          "robot_joints": 7,
+          "robot_actuators": 2,
+          "target_present": true,
+          "target_geom_count": 1,
+          "feature": {
+            "shape": "sphere",
+            "texture": "noise",
+            "motion": "circle",
+            "radius": 0.0585,
+            "dims": {
+              "radius": 0.0585
+            },
+            "rgba": [
+              0.5357,
+              0.8216,
+              0.6497,
+              1.0
+            ],
+            "accent": [
+              0.1588,
+              0.9121,
+              0.5378,
+              1.0
+            ],
+            "n_parts": 0
+          }
+        },
+        {
+          "nbody": 11,
+          "ngeom": 114,
+          "njnt": 9,
+          "nu": 8,
+          "robot_bodies": 7,
+          "robot_joints": 7,
+          "robot_actuators": 2,
+          "target_present": true,
+          "target_geom_count": 1,
+          "feature": {
+            "shape": "torus",
+            "texture": "noise",
+            "motion": "sine",
+            "radius": 0.1398,
+            "dims": {
+              "R": 0.0992,
+              "r": 0.0406
+            },
+            "rgba": [
+              0.2967,
+              0.1791,
+              0.2066,
+              1.0
+            ],
+            "accent": [
+              0.7854,
+              0.4536,
+              0.5596,
+              1.0
+            ],
+            "n_parts": 0
+          }
+        },
+        {
+          "nbody": 11,
+          "ngeom": 114,
+          "njnt": 9,
+          "nu": 8,
+          "robot_bodies": 7,
+          "robot_joints": 7,
+          "robot_actuators": 2,
+          "target_present": true,
+          "target_geom_count": 1,
+          "feature": {
+            "shape": "box",
+            "texture": "checker",
+            "motion": "linear",
+            "radius": 0.1345,
+            "dims": {
+              "hx": 0.0832,
+              "hy": 0.0609,
+              "hz": 0.0864
+            },
+            "rgba": [
+              0.7876,
+              0.3486,
+              0.6804,
+              1.0
+            ],
+            "accent": [
+              0.8223,
+              0.5082,
+              0.5245,
+              1.0
+            ],
+            "n_parts": 0
+          }
+        }
+      ],
+      "totals": {
+        "copies": 20,
+        "robot_bodies": 140,
+        "robot_joints": 140,
+        "robot_actuators": 40,
+        "targets": 20,
+        "ngeom": 2282,
+        "nbody": 220
+      },
+      "rollout": {
+        "mean_step_ms": 0.04,
+        "max_step_ms": 0.0441,
+        "per_copy": [
+          {
+            "forward_finite": true,
+            "steps_run": 30,
+            "steps_requested": 30,
+            "nan_detected": false,
+            "divergent": false,
+            "mean_step_ms": 0.04021666585079705,
+            "max_step_ms": 0.06520000169984996,
+            "target_displacement_m": 0.02749,
+            "target_moved": true
+          },
+          {
+            "forward_finite": true,
+            "steps_run": 30,
+            "steps_requested": 30,
+            "nan_detected": false,
+            "divergent": false,
+            "mean_step_ms": 0.04084666579728946,
+            "max_step_ms": 0.05049999163020402,
+            "target_displacement_m": 0.08287,
+            "target_moved": true
+          },
+          {
+            "forward_finite": true,
+            "steps_run": 30,
+            "steps_requested": 30,
+            "nan_detected": false,
+            "divergent": false,
+            "mean_step_ms": 0.03984333404029409,
+            "max_step_ms": 0.052099989261478186,
+            "target_displacement_m": 0.09883,
+            "target_moved": true
+          },
+          {
+            "forward_finite": true,
+            "steps_run": 30,
+            "steps_requested": 30,
+            "nan_detected": false,
+            "divergent": false,
+            "mean_step_ms": 0.038826666423119605,
+            "max_step_ms": 0.04400000034365803,
+            "target_displacement_m": 0.05322,
+            "target_moved": true
+          },
+          {
+            "forward_finite": true,
+            "steps_run": 30,
+            "steps_requested": 30,
+            "nan_detected": false,
+            "divergent": false,
+            "mean_step_ms": 0.04076999951697265,
+            "max_step_ms": 0.051099996198900044,
+            "target_displacement_m": 0.03068,
+            "target_moved": true
+          },
+          {
+            "forward_finite": true,
+            "steps_run": 30,
+            "steps_requested": 30,
+            "nan_detected": false,
+            "divergent": false,
+            "mean_step_ms": 0.03855666727758944,
+            "max_step_ms": 0.04600000102072954,
+            "target_displacement_m": 0.09909,
+            "target_moved": true
+          },
+          {
+            "forward_finite": true,
+            "steps_run": 30,
+            "steps_requested": 30,
+            "nan_detected": false,
+            "divergent": false,
+            "mean_step_ms": 0.03982666676165536,
+            "max_step_ms": 0.04579999949783087,
+            "target_displacement_m": 0.03944,
+            "target_moved": true
+          },
+          {
+            "forward_finite": true,
+            "steps_run": 30,
+            "steps_requested": 30,
+            "nan_detected": false,
+            "divergent": false,
+            "mean_step_ms": 0.044133333722129464,
+            "max_step_ms": 0.14390000433195382,
+            "target_displacement_m": 0.05305,
+            "target_moved": true
+          },
+          {
+            "forward_finite": true,
+            "steps_run": 30,
+            "steps_requested": 30,
+            "nan_detected": false,
+            "divergent": false,
+            "mean_step_ms": 0.038656665613719575,
+            "max_step_ms": 0.046200002543628216,
+            "target_displacement_m": 0.0925,
+            "target_moved": true
+          },
+          {
+            "forward_finite": true,
+            "steps_run": 30,
+            "steps_requested": 30,
+            "nan_detected": false,
+            "divergent": false,
+            "mean_step_ms": 0.04081666653898234,
+            "max_step_ms": 0.05259999306872487,
+            "target_displacement_m": 0.05281,
+            "target_moved": true
+          },
+          {
+            "forward_finite": true,
+            "steps_run": 30,
+            "steps_requested": 30,
+            "nan_detected": false,
+            "divergent": false,
+            "mean_step_ms": 0.038519999846660845,
+            "max_step_ms": 0.04679999256040901,
+            "target_displacement_m": 0.09246,
+            "target_moved": true
+          },
+          {
+            "forward_finite": true,
+            "steps_run": 30,
+            "steps_requested": 30,
+            "nan_detected": false,
+            "divergent": false,
+            "mean_step_ms": 0.04017999890493229,
+            "max_step_ms": 0.04700000863522291,
+            "target_displacement_m": 0.12113,
+            "target_moved": true
+          },
+          {
+            "forward_finite": true,
+            "steps_run": 30,
+            "steps_requested": 30,
+            "nan_detected": false,
+            "divergent": false,
+            "mean_step_ms": 0.0394566673397397,
+            "max_step_ms": 0.047299996367655694,
+            "target_displacement_m": 0.04443,
+            "target_moved": true
+          },
+          {
+            "forward_finite": true,
+            "steps_run": 30,
+            "steps_requested": 30,
+            "nan_detected": false,
+            "divergent": false,
+            "mean_step_ms": 0.04125666649391254,
+            "max_step_ms": 0.12169999536126852,
+            "target_displacement_m": 0.04123,
+            "target_moved": true
+          },
+          {
+            "forward_finite": true,
+            "steps_run": 30,
+            "steps_requested": 30,
+            "nan_detected": false,
+            "divergent": false,
+            "mean_step_ms": 0.04043666704092175,
+            "max_step_ms": 0.04939999780617654,
+            "target_displacement_m": 0.03895,
+            "target_moved": true
+          },
+          {
+            "forward_finite": true,
+            "steps_run": 30,
+            "steps_requested": 30,
+            "nan_detected": false,
+            "divergent": false,
+            "mean_step_ms": 0.03911666475081196,
+            "max_step_ms": 0.05509999755304307,
+            "target_displacement_m": 0.01111,
+            "target_moved": true
+          },
+          {
+            "forward_finite": true,
+            "steps_run": 30,
+            "steps_requested": 30,
+            "nan_detected": false,
+            "divergent": false,
+            "mean_step_ms": 0.03952333305884773,
+            "max_step_ms": 0.04600000102072954,
+            "target_displacement_m": 0.10142,
+            "target_moved": true
+          },
+          {
+            "forward_finite": true,
+            "steps_run": 30,
+            "steps_requested": 30,
+            "nan_detected": false,
+            "divergent": false,
+            "mean_step_ms": 0.03985666796021784,
+            "max_step_ms": 0.047999987145885825,
+            "target_displacement_m": 0.01487,
+            "target_moved": true
+          },
+          {
+            "forward_finite": true,
+            "steps_run": 30,
+            "steps_requested": 30,
+            "nan_detected": false,
+            "divergent": false,
+            "mean_step_ms": 0.03843999972256521,
+            "max_step_ms": 0.045900000259280205,
+            "target_displacement_m": 0.05221,
+            "target_moved": true
+          },
+          {
+            "forward_finite": true,
+            "steps_run": 30,
+            "steps_requested": 30,
+            "nan_detected": false,
+            "divergent": false,
+            "mean_step_ms": 0.03983000157556186,
+            "max_step_ms": 0.04859999171458185,
+            "target_displacement_m": 0.06506,
+            "target_moved": true
+          }
+        ]
+      },
+      "target_distribution": {
+        "shape": {
+          "box": 7,
+          "composite": 1,
+          "cone": 4,
+          "cylinder": 1,
+          "polyhedron": 2,
+          "sphere": 2,
+          "torus": 3
+        },
+        "texture": {
+          "checker": 7,
+          "gradient": 1,
+          "noise": 3,
+          "solid": 8,
+          "stripe": 1
+        },
+        "motion": {
+          "circle": 5,
+          "figure8": 2,
+          "linear": 3,
+          "pause_pulse": 3,
+          "sine": 3,
+          "waypoint": 4
+        }
+      },
+      "memory_mb": {
+        "before": 108.87109375,
+        "after_build": 485.10546875,
+        "after_rollout": 485.41796875
+      },
+      "ok": true,
+      "issues": []
+    },
+    {
+      "sid": 204,
+      "key": "v3_s204_highland_big_loop",
+      "title": "V3 204: longest 59 m loop, hfield, ramp plateau, stairs, gravel, rough, pillars, trench, 3 movers",
+      "compile_s": 0.534,
+      "copies_built": 20,
+      "build_errors": [],
+      "per_copy": [
+        {
+          "nbody": 12,
+          "ngeom": 131,
+          "njnt": 10,
+          "nu": 9,
+          "robot_bodies": 7,
+          "robot_joints": 7,
+          "robot_actuators": 2,
+          "target_present": true,
+          "target_geom_count": 1,
+          "feature": {
+            "shape": "box",
+            "texture": "solid",
+            "motion": "circle",
+            "radius": 0.1122,
+            "dims": {
+              "hx": 0.0537,
+              "hy": 0.0753,
+              "hz": 0.0635
+            },
+            "rgba": [
+              0.3063,
+              0.4724,
+              0.9206,
+              1.0
+            ],
+            "accent": [
+              0.5904,
+              0.3109,
+              0.7587,
+              1.0
+            ],
+            "n_parts": 0
+          }
+        },
+        {
+          "nbody": 12,
+          "ngeom": 131,
+          "njnt": 10,
+          "nu": 9,
+          "robot_bodies": 7,
+          "robot_joints": 7,
+          "robot_actuators": 2,
+          "target_present": true,
+          "target_geom_count": 1,
+          "feature": {
+            "shape": "torus",
+            "texture": "gradient",
+            "motion": "linear",
+            "radius": 0.1302,
+            "dims": {
+              "R": 0.1027,
+              "r": 0.0275
+            },
+            "rgba": [
+              0.3774,
+              0.5922,
+              0.3059,
+              1.0
+            ],
+            "accent": [
+              0.4374,
+              0.647,
+              0.4554,
+              1.0
+            ],
+            "n_parts": 0
+          }
+        },
+        {
+          "nbody": 12,
+          "ngeom": 131,
+          "njnt": 10,
+          "nu": 9,
+          "robot_bodies": 7,
+          "robot_joints": 7,
+          "robot_actuators": 2,
+          "target_present": true,
+          "target_geom_count": 1,
+          "feature": {
+            "shape": "sphere",
+            "texture": "checker",
+            "motion": "sine",
+            "radius": 0.0937,
+            "dims": {
+              "radius": 0.0937
+            },
+            "rgba": [
+              0.8284,
+              0.3476,
+              0.7327,
+              1.0
+            ],
+            "accent": [
+              0.8376,
+              0.697,
+              0.6483,
+              1.0
+            ],
+            "n_parts": 0
+          }
+        },
+        {
+          "nbody": 12,
+          "ngeom": 131,
+          "njnt": 10,
+          "nu": 9,
+          "robot_bodies": 7,
+          "robot_joints": 7,
+          "robot_actuators": 2,
+          "target_present": true,
+          "target_geom_count": 1,
+          "feature": {
+            "shape": "sphere",
+            "texture": "solid",
+            "motion": "circle",
+            "radius": 0.0744,
+            "dims": {
+              "radius": 0.0744
+            },
+            "rgba": [
+              0.2937,
+              0.8112,
+              0.3828,
+              1.0
+            ],
+            "accent": [
+              0.7872,
+              0.829,
+              0.3975,
+              1.0
+            ],
+            "n_parts": 0
+          }
+        },
+        {
+          "nbody": 12,
+          "ngeom": 131,
+          "njnt": 10,
+          "nu": 9,
+          "robot_bodies": 7,
+          "robot_joints": 7,
+          "robot_actuators": 2,
+          "target_present": true,
+          "target_geom_count": 1,
+          "feature": {
+            "shape": "sphere",
+            "texture": "checker",
+            "motion": "sine",
+            "radius": 0.0515,
+            "dims": {
+              "radius": 0.0515
+            },
+            "rgba": [
+              0.8369,
+              0.1604,
+              0.4351,
+              1.0
+            ],
+            "accent": [
+              0.9165,
+              0.5594,
+              0.1575,
+              1.0
+            ],
+            "n_parts": 0
+          }
+        },
+        {
+          "nbody": 12,
+          "ngeom": 131,
+          "njnt": 10,
+          "nu": 9,
+          "robot_bodies": 7,
+          "robot_joints": 7,
+          "robot_actuators": 2,
+          "target_present": true,
+          "target_geom_count": 1,
+          "feature": {
+            "shape": "cylinder",
+            "texture": "solid",
+            "motion": "sine",
+            "radius": 0.0946,
+            "dims": {
+              "radius": 0.0521,
+              "height": 0.158
+            },
+            "rgba": [
+              0.402,
+              0.6962,
+              0.178,
+              1.0
+            ],
+            "accent": [
+              0.762,
+              0.7893,
+              0.4122,
+              1.0
+            ],
+            "n_parts": 0
+          }
+        },
+        {
+          "nbody": 12,
+          "ngeom": 131,
+          "njnt": 10,
+          "nu": 9,
+          "robot_bodies": 7,
+          "robot_joints": 7,
+          "robot_actuators": 2,
+          "target_present": true,
+          "target_geom_count": 1,
+          "feature": {
+            "shape": "box",
+            "texture": "solid",
+            "motion": "waypoint",
+            "radius": 0.1307,
+            "dims": {
+              "hx": 0.0619,
+              "hy": 0.0872,
+              "hz": 0.0752
+            },
+            "rgba": [
+              0.7577,
+              0.7668,
+              0.7534,
+              1.0
+            ],
+            "accent": [
+              0.7014,
+              0.5245,
+              0.4362,
+              1.0
+            ],
+            "n_parts": 0
+          }
+        },
+        {
+          "nbody": 12,
+          "ngeom": 131,
+          "njnt": 10,
+          "nu": 9,
+          "robot_bodies": 7,
+          "robot_joints": 7,
+          "robot_actuators": 2,
+          "target_present": true,
+          "target_geom_count": 1,
+          "feature": {
+            "shape": "torus",
+            "texture": "solid",
+            "motion": "sine",
+            "radius": 0.1231,
+            "dims": {
+              "R": 0.0845,
+              "r": 0.0386
+            },
+            "rgba": [
+              0.2504,
+              0.252,
+              0.2914,
+              1.0
+            ],
+            "accent": [
+              0.6339,
+              0.2762,
+              0.5962,
+              1.0
+            ],
+            "n_parts": 0
+          }
+        },
+        {
+          "nbody": 12,
+          "ngeom": 131,
+          "njnt": 10,
+          "nu": 9,
+          "robot_bodies": 7,
+          "robot_joints": 7,
+          "robot_actuators": 2,
+          "target_present": true,
+          "target_geom_count": 1,
+          "feature": {
+            "shape": "box",
+            "texture": "gradient",
+            "motion": "circle",
+            "radius": 0.1589,
+            "dims": {
+              "hx": 0.0945,
+              "hy": 0.0874,
+              "hz": 0.0932
+            },
+            "rgba": [
+              0.3353,
+              0.286,
+              0.5586,
+              1.0
+            ],
+            "accent": [
+              0.4564,
+              0.2393,
+              0.5683,
+              1.0
+            ],
+            "n_parts": 0
+          }
+        },
+        {
+          "nbody": 12,
+          "ngeom": 131,
+          "njnt": 10,
+          "nu": 9,
+          "robot_bodies": 7,
+          "robot_joints": 7,
+          "robot_actuators": 2,
+          "target_present": true,
+          "target_geom_count": 1,
+          "feature": {
+            "shape": "polyhedron",
+            "texture": "solid",
+            "motion": "waypoint",
+            "radius": 0.0972,
+            "dims": {
+              "radius": 0.0972,
+              "seg": 5
+            },
+            "rgba": [
+              0.28,
+              0.7514,
+              0.5771,
+              1.0
+            ],
+            "accent": [
+              0.566,
+              0.922,
+              0.7316,
+              1.0
+            ],
+            "n_parts": 0
+          }
+        },
+        {
+          "nbody": 12,
+          "ngeom": 131,
+          "njnt": 10,
+          "nu": 9,
+          "robot_bodies": 7,
+          "robot_joints": 7,
+          "robot_actuators": 2,
+          "target_present": true,
+          "target_geom_count": 1,
+          "feature": {
+            "shape": "torus",
+            "texture": "checker",
+            "motion": "sine",
+            "radius": 0.1176,
+            "dims": {
+              "R": 0.088,
+              "r": 0.0296
+            },
+            "rgba": [
+              0.4956,
+              0.6701,
+              0.5709,
+              1.0
+            ],
+            "accent": [
+              0.8048,
+              0.5275,
+              0.824,
+              1.0
+            ],
+            "n_parts": 0
+          }
+        },
+        {
+          "nbody": 12,
+          "ngeom": 131,
+          "njnt": 10,
+          "nu": 9,
+          "robot_bodies": 7,
+          "robot_joints": 7,
+          "robot_actuators": 2,
+          "target_present": true,
+          "target_geom_count": 1,
+          "feature": {
+            "shape": "torus",
+            "texture": "gradient",
+            "motion": "linear",
+            "radius": 0.1253,
+            "dims": {
+              "R": 0.0939,
+              "r": 0.0314
+            },
+            "rgba": [
+              0.4892,
+              0.5952,
+              0.3574,
+              1.0
+            ],
+            "accent": [
+              0.9447,
+              0.3376,
+              0.3904,
+              1.0
+            ],
+            "n_parts": 0
+          }
+        },
+        {
+          "nbody": 12,
+          "ngeom": 131,
+          "njnt": 10,
+          "nu": 9,
+          "robot_bodies": 7,
+          "robot_joints": 7,
+          "robot_actuators": 2,
+          "target_present": true,
+          "target_geom_count": 1,
+          "feature": {
+            "shape": "box",
+            "texture": "gradient",
+            "motion": "sine",
+            "radius": 0.0937,
+            "dims": {
+              "hx": 0.0416,
+              "hy": 0.0521,
+              "hz": 0.0658
+            },
+            "rgba": [
+              0.8471,
+              0.2438,
+              0.4099,
+              1.0
+            ],
+            "accent": [
+              0.6642,
+              0.5222,
+              0.5736,
+              1.0
+            ],
+            "n_parts": 0
+          }
+        },
+        {
+          "nbody": 12,
+          "ngeom": 131,
+          "njnt": 10,
+          "nu": 9,
+          "robot_bodies": 7,
+          "robot_joints": 7,
+          "robot_actuators": 2,
+          "target_present": true,
+          "target_geom_count": 1,
+          "feature": {
+            "shape": "sphere",
+            "texture": "checker",
+            "motion": "figure8",
+            "radius": 0.0871,
+            "dims": {
+              "radius": 0.0871
+            },
+            "rgba": [
+              0.8743,
+              0.4255,
+              0.7672,
+              1.0
+            ],
+            "accent": [
+              0.6224,
+              0.9032,
+              0.328,
+              1.0
+            ],
+            "n_parts": 0
+          }
+        },
+        {
+          "nbody": 12,
+          "ngeom": 131,
+          "njnt": 10,
+          "nu": 9,
+          "robot_bodies": 7,
+          "robot_joints": 7,
+          "robot_actuators": 2,
+          "target_present": true,
+          "target_geom_count": 1,
+          "feature": {
+            "shape": "box",
+            "texture": "checker",
+            "motion": "sine",
+            "radius": 0.1197,
+            "dims": {
+              "hx": 0.0712,
+              "hy": 0.0482,
+              "hz": 0.0833
+            },
+            "rgba": [
+              0.6615,
+              0.3152,
+              0.8805,
+              1.0
+            ],
+            "accent": [
+              0.2152,
+              0.4832,
+              0.7618,
+              1.0
+            ],
+            "n_parts": 0
+          }
+        },
+        {
+          "nbody": 12,
+          "ngeom": 133,
+          "njnt": 10,
+          "nu": 9,
+          "robot_bodies": 7,
+          "robot_joints": 7,
+          "robot_actuators": 2,
+          "target_present": true,
+          "target_geom_count": 3,
+          "feature": {
+            "shape": "composite",
+            "texture": "solid",
+            "motion": "figure8",
+            "radius": 0.1079,
+            "dims": {
+              "note": "see parts[]"
+            },
+            "rgba": [
+              0.5928,
+              0.2757,
+              0.2421,
+              1.0
+            ],
+            "accent": [
+              0.3921,
+              0.813,
+              0.6661,
+              1.0
+            ],
+            "n_parts": 3
+          }
+        },
+        {
+          "nbody": 12,
+          "ngeom": 131,
+          "njnt": 10,
+          "nu": 9,
+          "robot_bodies": 7,
+          "robot_joints": 7,
+          "robot_actuators": 2,
+          "target_present": true,
+          "target_geom_count": 1,
+          "feature": {
+            "shape": "cone",
+            "texture": "checker",
+            "motion": "figure8",
+            "radius": 0.1768,
+            "dims": {
+              "radius": 0.0788,
+              "height": 0.1582,
+              "seg": 11
+            },
+            "rgba": [
+              0.751,
+              0.4602,
+              0.7607,
+              1.0
+            ],
+            "accent": [
+              0.6829,
+              0.199,
+              0.593,
+              1.0
+            ],
+            "n_parts": 0
+          }
+        },
+        {
+          "nbody": 12,
+          "ngeom": 131,
+          "njnt": 10,
+          "nu": 9,
+          "robot_bodies": 7,
+          "robot_joints": 7,
+          "robot_actuators": 2,
+          "target_present": true,
+          "target_geom_count": 1,
+          "feature": {
+            "shape": "cylinder",
+            "texture": "noise",
+            "motion": "figure8",
+            "radius": 0.0985,
+            "dims": {
+              "radius": 0.0565,
+              "height": 0.1613
+            },
+            "rgba": [
+              0.7598,
+              0.654,
+              0.4391,
+              1.0
+            ],
+            "accent": [
+              0.4676,
+              0.1589,
+              0.5564,
+              1.0
+            ],
+            "n_parts": 0
+          }
+        },
+        {
+          "nbody": 12,
+          "ngeom": 131,
+          "njnt": 10,
+          "nu": 9,
+          "robot_bodies": 7,
+          "robot_joints": 7,
+          "robot_actuators": 2,
+          "target_present": true,
+          "target_geom_count": 1,
+          "feature": {
+            "shape": "sphere",
+            "texture": "noise",
+            "motion": "sine",
+            "radius": 0.0956,
+            "dims": {
+              "radius": 0.0956
+            },
+            "rgba": [
+              0.163,
+              0.3436,
+              0.1512,
+              1.0
+            ],
+            "accent": [
+              0.8192,
+              0.2366,
+              0.7573,
+              1.0
+            ],
+            "n_parts": 0
+          }
+        },
+        {
+          "nbody": 12,
+          "ngeom": 133,
+          "njnt": 10,
+          "nu": 9,
+          "robot_bodies": 7,
+          "robot_joints": 7,
+          "robot_actuators": 2,
+          "target_present": true,
+          "target_geom_count": 3,
+          "feature": {
+            "shape": "composite",
+            "texture": "checker",
+            "motion": "pause_pulse",
+            "radius": 0.1231,
+            "dims": {
+              "note": "see parts[]"
+            },
+            "rgba": [
+              0.3674,
+              0.202,
+              0.8976,
+              1.0
+            ],
+            "accent": [
+              0.5785,
+              0.2827,
+              0.9387,
+              1.0
+            ],
+            "n_parts": 3
+          }
+        }
+      ],
+      "totals": {
+        "copies": 20,
+        "robot_bodies": 140,
+        "robot_joints": 140,
+        "robot_actuators": 40,
+        "targets": 20,
+        "ngeom": 2624,
+        "nbody": 240
+      },
+      "rollout": {
+        "mean_step_ms": 0.0325,
+        "max_step_ms": 0.0341,
+        "per_copy": [
+          {
+            "forward_finite": true,
+            "steps_run": 30,
+            "steps_requested": 30,
+            "nan_detected": false,
+            "divergent": false,
+            "mean_step_ms": 0.03409000055398792,
+            "max_step_ms": 0.05119999696034938,
+            "target_displacement_m": 0.08936,
+            "target_moved": true
+          },
+          {
+            "forward_finite": true,
+            "steps_run": 30,
+            "steps_requested": 30,
+            "nan_detected": false,
+            "divergent": false,
+            "mean_step_ms": 0.03173333291973298,
+            "max_step_ms": 0.04089999129064381,
+            "target_displacement_m": 0.08328,
+            "target_moved": true
+          },
+          {
+            "forward_finite": true,
+            "steps_run": 30,
+            "steps_requested": 30,
+            "nan_detected": false,
+            "divergent": false,
+            "mean_step_ms": 0.03125333411541457,
+            "max_step_ms": 0.0408000050811097,
+            "target_displacement_m": 0.09128,
+            "target_moved": true
+          },
+          {
+            "forward_finite": true,
+            "steps_run": 30,
+            "steps_requested": 30,
+            "nan_detected": false,
+            "divergent": false,
+            "mean_step_ms": 0.032923333249830954,
+            "max_step_ms": 0.0447999918833375,
+            "target_displacement_m": 0.03706,
+            "target_moved": true
+          },
+          {
+            "forward_finite": true,
+            "steps_run": 30,
+            "steps_requested": 30,
+            "nan_detected": false,
+            "divergent": false,
+            "mean_step_ms": 0.033073333906941116,
+            "max_step_ms": 0.03879998985212296,
+            "target_displacement_m": 0.05599,
+            "target_moved": true
+          },
+          {
+            "forward_finite": true,
+            "steps_run": 30,
+            "steps_requested": 30,
+            "nan_detected": false,
+            "divergent": false,
+            "mean_step_ms": 0.031579997933780156,
+            "max_step_ms": 0.03890000516548753,
+            "target_displacement_m": 0.0781,
+            "target_moved": true
+          },
+          {
+            "forward_finite": true,
+            "steps_run": 30,
+            "steps_requested": 30,
+            "nan_detected": false,
+            "divergent": false,
+            "mean_step_ms": 0.03325333236716688,
+            "max_step_ms": 0.04230000195093453,
+            "target_displacement_m": 0.09204,
+            "target_moved": true
+          },
+          {
+            "forward_finite": true,
+            "steps_run": 30,
+            "steps_requested": 30,
+            "nan_detected": false,
+            "divergent": false,
+            "mean_step_ms": 0.03241333276188622,
+            "max_step_ms": 0.049299997044727206,
+            "target_displacement_m": 0.08693,
+            "target_moved": true
+          },
+          {
+            "forward_finite": true,
+            "steps_run": 30,
+            "steps_requested": 30,
+            "nan_detected": false,
+            "divergent": false,
+            "mean_step_ms": 0.031219999558137108,
+            "max_step_ms": 0.03800001286435872,
+            "target_displacement_m": 0.03615,
+            "target_moved": true
+          },
+          {
+            "forward_finite": true,
+            "steps_run": 30,
+            "steps_requested": 30,
+            "nan_detected": false,
+            "divergent": false,
+            "mean_step_ms": 0.033673333624998726,
+            "max_step_ms": 0.04400000034365803,
+            "target_displacement_m": 0.09619,
+            "target_moved": true
+          },
+          {
+            "forward_finite": true,
+            "steps_run": 30,
+            "steps_requested": 30,
+            "nan_detected": false,
+            "divergent": false,
+            "mean_step_ms": 0.03399333266618972,
+            "max_step_ms": 0.05639999289996922,
+            "target_displacement_m": 0.0545,
+            "target_moved": true
+          },
+          {
+            "forward_finite": true,
+            "steps_run": 30,
+            "steps_requested": 30,
+            "nan_detected": false,
+            "divergent": false,
+            "mean_step_ms": 0.030826667595344286,
+            "max_step_ms": 0.03789999755099416,
+            "target_displacement_m": 0.04303,
+            "target_moved": true
+          },
+          {
+            "forward_finite": true,
+            "steps_run": 30,
+            "steps_requested": 30,
+            "nan_detected": false,
+            "divergent": false,
+            "mean_step_ms": 0.03354666744902109,
+            "max_step_ms": 0.03949999518226832,
+            "target_displacement_m": 0.06791,
+            "target_moved": true
+          },
+          {
+            "forward_finite": true,
+            "steps_run": 30,
+            "steps_requested": 30,
+            "nan_detected": false,
+            "divergent": false,
+            "mean_step_ms": 0.033319999056402594,
+            "max_step_ms": 0.05020000389777124,
+            "target_displacement_m": 0.14148,
+            "target_moved": true
+          },
+          {
+            "forward_finite": true,
+            "steps_run": 30,
+            "steps_requested": 30,
+            "nan_detected": false,
+            "divergent": false,
+            "mean_step_ms": 0.03044999757548794,
+            "max_step_ms": 0.03609999839682132,
+            "target_displacement_m": 0.04463,
+            "target_moved": true
+          },
+          {
+            "forward_finite": true,
+            "steps_run": 30,
+            "steps_requested": 30,
+            "nan_detected": false,
+            "divergent": false,
+            "mean_step_ms": 0.033456667248780526,
+            "max_step_ms": 0.03759999526664615,
+            "target_displacement_m": 0.04425,
+            "target_moved": true
+          },
+          {
+            "forward_finite": true,
+            "steps_run": 30,
+            "steps_requested": 30,
+            "nan_detected": false,
+            "divergent": false,
+            "mean_step_ms": 0.03278000270559763,
+            "max_step_ms": 0.051099996198900044,
+            "target_displacement_m": 0.05347,
+            "target_moved": true
+          },
+          {
+            "forward_finite": true,
+            "steps_run": 30,
+            "steps_requested": 30,
+            "nan_detected": false,
+            "divergent": false,
+            "mean_step_ms": 0.03038666764041409,
+            "max_step_ms": 0.037699996028095484,
+            "target_displacement_m": 0.02836,
+            "target_moved": true
+          },
+          {
+            "forward_finite": true,
+            "steps_run": 30,
+            "steps_requested": 30,
+            "nan_detected": false,
+            "divergent": false,
+            "mean_step_ms": 0.032760000127988555,
+            "max_step_ms": 0.0585000088904053,
+            "target_displacement_m": 0.09358,
+            "target_moved": true
+          },
+          {
+            "forward_finite": true,
+            "steps_run": 30,
+            "steps_requested": 30,
+            "nan_detected": false,
+            "divergent": false,
+            "mean_step_ms": 0.032733335198524095,
+            "max_step_ms": 0.043499996536411345,
+            "target_displacement_m": 0.10278,
+            "target_moved": true
+          }
+        ]
+      },
+      "target_distribution": {
+        "shape": {
+          "box": 5,
+          "composite": 2,
+          "cone": 1,
+          "cylinder": 2,
+          "polyhedron": 1,
+          "sphere": 5,
+          "torus": 4
+        },
+        "texture": {
+          "checker": 7,
+          "gradient": 4,
+          "noise": 2,
+          "solid": 7
+        },
+        "motion": {
+          "circle": 3,
+          "figure8": 4,
+          "linear": 2,
+          "pause_pulse": 1,
+          "sine": 8,
+          "waypoint": 2
+        }
+      },
+      "memory_mb": {
+        "before": 108.86328125,
+        "after_build": 519.58203125,
+        "after_rollout": 519.89453125
+      },
+      "ok": true,
+      "issues": []
+    },
+    {
+      "sid": 205,
+      "key": "v3_s205_all_terrain_boss",
+      "title": "V3 205 boss: all terrain classes, 56 m loop, hfield, stairs, trench, gravel, ramp, rough, pillars, 4 movers",
+      "compile_s": 0.515,
+      "copies_built": 20,
+      "build_errors": [],
+      "per_copy": [
+        {
+          "nbody": 13,
+          "ngeom": 132,
+          "njnt": 11,
+          "nu": 10,
+          "robot_bodies": 7,
+          "robot_joints": 7,
+          "robot_actuators": 2,
+          "target_present": true,
+          "target_geom_count": 1,
+          "feature": {
+            "shape": "box",
+            "texture": "checker",
+            "motion": "pause_pulse",
+            "radius": 0.1191,
+            "dims": {
+              "hx": 0.0697,
+              "hy": 0.0734,
+              "hz": 0.0627
+            },
+            "rgba": [
+              0.4457,
+              0.6207,
+              0.6788,
+              1.0
+            ],
+            "accent": [
+              0.4277,
+              0.7094,
+              0.3351,
+              1.0
+            ],
+            "n_parts": 0
+          }
+        },
+        {
+          "nbody": 13,
+          "ngeom": 132,
+          "njnt": 11,
+          "nu": 10,
+          "robot_bodies": 7,
+          "robot_joints": 7,
+          "robot_actuators": 2,
+          "target_present": true,
+          "target_geom_count": 1,
+          "feature": {
+            "shape": "sphere",
+            "texture": "solid",
+            "motion": "sine",
+            "radius": 0.0993,
+            "dims": {
+              "radius": 0.0993
+            },
+            "rgba": [
+              0.5094,
+              0.7418,
+              0.7477,
+              1.0
+            ],
+            "accent": [
+              0.8842,
+              0.2336,
+              0.2466,
+              1.0
+            ],
+            "n_parts": 0
+          }
+        },
+        {
+          "nbody": 13,
+          "ngeom": 132,
+          "njnt": 11,
+          "nu": 10,
+          "robot_bodies": 7,
+          "robot_joints": 7,
+          "robot_actuators": 2,
+          "target_present": true,
+          "target_geom_count": 1,
+          "feature": {
+            "shape": "cone",
+            "texture": "noise",
+            "motion": "figure8",
+            "radius": 0.1126,
+            "dims": {
+              "radius": 0.0672,
+              "height": 0.0903,
+              "seg": 10
+            },
+            "rgba": [
+              0.1824,
+              0.2074,
+              0.8879,
+              1.0
+            ],
+            "accent": [
+              0.3891,
+              0.7429,
+              0.7803,
+              1.0
+            ],
+            "n_parts": 0
+          }
+        },
+        {
+          "nbody": 13,
+          "ngeom": 134,
+          "njnt": 11,
+          "nu": 10,
+          "robot_bodies": 7,
+          "robot_joints": 7,
+          "robot_actuators": 2,
+          "target_present": true,
+          "target_geom_count": 3,
+          "feature": {
+            "shape": "composite",
+            "texture": "gradient",
+            "motion": "linear",
+            "radius": 0.1192,
+            "dims": {
+              "note": "see parts[]"
+            },
+            "rgba": [
+              0.4148,
+              0.272,
+              0.8773,
+              1.0
+            ],
+            "accent": [
+              0.6955,
+              0.3945,
+              0.9368,
+              1.0
+            ],
+            "n_parts": 3
+          }
+        },
+        {
+          "nbody": 13,
+          "ngeom": 132,
+          "njnt": 11,
+          "nu": 10,
+          "robot_bodies": 7,
+          "robot_joints": 7,
+          "robot_actuators": 2,
+          "target_present": true,
+          "target_geom_count": 1,
+          "feature": {
+            "shape": "cylinder",
+            "texture": "noise",
+            "motion": "pause_pulse",
+            "radius": 0.0937,
+            "dims": {
+              "radius": 0.0757,
+              "height": 0.1103
+            },
+            "rgba": [
+              0.4673,
+              0.1773,
+              0.6815,
+              1.0
+            ],
+            "accent": [
+              0.1975,
+              0.9162,
+              0.6319,
+              1.0
+            ],
+            "n_parts": 0
+          }
+        },
+        {
+          "nbody": 13,
+          "ngeom": 132,
+          "njnt": 11,
+          "nu": 10,
+          "robot_bodies": 7,
+          "robot_joints": 7,
+          "robot_actuators": 2,
+          "target_present": true,
+          "target_geom_count": 1,
+          "feature": {
+            "shape": "torus",
+            "texture": "solid",
+            "motion": "circle",
+            "radius": 0.1518,
+            "dims": {
+              "R": 0.1192,
+              "r": 0.0325
+            },
+            "rgba": [
+              0.396,
+              0.8798,
+              0.8906,
+              1.0
+            ],
+            "accent": [
+              0.4257,
+              0.9149,
+              0.7911,
+              1.0
+            ],
+            "n_parts": 0
+          }
+        },
+        {
+          "nbody": 13,
+          "ngeom": 132,
+          "njnt": 11,
+          "nu": 10,
+          "robot_bodies": 7,
+          "robot_joints": 7,
+          "robot_actuators": 2,
+          "target_present": true,
+          "target_geom_count": 1,
+          "feature": {
+            "shape": "polyhedron",
+            "texture": "noise",
+            "motion": "pause_pulse",
+            "radius": 0.0895,
+            "dims": {
+              "radius": 0.0895,
+              "seg": 7
+            },
+            "rgba": [
+              0.627,
+              0.8826,
+              0.7284,
+              1.0
+            ],
+            "accent": [
+              0.3978,
+              0.3126,
+              0.1795,
+              1.0
+            ],
+            "n_parts": 0
+          }
+        },
+        {
+          "nbody": 13,
+          "ngeom": 132,
+          "njnt": 11,
+          "nu": 10,
+          "robot_bodies": 7,
+          "robot_joints": 7,
+          "robot_actuators": 2,
+          "target_present": true,
+          "target_geom_count": 1,
+          "feature": {
+            "shape": "box",
+            "texture": "solid",
+            "motion": "circle",
+            "radius": 0.1325,
+            "dims": {
+              "hx": 0.0931,
+              "hy": 0.0471,
+              "hz": 0.0817
+            },
+            "rgba": [
+              0.2597,
+              0.8735,
+              0.178,
+              1.0
+            ],
+            "accent": [
+              0.5262,
+              0.1893,
+              0.6281,
+              1.0
+            ],
+            "n_parts": 0
+          }
+        },
+        {
+          "nbody": 13,
+          "ngeom": 132,
+          "njnt": 11,
+          "nu": 10,
+          "robot_bodies": 7,
+          "robot_joints": 7,
+          "robot_actuators": 2,
+          "target_present": true,
+          "target_geom_count": 1,
+          "feature": {
+            "shape": "cone",
+            "texture": "checker",
+            "motion": "waypoint",
+            "radius": 0.1592,
+            "dims": {
+              "radius": 0.0895,
+              "height": 0.1316,
+              "seg": 7
+            },
+            "rgba": [
+              0.8034,
+              0.48,
+              0.3422,
+              1.0
+            ],
+            "accent": [
+              0.3735,
+              0.8376,
+              0.7123,
+              1.0
+            ],
+            "n_parts": 0
+          }
+        },
+        {
+          "nbody": 13,
+          "ngeom": 133,
+          "njnt": 11,
+          "nu": 10,
+          "robot_bodies": 7,
+          "robot_joints": 7,
+          "robot_actuators": 2,
+          "target_present": true,
+          "target_geom_count": 2,
+          "feature": {
+            "shape": "composite",
+            "texture": "solid",
+            "motion": "figure8",
+            "radius": 0.1067,
+            "dims": {
+              "note": "see parts[]"
+            },
+            "rgba": [
+              0.7951,
+              0.4648,
+              0.7222,
+              1.0
+            ],
+            "accent": [
+              0.9346,
+              0.5604,
+              0.5641,
+              1.0
+            ],
+            "n_parts": 2
+          }
+        },
+        {
+          "nbody": 13,
+          "ngeom": 132,
+          "njnt": 11,
+          "nu": 10,
+          "robot_bodies": 7,
+          "robot_joints": 7,
+          "robot_actuators": 2,
+          "target_present": true,
+          "target_geom_count": 1,
+          "feature": {
+            "shape": "box",
+            "texture": "checker",
+            "motion": "waypoint",
+            "radius": 0.1181,
+            "dims": {
+              "hx": 0.0855,
+              "hy": 0.0522,
+              "hz": 0.0625
+            },
+            "rgba": [
+              0.2513,
+              0.1578,
+              0.3749,
+              1.0
+            ],
+            "accent": [
+              0.2761,
+              0.4663,
+              0.3576,
+              1.0
+            ],
+            "n_parts": 0
+          }
+        },
+        {
+          "nbody": 13,
+          "ngeom": 132,
+          "njnt": 11,
+          "nu": 10,
+          "robot_bodies": 7,
+          "robot_joints": 7,
+          "robot_actuators": 2,
+          "target_present": true,
+          "target_geom_count": 1,
+          "feature": {
+            "shape": "sphere",
+            "texture": "solid",
+            "motion": "circle",
+            "radius": 0.0755,
+            "dims": {
+              "radius": 0.0755
+            },
+            "rgba": [
+              0.6713,
+              0.2521,
+              0.744,
+              1.0
+            ],
+            "accent": [
+              0.3306,
+              0.5088,
+              0.6571,
+              1.0
+            ],
+            "n_parts": 0
+          }
+        },
+        {
+          "nbody": 13,
+          "ngeom": 132,
+          "njnt": 11,
+          "nu": 10,
+          "robot_bodies": 7,
+          "robot_joints": 7,
+          "robot_actuators": 2,
+          "target_present": true,
+          "target_geom_count": 1,
+          "feature": {
+            "shape": "sphere",
+            "texture": "solid",
+            "motion": "pause_pulse",
+            "radius": 0.0708,
+            "dims": {
+              "radius": 0.0708
+            },
+            "rgba": [
+              0.8244,
+              0.8009,
+              0.1942,
+              1.0
+            ],
+            "accent": [
+              0.6528,
+              0.3716,
+              0.291,
+              1.0
+            ],
+            "n_parts": 0
+          }
+        },
+        {
+          "nbody": 13,
+          "ngeom": 132,
+          "njnt": 11,
+          "nu": 10,
+          "robot_bodies": 7,
+          "robot_joints": 7,
+          "robot_actuators": 2,
+          "target_present": true,
+          "target_geom_count": 1,
+          "feature": {
+            "shape": "cone",
+            "texture": "solid",
+            "motion": "waypoint",
+            "radius": 0.1192,
+            "dims": {
+              "radius": 0.0745,
+              "height": 0.0931,
+              "seg": 8
+            },
+            "rgba": [
+              0.2162,
+              0.2615,
+              0.4944,
+              1.0
+            ],
+            "accent": [
+              0.3373,
+              0.2728,
+              0.9461,
+              1.0
+            ],
+            "n_parts": 0
+          }
+        },
+        {
+          "nbody": 13,
+          "ngeom": 132,
+          "njnt": 11,
+          "nu": 10,
+          "robot_bodies": 7,
+          "robot_joints": 7,
+          "robot_actuators": 2,
+          "target_present": true,
+          "target_geom_count": 1,
+          "feature": {
+            "shape": "cylinder",
+            "texture": "solid",
+            "motion": "circle",
+            "radius": 0.1031,
+            "dims": {
+              "radius": 0.07,
+              "height": 0.1514
+            },
+            "rgba": [
+              0.4204,
+              0.378,
+              0.4725,
+              1.0
+            ],
+            "accent": [
+              0.2775,
+              0.8825,
+              0.8113,
+              1.0
+            ],
+            "n_parts": 0
+          }
+        },
+        {
+          "nbody": 13,
+          "ngeom": 132,
+          "njnt": 11,
+          "nu": 10,
+          "robot_bodies": 7,
+          "robot_joints": 7,
+          "robot_actuators": 2,
+          "target_present": true,
+          "target_geom_count": 1,
+          "feature": {
+            "shape": "cylinder",
+            "texture": "noise",
+            "motion": "sine",
+            "radius": 0.0944,
+            "dims": {
+              "radius": 0.0851,
+              "height": 0.0819
+            },
+            "rgba": [
+              0.2627,
+              0.7069,
+              0.7523,
+              1.0
+            ],
+            "accent": [
+              0.6559,
+              0.4839,
+              0.3303,
+              1.0
+            ],
+            "n_parts": 0
+          }
+        },
+        {
+          "nbody": 13,
+          "ngeom": 133,
+          "njnt": 11,
+          "nu": 10,
+          "robot_bodies": 7,
+          "robot_joints": 7,
+          "robot_actuators": 2,
+          "target_present": true,
+          "target_geom_count": 2,
+          "feature": {
+            "shape": "composite",
+            "texture": "checker",
+            "motion": "figure8",
+            "radius": 0.0817,
+            "dims": {
+              "note": "see parts[]"
+            },
+            "rgba": [
+              0.6269,
+              0.1869,
+              0.8857,
+              1.0
+            ],
+            "accent": [
+              0.5732,
+              0.381,
+              0.9014,
+              1.0
+            ],
+            "n_parts": 2
+          }
+        },
+        {
+          "nbody": 13,
+          "ngeom": 132,
+          "njnt": 11,
+          "nu": 10,
+          "robot_bodies": 7,
+          "robot_joints": 7,
+          "robot_actuators": 2,
+          "target_present": true,
+          "target_geom_count": 1,
+          "feature": {
+            "shape": "torus",
+            "texture": "noise",
+            "motion": "linear",
+            "radius": 0.1316,
+            "dims": {
+              "R": 0.1045,
+              "r": 0.0271
+            },
+            "rgba": [
+              0.3012,
+              0.6587,
+              0.2506,
+              1.0
+            ],
+            "accent": [
+              0.7061,
+              0.8301,
+              0.5948,
+              1.0
+            ],
+            "n_parts": 0
+          }
+        },
+        {
+          "nbody": 13,
+          "ngeom": 132,
+          "njnt": 11,
+          "nu": 10,
+          "robot_bodies": 7,
+          "robot_joints": 7,
+          "robot_actuators": 2,
+          "target_present": true,
+          "target_geom_count": 1,
+          "feature": {
+            "shape": "torus",
+            "texture": "checker",
+            "motion": "waypoint",
+            "radius": 0.113,
+            "dims": {
+              "R": 0.0815,
+              "r": 0.0314
+            },
+            "rgba": [
+              0.7398,
+              0.3918,
+              0.6722,
+              1.0
+            ],
+            "accent": [
+              0.2038,
+              0.6813,
+              0.7305,
+              1.0
+            ],
+            "n_parts": 0
+          }
+        },
+        {
+          "nbody": 13,
+          "ngeom": 133,
+          "njnt": 11,
+          "nu": 10,
+          "robot_bodies": 7,
+          "robot_joints": 7,
+          "robot_actuators": 2,
+          "target_present": true,
+          "target_geom_count": 2,
+          "feature": {
+            "shape": "polyhedron",
+            "texture": "stripe",
+            "motion": "linear",
+            "radius": 0.0819,
+            "dims": {
+              "radius": 0.0819,
+              "seg": 7
+            },
+            "rgba": [
+              0.7749,
+              0.5417,
+              0.1918,
+              1.0
+            ],
+            "accent": [
+              0.6543,
+              0.5136,
+              0.7039,
+              1.0
+            ],
+            "n_parts": 0
+          }
+        }
+      ],
+      "totals": {
+        "copies": 20,
+        "robot_bodies": 140,
+        "robot_joints": 140,
+        "robot_actuators": 40,
+        "targets": 20,
+        "ngeom": 2645,
+        "nbody": 260
+      },
+      "rollout": {
+        "mean_step_ms": 0.0493,
+        "max_step_ms": 0.0792,
+        "per_copy": [
+          {
+            "forward_finite": true,
+            "steps_run": 30,
+            "steps_requested": 30,
+            "nan_detected": false,
+            "divergent": false,
+            "mean_step_ms": 0.04735333398760607,
+            "max_step_ms": 0.06580000626854599,
+            "target_displacement_m": 0.0824,
+            "target_moved": true
+          },
+          {
+            "forward_finite": true,
+            "steps_run": 30,
+            "steps_requested": 30,
+            "nan_detected": false,
+            "divergent": false,
+            "mean_step_ms": 0.049483333714306355,
+            "max_step_ms": 0.07899999036453664,
+            "target_displacement_m": 0.08944,
+            "target_moved": true
+          },
+          {
+            "forward_finite": true,
+            "steps_run": 30,
+            "steps_requested": 30,
+            "nan_detected": false,
+            "divergent": false,
+            "mean_step_ms": 0.046990000312992684,
+            "max_step_ms": 0.06150000263005495,
+            "target_displacement_m": 0.06842,
+            "target_moved": true
+          },
+          {
+            "forward_finite": true,
+            "steps_run": 30,
+            "steps_requested": 30,
+            "nan_detected": false,
+            "divergent": false,
+            "mean_step_ms": 0.046400000186016165,
+            "max_step_ms": 0.05299999611452222,
+            "target_displacement_m": 0.06039,
+            "target_moved": true
+          },
+          {
+            "forward_finite": true,
+            "steps_run": 30,
+            "steps_requested": 30,
+            "nan_detected": false,
+            "divergent": false,
+            "mean_step_ms": 0.04766333343771597,
+            "max_step_ms": 0.05700001202058047,
+            "target_displacement_m": 0.05317,
+            "target_moved": true
+          },
+          {
+            "forward_finite": true,
+            "steps_run": 30,
+            "steps_requested": 30,
+            "nan_detected": false,
+            "divergent": false,
+            "mean_step_ms": 0.044949999816405274,
+            "max_step_ms": 0.05300001066643745,
+            "target_displacement_m": 0.02805,
+            "target_moved": true
+          },
+          {
+            "forward_finite": true,
+            "steps_run": 30,
+            "steps_requested": 30,
+            "nan_detected": false,
+            "divergent": false,
+            "mean_step_ms": 0.04765333287650719,
+            "max_step_ms": 0.057600002037361264,
+            "target_displacement_m": 0.08811,
+            "target_moved": true
+          },
+          {
+            "forward_finite": true,
+            "steps_run": 30,
+            "steps_requested": 30,
+            "nan_detected": false,
+            "divergent": false,
+            "mean_step_ms": 0.04637333380136018,
+            "max_step_ms": 0.054800009820610285,
+            "target_displacement_m": 0.05635,
+            "target_moved": true
+          },
+          {
+            "forward_finite": true,
+            "steps_run": 30,
+            "steps_requested": 30,
+            "nan_detected": false,
+            "divergent": false,
+            "mean_step_ms": 0.048260000767186284,
+            "max_step_ms": 0.05869999586138874,
+            "target_displacement_m": 0.06424,
+            "target_moved": true
+          },
+          {
+            "forward_finite": true,
+            "steps_run": 30,
+            "steps_requested": 30,
+            "nan_detected": false,
+            "divergent": false,
+            "mean_step_ms": 0.04768666549352929,
+            "max_step_ms": 0.05819999205414206,
+            "target_displacement_m": 0.09295,
+            "target_moved": true
+          },
+          {
+            "forward_finite": true,
+            "steps_run": 30,
+            "steps_requested": 30,
+            "nan_detected": false,
+            "divergent": false,
+            "mean_step_ms": 0.047009999495154865,
+            "max_step_ms": 0.05269999383017421,
+            "target_displacement_m": 0.06145,
+            "target_moved": true
+          },
+          {
+            "forward_finite": true,
+            "steps_run": 30,
+            "steps_requested": 30,
+            "nan_detected": false,
+            "divergent": false,
+            "mean_step_ms": 0.048483331920579076,
+            "max_step_ms": 0.05800000508315861,
+            "target_displacement_m": 0.06468,
+            "target_moved": true
+          },
+          {
+            "forward_finite": true,
+            "steps_run": 30,
+            "steps_requested": 30,
+            "nan_detected": false,
+            "divergent": false,
+            "mean_step_ms": 0.04685999980817238,
+            "max_step_ms": 0.06150000263005495,
+            "target_displacement_m": 0.0782,
+            "target_moved": true
+          },
+          {
+            "forward_finite": true,
+            "steps_run": 30,
+            "steps_requested": 30,
+            "nan_detected": false,
+            "divergent": false,
+            "mean_step_ms": 0.04799666736895839,
+            "max_step_ms": 0.05640000745188445,
+            "target_displacement_m": 0.09189,
+            "target_moved": true
+          },
+          {
+            "forward_finite": true,
+            "steps_run": 30,
+            "steps_requested": 30,
+            "nan_detected": false,
+            "divergent": false,
+            "mean_step_ms": 0.04702999964744473,
+            "max_step_ms": 0.05629999213851988,
+            "target_displacement_m": 0.01526,
+            "target_moved": true
+          },
+          {
+            "forward_finite": true,
+            "steps_run": 30,
+            "steps_requested": 30,
+            "nan_detected": false,
+            "divergent": false,
+            "mean_step_ms": 0.04834666760871187,
+            "max_step_ms": 0.056200005928985775,
+            "target_displacement_m": 0.0871,
+            "target_moved": true
+          },
+          {
+            "forward_finite": true,
+            "steps_run": 30,
+            "steps_requested": 30,
+            "nan_detected": false,
+            "divergent": false,
+            "mean_step_ms": 0.04636999947251752,
+            "max_step_ms": 0.05459999374579638,
+            "target_displacement_m": 0.01983,
+            "target_moved": true
+          },
+          {
+            "forward_finite": true,
+            "steps_run": 30,
+            "steps_requested": 30,
+            "nan_detected": false,
+            "divergent": false,
+            "mean_step_ms": 0.07920666588082288,
+            "max_step_ms": 0.2908000024035573,
+            "target_displacement_m": 0.06271,
+            "target_moved": true
+          },
+          {
+            "forward_finite": true,
+            "steps_run": 30,
+            "steps_requested": 30,
+            "nan_detected": false,
+            "divergent": false,
+            "mean_step_ms": 0.05048666547130173,
+            "max_step_ms": 0.06130000110715628,
+            "target_displacement_m": 0.04466,
+            "target_moved": true
+          },
+          {
+            "forward_finite": true,
+            "steps_run": 30,
+            "steps_requested": 30,
+            "nan_detected": false,
+            "divergent": false,
+            "mean_step_ms": 0.05190000132036706,
+            "max_step_ms": 0.06370000483002514,
+            "target_displacement_m": 0.06228,
+            "target_moved": true
+          }
+        ]
+      },
+      "target_distribution": {
+        "shape": {
+          "box": 3,
+          "composite": 3,
+          "cone": 3,
+          "cylinder": 3,
+          "polyhedron": 2,
+          "sphere": 3,
+          "torus": 3
+        },
+        "texture": {
+          "checker": 5,
+          "gradient": 1,
+          "noise": 5,
+          "solid": 8,
+          "stripe": 1
+        },
+        "motion": {
+          "circle": 4,
+          "figure8": 3,
+          "linear": 3,
+          "pause_pulse": 4,
+          "sine": 2,
+          "waypoint": 4
+        }
+      },
+      "memory_mb": {
+        "before": 110.52734375,
+        "after_build": 520.58984375,
+        "after_rollout": 521.32421875
+      },
+      "ok": true,
+      "issues": []
+    }
+  ],
+  "notes": [],
+  "unverified": [
+    "闭环策略跟踪性能：未加载任何策略/教师学生网络，未出跟踪误差/进度/碰障指标。",
+    "渲染与视觉：未创建 Renderer/桌面窗口，未出 RGB 帧，未做相机视线 mj_ray 检查。",
+    "长距离全程遍历：短探针仅从出生平地起步，各坡道/台阶/沟渠/hfield 段端到端通行能力未连续长 rollout 验证。",
+    "GPU 训练/评估：未跑 PPO/蒸馏/评测 sweep；8 GB 显存下稳态训练内存占用未测。",
+    "真机部署：未接实体 S1；几何参数保持真机可部署接口与安全限位，但未上真机验证。",
+    "目标沿环线自主跟随：当前目标按世界坐标系内的 v3 运动模式推进，未自动沿体育场环线绕圈。"
+  ],
+  "global_target_distribution": {
+    "shape": {
+      "box": 22,
+      "composite": 7,
+      "cone": 16,
+      "cylinder": 12,
+      "polyhedron": 8,
+      "sphere": 22,
+      "torus": 13
+    },
+    "texture": {
+      "checker": 27,
+      "gradient": 14,
+      "noise": 15,
+      "solid": 36,
+      "stripe": 8
+    },
+    "motion": {
+      "circle": 15,
+      "figure8": 13,
+      "linear": 15,
+      "pause_pulse": 11,
+      "sine": 28,
+      "waypoint": 18
+    }
+  },
+  "wall_s": 3.392
+}

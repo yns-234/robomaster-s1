@@ -1,0 +1,4377 @@
+{
+  "tool": "verify_field v1 (headless; mujoco.Renderer offscreen only, no desktop window)",
+  "meta": {
+    "timestamp": "2026-12-22T11:12:07.400371+00:00",
+    "python": "D:\\robomaster project\\jumper-main\\jumper-main\\.venv-sim\\Scripts\\python.exe",
+    "mujoco_version": "3.11.0",
+    "numpy_version": "2.5.5",
+    "spec": "D:\\robomaster project\\train_runs\\rmuc_rebuild\\spec\\field_spec.json",
+    "spec_status": "unknown",
+    "modules_used": [
+      "central_high",
+      "field_skeleton",
+      "ground_paint",
+      "structures",
+      "trap_road"
+    ],
+    "modules_found": [
+      "central_high",
+      "field_skeleton",
+      "ground_paint",
+      "structures",
+      "trap_road"
+    ],
+    "ngeom_total": 74
+  },
+  "thresholds": {
+    "penetration_target_m": 0.001,
+    "deep_penetration_m": 0.005,
+    "bound_x": [
+      -14.0,
+      14.0
+    ],
+    "bound_y": [
+      -7.5,
+      7.5
+    ],
+    "fence_relax_m": 0.3,
+    "floating_z_eps_m": 1e-06
+  },
+  "verdict": "PASS",
+  "fail_reasons": [],
+  "checks": {
+    "a_ghost_obstacle": {
+      "status": "PASS",
+      "n_checked": 74,
+      "violations": [],
+      "paint_as_geometry": [
+        {
+          "name": "base_red_plinth",
+          "type": "box",
+          "reason": "paint/line/zone hint in name but implemented as solid geometry"
+        },
+        {
+          "name": "base_red_armor_y_pos",
+          "type": "box",
+          "reason": "paint/line/zone hint in name but implemented as solid geometry"
+        },
+        {
+          "name": "base_red_armor_y_neg",
+          "type": "box",
+          "reason": "paint/line/zone hint in name but implemented as solid geometry"
+        },
+        {
+          "name": "base_red_armor_x_pos",
+          "type": "box",
+          "reason": "paint/line/zone hint in name but implemented as solid geometry"
+        },
+        {
+          "name": "base_red_armor_x_neg",
+          "type": "box",
+          "reason": "paint/line/zone hint in name but implemented as solid geometry"
+        },
+        {
+          "name": "base_blue_plinth",
+          "type": "box",
+          "reason": "paint/line/zone hint in name but implemented as solid geometry"
+        },
+        {
+          "name": "base_blue_armor_y_pos",
+          "type": "box",
+          "reason": "paint/line/zone hint in name but implemented as solid geometry"
+        },
+        {
+          "name": "base_blue_armor_y_neg",
+          "type": "box",
+          "reason": "paint/line/zone hint in name but implemented as solid geometry"
+        },
+        {
+          "name": "base_blue_armor_x_pos",
+          "type": "box",
+          "reason": "paint/line/zone hint in name but implemented as solid geometry"
+        },
+        {
+          "name": "base_blue_armor_x_neg",
+          "type": "box",
+          "reason": "paint/line/zone hint in name but implemented as solid geometry"
+        },
+        {
+          "name": "outpost_red_plate",
+          "type": "box",
+          "reason": "paint/line/zone hint in name but implemented as solid geometry"
+        },
+        {
+          "name": "outpost_red_body",
+          "type": "cylinder",
+          "reason": "paint/line/zone hint in name but implemented as solid geometry"
+        },
+        {
+          "name": "outpost_blue_plate",
+          "type": "box",
+          "reason": "paint/line/zone hint in name but implemented as solid geometry"
+        },
+        {
+          "name": "outpost_blue_body",
+          "type": "cylinder",
+          "reason": "paint/line/zone hint in name but implemented as solid geometry"
+        },
+        {
+          "name": "fort_red_plinth",
+          "type": "box",
+          "reason": "paint/line/zone hint in name but implemented as solid geometry"
+        },
+        {
+          "name": "fort_red_wall_pos",
+          "type": "box",
+          "reason": "paint/line/zone hint in name but implemented as solid geometry"
+        },
+        {
+          "name": "fort_red_wall_neg",
+          "type": "box",
+          "reason": "paint/line/zone hint in name but implemented as solid geometry"
+        },
+        {
+          "name": "fort_red_ramp_pos",
+          "type": "box",
+          "reason": "paint/line/zone hint in name but implemented as solid geometry"
+        },
+        {
+          "name": "fort_red_ramp_neg",
+          "type": "box",
+          "reason": "paint/line/zone hint in name but implemented as solid geometry"
+        },
+        {
+          "name": "fort_blue_plinth",
+          "type": "box",
+          "reason": "paint/line/zone hint in name but implemented as solid geometry"
+        },
+        {
+          "name": "fort_blue_wall_pos",
+          "type": "box",
+          "reason": "paint/line/zone hint in name but implemented as solid geometry"
+        },
+        {
+          "name": "fort_blue_wall_neg",
+          "type": "box",
+          "reason": "paint/line/zone hint in name but implemented as solid geometry"
+        },
+        {
+          "name": "fort_blue_ramp_pos",
+          "type": "box",
+          "reason": "paint/line/zone hint in name but implemented as solid geometry"
+        },
+        {
+          "name": "fort_blue_ramp_neg",
+          "type": "box",
+          "reason": "paint/line/zone hint in name but implemented as solid geometry"
+        },
+        {
+          "name": "radar_red_column",
+          "type": "cylinder",
+          "reason": "paint/line/zone hint in name but implemented as solid geometry"
+        },
+        {
+          "name": "radar_red_platform",
+          "type": "box",
+          "reason": "paint/line/zone hint in name but implemented as solid geometry"
+        },
+        {
+          "name": "radar_red_fence_n",
+          "type": "box",
+          "reason": "paint/line/zone hint in name but implemented as solid geometry"
+        },
+        {
+          "name": "radar_red_fence_s",
+          "type": "box",
+          "reason": "paint/line/zone hint in name but implemented as solid geometry"
+        },
+        {
+          "name": "radar_red_fence_e",
+          "type": "box",
+          "reason": "paint/line/zone hint in name but implemented as solid geometry"
+        },
+        {
+          "name": "radar_red_fence_w",
+          "type": "box",
+          "reason": "paint/line/zone hint in name but implemented as solid geometry"
+        },
+        {
+          "name": "radar_blue_column",
+          "type": "cylinder",
+          "reason": "paint/line/zone hint in name but implemented as solid geometry"
+        },
+        {
+          "name": "radar_blue_platform",
+          "type": "box",
+          "reason": "paint/line/zone hint in name but implemented as solid geometry"
+        },
+        {
+          "name": "radar_blue_fence_n",
+          "type": "box",
+          "reason": "paint/line/zone hint in name but implemented as solid geometry"
+        },
+        {
+          "name": "radar_blue_fence_s",
+          "type": "box",
+          "reason": "paint/line/zone hint in name but implemented as solid geometry"
+        },
+        {
+          "name": "radar_blue_fence_e",
+          "type": "box",
+          "reason": "paint/line/zone hint in name but implemented as solid geometry"
+        },
+        {
+          "name": "radar_blue_fence_w",
+          "type": "box",
+          "reason": "paint/line/zone hint in name but implemented as solid geometry"
+        },
+        {
+          "name": "dart_red_pedestal",
+          "type": "box",
+          "reason": "paint/line/zone hint in name but implemented as solid geometry"
+        },
+        {
+          "name": "dart_red_platform",
+          "type": "box",
+          "reason": "paint/line/zone hint in name but implemented as solid geometry"
+        },
+        {
+          "name": "dart_blue_pedestal",
+          "type": "box",
+          "reason": "paint/line/zone hint in name but implemented as solid geometry"
+        },
+        {
+          "name": "dart_blue_platform",
+          "type": "box",
+          "reason": "paint/line/zone hint in name but implemented as solid geometry"
+        },
+        {
+          "name": "energy_red_base",
+          "type": "cylinder",
+          "reason": "paint/line/zone hint in name but implemented as solid geometry"
+        },
+        {
+          "name": "energy_red_column",
+          "type": "cylinder",
+          "reason": "paint/line/zone hint in name but implemented as solid geometry"
+        },
+        {
+          "name": "energy_red_turntable",
+          "type": "cylinder",
+          "reason": "paint/line/zone hint in name but implemented as solid geometry"
+        },
+        {
+          "name": "energy_blue_base",
+          "type": "cylinder",
+          "reason": "paint/line/zone hint in name but implemented as solid geometry"
+        },
+        {
+          "name": "energy_blue_column",
+          "type": "cylinder",
+          "reason": "paint/line/zone hint in name but implemented as solid geometry"
+        },
+        {
+          "name": "energy_blue_turntable",
+          "type": "cylinder",
+          "reason": "paint/line/zone hint in name but implemented as solid geometry"
+        },
+        {
+          "name": "trap_red_frustum",
+          "type": "mesh",
+          "reason": "paint/line/zone hint in name but implemented as solid geometry"
+        },
+        {
+          "name": "trap_blue_frustum",
+          "type": "mesh",
+          "reason": "paint/line/zone hint in name but implemented as solid geometry"
+        }
+      ]
+    },
+    "b_vis_collision_consistency": {
+      "status": "PASS",
+      "n_checked": 74,
+      "draw_only": [],
+      "collide_only": [],
+      "module_split_suspects": []
+    },
+    "c_floating": {
+      "status": "PASS",
+      "n_checked": 73,
+      "violations": []
+    },
+    "d_out_of_bounds": {
+      "status": "PASS",
+      "bounds": {
+        "x": [
+          -14.0,
+          14.0
+        ],
+        "y": [
+          -7.5,
+          7.5
+        ],
+        "fence_relax_m": 0.3
+      },
+      "violations": []
+    },
+    "e_mesh_quality": {
+      "status": "PASS",
+      "n_meshes": 9,
+      "meshes": [
+        {
+          "mesh_id": 0,
+          "n_vertices": 8,
+          "n_faces": 12,
+          "closed": true,
+          "boundary_edges": 0,
+          "nonmanifold_edges": 0,
+          "degenerate_faces": 0,
+          "signed_volume_m3": 2.356459785,
+          "issues": [],
+          "name": "trap_red_frustum"
+        },
+        {
+          "mesh_id": 1,
+          "n_vertices": 8,
+          "n_faces": 12,
+          "closed": true,
+          "boundary_edges": 0,
+          "nonmanifold_edges": 0,
+          "degenerate_faces": 0,
+          "signed_volume_m3": 2.356459785,
+          "issues": [],
+          "name": "trap_blue_frustum"
+        },
+        {
+          "mesh_id": 2,
+          "n_vertices": 6,
+          "n_faces": 8,
+          "closed": true,
+          "boundary_edges": 0,
+          "nonmanifold_edges": 0,
+          "degenerate_faces": 0,
+          "signed_volume_m3": -3.7647e-05,
+          "issues": [],
+          "name": "road_bump_00"
+        },
+        {
+          "mesh_id": 2,
+          "n_vertices": 6,
+          "n_faces": 8,
+          "closed": true,
+          "boundary_edges": 0,
+          "nonmanifold_edges": 0,
+          "degenerate_faces": 0,
+          "signed_volume_m3": -3.7647e-05,
+          "issues": [],
+          "name": "road_bump_01"
+        },
+        {
+          "mesh_id": 2,
+          "n_vertices": 6,
+          "n_faces": 8,
+          "closed": true,
+          "boundary_edges": 0,
+          "nonmanifold_edges": 0,
+          "degenerate_faces": 0,
+          "signed_volume_m3": -3.7647e-05,
+          "issues": [],
+          "name": "road_bump_02"
+        },
+        {
+          "mesh_id": 2,
+          "n_vertices": 6,
+          "n_faces": 8,
+          "closed": true,
+          "boundary_edges": 0,
+          "nonmanifold_edges": 0,
+          "degenerate_faces": 0,
+          "signed_volume_m3": -3.7647e-05,
+          "issues": [],
+          "name": "road_bump_03"
+        },
+        {
+          "mesh_id": 2,
+          "n_vertices": 6,
+          "n_faces": 8,
+          "closed": true,
+          "boundary_edges": 0,
+          "nonmanifold_edges": 0,
+          "degenerate_faces": 0,
+          "signed_volume_m3": -3.7647e-05,
+          "issues": [],
+          "name": "road_bump_04"
+        },
+        {
+          "mesh_id": 2,
+          "n_vertices": 6,
+          "n_faces": 8,
+          "closed": true,
+          "boundary_edges": 0,
+          "nonmanifold_edges": 0,
+          "degenerate_faces": 0,
+          "signed_volume_m3": -3.7647e-05,
+          "issues": [],
+          "name": "road_bump_05"
+        },
+        {
+          "mesh_id": 3,
+          "n_vertices": 12,
+          "n_faces": 20,
+          "closed": true,
+          "boundary_edges": 0,
+          "nonmanifold_edges": 0,
+          "degenerate_faces": 0,
+          "signed_volume_m3": 0.151389056,
+          "issues": [],
+          "name": "flyramp_body"
+        }
+      ],
+      "note": "Full mesh self-intersection (triangle-triangle) is not computed; closedness / degenerate faces / signed volume are the simplified proxies per contract §3."
+    },
+    "f_contact_params": {
+      "status": "WARN",
+      "n_checked": 74,
+      "n_hard_violations": 0,
+      "n_deviations": 4,
+      "entries": [
+        {
+          "name": "floor",
+          "category": "ground_plane",
+          "friction": [
+            0.85,
+            0.005,
+            0.0001
+          ],
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "margin": 0.0,
+          "condim": 3,
+          "deviations": [],
+          "hard_violations": [],
+          "status": "PASS"
+        },
+        {
+          "name": "central_platform",
+          "category": "high_ground",
+          "friction": [
+            0.7,
+            0.005,
+            0.0001
+          ],
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "margin": 0.0,
+          "condim": 3,
+          "deviations": [],
+          "hard_violations": [],
+          "status": "PASS"
+        },
+        {
+          "name": "central_ramp_neg",
+          "category": "high_ground",
+          "friction": [
+            0.8,
+            0.005,
+            0.0001
+          ],
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "margin": 0.0,
+          "condim": 3,
+          "deviations": [],
+          "hard_violations": [],
+          "status": "PASS"
+        },
+        {
+          "name": "central_ramp_pos",
+          "category": "high_ground",
+          "friction": [
+            0.8,
+            0.005,
+            0.0001
+          ],
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "margin": 0.0,
+          "condim": 3,
+          "deviations": [],
+          "hard_violations": [],
+          "status": "PASS"
+        },
+        {
+          "name": "resisland_body",
+          "category": "high_ground",
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ],
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "margin": 0.0,
+          "condim": 3,
+          "deviations": [],
+          "hard_violations": [],
+          "status": "PASS"
+        },
+        {
+          "name": "resisland_slot_side_pos",
+          "category": "high_ground",
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ],
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "margin": 0.0,
+          "condim": 3,
+          "deviations": [],
+          "hard_violations": [],
+          "status": "PASS"
+        },
+        {
+          "name": "resisland_slot_side_neg",
+          "category": "high_ground",
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ],
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "margin": 0.0,
+          "condim": 3,
+          "deviations": [],
+          "hard_violations": [],
+          "status": "PASS"
+        },
+        {
+          "name": "resisland_slot_end_pos",
+          "category": "high_ground",
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ],
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "margin": 0.0,
+          "condim": 3,
+          "deviations": [],
+          "hard_violations": [],
+          "status": "PASS"
+        },
+        {
+          "name": "resisland_slot_end_neg",
+          "category": "high_ground",
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ],
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "margin": 0.0,
+          "condim": 3,
+          "deviations": [],
+          "hard_violations": [],
+          "status": "PASS"
+        },
+        {
+          "name": "fence_west",
+          "category": "steel_fence",
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ],
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "margin": 0.0,
+          "condim": 3,
+          "deviations": [],
+          "hard_violations": [],
+          "status": "PASS"
+        },
+        {
+          "name": "fence_east",
+          "category": "steel_fence",
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ],
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "margin": 0.0,
+          "condim": 3,
+          "deviations": [],
+          "hard_violations": [],
+          "status": "PASS"
+        },
+        {
+          "name": "fence_south",
+          "category": "steel_fence",
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ],
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "margin": 0.0,
+          "condim": 3,
+          "deviations": [],
+          "hard_violations": [],
+          "status": "PASS"
+        },
+        {
+          "name": "fence_north",
+          "category": "steel_fence",
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ],
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "margin": 0.0,
+          "condim": 3,
+          "deviations": [],
+          "hard_violations": [],
+          "status": "PASS"
+        },
+        {
+          "name": "lightstrip_west_red",
+          "category": "building_shell",
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ],
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "margin": 0.0,
+          "condim": 3,
+          "deviations": [],
+          "hard_violations": [],
+          "status": "PASS"
+        },
+        {
+          "name": "lightstrip_east_blue",
+          "category": "building_shell",
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ],
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "margin": 0.0,
+          "condim": 3,
+          "deviations": [],
+          "hard_violations": [],
+          "status": "PASS"
+        },
+        {
+          "name": "lightstrip_north_red",
+          "category": "building_shell",
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ],
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "margin": 0.0,
+          "condim": 3,
+          "deviations": [],
+          "hard_violations": [],
+          "status": "PASS"
+        },
+        {
+          "name": "lightstrip_north_blue",
+          "category": "building_shell",
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ],
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "margin": 0.0,
+          "condim": 3,
+          "deviations": [],
+          "hard_violations": [],
+          "status": "PASS"
+        },
+        {
+          "name": "lightstrip_south_red",
+          "category": "building_shell",
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ],
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "margin": 0.0,
+          "condim": 3,
+          "deviations": [],
+          "hard_violations": [],
+          "status": "PASS"
+        },
+        {
+          "name": "lightstrip_south_blue",
+          "category": "building_shell",
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ],
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "margin": 0.0,
+          "condim": 3,
+          "deviations": [],
+          "hard_violations": [],
+          "status": "PASS"
+        },
+        {
+          "name": "base_red_plinth",
+          "category": "building_shell",
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ],
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "margin": 0.0,
+          "condim": 3,
+          "deviations": [],
+          "hard_violations": [],
+          "status": "PASS"
+        },
+        {
+          "name": "base_red_armor_y_pos",
+          "category": "building_shell",
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ],
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "margin": 0.0,
+          "condim": 3,
+          "deviations": [],
+          "hard_violations": [],
+          "status": "PASS"
+        },
+        {
+          "name": "base_red_armor_y_neg",
+          "category": "building_shell",
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ],
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "margin": 0.0,
+          "condim": 3,
+          "deviations": [],
+          "hard_violations": [],
+          "status": "PASS"
+        },
+        {
+          "name": "base_red_armor_x_pos",
+          "category": "building_shell",
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ],
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "margin": 0.0,
+          "condim": 3,
+          "deviations": [],
+          "hard_violations": [],
+          "status": "PASS"
+        },
+        {
+          "name": "base_red_armor_x_neg",
+          "category": "building_shell",
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ],
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "margin": 0.0,
+          "condim": 3,
+          "deviations": [],
+          "hard_violations": [],
+          "status": "PASS"
+        },
+        {
+          "name": "base_blue_plinth",
+          "category": "building_shell",
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ],
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "margin": 0.0,
+          "condim": 3,
+          "deviations": [],
+          "hard_violations": [],
+          "status": "PASS"
+        },
+        {
+          "name": "base_blue_armor_y_pos",
+          "category": "building_shell",
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ],
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "margin": 0.0,
+          "condim": 3,
+          "deviations": [],
+          "hard_violations": [],
+          "status": "PASS"
+        },
+        {
+          "name": "base_blue_armor_y_neg",
+          "category": "building_shell",
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ],
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "margin": 0.0,
+          "condim": 3,
+          "deviations": [],
+          "hard_violations": [],
+          "status": "PASS"
+        },
+        {
+          "name": "base_blue_armor_x_pos",
+          "category": "building_shell",
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ],
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "margin": 0.0,
+          "condim": 3,
+          "deviations": [],
+          "hard_violations": [],
+          "status": "PASS"
+        },
+        {
+          "name": "base_blue_armor_x_neg",
+          "category": "building_shell",
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ],
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "margin": 0.0,
+          "condim": 3,
+          "deviations": [],
+          "hard_violations": [],
+          "status": "PASS"
+        },
+        {
+          "name": "outpost_red_plate",
+          "category": "building_shell",
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ],
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "margin": 0.0,
+          "condim": 3,
+          "deviations": [],
+          "hard_violations": [],
+          "status": "PASS"
+        },
+        {
+          "name": "outpost_red_body",
+          "category": "building_shell",
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ],
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "margin": 0.0,
+          "condim": 3,
+          "deviations": [],
+          "hard_violations": [],
+          "status": "PASS"
+        },
+        {
+          "name": "outpost_blue_plate",
+          "category": "building_shell",
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ],
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "margin": 0.0,
+          "condim": 3,
+          "deviations": [],
+          "hard_violations": [],
+          "status": "PASS"
+        },
+        {
+          "name": "outpost_blue_body",
+          "category": "building_shell",
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ],
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "margin": 0.0,
+          "condim": 3,
+          "deviations": [],
+          "hard_violations": [],
+          "status": "PASS"
+        },
+        {
+          "name": "fort_red_plinth",
+          "category": "building_shell",
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ],
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "margin": 0.0,
+          "condim": 3,
+          "deviations": [],
+          "hard_violations": [],
+          "status": "PASS"
+        },
+        {
+          "name": "fort_red_wall_pos",
+          "category": "steel_fence",
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ],
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "margin": 0.0,
+          "condim": 3,
+          "deviations": [],
+          "hard_violations": [],
+          "status": "PASS"
+        },
+        {
+          "name": "fort_red_wall_neg",
+          "category": "steel_fence",
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ],
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "margin": 0.0,
+          "condim": 3,
+          "deviations": [],
+          "hard_violations": [],
+          "status": "PASS"
+        },
+        {
+          "name": "fort_red_ramp_pos",
+          "category": "ramp_surface",
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ],
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "margin": 0.0,
+          "condim": 3,
+          "deviations": [
+            "friction_sliding 0.500 != recommended 0.800"
+          ],
+          "hard_violations": [],
+          "status": "WARN"
+        },
+        {
+          "name": "fort_red_ramp_neg",
+          "category": "ramp_surface",
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ],
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "margin": 0.0,
+          "condim": 3,
+          "deviations": [
+            "friction_sliding 0.500 != recommended 0.800"
+          ],
+          "hard_violations": [],
+          "status": "WARN"
+        },
+        {
+          "name": "fort_blue_plinth",
+          "category": "building_shell",
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ],
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "margin": 0.0,
+          "condim": 3,
+          "deviations": [],
+          "hard_violations": [],
+          "status": "PASS"
+        },
+        {
+          "name": "fort_blue_wall_pos",
+          "category": "steel_fence",
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ],
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "margin": 0.0,
+          "condim": 3,
+          "deviations": [],
+          "hard_violations": [],
+          "status": "PASS"
+        },
+        {
+          "name": "fort_blue_wall_neg",
+          "category": "steel_fence",
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ],
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "margin": 0.0,
+          "condim": 3,
+          "deviations": [],
+          "hard_violations": [],
+          "status": "PASS"
+        },
+        {
+          "name": "fort_blue_ramp_pos",
+          "category": "ramp_surface",
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ],
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "margin": 0.0,
+          "condim": 3,
+          "deviations": [
+            "friction_sliding 0.500 != recommended 0.800"
+          ],
+          "hard_violations": [],
+          "status": "WARN"
+        },
+        {
+          "name": "fort_blue_ramp_neg",
+          "category": "ramp_surface",
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ],
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "margin": 0.0,
+          "condim": 3,
+          "deviations": [
+            "friction_sliding 0.500 != recommended 0.800"
+          ],
+          "hard_violations": [],
+          "status": "WARN"
+        },
+        {
+          "name": "radar_red_column",
+          "category": "building_shell",
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ],
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "margin": 0.0,
+          "condim": 3,
+          "deviations": [],
+          "hard_violations": [],
+          "status": "PASS"
+        },
+        {
+          "name": "radar_red_platform",
+          "category": "building_shell",
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ],
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "margin": 0.0,
+          "condim": 3,
+          "deviations": [],
+          "hard_violations": [],
+          "status": "PASS"
+        },
+        {
+          "name": "radar_red_fence_n",
+          "category": "steel_fence",
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ],
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "margin": 0.0,
+          "condim": 3,
+          "deviations": [],
+          "hard_violations": [],
+          "status": "PASS"
+        },
+        {
+          "name": "radar_red_fence_s",
+          "category": "steel_fence",
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ],
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "margin": 0.0,
+          "condim": 3,
+          "deviations": [],
+          "hard_violations": [],
+          "status": "PASS"
+        },
+        {
+          "name": "radar_red_fence_e",
+          "category": "steel_fence",
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ],
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "margin": 0.0,
+          "condim": 3,
+          "deviations": [],
+          "hard_violations": [],
+          "status": "PASS"
+        },
+        {
+          "name": "radar_red_fence_w",
+          "category": "steel_fence",
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ],
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "margin": 0.0,
+          "condim": 3,
+          "deviations": [],
+          "hard_violations": [],
+          "status": "PASS"
+        },
+        {
+          "name": "radar_blue_column",
+          "category": "building_shell",
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ],
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "margin": 0.0,
+          "condim": 3,
+          "deviations": [],
+          "hard_violations": [],
+          "status": "PASS"
+        },
+        {
+          "name": "radar_blue_platform",
+          "category": "building_shell",
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ],
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "margin": 0.0,
+          "condim": 3,
+          "deviations": [],
+          "hard_violations": [],
+          "status": "PASS"
+        },
+        {
+          "name": "radar_blue_fence_n",
+          "category": "steel_fence",
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ],
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "margin": 0.0,
+          "condim": 3,
+          "deviations": [],
+          "hard_violations": [],
+          "status": "PASS"
+        },
+        {
+          "name": "radar_blue_fence_s",
+          "category": "steel_fence",
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ],
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "margin": 0.0,
+          "condim": 3,
+          "deviations": [],
+          "hard_violations": [],
+          "status": "PASS"
+        },
+        {
+          "name": "radar_blue_fence_e",
+          "category": "steel_fence",
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ],
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "margin": 0.0,
+          "condim": 3,
+          "deviations": [],
+          "hard_violations": [],
+          "status": "PASS"
+        },
+        {
+          "name": "radar_blue_fence_w",
+          "category": "steel_fence",
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ],
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "margin": 0.0,
+          "condim": 3,
+          "deviations": [],
+          "hard_violations": [],
+          "status": "PASS"
+        },
+        {
+          "name": "dart_red_pedestal",
+          "category": "building_shell",
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ],
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "margin": 0.0,
+          "condim": 3,
+          "deviations": [],
+          "hard_violations": [],
+          "status": "PASS"
+        },
+        {
+          "name": "dart_red_platform",
+          "category": "building_shell",
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ],
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "margin": 0.0,
+          "condim": 3,
+          "deviations": [],
+          "hard_violations": [],
+          "status": "PASS"
+        },
+        {
+          "name": "dart_blue_pedestal",
+          "category": "building_shell",
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ],
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "margin": 0.0,
+          "condim": 3,
+          "deviations": [],
+          "hard_violations": [],
+          "status": "PASS"
+        },
+        {
+          "name": "dart_blue_platform",
+          "category": "building_shell",
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ],
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "margin": 0.0,
+          "condim": 3,
+          "deviations": [],
+          "hard_violations": [],
+          "status": "PASS"
+        },
+        {
+          "name": "energy_red_base",
+          "category": "building_shell",
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ],
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "margin": 0.0,
+          "condim": 3,
+          "deviations": [],
+          "hard_violations": [],
+          "status": "PASS"
+        },
+        {
+          "name": "energy_red_column",
+          "category": "building_shell",
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ],
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "margin": 0.0,
+          "condim": 3,
+          "deviations": [],
+          "hard_violations": [],
+          "status": "PASS"
+        },
+        {
+          "name": "energy_red_turntable",
+          "category": "building_shell",
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ],
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "margin": 0.0,
+          "condim": 3,
+          "deviations": [],
+          "hard_violations": [],
+          "status": "PASS"
+        },
+        {
+          "name": "energy_blue_base",
+          "category": "building_shell",
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ],
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "margin": 0.0,
+          "condim": 3,
+          "deviations": [],
+          "hard_violations": [],
+          "status": "PASS"
+        },
+        {
+          "name": "energy_blue_column",
+          "category": "building_shell",
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ],
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "margin": 0.0,
+          "condim": 3,
+          "deviations": [],
+          "hard_violations": [],
+          "status": "PASS"
+        },
+        {
+          "name": "energy_blue_turntable",
+          "category": "building_shell",
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ],
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "margin": 0.0,
+          "condim": 3,
+          "deviations": [],
+          "hard_violations": [],
+          "status": "PASS"
+        },
+        {
+          "name": "trap_red_frustum",
+          "category": "high_ground",
+          "friction": [
+            0.7,
+            0.005,
+            0.0001
+          ],
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "margin": 0.0,
+          "condim": 3,
+          "deviations": [],
+          "hard_violations": [],
+          "status": "PASS"
+        },
+        {
+          "name": "trap_blue_frustum",
+          "category": "high_ground",
+          "friction": [
+            0.7,
+            0.005,
+            0.0001
+          ],
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "margin": 0.0,
+          "condim": 3,
+          "deviations": [],
+          "hard_violations": [],
+          "status": "PASS"
+        },
+        {
+          "name": "road_bump_00",
+          "category": "building_shell",
+          "friction": [
+            0.7,
+            0.005,
+            0.0001
+          ],
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "margin": 0.0,
+          "condim": 3,
+          "deviations": [],
+          "hard_violations": [],
+          "status": "PASS"
+        },
+        {
+          "name": "road_bump_01",
+          "category": "building_shell",
+          "friction": [
+            0.7,
+            0.005,
+            0.0001
+          ],
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "margin": 0.0,
+          "condim": 3,
+          "deviations": [],
+          "hard_violations": [],
+          "status": "PASS"
+        },
+        {
+          "name": "road_bump_02",
+          "category": "building_shell",
+          "friction": [
+            0.7,
+            0.005,
+            0.0001
+          ],
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "margin": 0.0,
+          "condim": 3,
+          "deviations": [],
+          "hard_violations": [],
+          "status": "PASS"
+        },
+        {
+          "name": "road_bump_03",
+          "category": "building_shell",
+          "friction": [
+            0.7,
+            0.005,
+            0.0001
+          ],
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "margin": 0.0,
+          "condim": 3,
+          "deviations": [],
+          "hard_violations": [],
+          "status": "PASS"
+        },
+        {
+          "name": "road_bump_04",
+          "category": "building_shell",
+          "friction": [
+            0.7,
+            0.005,
+            0.0001
+          ],
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "margin": 0.0,
+          "condim": 3,
+          "deviations": [],
+          "hard_violations": [],
+          "status": "PASS"
+        },
+        {
+          "name": "road_bump_05",
+          "category": "building_shell",
+          "friction": [
+            0.7,
+            0.005,
+            0.0001
+          ],
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "margin": 0.0,
+          "condim": 3,
+          "deviations": [],
+          "hard_violations": [],
+          "status": "PASS"
+        },
+        {
+          "name": "flyramp_body",
+          "category": "ramp_surface",
+          "friction": [
+            0.8,
+            0.005,
+            0.0001
+          ],
+          "solref": [
+            0.008,
+            1.0
+          ],
+          "solimp": [
+            0.95,
+            0.99,
+            0.001,
+            0.5,
+            2.0
+          ],
+          "margin": 0.0,
+          "condim": 3,
+          "deviations": [],
+          "hard_violations": [],
+          "status": "PASS"
+        }
+      ]
+    },
+    "g_static_penetration": {
+      "status": "PASS",
+      "target_max_penetration_m": 0.001,
+      "min_contact_dist_m": 0.0,
+      "max_penetration_depth_m": 0.0,
+      "n_static_static_contacts": 0,
+      "penetrating_pairs": []
+    }
+  },
+  "geoms": [
+    {
+      "gid": 0,
+      "name": "floor",
+      "type": "plane",
+      "module": "floor",
+      "contype": 1,
+      "conaffinity": 1,
+      "rgba": [
+        0.74,
+        0.77,
+        0.8,
+        1.0
+      ],
+      "group": 0,
+      "aabb_lo": null,
+      "aabb_hi": null,
+      "fence": false
+    },
+    {
+      "gid": 1,
+      "name": "central_platform",
+      "type": "box",
+      "module": "central",
+      "contype": 1,
+      "conaffinity": 1,
+      "rgba": [
+        0.62,
+        0.64,
+        0.66,
+        1.0
+      ],
+      "group": 0,
+      "aabb_lo": [
+        -4.465,
+        -3.87,
+        0.0
+      ],
+      "aabb_hi": [
+        4.465,
+        3.87,
+        0.4
+      ],
+      "fence": false
+    },
+    {
+      "gid": 2,
+      "name": "central_ramp_neg",
+      "type": "box",
+      "module": "central",
+      "contype": 1,
+      "conaffinity": 1,
+      "rgba": [
+        0.55,
+        0.57,
+        0.6,
+        1.0
+      ],
+      "group": 0,
+      "aabb_lo": [
+        -0.8,
+        -6.0355,
+        -0.0393
+      ],
+      "aabb_hi": [
+        0.8,
+        -3.8627,
+        0.4393
+      ],
+      "fence": false
+    },
+    {
+      "gid": 3,
+      "name": "central_ramp_pos",
+      "type": "box",
+      "module": "central",
+      "contype": 1,
+      "conaffinity": 1,
+      "rgba": [
+        0.55,
+        0.57,
+        0.6,
+        1.0
+      ],
+      "group": 0,
+      "aabb_lo": [
+        -0.8,
+        3.8627,
+        -0.0393
+      ],
+      "aabb_hi": [
+        0.8,
+        6.0355,
+        0.4393
+      ],
+      "fence": false
+    },
+    {
+      "gid": 4,
+      "name": "resisland_body",
+      "type": "box",
+      "module": "resisland",
+      "contype": 1,
+      "conaffinity": 1,
+      "rgba": [
+        0.7,
+        0.55,
+        0.35,
+        1.0
+      ],
+      "group": 0,
+      "aabb_lo": [
+        -1.3875,
+        -0.4,
+        0.4
+      ],
+      "aabb_hi": [
+        1.3875,
+        0.4,
+        0.93
+      ],
+      "fence": false
+    },
+    {
+      "gid": 5,
+      "name": "resisland_slot_side_pos",
+      "type": "box",
+      "module": "resisland",
+      "contype": 1,
+      "conaffinity": 1,
+      "rgba": [
+        0.55,
+        0.4,
+        0.22,
+        1.0
+      ],
+      "group": 0,
+      "aabb_lo": [
+        -0.32,
+        0.095,
+        0.93
+      ],
+      "aabb_hi": [
+        0.32,
+        0.125,
+        1.01
+      ],
+      "fence": false
+    },
+    {
+      "gid": 6,
+      "name": "resisland_slot_side_neg",
+      "type": "box",
+      "module": "resisland",
+      "contype": 1,
+      "conaffinity": 1,
+      "rgba": [
+        0.55,
+        0.4,
+        0.22,
+        1.0
+      ],
+      "group": 0,
+      "aabb_lo": [
+        -0.32,
+        -0.125,
+        0.93
+      ],
+      "aabb_hi": [
+        0.32,
+        -0.095,
+        1.01
+      ],
+      "fence": false
+    },
+    {
+      "gid": 7,
+      "name": "resisland_slot_end_pos",
+      "type": "box",
+      "module": "resisland",
+      "contype": 1,
+      "conaffinity": 1,
+      "rgba": [
+        0.55,
+        0.4,
+        0.22,
+        1.0
+      ],
+      "group": 0,
+      "aabb_lo": [
+        0.305,
+        -0.11,
+        0.93
+      ],
+      "aabb_hi": [
+        0.335,
+        0.11,
+        1.01
+      ],
+      "fence": false
+    },
+    {
+      "gid": 8,
+      "name": "resisland_slot_end_neg",
+      "type": "box",
+      "module": "resisland",
+      "contype": 1,
+      "conaffinity": 1,
+      "rgba": [
+        0.55,
+        0.4,
+        0.22,
+        1.0
+      ],
+      "group": 0,
+      "aabb_lo": [
+        -0.335,
+        -0.11,
+        0.93
+      ],
+      "aabb_hi": [
+        -0.305,
+        0.11,
+        1.01
+      ],
+      "fence": false
+    },
+    {
+      "gid": 9,
+      "name": "fence_west",
+      "type": "box",
+      "module": "fence",
+      "contype": 1,
+      "conaffinity": 1,
+      "rgba": [
+        0.1,
+        0.1,
+        0.11,
+        1.0
+      ],
+      "group": 0,
+      "aabb_lo": [
+        -14.05,
+        -7.55,
+        0.0
+      ],
+      "aabb_hi": [
+        -14.0,
+        7.55,
+        2.4
+      ],
+      "fence": true
+    },
+    {
+      "gid": 10,
+      "name": "fence_east",
+      "type": "box",
+      "module": "fence",
+      "contype": 1,
+      "conaffinity": 1,
+      "rgba": [
+        0.1,
+        0.1,
+        0.11,
+        1.0
+      ],
+      "group": 0,
+      "aabb_lo": [
+        14.0,
+        -7.55,
+        0.0
+      ],
+      "aabb_hi": [
+        14.05,
+        7.55,
+        2.4
+      ],
+      "fence": true
+    },
+    {
+      "gid": 11,
+      "name": "fence_south",
+      "type": "box",
+      "module": "fence",
+      "contype": 1,
+      "conaffinity": 1,
+      "rgba": [
+        0.1,
+        0.1,
+        0.11,
+        1.0
+      ],
+      "group": 0,
+      "aabb_lo": [
+        -14.05,
+        -7.55,
+        0.0
+      ],
+      "aabb_hi": [
+        14.05,
+        -7.5,
+        2.4
+      ],
+      "fence": true
+    },
+    {
+      "gid": 12,
+      "name": "fence_north",
+      "type": "box",
+      "module": "fence",
+      "contype": 1,
+      "conaffinity": 1,
+      "rgba": [
+        0.1,
+        0.1,
+        0.11,
+        1.0
+      ],
+      "group": 0,
+      "aabb_lo": [
+        -14.05,
+        7.5,
+        0.0
+      ],
+      "aabb_hi": [
+        14.05,
+        7.55,
+        2.4
+      ],
+      "fence": true
+    },
+    {
+      "gid": 13,
+      "name": "lightstrip_west_red",
+      "type": "box",
+      "module": "lightstrip",
+      "contype": 1,
+      "conaffinity": 1,
+      "rgba": [
+        0.95,
+        0.35,
+        0.1,
+        1.0
+      ],
+      "group": 0,
+      "aabb_lo": [
+        -14.02,
+        -7.55,
+        2.34
+      ],
+      "aabb_hi": [
+        -14.0,
+        7.55,
+        2.4
+      ],
+      "fence": false
+    },
+    {
+      "gid": 14,
+      "name": "lightstrip_east_blue",
+      "type": "box",
+      "module": "lightstrip",
+      "contype": 1,
+      "conaffinity": 1,
+      "rgba": [
+        0.1,
+        0.75,
+        0.85,
+        1.0
+      ],
+      "group": 0,
+      "aabb_lo": [
+        14.0,
+        -7.55,
+        2.34
+      ],
+      "aabb_hi": [
+        14.02,
+        7.55,
+        2.4
+      ],
+      "fence": false
+    },
+    {
+      "gid": 15,
+      "name": "lightstrip_north_red",
+      "type": "box",
+      "module": "lightstrip",
+      "contype": 1,
+      "conaffinity": 1,
+      "rgba": [
+        0.95,
+        0.35,
+        0.1,
+        1.0
+      ],
+      "group": 0,
+      "aabb_lo": [
+        -14.0,
+        7.5,
+        2.34
+      ],
+      "aabb_hi": [
+        0.0,
+        7.52,
+        2.4
+      ],
+      "fence": false
+    },
+    {
+      "gid": 16,
+      "name": "lightstrip_north_blue",
+      "type": "box",
+      "module": "lightstrip",
+      "contype": 1,
+      "conaffinity": 1,
+      "rgba": [
+        0.1,
+        0.75,
+        0.85,
+        1.0
+      ],
+      "group": 0,
+      "aabb_lo": [
+        0.0,
+        7.5,
+        2.34
+      ],
+      "aabb_hi": [
+        14.0,
+        7.52,
+        2.4
+      ],
+      "fence": false
+    },
+    {
+      "gid": 17,
+      "name": "lightstrip_south_red",
+      "type": "box",
+      "module": "lightstrip",
+      "contype": 1,
+      "conaffinity": 1,
+      "rgba": [
+        0.95,
+        0.35,
+        0.1,
+        1.0
+      ],
+      "group": 0,
+      "aabb_lo": [
+        -14.0,
+        -7.52,
+        2.34
+      ],
+      "aabb_hi": [
+        0.0,
+        -7.5,
+        2.4
+      ],
+      "fence": false
+    },
+    {
+      "gid": 18,
+      "name": "lightstrip_south_blue",
+      "type": "box",
+      "module": "lightstrip",
+      "contype": 1,
+      "conaffinity": 1,
+      "rgba": [
+        0.1,
+        0.75,
+        0.85,
+        1.0
+      ],
+      "group": 0,
+      "aabb_lo": [
+        0.0,
+        -7.52,
+        2.34
+      ],
+      "aabb_hi": [
+        14.0,
+        -7.5,
+        2.4
+      ],
+      "fence": false
+    },
+    {
+      "gid": 19,
+      "name": "base_red_plinth",
+      "type": "box",
+      "module": "base",
+      "contype": 1,
+      "conaffinity": 1,
+      "rgba": [
+        0.42,
+        0.16,
+        0.14,
+        1.0
+      ],
+      "group": 0,
+      "aabb_lo": [
+        -13.6055,
+        -0.545,
+        0.0
+      ],
+      "aabb_hi": [
+        -11.9945,
+        0.545,
+        0.12
+      ],
+      "fence": false
+    },
+    {
+      "gid": 20,
+      "name": "base_red_armor_y_pos",
+      "type": "box",
+      "module": "base",
+      "contype": 1,
+      "conaffinity": 1,
+      "rgba": [
+        0.72,
+        0.24,
+        0.2,
+        1.0
+      ],
+      "group": 0,
+      "aabb_lo": [
+        -13.4213,
+        -0.3409,
+        0.0524
+      ],
+      "aabb_hi": [
+        -12.1787,
+        0.8785,
+        1.2486
+      ],
+      "fence": false
+    },
+    {
+      "gid": 21,
+      "name": "base_red_armor_y_neg",
+      "type": "box",
+      "module": "base",
+      "contype": 1,
+      "conaffinity": 1,
+      "rgba": [
+        0.72,
+        0.24,
+        0.2,
+        1.0
+      ],
+      "group": 0,
+      "aabb_lo": [
+        -13.4213,
+        -0.8785,
+        0.0524
+      ],
+      "aabb_hi": [
+        -12.1787,
+        0.3409,
+        1.2486
+      ],
+      "fence": false
+    },
+    {
+      "gid": 22,
+      "name": "base_red_armor_x_pos",
+      "type": "box",
+      "module": "base",
+      "contype": 1,
+      "conaffinity": 1,
+      "rgba": [
+        0.72,
+        0.24,
+        0.2,
+        1.0
+      ],
+      "group": 0,
+      "aabb_lo": [
+        -12.7354,
+        -0.545,
+        0.1775
+      ],
+      "aabb_hi": [
+        -11.806,
+        0.545,
+        1.1235
+      ],
+      "fence": false
+    },
+    {
+      "gid": 23,
+      "name": "base_red_armor_x_neg",
+      "type": "box",
+      "module": "base",
+      "contype": 1,
+      "conaffinity": 1,
+      "rgba": [
+        0.72,
+        0.24,
+        0.2,
+        1.0
+      ],
+      "group": 0,
+      "aabb_lo": [
+        -13.794,
+        -0.545,
+        0.1775
+      ],
+      "aabb_hi": [
+        -12.8646,
+        0.545,
+        1.1235
+      ],
+      "fence": false
+    },
+    {
+      "gid": 24,
+      "name": "base_blue_plinth",
+      "type": "box",
+      "module": "base",
+      "contype": 1,
+      "conaffinity": 1,
+      "rgba": [
+        0.15,
+        0.23,
+        0.44,
+        1.0
+      ],
+      "group": 0,
+      "aabb_lo": [
+        11.9945,
+        -0.545,
+        0.0
+      ],
+      "aabb_hi": [
+        13.6055,
+        0.545,
+        0.12
+      ],
+      "fence": false
+    },
+    {
+      "gid": 25,
+      "name": "base_blue_armor_y_pos",
+      "type": "box",
+      "module": "base",
+      "contype": 1,
+      "conaffinity": 1,
+      "rgba": [
+        0.22,
+        0.36,
+        0.74,
+        1.0
+      ],
+      "group": 0,
+      "aabb_lo": [
+        12.1787,
+        -0.3409,
+        0.0524
+      ],
+      "aabb_hi": [
+        13.4213,
+        0.8785,
+        1.2486
+      ],
+      "fence": false
+    },
+    {
+      "gid": 26,
+      "name": "base_blue_armor_y_neg",
+      "type": "box",
+      "module": "base",
+      "contype": 1,
+      "conaffinity": 1,
+      "rgba": [
+        0.22,
+        0.36,
+        0.74,
+        1.0
+      ],
+      "group": 0,
+      "aabb_lo": [
+        12.1787,
+        -0.8785,
+        0.0524
+      ],
+      "aabb_hi": [
+        13.4213,
+        0.3409,
+        1.2486
+      ],
+      "fence": false
+    },
+    {
+      "gid": 27,
+      "name": "base_blue_armor_x_pos",
+      "type": "box",
+      "module": "base",
+      "contype": 1,
+      "conaffinity": 1,
+      "rgba": [
+        0.22,
+        0.36,
+        0.74,
+        1.0
+      ],
+      "group": 0,
+      "aabb_lo": [
+        12.8646,
+        -0.545,
+        0.1775
+      ],
+      "aabb_hi": [
+        13.794,
+        0.545,
+        1.1235
+      ],
+      "fence": false
+    },
+    {
+      "gid": 28,
+      "name": "base_blue_armor_x_neg",
+      "type": "box",
+      "module": "base",
+      "contype": 1,
+      "conaffinity": 1,
+      "rgba": [
+        0.22,
+        0.36,
+        0.74,
+        1.0
+      ],
+      "group": 0,
+      "aabb_lo": [
+        11.806,
+        -0.545,
+        0.1775
+      ],
+      "aabb_hi": [
+        12.7354,
+        0.545,
+        1.1235
+      ],
+      "fence": false
+    },
+    {
+      "gid": 29,
+      "name": "outpost_red_plate",
+      "type": "box",
+      "module": "outpost",
+      "contype": 1,
+      "conaffinity": 1,
+      "rgba": [
+        0.38,
+        0.38,
+        0.42,
+        1.0
+      ],
+      "group": 0,
+      "aabb_lo": [
+        -8.325,
+        -3.15,
+        0.0
+      ],
+      "aabb_hi": [
+        -7.675,
+        -2.85,
+        0.05
+      ],
+      "fence": false
+    },
+    {
+      "gid": 30,
+      "name": "outpost_red_body",
+      "type": "cylinder",
+      "module": "outpost",
+      "contype": 1,
+      "conaffinity": 1,
+      "rgba": [
+        0.72,
+        0.24,
+        0.2,
+        1.0
+      ],
+      "group": 0,
+      "aabb_lo": [
+        -8.2765,
+        -3.2765,
+        0.05
+      ],
+      "aabb_hi": [
+        -7.7235,
+        -2.7235,
+        1.431
+      ],
+      "fence": false
+    },
+    {
+      "gid": 31,
+      "name": "outpost_blue_plate",
+      "type": "box",
+      "module": "outpost",
+      "contype": 1,
+      "conaffinity": 1,
+      "rgba": [
+        0.38,
+        0.38,
+        0.42,
+        1.0
+      ],
+      "group": 0,
+      "aabb_lo": [
+        7.675,
+        2.85,
+        0.0
+      ],
+      "aabb_hi": [
+        8.325,
+        3.15,
+        0.05
+      ],
+      "fence": false
+    },
+    {
+      "gid": 32,
+      "name": "outpost_blue_body",
+      "type": "cylinder",
+      "module": "outpost",
+      "contype": 1,
+      "conaffinity": 1,
+      "rgba": [
+        0.22,
+        0.36,
+        0.74,
+        1.0
+      ],
+      "group": 0,
+      "aabb_lo": [
+        7.7235,
+        2.7235,
+        0.05
+      ],
+      "aabb_hi": [
+        8.2765,
+        3.2765,
+        1.431
+      ],
+      "fence": false
+    },
+    {
+      "gid": 33,
+      "name": "fort_red_plinth",
+      "type": "box",
+      "module": "fort",
+      "contype": 1,
+      "conaffinity": 1,
+      "rgba": [
+        0.42,
+        0.16,
+        0.14,
+        1.0
+      ],
+      "group": 0,
+      "aabb_lo": [
+        -8.6,
+        2.4355,
+        0.0
+      ],
+      "aabb_hi": [
+        -7.4,
+        3.5645,
+        0.25
+      ],
+      "fence": false
+    },
+    {
+      "gid": 34,
+      "name": "fort_red_wall_pos",
+      "type": "box",
+      "module": "fort",
+      "contype": 1,
+      "conaffinity": 1,
+      "rgba": [
+        0.72,
+        0.24,
+        0.2,
+        1.0
+      ],
+      "group": 0,
+      "aabb_lo": [
+        -8.6,
+        3.3265,
+        0.825
+      ],
+      "aabb_hi": [
+        -7.4,
+        3.4765,
+        1.956
+      ],
+      "fence": false
+    },
+    {
+      "gid": 35,
+      "name": "fort_red_wall_neg",
+      "type": "box",
+      "module": "fort",
+      "contype": 1,
+      "conaffinity": 1,
+      "rgba": [
+        0.72,
+        0.24,
+        0.2,
+        1.0
+      ],
+      "group": 0,
+      "aabb_lo": [
+        -8.6,
+        2.5235,
+        0.825
+      ],
+      "aabb_hi": [
+        -7.4,
+        2.6735,
+        1.956
+      ],
+      "fence": false
+    },
+    {
+      "gid": 36,
+      "name": "fort_red_ramp_pos",
+      "type": "box",
+      "module": "fort",
+      "contype": 1,
+      "conaffinity": 1,
+      "rgba": [
+        0.42,
+        0.16,
+        0.14,
+        1.0
+      ],
+      "group": 0,
+      "aabb_lo": [
+        -8.3133,
+        2.9421,
+        0.0002
+      ],
+      "aabb_hi": [
+        -7.6867,
+        4.0989,
+        0.8782
+      ],
+      "fence": false
+    },
+    {
+      "gid": 37,
+      "name": "fort_red_ramp_neg",
+      "type": "box",
+      "module": "fort",
+      "contype": 1,
+      "conaffinity": 1,
+      "rgba": [
+        0.42,
+        0.16,
+        0.14,
+        1.0
+      ],
+      "group": 0,
+      "aabb_lo": [
+        -8.3133,
+        1.9011,
+        0.0002
+      ],
+      "aabb_hi": [
+        -7.6867,
+        3.0579,
+        0.8782
+      ],
+      "fence": false
+    },
+    {
+      "gid": 38,
+      "name": "fort_blue_plinth",
+      "type": "box",
+      "module": "fort",
+      "contype": 1,
+      "conaffinity": 1,
+      "rgba": [
+        0.15,
+        0.23,
+        0.44,
+        1.0
+      ],
+      "group": 0,
+      "aabb_lo": [
+        7.4,
+        -3.5645,
+        0.0
+      ],
+      "aabb_hi": [
+        8.6,
+        -2.4355,
+        0.25
+      ],
+      "fence": false
+    },
+    {
+      "gid": 39,
+      "name": "fort_blue_wall_pos",
+      "type": "box",
+      "module": "fort",
+      "contype": 1,
+      "conaffinity": 1,
+      "rgba": [
+        0.22,
+        0.36,
+        0.74,
+        1.0
+      ],
+      "group": 0,
+      "aabb_lo": [
+        7.4,
+        -2.6735,
+        0.825
+      ],
+      "aabb_hi": [
+        8.6,
+        -2.5235,
+        1.956
+      ],
+      "fence": false
+    },
+    {
+      "gid": 40,
+      "name": "fort_blue_wall_neg",
+      "type": "box",
+      "module": "fort",
+      "contype": 1,
+      "conaffinity": 1,
+      "rgba": [
+        0.22,
+        0.36,
+        0.74,
+        1.0
+      ],
+      "group": 0,
+      "aabb_lo": [
+        7.4,
+        -3.4765,
+        0.825
+      ],
+      "aabb_hi": [
+        8.6,
+        -3.3265,
+        1.956
+      ],
+      "fence": false
+    },
+    {
+      "gid": 41,
+      "name": "fort_blue_ramp_pos",
+      "type": "box",
+      "module": "fort",
+      "contype": 1,
+      "conaffinity": 1,
+      "rgba": [
+        0.15,
+        0.23,
+        0.44,
+        1.0
+      ],
+      "group": 0,
+      "aabb_lo": [
+        7.6867,
+        -3.0579,
+        0.0002
+      ],
+      "aabb_hi": [
+        8.3133,
+        -1.9011,
+        0.8782
+      ],
+      "fence": false
+    },
+    {
+      "gid": 42,
+      "name": "fort_blue_ramp_neg",
+      "type": "box",
+      "module": "fort",
+      "contype": 1,
+      "conaffinity": 1,
+      "rgba": [
+        0.15,
+        0.23,
+        0.44,
+        1.0
+      ],
+      "group": 0,
+      "aabb_lo": [
+        7.6867,
+        -4.0989,
+        0.0002
+      ],
+      "aabb_hi": [
+        8.3133,
+        -2.9421,
+        0.8782
+      ],
+      "fence": false
+    },
+    {
+      "gid": 43,
+      "name": "radar_red_column",
+      "type": "cylinder",
+      "module": "radar",
+      "contype": 1,
+      "conaffinity": 1,
+      "rgba": [
+        0.38,
+        0.38,
+        0.42,
+        1.0
+      ],
+      "group": 0,
+      "aabb_lo": [
+        -13.375,
+        6.325,
+        0.0
+      ],
+      "aabb_hi": [
+        -13.225,
+        6.475,
+        2.42
+      ],
+      "fence": false
+    },
+    {
+      "gid": 44,
+      "name": "radar_red_platform",
+      "type": "box",
+      "module": "radar",
+      "contype": 1,
+      "conaffinity": 1,
+      "rgba": [
+        0.42,
+        0.16,
+        0.14,
+        1.0
+      ],
+      "group": 0,
+      "aabb_lo": [
+        -13.9,
+        5.8,
+        2.42
+      ],
+      "aabb_hi": [
+        -12.7,
+        7.0,
+        2.5
+      ],
+      "fence": false
+    },
+    {
+      "gid": 45,
+      "name": "radar_red_fence_n",
+      "type": "box",
+      "module": "radar",
+      "contype": 1,
+      "conaffinity": 1,
+      "rgba": [
+        0.72,
+        0.24,
+        0.2,
+        1.0
+      ],
+      "group": 0,
+      "aabb_lo": [
+        -13.9,
+        6.96,
+        2.5
+      ],
+      "aabb_hi": [
+        -12.7,
+        7.0,
+        3.6
+      ],
+      "fence": false
+    },
+    {
+      "gid": 46,
+      "name": "radar_red_fence_s",
+      "type": "box",
+      "module": "radar",
+      "contype": 1,
+      "conaffinity": 1,
+      "rgba": [
+        0.72,
+        0.24,
+        0.2,
+        1.0
+      ],
+      "group": 0,
+      "aabb_lo": [
+        -13.9,
+        5.8,
+        2.5
+      ],
+      "aabb_hi": [
+        -12.7,
+        5.84,
+        3.6
+      ],
+      "fence": false
+    },
+    {
+      "gid": 47,
+      "name": "radar_red_fence_e",
+      "type": "box",
+      "module": "radar",
+      "contype": 1,
+      "conaffinity": 1,
+      "rgba": [
+        0.72,
+        0.24,
+        0.2,
+        1.0
+      ],
+      "group": 0,
+      "aabb_lo": [
+        -12.74,
+        5.8,
+        2.5
+      ],
+      "aabb_hi": [
+        -12.7,
+        7.0,
+        3.6
+      ],
+      "fence": false
+    },
+    {
+      "gid": 48,
+      "name": "radar_red_fence_w",
+      "type": "box",
+      "module": "radar",
+      "contype": 1,
+      "conaffinity": 1,
+      "rgba": [
+        0.72,
+        0.24,
+        0.2,
+        1.0
+      ],
+      "group": 0,
+      "aabb_lo": [
+        -13.9,
+        5.8,
+        2.5
+      ],
+      "aabb_hi": [
+        -13.86,
+        7.0,
+        3.6
+      ],
+      "fence": false
+    },
+    {
+      "gid": 49,
+      "name": "radar_blue_column",
+      "type": "cylinder",
+      "module": "radar",
+      "contype": 1,
+      "conaffinity": 1,
+      "rgba": [
+        0.38,
+        0.38,
+        0.42,
+        1.0
+      ],
+      "group": 0,
+      "aabb_lo": [
+        13.225,
+        -6.475,
+        0.0
+      ],
+      "aabb_hi": [
+        13.375,
+        -6.325,
+        2.42
+      ],
+      "fence": false
+    },
+    {
+      "gid": 50,
+      "name": "radar_blue_platform",
+      "type": "box",
+      "module": "radar",
+      "contype": 1,
+      "conaffinity": 1,
+      "rgba": [
+        0.15,
+        0.23,
+        0.44,
+        1.0
+      ],
+      "group": 0,
+      "aabb_lo": [
+        12.7,
+        -7.0,
+        2.42
+      ],
+      "aabb_hi": [
+        13.9,
+        -5.8,
+        2.5
+      ],
+      "fence": false
+    },
+    {
+      "gid": 51,
+      "name": "radar_blue_fence_n",
+      "type": "box",
+      "module": "radar",
+      "contype": 1,
+      "conaffinity": 1,
+      "rgba": [
+        0.22,
+        0.36,
+        0.74,
+        1.0
+      ],
+      "group": 0,
+      "aabb_lo": [
+        12.7,
+        -5.84,
+        2.5
+      ],
+      "aabb_hi": [
+        13.9,
+        -5.8,
+        3.6
+      ],
+      "fence": false
+    },
+    {
+      "gid": 52,
+      "name": "radar_blue_fence_s",
+      "type": "box",
+      "module": "radar",
+      "contype": 1,
+      "conaffinity": 1,
+      "rgba": [
+        0.22,
+        0.36,
+        0.74,
+        1.0
+      ],
+      "group": 0,
+      "aabb_lo": [
+        12.7,
+        -7.0,
+        2.5
+      ],
+      "aabb_hi": [
+        13.9,
+        -6.96,
+        3.6
+      ],
+      "fence": false
+    },
+    {
+      "gid": 53,
+      "name": "radar_blue_fence_e",
+      "type": "box",
+      "module": "radar",
+      "contype": 1,
+      "conaffinity": 1,
+      "rgba": [
+        0.22,
+        0.36,
+        0.74,
+        1.0
+      ],
+      "group": 0,
+      "aabb_lo": [
+        13.86,
+        -7.0,
+        2.5
+      ],
+      "aabb_hi": [
+        13.9,
+        -5.8,
+        3.6
+      ],
+      "fence": false
+    },
+    {
+      "gid": 54,
+      "name": "radar_blue_fence_w",
+      "type": "box",
+      "module": "radar",
+      "contype": 1,
+      "conaffinity": 1,
+      "rgba": [
+        0.22,
+        0.36,
+        0.74,
+        1.0
+      ],
+      "group": 0,
+      "aabb_lo": [
+        12.7,
+        -7.0,
+        2.5
+      ],
+      "aabb_hi": [
+        12.74,
+        -5.8,
+        3.6
+      ],
+      "fence": false
+    },
+    {
+      "gid": 55,
+      "name": "dart_red_pedestal",
+      "type": "box",
+      "module": "dart",
+      "contype": 1,
+      "conaffinity": 1,
+      "rgba": [
+        0.38,
+        0.38,
+        0.42,
+        1.0
+      ],
+      "group": 0,
+      "aabb_lo": [
+        -13.6,
+        -6.65,
+        0.0
+      ],
+      "aabb_hi": [
+        -13.2,
+        -6.35,
+        0.92
+      ],
+      "fence": false
+    },
+    {
+      "gid": 56,
+      "name": "dart_red_platform",
+      "type": "box",
+      "module": "dart",
+      "contype": 1,
+      "conaffinity": 1,
+      "rgba": [
+        0.72,
+        0.24,
+        0.2,
+        1.0
+      ],
+      "group": 0,
+      "aabb_lo": [
+        -13.9,
+        -6.8,
+        0.92
+      ],
+      "aabb_hi": [
+        -12.9,
+        -6.2,
+        1.0
+      ],
+      "fence": false
+    },
+    {
+      "gid": 57,
+      "name": "dart_blue_pedestal",
+      "type": "box",
+      "module": "dart",
+      "contype": 1,
+      "conaffinity": 1,
+      "rgba": [
+        0.38,
+        0.38,
+        0.42,
+        1.0
+      ],
+      "group": 0,
+      "aabb_lo": [
+        13.2,
+        6.35,
+        0.0
+      ],
+      "aabb_hi": [
+        13.6,
+        6.65,
+        0.92
+      ],
+      "fence": false
+    },
+    {
+      "gid": 58,
+      "name": "dart_blue_platform",
+      "type": "box",
+      "module": "dart",
+      "contype": 1,
+      "conaffinity": 1,
+      "rgba": [
+        0.22,
+        0.36,
+        0.74,
+        1.0
+      ],
+      "group": 0,
+      "aabb_lo": [
+        12.9,
+        6.2,
+        0.92
+      ],
+      "aabb_hi": [
+        13.9,
+        6.8,
+        1.0
+      ],
+      "fence": false
+    },
+    {
+      "gid": 59,
+      "name": "energy_red_base",
+      "type": "cylinder",
+      "module": "energy",
+      "contype": 1,
+      "conaffinity": 1,
+      "rgba": [
+        0.42,
+        0.16,
+        0.14,
+        1.0
+      ],
+      "group": 0,
+      "aabb_lo": [
+        -11.7,
+        -5.7,
+        0.0
+      ],
+      "aabb_hi": [
+        -10.3,
+        -4.3,
+        0.3
+      ],
+      "fence": false
+    },
+    {
+      "gid": 60,
+      "name": "energy_red_column",
+      "type": "cylinder",
+      "module": "energy",
+      "contype": 1,
+      "conaffinity": 1,
+      "rgba": [
+        0.38,
+        0.38,
+        0.42,
+        1.0
+      ],
+      "group": 0,
+      "aabb_lo": [
+        -11.15,
+        -5.15,
+        0.3
+      ],
+      "aabb_hi": [
+        -10.85,
+        -4.85,
+        2.2
+      ],
+      "fence": false
+    },
+    {
+      "gid": 61,
+      "name": "energy_red_turntable",
+      "type": "cylinder",
+      "module": "energy",
+      "contype": 1,
+      "conaffinity": 1,
+      "rgba": [
+        0.72,
+        0.24,
+        0.2,
+        1.0
+      ],
+      "group": 0,
+      "aabb_lo": [
+        -11.7,
+        -5.7,
+        2.2
+      ],
+      "aabb_hi": [
+        -10.3,
+        -4.3,
+        2.3
+      ],
+      "fence": false
+    },
+    {
+      "gid": 62,
+      "name": "energy_blue_base",
+      "type": "cylinder",
+      "module": "energy",
+      "contype": 1,
+      "conaffinity": 1,
+      "rgba": [
+        0.15,
+        0.23,
+        0.44,
+        1.0
+      ],
+      "group": 0,
+      "aabb_lo": [
+        10.3,
+        4.3,
+        0.0
+      ],
+      "aabb_hi": [
+        11.7,
+        5.7,
+        0.3
+      ],
+      "fence": false
+    },
+    {
+      "gid": 63,
+      "name": "energy_blue_column",
+      "type": "cylinder",
+      "module": "energy",
+      "contype": 1,
+      "conaffinity": 1,
+      "rgba": [
+        0.38,
+        0.38,
+        0.42,
+        1.0
+      ],
+      "group": 0,
+      "aabb_lo": [
+        10.85,
+        4.85,
+        0.3
+      ],
+      "aabb_hi": [
+        11.15,
+        5.15,
+        2.2
+      ],
+      "fence": false
+    },
+    {
+      "gid": 64,
+      "name": "energy_blue_turntable",
+      "type": "cylinder",
+      "module": "energy",
+      "contype": 1,
+      "conaffinity": 1,
+      "rgba": [
+        0.22,
+        0.36,
+        0.74,
+        1.0
+      ],
+      "group": 0,
+      "aabb_lo": [
+        10.3,
+        4.3,
+        2.2
+      ],
+      "aabb_hi": [
+        11.7,
+        5.7,
+        2.3
+      ],
+      "fence": false
+    },
+    {
+      "gid": 65,
+      "name": "trap_red_frustum",
+      "type": "mesh",
+      "module": "trap",
+      "contype": 1,
+      "conaffinity": 1,
+      "rgba": [
+        0.72,
+        0.2,
+        0.16,
+        1.0
+      ],
+      "group": 0,
+      "aabb_lo": [
+        -12.1005,
+        3.75,
+        -0.0
+      ],
+      "aabb_hi": [
+        -6.8995,
+        6.25,
+        0.4
+      ],
+      "fence": false
+    },
+    {
+      "gid": 66,
+      "name": "trap_blue_frustum",
+      "type": "mesh",
+      "module": "trap",
+      "contype": 1,
+      "conaffinity": 1,
+      "rgba": [
+        0.16,
+        0.34,
+        0.72,
+        1.0
+      ],
+      "group": 0,
+      "aabb_lo": [
+        6.8995,
+        -6.25,
+        -0.0
+      ],
+      "aabb_hi": [
+        12.1005,
+        -3.75,
+        0.4
+      ],
+      "fence": false
+    },
+    {
+      "gid": 67,
+      "name": "road_bump_00",
+      "type": "mesh",
+      "module": "road",
+      "contype": 1,
+      "conaffinity": 1,
+      "rgba": [
+        0.3,
+        0.31,
+        0.33,
+        1.0
+      ],
+      "group": 0,
+      "aabb_lo": [
+        -0.6093,
+        -7.35,
+        0.0
+      ],
+      "aabb_hi": [
+        -0.5907,
+        -4.02,
+        0.011
+      ],
+      "fence": false
+    },
+    {
+      "gid": 68,
+      "name": "road_bump_01",
+      "type": "mesh",
+      "module": "road",
+      "contype": 1,
+      "conaffinity": 1,
+      "rgba": [
+        0.3,
+        0.31,
+        0.33,
+        1.0
+      ],
+      "group": 0,
+      "aabb_lo": [
+        -0.3693,
+        -7.35,
+        0.0
+      ],
+      "aabb_hi": [
+        -0.3507,
+        -4.02,
+        0.011
+      ],
+      "fence": false
+    },
+    {
+      "gid": 69,
+      "name": "road_bump_02",
+      "type": "mesh",
+      "module": "road",
+      "contype": 1,
+      "conaffinity": 1,
+      "rgba": [
+        0.3,
+        0.31,
+        0.33,
+        1.0
+      ],
+      "group": 0,
+      "aabb_lo": [
+        -0.1293,
+        -7.35,
+        0.0
+      ],
+      "aabb_hi": [
+        -0.1107,
+        -4.02,
+        0.011
+      ],
+      "fence": false
+    },
+    {
+      "gid": 70,
+      "name": "road_bump_03",
+      "type": "mesh",
+      "module": "road",
+      "contype": 1,
+      "conaffinity": 1,
+      "rgba": [
+        0.3,
+        0.31,
+        0.33,
+        1.0
+      ],
+      "group": 0,
+      "aabb_lo": [
+        0.1107,
+        -7.35,
+        0.0
+      ],
+      "aabb_hi": [
+        0.1293,
+        -4.02,
+        0.011
+      ],
+      "fence": false
+    },
+    {
+      "gid": 71,
+      "name": "road_bump_04",
+      "type": "mesh",
+      "module": "road",
+      "contype": 1,
+      "conaffinity": 1,
+      "rgba": [
+        0.3,
+        0.31,
+        0.33,
+        1.0
+      ],
+      "group": 0,
+      "aabb_lo": [
+        0.3507,
+        -7.35,
+        0.0
+      ],
+      "aabb_hi": [
+        0.3693,
+        -4.02,
+        0.011
+      ],
+      "fence": false
+    },
+    {
+      "gid": 72,
+      "name": "road_bump_05",
+      "type": "mesh",
+      "module": "road",
+      "contype": 1,
+      "conaffinity": 1,
+      "rgba": [
+        0.3,
+        0.31,
+        0.33,
+        1.0
+      ],
+      "group": 0,
+      "aabb_lo": [
+        0.5907,
+        -7.35,
+        0.0
+      ],
+      "aabb_hi": [
+        0.6093,
+        -4.02,
+        0.011
+      ],
+      "fence": false
+    },
+    {
+      "gid": 73,
+      "name": "flyramp_body",
+      "type": "mesh",
+      "module": "flyramp",
+      "contype": 1,
+      "conaffinity": 1,
+      "rgba": [
+        0.85,
+        0.55,
+        0.18,
+        1.0
+      ],
+      "group": 0,
+      "aabb_lo": [
+        -0.5715,
+        5.1275,
+        -0.0
+      ],
+      "aabb_hi": [
+        0.5715,
+        6.2725,
+        0.553
+      ],
+      "fence": false
+    }
+  ],
+  "asset_usage": {
+    "textures_declared": [
+      "rmuc_floor_tex"
+    ],
+    "materials_declared": [
+      "rmuc_floor_mat"
+    ],
+    "materials_referenced": [
+      "rmuc_floor_mat"
+    ],
+    "unreferenced_materials": [],
+    "note": "A declared-but-unreferenced material means the corresponding texture (e.g. ground paint) is not bound to any geom yet."
+  },
+  "render": {
+    "ok": true,
+    "method": "headless mujoco.Renderer (no desktop window)",
+    "images": [
+      {
+        "key": "topdown",
+        "file": "view_topdown_az0_el-90.png",
+        "abs_path": "D:\\robomaster project\\train_runs\\rmuc_rebuild\\tools\\verify\\renders\\view_topdown_az0_el-90.png",
+        "desc": "俯视（正交顶视，el=-90°）",
+        "shape": [
+          360,
+          640,
+          3
+        ],
+        "lookat": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "distance": 34.0,
+        "elevation": -90.0,
+        "azimuth": 0.0
+      },
+      {
+        "key": "front",
+        "file": "view_front_el0_az0.png",
+        "abs_path": "D:\\robomaster project\\train_runs\\rmuc_rebuild\\tools\\verify\\renders\\view_front_el0_az0.png",
+        "desc": "正视（+x 端水平看向中心，el=0°）",
+        "shape": [
+          360,
+          640,
+          3
+        ],
+        "lookat": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "distance": 32.0,
+        "elevation": 0.0,
+        "azimuth": 0.0
+      },
+      {
+        "key": "iso45",
+        "file": "view_iso_el35_az45.png",
+        "abs_path": "D:\\robomaster project\\train_runs\\rmuc_rebuild\\tools\\verify\\renders\\view_iso_el35_az45.png",
+        "desc": "45° 轴测（el=35.3°, az=45°）",
+        "shape": [
+          360,
+          640,
+          3
+        ],
+        "lookat": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "distance": 30.0,
+        "elevation": 35.264,
+        "azimuth": 45.0
+      },
+      {
+        "key": "red_end",
+        "file": "view_red_end_az180.png",
+        "abs_path": "D:\\robomaster project\\train_runs\\rmuc_rebuild\\tools\\verify\\renders\\view_red_end_az180.png",
+        "desc": "红方端（-x 方向看向中心）",
+        "shape": [
+          360,
+          640,
+          3
+        ],
+        "lookat": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "distance": 32.0,
+        "elevation": 8.0,
+        "azimuth": 180.0
+      },
+      {
+        "key": "blue_end",
+        "file": "view_blue_end_az0.png",
+        "abs_path": "D:\\robomaster project\\train_runs\\rmuc_rebuild\\tools\\verify\\renders\\view_blue_end_az0.png",
+        "desc": "蓝方端（+x 方向看向中心）",
+        "shape": [
+          360,
+          640,
+          3
+        ],
+        "lookat": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "distance": 32.0,
+        "elevation": 8.0,
+        "azimuth": 0.0
+      },
+      {
+        "key": "closeup_center",
+        "file": "view_closeup_center.png",
+        "abs_path": "D:\\robomaster project\\train_runs\\rmuc_rebuild\\tools\\verify\\renders\\view_closeup_center.png",
+        "desc": "近景·中央任务线",
+        "shape": [
+          360,
+          640,
+          3
+        ],
+        "lookat": [
+          0.0,
+          0.0,
+          0.2
+        ],
+        "distance": 9.0,
+        "elevation": 30.0,
+        "azimuth": 45.0
+      },
+      {
+        "key": "closeup_redbase",
+        "file": "view_closeup_redbase.png",
+        "abs_path": "D:\\robomaster project\\train_runs\\rmuc_rebuild\\tools\\verify\\renders\\view_closeup_redbase.png",
+        "desc": "近景·红方基地",
+        "shape": [
+          360,
+          640,
+          3
+        ],
+        "lookat": [
+          -12.6,
+          0.0,
+          0.2
+        ],
+        "distance": 6.0,
+        "elevation": 20.0,
+        "azimuth": 180.0
+      }
+    ]
+  }
+}

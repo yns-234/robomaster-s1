@@ -1,0 +1,86 @@
+{
+  "created": "2026-12-22T18:42:31+08:00",
+  "xml": "D:\\robomaster project\\jumper-main\\jumper-main\\assets\\robomaster\\robomaster_s1_v5_phys.xml",
+  "mujoco_version": "3.11.0",
+  "timestep": 0.002,
+  "wallclock_s": 0.02,
+  "settle": {
+    "steps": 600,
+    "base_height_m": 0.072543,
+    "base_tilt_deg": 0.0,
+    "qpos_finite": true,
+    "qvel_finite": true,
+    "max_abs_qvel": 0.0,
+    "ncon": 8
+  },
+  "track": {
+    "steps": 900,
+    "target_yaw_deg": 60.0,
+    "target_pitch_deg": 10.0,
+    "samples": [
+      {
+        "step": 100,
+        "yaw_deg": 58.6437,
+        "yaw_err_deg": 1.3563,
+        "pitch_deg": 10.3462
+      },
+      {
+        "step": 200,
+        "yaw_deg": 59.9928,
+        "yaw_err_deg": 0.0072,
+        "pitch_deg": 10.2965
+      },
+      {
+        "step": 300,
+        "yaw_deg": 60.0,
+        "yaw_err_deg": 0.0,
+        "pitch_deg": 10.2969
+      },
+      {
+        "step": 400,
+        "yaw_deg": 60.0,
+        "yaw_err_deg": 0.0,
+        "pitch_deg": 10.2969
+      },
+      {
+        "step": 500,
+        "yaw_deg": 60.0,
+        "yaw_err_deg": -0.0,
+        "pitch_deg": 10.2969
+      },
+      {
+        "step": 600,
+        "yaw_deg": 60.0,
+        "yaw_err_deg": -0.0,
+        "pitch_deg": 10.2969
+      },
+      {
+        "step": 700,
+        "yaw_deg": 60.0,
+        "yaw_err_deg": -0.0,
+        "pitch_deg": 10.2969
+      },
+      {
+        "step": 800,
+        "yaw_deg": 60.0,
+        "yaw_err_deg": -0.0,
+        "pitch_deg": 10.2969
+      },
+      {
+        "step": 900,
+        "yaw_deg": 60.0,
+        "yaw_err_deg": -0.0,
+        "pitch_deg": 10.2969
+      }
+    ],
+    "final_yaw_err_deg": -0.0,
+    "qpos_finite": true,
+    "qvel_finite": true,
+    "yaw_within_joint_range": true
+  },
+  "gimbal_yaw_link_world_pos_after_track_m": [
+    -0.001208,
+    0.002189,
+    0.107543
+  ]
+}

@@ -1,0 +1,303 @@
+# -*- coding: utf-8 -*-
+"""
+module_central_high.py
+======================
+中央高地 + 高地隧道 + 大资源岛 子模块（RMUC 2025 官方战场重建）。
+
+覆盖 spec 键：
+- ``central_high``：平台 8.930 × 7.740 × 0.400 m，两侧坡道（坡角 10.5°，宽 1.600 m）；
+- ``central_high.tunnel``：两条沿 x 方向贯通的高地隧道，净宽 1.600 m、净高 1.079 m，
+  中心 y = ±2.200 m（y 中心为 assumption）；
+- ``resource_island``：大资源岛 2.775 × 0.800 × 0.530 m，矿石槽 0.640 × 0.220 m，
+  坐落在中央高地平台顶面 z = 0.400 上。
+
+硬约束（与 CONTRACT.md 第 3 节一致）：
+- 全部实体 geom ``contype="1" conaffinity="1"``，可视几何 = 碰撞几何；
+- 静态 geom 不加 joint，底部落地或与其它静态 geom 贴合，不悬空；
+- 隧道为**真实几何空腔**（两侧墙 + 顶板围出的可通行走廊），不用 contype=0 或贴图冒充；
+- 不打开 MuJoCo 可视窗口；本模块只产出 XML 行，编译/几何/净空自检由 headless 脚本完成。
+
+坐标约定（全体一致）：
+- 原点 = 战场中心；+x = 蓝方，-x = 红方；+y = 宽边方向；z 向上，地面 z = 0；
+- 战场净空 x ∈ [-14, 14]，y ∈ [-7.5, 7.5]，单位米。
+
+接触参数：取自 ``tools/phys_params/contact_params.json``：
+- 平台顶面/外侧条带：``high_ground``（friction 0.7 …）；
+- 隧道墙/顶板、资源岛：``building_shell``（friction 0.5 …）；
+- 坡道：``ramp_surface``（friction 0.8 …）；
+- 全部 margin = 0、condim = 3、solref/solimp 用标定推荐值。
+
+## 官方数值冲突的取舍（详见 reports/10_central_high.md，标 assumption）
+
+官方手册同时给出：平台高 0.400 m、隧道净高 1.079 m。0.40 m 高的平台底下放不下
+1.079 m 高的隧道，二者不可能是“同一混凝土块上的上下叠层”。本模块的取舍：
+
+- **隧道按地面层真实贯通走廊建模**：走廊底面即战场地面 z=0，顶板下沿 z=1.079 m；
+  两侧墙从地面 z=0 砌到顶板下沿，顶板由这两道墙真实支撑（无悬空板）。
+- **0.400 m 平台甲板**只铺在走廊外侧条带与中央条带上（顶面 z=0.400）；
+  资源岛落在中央条带甲板顶面 z=0.400 上。走廊正上方的高架层由隧道顶板承担，
+  不再叠一块 0.40 m 甲板，以免封死空腔。
+- 手册 PDF 为 AESV2 加密流（见 reports/01_rules_params.md 第 6 节），本次未能解析
+  图 4-29 断面；上述层高关系判断为 assumption，待官方断面图复核后可调整。
+"""
+
+import json
+import math
+import os
+
+# ---------------------------------------------------------------------------
+# 路径 / 标定接触参数加载
+# ---------------------------------------------------------------------------
+_REPO_ROOT = os.path.abspath(
+    os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", ".."))
+_CONTACT_PARAMS = os.path.join(
+    _REPO_ROOT, "tools", "phys_params", "contact_params.json")
+
+
+def _load_surface_attrs() -> dict:
+    """从 contact_params.json 读取三类表面的标定接触属性；失败回退安全默认值。"""
+    default = {
+        "high_ground": {
+            "friction": "0.7 0.005 0.0001", "solref": "0.008 1",
+            "solimp": "0.95 0.99 0.001 0.5 2", "margin": "0", "condim": "3"},
+        "building_shell": {
+            "friction": "0.5 0.005 0.0001", "solref": "0.008 1",
+            "solimp": "0.95 0.99 0.001 0.5 2", "margin": "0", "condim": "3"},
+        "ramp_surface": {
+            "friction": "0.8 0.005 0.0001", "solref": "0.008 1",
+            "solimp": "0.95 0.99 0.001 0.5 2", "margin": "0", "condim": "3"},
+    }
+    try:
+        with open(_CONTACT_PARAMS, encoding="utf-8") as f:
+            cp = json.load(f)
+        surfaces = cp.get("surfaces", {})
+        out = {}
+        for key in default:
+            s = surfaces.get(key, {})
+            fr = " ".join(str(v) for v in s.get("friction", {}).get("value", [])) or \
+                default[key]["friction"]
+            sr = " ".join(str(v) for v in s.get("solref", {}).get("value", [])) or \
+                default[key]["solref"]
+            si = " ".join(str(v) for v in s.get("solimp", {}).get("value", [])) or \
+                default[key]["solimp"]
+            out[key] = {
+                "friction": fr, "solref": sr, "solimp": si,
+                "margin": str(s.get("margin", {}).get("value", 0)),
+                "condim": str(s.get("condim", {}).get("value", 3)),
+            }
+        return out
+    except Exception:
+        return default
+
+
+_SURF = _load_surface_attrs()
+
+# 颜色（assumption：手册未给场地色块，按中性灰/木纹区分模块）
+_RGBA_DECK = "0.62 0.64 0.66 1"
+_RGBA_WALL = "0.45 0.47 0.50 1"
+_RGBA_ROOF = "0.38 0.40 0.43 1"
+_RGBA_RAMP = "0.55 0.57 0.60 1"
+_RGBA_ISLAND = "0.70 0.55 0.35 1"
+_RGBA_SLOT = "0.55 0.40 0.22 1"
+
+# ---------------------------------------------------------------------------
+# 几何 assumption 派生量（手册未给，标 assumption；理由见 PARAMS_central_high.json）
+# ---------------------------------------------------------------------------
+_WALL_T = 0.150      # 隧道侧墙厚度（m）
+_ROOF_T = 0.150      # 隧道顶板厚度（m）
+_RAMP_T = 0.080      # 坡道板厚（m）
+_SLOT_RIM_H = 0.080  # 矿石槽沿口高度（m）
+_SLOT_RIM_T = 0.030  # 矿石槽沿口壁厚（m）
+
+
+def _attrs(surface: str) -> str:
+    a = _SURF[surface]
+    return (f'contype="1" conaffinity="1" condim="{a["condim"]}" '
+            f'friction="{a["friction"]}" solref="{a["solref"]}" '
+            f'solimp="{a["solimp"]}" margin="{a["margin"]}"')
+
+
+def _box(name: str, pos, size, rgba: str, surface: str, euler=None) -> str:
+    """生成 worldbody 下静态 box geom（4 空格缩进；可视=碰撞同一体）。"""
+    euler_attr = ""
+    if euler is not None:
+        euler_attr = f' euler="{euler[0]:.5f} {euler[1]:.5f} {euler[2]:.5f}"'
+    return (
+        f'    <geom name="{name}" type="box" '
+        f'pos="{pos[0]:.4f} {pos[1]:.4f} {pos[2]:.4f}" '
+        f'size="{size[0]:.4f} {size[1]:.4f} {size[2]:.4f}"{euler_attr} '
+        f'{_attrs(surface)} rgba="{rgba}"/>'
+    )
+
+
+def _central(spec: dict) -> dict:
+    mods = spec.get("modules", {}) or {}
+    ch = mods.get("central_high", {}) or {}
+    island = mods.get("resource_island", {}) or {}
+    tunnel = ch.get("tunnel", {}) or {}
+    return {"ch": ch, "island": island, "tunnel": tunnel}
+
+
+def emit(spec: dict) -> dict:
+    """标准模块接口。
+
+    返回::
+
+        {"geoms": [...], "bodies": [], "assets": [], "lights": []}
+
+    geoms：中央条带甲板 + 两侧外侧条带甲板 + 2 条隧道（各 2 道侧墙 + 1 块顶板）
+    + 2 条坡道 + 资源岛主体 + 矿石槽 4 道沿口。
+    """
+    p = _central(spec)
+    ch, island, tunnel = p["ch"], p["island"], p["tunnel"]
+
+    # ---- 官方尺寸（spec 优先，回退官方值）----
+    cx, cy = (ch.get("center", [0.0, 0.0]) or [0.0, 0.0])
+    lx, ly = (ch.get("size_xy", [8.930, 7.740]) or [8.930, 7.740])
+    h = float(ch.get("height", 0.400))
+    ramps = ch.get("ramps", []) or []
+    ramp_w = float(ramps[0].get("width", 1.600)) if ramps else 1.600
+    ramp_deg = float(ramps[0].get("angle_deg", 10.5)) if ramps else 10.5
+
+    tun_w = float(tunnel.get("width", 1.600))
+    tun_h = float(tunnel.get("height", 1.079))
+    tun_centers = list(tunnel.get("centers_y", [2.2, -2.2]))
+
+    is_lx, is_ly = (island.get("size_xy", [2.775, 0.800]) or [2.775, 0.800])
+    is_h = float(island.get("height", 0.530))
+    slot_x, slot_y = (island.get("ore_slot", [0.640, 0.220]) or [0.640, 0.220])
+    is_cx, is_cy = (island.get("center", [0.0, 0.0]) or [0.0, 0.0])
+
+    half_x = lx / 2.0
+    half_y = ly / 2.0
+    half_tun_w = tun_w / 2.0
+    w = _WALL_T
+
+    geoms: list[str] = []
+
+    # ------------------------------------------------------------------
+    # 1) 平台甲板（顶面 z = h = 0.400）
+    #    中央条带：y ∈ [-(yc−half_tun_w−w), +(...) ]，与两侧隧道内墙面贴合；
+    #    外侧条带：y ∈ [yc+half_tun_w+w, ±half_y]，与隧道外墙面贴合。
+    # ------------------------------------------------------------------
+    inner_edge = abs(tun_centers[0]) - half_tun_w - w   # 中央条带半宽
+    outer_inner = abs(tun_centers[0]) + half_tun_w + w  # 外侧条带内缘
+
+    # 中央条带甲板
+    geoms.append(_box(
+        "central_deck_center",
+        pos=(cx, cy, h / 2.0),
+        size=(half_x, inner_edge, h / 2.0),
+        rgba=_RGBA_DECK, surface="high_ground",
+    ))
+    # 两侧外侧条带甲板（+y / -y）
+    outer_strip_half = (half_y - outer_inner) / 2.0
+    outer_strip_y = (outer_inner + half_y) / 2.0
+    for sign, tag in ((1, "pos"), (-1, "neg")):
+        geoms.append(_box(
+            f"central_deck_outer_{tag}",
+            pos=(cx, cy + sign * outer_strip_y, h / 2.0),
+            size=(half_x, outer_strip_half, h / 2.0),
+            rgba=_RGBA_DECK, surface="high_ground",
+        ))
+
+    # ------------------------------------------------------------------
+    # 2) 高地隧道（真实空腔：两道侧墙 + 顶板，走廊沿 x 贯通）
+    #    走廊净宽 tun_w、净高 tun_h；墙从 z=0 砌到顶板下沿 z=tun_h；
+    #    顶板下沿 z=tun_h，由两道侧墙支撑（顶板不悬空）。
+    # ------------------------------------------------------------------
+    roof_center_z = tun_h + _ROOF_T / 2.0
+    for yc_t in tun_centers:
+        tag = "pos" if yc_t > 0 else "neg"
+        # 内侧墙（靠中央条带一侧）
+        inner_wall_y = yc_t - math.copysign(half_tun_w + w / 2.0, yc_t)
+        geoms.append(_box(
+            f"central_tunnel_{tag}_wall_inner",
+            pos=(cx, inner_wall_y, tun_h / 2.0),
+            size=(half_x, w / 2.0, tun_h / 2.0),
+            rgba=_RGBA_WALL, surface="building_shell",
+        ))
+        # 外侧墙（靠外侧条带一侧）
+        outer_wall_y = yc_t + math.copysign(half_tun_w + w / 2.0, yc_t)
+        geoms.append(_box(
+            f"central_tunnel_{tag}_wall_outer",
+            pos=(cx, outer_wall_y, tun_h / 2.0),
+            size=(half_x, w / 2.0, tun_h / 2.0),
+            rgba=_RGBA_WALL, surface="building_shell",
+        ))
+        # 顶板：覆盖两道墙之间 + 墙厚，z ∈ [tun_h, tun_h+ROOF_T]
+        geoms.append(_box(
+            f"central_tunnel_{tag}_roof",
+            pos=(cx, yc_t, roof_center_z),
+            size=(half_x, half_tun_w + w, _ROOF_T / 2.0),
+            rgba=_RGBA_ROOF, surface="building_shell",
+        ))
+
+    # ------------------------------------------------------------------
+    # 3) 两侧坡道（box + euler，坡角 10.5°，由平台边缘降到地面）
+    #    坡顶贴平台边缘 y=±half_y、z=h；坡底落地 z=0。
+    # ------------------------------------------------------------------
+    theta = math.radians(ramp_deg)
+    run = h / math.tan(theta)          # 水平投影长度
+    slope_len = h / math.sin(theta)    # 斜面长度
+    ramp_half_w = ramp_w / 2.0
+
+    ramp_specs = []
+    for r in ramps:
+        side = r.get("side", "+y")
+        if side == "-y":
+            ramp_specs.append((-1, "neg"))
+        else:
+            ramp_specs.append((1, "pos"))
+    if not ramp_specs:
+        ramp_specs = [(1, "pos"), (-1, "neg")]
+
+    for sign, tag in ramp_specs:
+        top_y = cy + sign * half_y
+        bottom_y = cy + sign * (half_y + run)
+        ramp_center_y = (top_y + bottom_y) / 2.0
+        # euler：+y 侧下坡转向 -x 轴旋转 -θ；-y 侧镜像 +θ
+        euler_x = -sign * theta
+        geoms.append(_box(
+            f"central_ramp_{tag}",
+            pos=(cx, ramp_center_y, h / 2.0),
+            size=(ramp_half_w, slope_len / 2.0, _RAMP_T / 2.0),
+            rgba=_RGBA_RAMP, surface="ramp_surface",
+            euler=(euler_x, 0.0, 0.0),
+        ))
+
+    # ------------------------------------------------------------------
+    # 4) 大资源岛（坐落在中央条带甲板顶面 z=h 上）
+    #    主体 2.775 × 0.800 × 0.530；矿石槽 0.640 × 0.220，槽沿 4 道薄壁。
+    # ------------------------------------------------------------------
+    island_base_z = h
+    island_center_z = island_base_z + is_h / 2.0
+    geoms.append(_box(
+        "resisland_body",
+        pos=(is_cx, is_cy, island_center_z),
+        size=(is_lx / 2.0, is_ly / 2.0, is_h / 2.0),
+        rgba=_RGBA_ISLAND, surface="building_shell",
+    ))
+
+    slot_hx = slot_x / 2.0
+    slot_hy = slot_y / 2.0
+    slot_top_z = island_base_z + is_h
+    rim_center_z = slot_top_z + _SLOT_RIM_H / 2.0
+    # 两侧长沿（沿 x）
+    for sign, tag in ((1, "pos"), (-1, "neg")):
+        geoms.append(_box(
+            f"resisland_slot_side_{tag}",
+            pos=(is_cx, is_cy + sign * slot_hy, rim_center_z),
+            size=(slot_hx, _SLOT_RIM_T / 2.0, _SLOT_RIM_H / 2.0),
+            rgba=_RGBA_SLOT, surface="building_shell",
+        ))
+    # 两端短沿（沿 y）
+    for sign, tag in ((1, "pos"), (-1, "neg")):
+        geoms.append(_box(
+            f"resisland_slot_end_{tag}",
+            pos=(is_cx + sign * slot_hx, is_cy, rim_center_z),
+            size=(_SLOT_RIM_T / 2.0, slot_hy, _SLOT_RIM_H / 2.0),
+            rgba=_RGBA_SLOT, surface="building_shell",
+        ))
+
+    return {"geoms": geoms, "bodies": [], "assets": [], "lights": []}
