@@ -1,0 +1,11 @@
+{
+  "schema": "robomaster_real_robot_offline_tests/1",
+  "created": "2026-12-21 15:49:06",
+  "tests_run": 29,
+  "failures": 0,
+  "errors": 0,
+  "skipped": 0,
+  "passed": true,
+  "elapsed_s": 12.11,
+  "failure_details": []
+}

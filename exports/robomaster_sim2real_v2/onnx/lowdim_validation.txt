@@ -1,0 +1,213 @@
+﻿=== ONNX 图信息 ===
+{
+  "ir_version": 8,
+  "opset": 18,
+  "producer": "pytorch",
+  "inputs": [
+    {
+      "name": "obs",
+      "shape": [
+        1,
+        27
+      ],
+      "dtype": 1
+    }
+  ],
+  "outputs": [
+    {
+      "name": "actions",
+      "shape": [
+        1,
+        3
+      ],
+      "dtype": 1
+    }
+  ],
+  "dynamic_axes": [],
+  "num_nodes": 12
+}
+[validate] 动态轴：无（固定 batch=1）
+
+=== CPU 随机前向范围检查 ===
+{
+  "n_runs": 32,
+  "finite": true,
+  "min": -1.0,
+  "max": 1.0,
+  "mean": -0.3541666567325592,
+  "std": 0.9351823925971985,
+  "out_of_range_count": 0
+}
+
+=== torch 逐步比对（CPU 前向） ===
+Warp 1.20.1 initialized:
+   CUDA Toolkit 13.4, Driver 13.5
+   Devices:
+     "cpu"      : "Intel64 Family 6 Model 183 Stepping 1, GenuineIntel"
+     "cuda:0"   : "NVIDIA GeForce RTX 4060 Laptop GPU" (8 GiB, sm_89, mempool enabled)
+   Kernel cache:
+     \\?\C:\Users\<USER>\AppData\Local\NVIDIA\warp\Cache\1.20.1
+
++--------------------------------+
+|        Base Environment        |
++------------------------+-------+
+| Property               | Value |
++------------------------+-------+
+| Number of environments | 1     |
+| Environment device     | cpu   |
+| Environment seed       | None  |
+| Physics step-size      | 0.005 |
+| Environment step-size  | 0.05  |
++------------------------+-------+
+
+[INFO] <EventManager> contains 1 active terms.
++-------------------------------------+
+| Active Event Terms in Mode: 'reset' |
++-------+-----------------------------+
+| Index | Name                        |
++-------+-----------------------------+
+|   0   | reset_avoid_obstacles       |
+|   1   | reset_avoid_robot_spawn     |
+|   2   | reset_gimbal                |
++-------+-----------------------------+
+
+[INFO] <NullCommandManager> (inactive)
+[INFO] <ActionManager> contains 1 active terms.
++---------------------------------+
+|  Active Action Terms (shape: 3) |
++-------+-------------+-----------+
+| Index | Name        | Dimension |
++-------+-------------+-----------+
+|   0   | chassis_vel |         3 |
++-------+-------------+-----------+
+
+[INFO] <ObservationManager> contains 2 groups.
++-----------------------------------------------------------+
+| Active Observation Terms in Group: 'actor' (shape: (27,)) |
++-------------+-----------------------------+---------------+
+|    Index    | Name                        |     Shape     |
++-------------+-----------------------------+---------------+
+|      0      | base_ang_vel                |      (3,)     |
+|      1      | obstacles                   |     (15,)     |
+|      2      | goal                        |      (3,)     |
+|      3      | corridor                    |      (3,)     |
+|      4      | actions                     |      (3,)     |
++-------------+-----------------------------+---------------+
++------------------------------------------------------------+
+| Active Observation Terms in Group: 'critic' (shape: (30,)) |
++-------------+------------------------------+---------------+
+|    Index    | Name                         |     Shape     |
++-------------+------------------------------+---------------+
+|      0      | base_lin_vel                 |      (3,)     |
+|      1      | base_ang_vel                 |      (3,)     |
+|      2      | obstacles                    |     (15,)     |
+|      3      | goal                         |      (3,)     |
+|      4      | corridor                     |      (3,)     |
+|      5      | actions                      |      (3,)     |
++-------------+------------------------------+---------------+
+
+[INFO] <TerminationManager> contains 4 active terms.
++----------------------------------+
+|     Active Termination Terms     |
++-------+---------------+----------+
+| Index | Name          | Time Out |
++-------+---------------+----------+
+|   0   | time_out      |   True   |
+|   1   | collision     |  False   |
+|   2   | out_of_bounds |  False   |
+|   3   | goal          |  False   |
++-------+---------------+----------+
+
+[INFO] <RewardManager> contains 9 active terms.
++----------------------------------------+
+|          Active Reward Terms           |
++-------+-----------------------+--------+
+| Index | Name                  | Weight |
++-------+-----------------------+--------+
+|   0   | progress              |    8.0 |
+|   1   | time_penalty          |  -0.25 |
+|   2   | clearance_penalty     |   -2.0 |
+|   3   | lane_guidance         |   -4.0 |
+|   4   | gate_bonus            |   40.0 |
+|   5   | action_rate_l2        |  -0.05 |
+|   6   | collision_penalty     | -120.0 |
+|   7   | out_of_bounds_penalty | -120.0 |
+|   8   | goal_bonus            |  600.0 |
++-------+-----------------------+--------+
+
+[INFO] <NullCurriculumManager> (inactive)
+[INFO] <NullMetricsManager> (inactive)
+[INFO] <NullRecorderManager> (inactive)
+Module reset_data__locals__reset_xfrc_applied_a6ffec33 d003403 load on device 'cpu' took 2.61 ms  (cached)
+Module reset_data__locals__reset_M_976c4b5e a1f2be2 load on device 'cpu' took 2.15 ms  (cached)
+Module reset_data__locals__reset_mocap_cfa5b7b4 796e073 load on device 'cpu' took 1.47 ms  (cached)
+Module reset_data__locals__reset_contact_f166f9e1 21c8a98 load on device 'cpu' took 1.48 ms  (cached)
+Module reset_data__locals__reset_sleep_08997d5f 6827ed3 load on device 'cpu' took 1.53 ms  (cached)
+Module reset_data__locals__reset_nworld_9aa3e2d4 e24ea59 load on device 'cpu' took 1.49 ms  (cached)
+Module mujoco_warp._src.smooth a5d9bfc load on device 'cpu' took 1.65 ms  (cached)
+Module _primitive_narrowphase__locals__primitive_narrowphase_61e260a7 d222126 load on device 'cpu' took 1.77 ms  (cached)
+Module mujoco_warp._src.constraint 319c350 load on device 'cpu' took 1.61 ms  (cached)
+Module _friction_dof__locals__kernel_e2a010cc 4c643c9 load on device 'cpu' took 1.68 ms  (cached)
+Module _limit_slide_hinge__locals__kernel_cc85b6cf 10fedc1 load on device 'cpu' took 1.67 ms  (cached)
+Module _efc_contact_init__locals__kernel_5800d399 d257331 load on device 'cpu' took 1.68 ms  (cached)
+Module _efc_contact_jac_dense__locals__kernel_ebdd7c0d 39f492c load on device 'cpu' took 1.67 ms  (cached)
+Module _efc_contact_update__locals__kernel_ff214906 3d1ce57 load on device 'cpu' took 1.65 ms  (cached)
+Module mujoco_warp._src.forward 0616666 load on device 'cpu' took 1.56 ms  (cached)
+Module mujoco_warp._src.passive 3d487fa load on device 'cpu' took 1.58 ms  (cached)
+Module _qfrc_smooth__locals__kernel_40533145 e56ba4f load on device 'cpu' took 1.65 ms  (cached)
+Module mujoco_warp._src.support b8e6137 load on device 'cpu' took 1.55 ms  (cached)
+Module _small_cholesky_factorize_solve_block__locals__kernel_82ad57e4 1e99980 load on device 'cpu' took 1.52 ms  (cached)
+Module _small_cholesky_factorize_solve_block__locals__kernel_562cca99 76e71b2 load on device 'cpu' took 1.57 ms  (cached)
+Module _solve_init_dof__locals__kernel_e3523f1a 7a9709e load on device 'cpu' took 1.59 ms  (cached)
+Module mujoco_warp._src.solver 7ec7639 load on device 'cpu' took 1.71 ms  (cached)
+Module _solve_init_jaref_kernel__locals__kernel_252298a2 55f830b load on device 'cpu' took 1.49 ms  (cached)
+Module mul_m_kernel__locals___mul_m_69bcea90 8db99d1 load on device 'cpu' took 1.54 ms  (cached)
+Module _update_constraint_efc__locals__kernel_cdedd167 241154c load on device 'cpu' took 1.58 ms  (cached)
+Module _update_constraint_init_qfrc_constraint_dense__locals__kernel_35484f5a 68a33f2 load on device 'cpu' took 1.60 ms  (cached)
+Module _update_gradient_zero_grad_dot__locals__kernel_0f3c911a 82acbdb load on device 'cpu' took 1.51 ms  (cached)
+Module _update_gradient_grad__locals__kernel_3acc6950 fe07642 load on device 'cpu' took 1.45 ms  (cached)
+Module _update_gradient_JTDAJ_dense_tiled__locals__kernel_d7683da3 5b910df load on device 'cpu' took 2.13 ms  (cached)
+Module _update_gradient_cholesky__locals__kernel_9463999e 0c22620 load on device 'cpu' took 2.01 ms  (cached)
+Module _linesearch_iterative_kernel__locals__kernel_3dcfd65a f5a40f2 load on device 'cpu' took 1.71 ms  (cached)
+Module _update_constraint_efc__locals__kernel_084fc452 d40bd3a load on device 'cpu' took 1.53 ms  (cached)
+Module _update_constraint_init_qfrc_constraint_dense__locals__kernel_e17d09a8 1c14a4b load on device 'cpu' took 1.72 ms  (cached)
+Module _update_gradient_zero_grad_dot__locals__kernel_65198cf9 8771f44 load on device 'cpu' took 2.10 ms  (cached)
+Module _update_gradient_grad__locals__kernel_42e0450c 6069046 load on device 'cpu' took 2.23 ms  (cached)
+Module _update_gradient_cholesky__locals__kernel_b656fa2c 3ae7687 load on device 'cpu' took 1.48 ms  (cached)
+Module mujoco_warp._src.sensor b252f9d load on device 'cpu' took 1.71 ms  (cached)
+--------------------------------------------------------------------------------
+Resolved observation sets: 
+	 actor :  ('actor',)
+	 critic :  ('critic',)
+--------------------------------------------------------------------------------
+Actor Model: MLPModel(
+  (obs_normalizer): EmpiricalNormalization()
+  (distribution): GaussianDistribution()
+  (mlp): MLP(
+    (0): Linear(in_features=27, out_features=256, bias=True)
+    (1): ELU(alpha=1.0)
+    (2): Linear(in_features=256, out_features=128, bias=True)
+    (3): ELU(alpha=1.0)
+    (4): Linear(in_features=128, out_features=64, bias=True)
+    (5): ELU(alpha=1.0)
+    (6): Linear(in_features=64, out_features=3, bias=True)
+  )
+)
+Critic Model: MLPModel(
+  (obs_normalizer): EmpiricalNormalization()
+  (mlp): MLP(
+    (0): Linear(in_features=30, out_features=256, bias=True)
+    (1): ELU(alpha=1.0)
+    (2): Linear(in_features=256, out_features=128, bias=True)
+    (3): ELU(alpha=1.0)
+    (4): Linear(in_features=128, out_features=64, bias=True)
+    (5): ELU(alpha=1.0)
+    (6): Linear(in_features=64, out_features=1, bias=True)
+  )
+)
+[export-avoid] 契约 OK  obs=27 terms=['base_ang_vel', 'obstacles', 'goal', 'corridor', 'actions']  act=3 joints=['base_x', 'base_y', 'base_yaw']  control=20.0Hz
+[export-avoid] ONNX 形状  [1, 27] -> [1, 3]  opset=18
+[export-avoid] ONNX 数值  与 torch 策略最大差 0.00e+00（裁剪后），全部落在 [-1,1]
+[validate] torch 与 ONNX 一致（最大差 <= 1e-4）
+
+[validate] 全部通过

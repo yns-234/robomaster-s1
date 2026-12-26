@@ -1,0 +1,370 @@
+{
+  "schema": "robomaster_real_robot_ready_audit/1",
+  "created": "2026-12-21 15:49:06",
+  "real_hardware_touched": false,
+  "python": "D:\\robomaster project\\jumper-main\\jumper-main\\.venv-sim\\Scripts\\python.exe",
+  "checks_total": 42,
+  "checks_passed": 42,
+  "checks_failed": 0,
+  "checks_warned": 0,
+  "software_offline_passed": true,
+  "hardware_verified": false,
+  "ready_for_real_bench_after_user_enables_sdk": true,
+  "ready_for_unattended_real_autonomy": false,
+  "readiness": {
+    "overall": "SOFTWARE_READY_FOR_BENCH_ONLY__HARDWARE_UNVERIFIED",
+    "software_route_a_offline": {
+      "status": "COMPLETE_OFFLINE_VERIFIED",
+      "note": "统一运行时/安全层/遥测/相机/底盘/云台/键盘/日志/体检/只读 live-check 代码完成；假 SDK + 合成帧离线测试通过"
+    },
+    "teleop_route_a": {
+      "status": "COMPLETE_OFFLINE_VERIFIED",
+      "note": "含绝对云台目标、松开归零、无遥测禁止盲发云台"
+    },
+    "vision_onnx": {
+      "status": "PARTIAL__UNVERIFIED_SIM2REAL",
+      "note": "ONNX 推理+安全层闭环离线通过；真实相机/地面 sim2real 未验证"
+    },
+    "gimbal_onnx": {
+      "status": "PARTIAL__ACCURACY_NOT_MET",
+      "note": "single 20 场评估 5.341°、stack2 5.302°，未达 ≤4° 目标；部署接口/ONNX parity/限幅通过，真机未验证"
+    },
+    "lowdim_onnx": {
+      "status": "PARTIAL__NEEDS_EXTERNAL_OBS",
+      "note": "模型与外部 27 维 JSON 观测接口离线通过；真机无特权量，需外部定位/感知模块"
+    },
+    "route_b_sbus": {
+      "status": "PARTIAL__FIRMWARE_NOT_COMPILED",
+      "note": "SBus 帧/footer/8E2/固件急停锁存结构已修正并静态检查；未编译未烧录；无 wz 转向通道；ch6 编码占位未验证"
+    },
+    "hardware_validation": {
+      "status": "BLOCKED__NOT_PERFORMED",
+      "note": "S1 SDK 未开通、40923 未验证、真车未连接、未标定 sign/零位/相机颜色/延迟/急停距离"
+    },
+    "docs_and_environment": {
+      "status": "COMPLETE_OFFLINE",
+      "note": "README_v2/CALIBRATION/固件与路线 A 文档/设计状态更新；.venv-sim 已装 opencv-headless+pyserial；.venv-s1 已用 Python 3.8.20 安装官方 robomaster==0.1.1.68 + numpy/opencv/onnxruntime/onnx/pyserial/Pillow，离线测试 29/29 通过"
+    }
+  },
+  "gaps": {
+    "blocking_real_bench_prerequisites": [
+      "S1 未开明文 SDK / 40923 未监听（需用户在场按 RoboMaster Lab root_me→adb→upload.sh→响两声）",
+      "config_v2.json 门控默认关闭（allow_real_hardware=false, route_a.enabled=false），需按 CALIBRATION 显式打开",
+      "真机电源/摄像头/USB 未接入，无法做 live-check 与架空标定（软件与 .venv-s1 环境已离线就绪）"
+    ],
+    "unverified_real_hardware_items": [
+      "SDK initialize(conn_type=sta) 与 192.168.2.1 实际连通性（如直连 AP 可能需实测 ap；conn_type 常量对象已按 0.1.1.68 源码适配）",
+      "相机 start_video_stream('360p')/read_cv2_image(timeout,strategy) 取流稳定性、颜色顺序、分辨率与延迟",
+      "gimbal.sub_angle/chassis.sub_attitude 真机回调频率、速度估计、符号与零位（签名已按已安装 SDK 源码核对）",
+      "云台 gimbal_*_sdk_sign、pitch 范围（-25..30 与 -20..35 版本差异）、闭环参数 kp/死区/速度上限实测整定",
+      "底盘 drive_speed 轴向/符号（已提供 chassis_*_sdk_sign）、麦轮滑移、实际速度比、地面延迟、急停制动距离",
+      "路线 B ESP32 固件编译/烧录、SBus 8E2 反相电平、通道语义/ch6 编码"
+    ],
+    "training_gaps": [
+      "云台跟踪学生 20 场评估 5.302°/5.341° > 4° 目标，未达精度要求",
+      "4b 视觉避障/云台策略只在仿真评估，真实域差未验证",
+      "4a 低维策略依赖教师特权量（27 维），真机不可直接获得",
+      "仿真地形为解析高度场+kinematic carrier，不含轮地接触物理/真实电机/悬挂/传感器噪声"
+    ]
+  },
+  "gimbal_exports": {
+    "gimbal_track_onnx_single": {
+      "onnx": "D:\\robomaster project\\exports\\robomaster_sim2real_v3\\gimbal_track_onnx_single\\actor.onnx",
+      "layout": "D:\\robomaster project\\exports\\robomaster_sim2real_v3\\gimbal_track_onnx_single\\layout.json",
+      "checkpoint": "D:\\robomaster project\\exports\\robomaster_gimbal_track\\distill_v4_vel6_round1\\student_best.pt",
+      "parity_max_abs": 1.1920928955078125e-07,
+      "neutral_action": [
+        -0.0189246516674757,
+        0.15331943333148956
+      ],
+      "ok": true
+    },
+    "gimbal_track_onnx_stack2": {
+      "onnx": "D:\\robomaster project\\exports\\robomaster_sim2real_v3\\gimbal_track_onnx_stack2\\actor.onnx",
+      "layout": "D:\\robomaster project\\exports\\robomaster_sim2real_v3\\gimbal_track_onnx_stack2\\layout.json",
+      "checkpoint": "D:\\robomaster project\\exports\\robomaster_gimbal_track\\distill_v4_vel6_stack2_round1\\student_best.pt",
+      "parity_max_abs": 2.980232238769531e-07,
+      "neutral_action": [
+        -0.019501829519867897,
+        0.17594482004642487
+      ],
+      "ok": true
+    }
+  },
+  "doctor_summary": {
+    "total": 20,
+    "passed": 18,
+    "warned": 2,
+    "failed": 0
+  },
+  "venv_s1_probe": "3.8.20 ? 1.23.5 1.19.2",
+  "real_sdk_contract": {
+    "passed": true,
+    "checks_total": 18,
+    "checks_passed": 18,
+    "network_opened": false,
+    "python_version": "3.8.20"
+  },
+  "offline_tests": {
+    "tests_run": 29,
+    "failures": 0,
+    "errors": 0,
+    "passed": true,
+    "elapsed_s": 12.11
+  },
+  "checks": [
+    {
+      "name": "py_compile_all",
+      "passed": true,
+      "status": "PASS",
+      "detail": "18/18"
+    },
+    {
+      "name": "gate:allow_real_hardware_default_false",
+      "passed": true,
+      "status": "PASS",
+      "detail": "actual=False"
+    },
+    {
+      "name": "gate:route_a_disabled_default",
+      "passed": true,
+      "status": "PASS",
+      "detail": "actual=False"
+    },
+    {
+      "name": "gate:no_fire_config",
+      "passed": true,
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "config:limits_stage_first",
+      "passed": true,
+      "status": "PASS",
+      "detail": "limits=first"
+    },
+    {
+      "name": "config:heartbeat",
+      "passed": true,
+      "status": "PASS",
+      "detail": "heartbeat=0.25"
+    },
+    {
+      "name": "config:gimbal_command_mode",
+      "passed": true,
+      "status": "PASS",
+      "detail": "mode=position_closed_loop"
+    },
+    {
+      "name": "config:camera_read_timeout",
+      "passed": true,
+      "status": "PASS",
+      "detail": "timeout=0.1"
+    },
+    {
+      "name": "venv_s1:official_sdk_import",
+      "passed": true,
+      "status": "PASS",
+      "detail": "3.8.20 ? 1.23.5 1.19.2"
+    },
+    {
+      "name": "venv_s1:real_sdk_contract",
+      "passed": true,
+      "status": "PASS",
+      "detail": "18/18 network_opened=False"
+    },
+    {
+      "name": "no_fire_api_in_runtime",
+      "passed": true,
+      "status": "PASS",
+      "detail": "hits=[]"
+    },
+    {
+      "name": "symbol:class SafetyGuard",
+      "passed": true,
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "symbol:def evaluate(",
+      "passed": true,
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "symbol:def trigger_estop(",
+      "passed": true,
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "symbol:def clear_estop(",
+      "passed": true,
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "symbol:HardwareDisabled",
+      "passed": true,
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "symbol:class RealSdkAdapter",
+      "passed": true,
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "symbol:class SbusEsp32Adapter",
+      "passed": true,
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "symbol:def live_check_session(",
+      "passed": true,
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "symbol:def drive_session(",
+      "passed": true,
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "sbus:footer_0x00",
+      "passed": true,
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "sbus:no_checksum_claim",
+      "passed": true,
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "firmware:SERIAL_8E2",
+      "passed": true,
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "firmware:frame[24] = 0x00",
+      "passed": true,
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "firmware:estopLatched",
+      "passed": true,
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "firmware:lastPacketDisarmed",
+      "passed": true,
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "firmware:REARM_HOLD_MS",
+      "passed": true,
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "firmware:while (Serial.available() > 0)",
+      "passed": true,
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "firmware:esp_task_wdt_reconfigure",
+      "passed": true,
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "firmware:no_blocking_read",
+      "passed": true,
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "doc:README_v2.md",
+      "passed": true,
+      "status": "PASS",
+      "detail": "D:\\robomaster project\\jumper-main\\jumper-main\\deploy\\robomaster\\README_v2.md"
+    },
+    {
+      "name": "doc:CALIBRATION.md",
+      "passed": true,
+      "status": "PASS",
+      "detail": "D:\\robomaster project\\jumper-main\\jumper-main\\deploy\\robomaster\\CALIBRATION.md"
+    },
+    {
+      "name": "doc:README.md",
+      "passed": true,
+      "status": "PASS",
+      "detail": "D:\\robomaster project\\jumper-main\\jumper-main\\deploy\\robomaster\\esp32_sbus\\README.md"
+    },
+    {
+      "name": "doc:README.md",
+      "passed": true,
+      "status": "PASS",
+      "detail": "D:\\robomaster project\\jumper-main\\jumper-main\\deploy\\robomaster\\adb_sdk_route\\README.md"
+    },
+    {
+      "name": "doc:真机适配层设计_RoboMasterS1_v1.md",
+      "passed": true,
+      "status": "PASS",
+      "detail": "D:\\robomaster project\\docs\\真机适配层设计_RoboMasterS1_v1.md"
+    },
+    {
+      "name": "menu:one_click_bat",
+      "passed": true,
+      "status": "PASS",
+      "detail": "D:\\robomaster project\\jumper-main\\jumper-main\\deploy\\robomaster\\s1_menu.bat"
+    },
+    {
+      "name": "doc:honest_unverified",
+      "passed": true,
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "gimbal_export:gimbal_track_onnx_single",
+      "passed": true,
+      "status": "PASS",
+      "detail": "parity=1.1920928955078125e-07"
+    },
+    {
+      "name": "gimbal_export:gimbal_track_onnx_stack2",
+      "passed": true,
+      "status": "PASS",
+      "detail": "parity=2.980232238769531e-07"
+    },
+    {
+      "name": "doctor:exit0",
+      "passed": true,
+      "status": "PASS",
+      "detail": "rc=0"
+    },
+    {
+      "name": "doctor:no_fail",
+      "passed": true,
+      "status": "PASS",
+      "detail": "summary={'total': 20, 'passed': 18, 'warned': 2, 'failed': 0}"
+    },
+    {
+      "name": "offline_tests:passed",
+      "passed": true,
+      "status": "PASS",
+      "detail": "run=29 failures=0 errors=0 rc=0"
+    }
+  ],
+  "elapsed_s": 15.45
+}

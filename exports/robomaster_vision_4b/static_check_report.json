@@ -1,0 +1,42 @@
+{
+  "schema": "robomaster_vision_static_check/1",
+  "environment": "windows CPU, .venv-sim py_compile/import/tensor-shape only, no GPU render",
+  "checks": [
+    {
+      "name": "task_registered",
+      "passed": true,
+      "detail": "registry contains robomaster.vision_avoid"
+    },
+    {
+      "name": "student_forward_96x54",
+      "passed": true,
+      "detail": "out=(2, 3) params=179715"
+    },
+    {
+      "name": "student_forward_64x64",
+      "passed": true,
+      "detail": "out=(2, 3) params=179715"
+    },
+    {
+      "name": "teacher_strict_load_4a",
+      "passed": true,
+      "detail": "loaded actor_state_dict strict=True; out=(4, 3); source=logs\\robomaster_s1\\robomaster.avoid\\2026-12-20_19-52-59\\model_150.pt"
+    },
+    {
+      "name": "env_cfg_build",
+      "passed": true,
+      "detail": "groups=['actor', 'critic', 'teacher']; sensor=front_camera 96x54"
+    },
+    {
+      "name": "photometric_drift_finite",
+      "passed": true,
+      "detail": "shape=(2, 54, 96, 3) min=165.09 max=250.19"
+    },
+    {
+      "name": "student_checkpoint_roundtrip",
+      "passed": true,
+      "detail": "max_abs_diff=0.0"
+    }
+  ],
+  "all_passed": true
+}

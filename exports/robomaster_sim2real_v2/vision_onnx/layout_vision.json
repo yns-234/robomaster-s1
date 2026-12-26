@@ -1,0 +1,69 @@
+{
+  "_schema": "robomaster_s1_vision_velocity_contract/1",
+  "_source": "tools/robomaster/export_onnx_vision.py",
+  "_checkpoint": {
+    "path": "D:\\robomaster project\\exports\\robomaster_vision_4b\\distill\\student_best.pt",
+    "iter": null
+  },
+  "created": "2026-12-20T12:48:27+00:00",
+  "task": "robomaster.vision_avoid",
+  "control": {
+    "control_hz": 20.0,
+    "control_dt": 0.05,
+    "decimation": 10
+  },
+  "observation": {
+    "kind": "camera_rgb",
+    "input": "image",
+    "shape": [
+      1,
+      3,
+      54,
+      96
+    ],
+    "dtype": "float32",
+    "normalization": "pixel/255 -> [0,1]，NCHW；真机帧先 resize 到 96x54 再归一化",
+    "note": "学生无观测归一化层；不要再次标准化。"
+  },
+  "action": {
+    "dim": 3,
+    "names": [
+      "vx",
+      "vy",
+      "wz"
+    ],
+    "units": [
+      "m/s",
+      "m/s",
+      "rad/s"
+    ],
+    "frame": "底盘 body frame（x 前、y 左、yaw 逆时针为正）；上机前支架核对轴向与符号",
+    "scale": {
+      "vx": 0.5,
+      "vy": 0.5,
+      "wz": 1.5
+    },
+    "clip_after_scale": {
+      "vx": [
+        -0.36,
+        0.5
+      ],
+      "vy": [
+        -0.4,
+        0.4
+      ],
+      "wz": [
+        -1.5,
+        1.5
+      ]
+    },
+    "transform": "body_cmd[i] = clip(raw_action[i] * scale[i], clip_after_scale[i])"
+  },
+  "deploy_notes": [
+    "输入必须是 [0,1] 的 RGB 归一化张量；顺序 NCHW，H=54 W=96。",
+    "ONNX 输出已裁剪 [-1,1]；物理速度按 action.scale / clip_after_scale 映射。",
+    "wz 单位 rad/s；S1 速度接口若用 deg/s 需 ×57.2957795。",
+    "真机相机流能否直传到电脑为硬件待验证；备选外接 USB 摄像头（见 REAL_ROBOT_PLAN.md）。",
+    "视觉学生在仿真渲染 RGB 上蒸馏；真机曝光/白平衡/畸变/噪声差异需上机标定与 DR 复测。"
+  ]
+}

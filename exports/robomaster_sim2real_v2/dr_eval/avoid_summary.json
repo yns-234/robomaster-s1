@@ -1,0 +1,1638 @@
+{
+  "schema": "robomaster_dr_eval_avoid/1",
+  "created": "2026-12-20T12:47:07+00:00",
+  "checkpoint": "D:\\robomaster project\\jumper-main\\jumper-main\\logs\\robomaster_s1\\robomaster.avoid\\2026-12-20_19-52-59\\model_799.pt",
+  "control_hz": 20.0,
+  "episodes_per_profile": 32,
+  "device": "cpu",
+  "profiles": {
+    "nominal": {
+      "profile": "nominal",
+      "summary": {
+        "num_episodes": 32,
+        "success_count": 32,
+        "collision_count": 0,
+        "out_of_bounds_count": 0,
+        "timeout_count": 0,
+        "other_count": 0,
+        "success_rate": 1.0,
+        "collision_rate": 0.0,
+        "out_of_bounds_rate": 0.0,
+        "timeout_rate": 0.0,
+        "mean_final_x": 5.1365,
+        "mean_min_clearance": 0.063,
+        "mean_max_abs_y": 0.3647,
+        "mean_steps": 224.84,
+        "mean_duration_s": 11.242,
+        "success_mean_min_clearance": 0.063,
+        "success_max_abs_y": 0.3707,
+        "success_mean_steps": 224.84
+      },
+      "per_episode": [
+        {
+          "outcome": "goal",
+          "success": true,
+          "collision": false,
+          "out_of_bounds": false,
+          "timeout": false,
+          "final_x": 5.1302,
+          "final_y": -0.3503,
+          "min_clearance": 0.0623,
+          "max_abs_y": 0.3664,
+          "steps": 226,
+          "duration_s": 11.3
+        },
+        {
+          "outcome": "goal",
+          "success": true,
+          "collision": false,
+          "out_of_bounds": false,
+          "timeout": false,
+          "final_x": 5.1481,
+          "final_y": 0.3156,
+          "min_clearance": 0.0583,
+          "max_abs_y": 0.3601,
+          "steps": 222,
+          "duration_s": 11.1
+        },
+        {
+          "outcome": "goal",
+          "success": true,
+          "collision": false,
+          "out_of_bounds": false,
+          "timeout": false,
+          "final_x": 5.1277,
+          "final_y": -0.3561,
+          "min_clearance": 0.0767,
+          "max_abs_y": 0.3667,
+          "steps": 226,
+          "duration_s": 11.3
+        },
+        {
+          "outcome": "goal",
+          "success": true,
+          "collision": false,
+          "out_of_bounds": false,
+          "timeout": false,
+          "final_x": 5.1498,
+          "final_y": 0.3191,
+          "min_clearance": 0.072,
+          "max_abs_y": 0.3594,
+          "steps": 222,
+          "duration_s": 11.1
+        },
+        {
+          "outcome": "goal",
+          "success": true,
+          "collision": false,
+          "out_of_bounds": false,
+          "timeout": false,
+          "final_x": 5.127,
+          "final_y": -0.3535,
+          "min_clearance": 0.0447,
+          "max_abs_y": 0.3701,
+          "steps": 226,
+          "duration_s": 11.3
+        },
+        {
+          "outcome": "goal",
+          "success": true,
+          "collision": false,
+          "out_of_bounds": false,
+          "timeout": false,
+          "final_x": 5.1268,
+          "final_y": -0.3528,
+          "min_clearance": 0.0647,
+          "max_abs_y": 0.365,
+          "steps": 226,
+          "duration_s": 11.3
+        },
+        {
+          "outcome": "goal",
+          "success": true,
+          "collision": false,
+          "out_of_bounds": false,
+          "timeout": false,
+          "final_x": 5.1281,
+          "final_y": -0.3558,
+          "min_clearance": 0.0827,
+          "max_abs_y": 0.3662,
+          "steps": 226,
+          "duration_s": 11.3
+        },
+        {
+          "outcome": "goal",
+          "success": true,
+          "collision": false,
+          "out_of_bounds": false,
+          "timeout": false,
+          "final_x": 5.1274,
+          "final_y": -0.3524,
+          "min_clearance": 0.0594,
+          "max_abs_y": 0.3707,
+          "steps": 226,
+          "duration_s": 11.3
+        },
+        {
+          "outcome": "goal",
+          "success": true,
+          "collision": false,
+          "out_of_bounds": false,
+          "timeout": false,
+          "final_x": 5.1266,
+          "final_y": 0.3223,
+          "min_clearance": 0.0665,
+          "max_abs_y": 0.3585,
+          "steps": 221,
+          "duration_s": 11.05
+        },
+        {
+          "outcome": "goal",
+          "success": true,
+          "collision": false,
+          "out_of_bounds": false,
+          "timeout": false,
+          "final_x": 5.1266,
+          "final_y": -0.3534,
+          "min_clearance": 0.0518,
+          "max_abs_y": 0.3675,
+          "steps": 226,
+          "duration_s": 11.3
+        },
+        {
+          "outcome": "goal",
+          "success": true,
+          "collision": false,
+          "out_of_bounds": false,
+          "timeout": false,
+          "final_x": 5.1265,
+          "final_y": -0.3533,
+          "min_clearance": 0.0832,
+          "max_abs_y": 0.3663,
+          "steps": 226,
+          "duration_s": 11.3
+        },
+        {
+          "outcome": "goal",
+          "success": true,
+          "collision": false,
+          "out_of_bounds": false,
+          "timeout": false,
+          "final_x": 5.1295,
+          "final_y": -0.3503,
+          "min_clearance": 0.0644,
+          "max_abs_y": 0.3649,
+          "steps": 226,
+          "duration_s": 11.3
+        },
+        {
+          "outcome": "goal",
+          "success": true,
+          "collision": false,
+          "out_of_bounds": false,
+          "timeout": false,
+          "final_x": 5.1495,
+          "final_y": -0.3588,
+          "min_clearance": 0.0571,
+          "max_abs_y": 0.3676,
+          "steps": 227,
+          "duration_s": 11.35
+        },
+        {
+          "outcome": "goal",
+          "success": true,
+          "collision": false,
+          "out_of_bounds": false,
+          "timeout": false,
+          "final_x": 5.1489,
+          "final_y": 0.3088,
+          "min_clearance": 0.0576,
+          "max_abs_y": 0.3598,
+          "steps": 222,
+          "duration_s": 11.1
+        },
+        {
+          "outcome": "goal",
+          "success": true,
+          "collision": false,
+          "out_of_bounds": false,
+          "timeout": false,
+          "final_x": 5.1281,
+          "final_y": -0.355,
+          "min_clearance": 0.0668,
+          "max_abs_y": 0.3677,
+          "steps": 226,
+          "duration_s": 11.3
+        },
+        {
+          "outcome": "goal",
+          "success": true,
+          "collision": false,
+          "out_of_bounds": false,
+          "timeout": false,
+          "final_x": 5.1307,
+          "final_y": -0.3515,
+          "min_clearance": 0.0494,
+          "max_abs_y": 0.3678,
+          "steps": 226,
+          "duration_s": 11.3
+        },
+        {
+          "outcome": "goal",
+          "success": true,
+          "collision": false,
+          "out_of_bounds": false,
+          "timeout": false,
+          "final_x": 5.1489,
+          "final_y": 0.3149,
+          "min_clearance": 0.0585,
+          "max_abs_y": 0.3592,
+          "steps": 222,
+          "duration_s": 11.1
+        },
+        {
+          "outcome": "goal",
+          "success": true,
+          "collision": false,
+          "out_of_bounds": false,
+          "timeout": false,
+          "final_x": 5.1274,
+          "final_y": -0.3511,
+          "min_clearance": 0.0499,
+          "max_abs_y": 0.368,
+          "steps": 226,
+          "duration_s": 11.3
+        },
+        {
+          "outcome": "goal",
+          "success": true,
+          "collision": false,
+          "out_of_bounds": false,
+          "timeout": false,
+          "final_x": 5.1268,
+          "final_y": -0.3537,
+          "min_clearance": 0.0644,
+          "max_abs_y": 0.3669,
+          "steps": 226,
+          "duration_s": 11.3
+        },
+        {
+          "outcome": "goal",
+          "success": true,
+          "collision": false,
+          "out_of_bounds": false,
+          "timeout": false,
+          "final_x": 5.149,
+          "final_y": 0.3231,
+          "min_clearance": 0.0506,
+          "max_abs_y": 0.3591,
+          "steps": 222,
+          "duration_s": 11.1
+        },
+        {
+          "outcome": "goal",
+          "success": true,
+          "collision": false,
+          "out_of_bounds": false,
+          "timeout": false,
+          "final_x": 5.1294,
+          "final_y": -0.3501,
+          "min_clearance": 0.043,
+          "max_abs_y": 0.367,
+          "steps": 226,
+          "duration_s": 11.3
+        },
+        {
+          "outcome": "goal",
+          "success": true,
+          "collision": false,
+          "out_of_bounds": false,
+          "timeout": false,
+          "final_x": 5.147,
+          "final_y": 0.3167,
+          "min_clearance": 0.0801,
+          "max_abs_y": 0.36,
+          "steps": 222,
+          "duration_s": 11.1
+        },
+        {
+          "outcome": "goal",
+          "success": true,
+          "collision": false,
+          "out_of_bounds": false,
+          "timeout": false,
+          "final_x": 5.1287,
+          "final_y": -0.3505,
+          "min_clearance": 0.0632,
+          "max_abs_y": 0.3667,
+          "steps": 226,
+          "duration_s": 11.3
+        },
+        {
+          "outcome": "goal",
+          "success": true,
+          "collision": false,
+          "out_of_bounds": false,
+          "timeout": false,
+          "final_x": 5.1486,
+          "final_y": 0.3239,
+          "min_clearance": 0.0596,
+          "max_abs_y": 0.3587,
+          "steps": 222,
+          "duration_s": 11.1
+        },
+        {
+          "outcome": "goal",
+          "success": true,
+          "collision": false,
+          "out_of_bounds": false,
+          "timeout": false,
+          "final_x": 5.13,
+          "final_y": -0.3521,
+          "min_clearance": 0.0464,
+          "max_abs_y": 0.365,
+          "steps": 226,
+          "duration_s": 11.3
+        },
+        {
+          "outcome": "goal",
+          "success": true,
+          "collision": false,
+          "out_of_bounds": false,
+          "timeout": false,
+          "final_x": 5.1478,
+          "final_y": -0.3627,
+          "min_clearance": 0.0794,
+          "max_abs_y": 0.3671,
+          "steps": 227,
+          "duration_s": 11.35
+        },
+        {
+          "outcome": "goal",
+          "success": true,
+          "collision": false,
+          "out_of_bounds": false,
+          "timeout": false,
+          "final_x": 5.1278,
+          "final_y": -0.3575,
+          "min_clearance": 0.0689,
+          "max_abs_y": 0.3659,
+          "steps": 226,
+          "duration_s": 11.3
+        },
+        {
+          "outcome": "goal",
+          "success": true,
+          "collision": false,
+          "out_of_bounds": false,
+          "timeout": false,
+          "final_x": 5.1475,
+          "final_y": 0.3139,
+          "min_clearance": 0.0693,
+          "max_abs_y": 0.361,
+          "steps": 222,
+          "duration_s": 11.1
+        },
+        {
+          "outcome": "goal",
+          "success": true,
+          "collision": false,
+          "out_of_bounds": false,
+          "timeout": false,
+          "final_x": 5.1498,
+          "final_y": -0.3576,
+          "min_clearance": 0.0541,
+          "max_abs_y": 0.3692,
+          "steps": 227,
+          "duration_s": 11.35
+        },
+        {
+          "outcome": "goal",
+          "success": true,
+          "collision": false,
+          "out_of_bounds": false,
+          "timeout": false,
+          "final_x": 5.1479,
+          "final_y": 0.3193,
+          "min_clearance": 0.0713,
+          "max_abs_y": 0.3584,
+          "steps": 222,
+          "duration_s": 11.1
+        },
+        {
+          "outcome": "goal",
+          "success": true,
+          "collision": false,
+          "out_of_bounds": false,
+          "timeout": false,
+          "final_x": 5.1302,
+          "final_y": -0.35,
+          "min_clearance": 0.0609,
+          "max_abs_y": 0.3655,
+          "steps": 226,
+          "duration_s": 11.3
+        },
+        {
+          "outcome": "goal",
+          "success": true,
+          "collision": false,
+          "out_of_bounds": false,
+          "timeout": false,
+          "final_x": 5.1491,
+          "final_y": -0.3657,
+          "min_clearance": 0.0782,
+          "max_abs_y": 0.3682,
+          "steps": 227,
+          "duration_s": 11.35
+        }
+      ],
+      "wiring": {
+        "wired": [],
+        "tensor_equiv": [],
+        "reserved": []
+      },
+      "wall_time_s": 16.0
+    },
+    "eval": {
+      "profile": "eval",
+      "summary": {
+        "num_episodes": 32,
+        "success_count": 32,
+        "collision_count": 0,
+        "out_of_bounds_count": 0,
+        "timeout_count": 0,
+        "other_count": 0,
+        "success_rate": 1.0,
+        "collision_rate": 0.0,
+        "out_of_bounds_rate": 0.0,
+        "timeout_rate": 0.0,
+        "mean_final_x": 5.1365,
+        "mean_min_clearance": 0.063,
+        "mean_max_abs_y": 0.3647,
+        "mean_steps": 224.84,
+        "mean_duration_s": 11.242,
+        "success_mean_min_clearance": 0.063,
+        "success_max_abs_y": 0.3707,
+        "success_mean_steps": 224.84
+      },
+      "per_episode": [
+        {
+          "outcome": "goal",
+          "success": true,
+          "collision": false,
+          "out_of_bounds": false,
+          "timeout": false,
+          "final_x": 5.1302,
+          "final_y": -0.3503,
+          "min_clearance": 0.0623,
+          "max_abs_y": 0.3664,
+          "steps": 226,
+          "duration_s": 11.3
+        },
+        {
+          "outcome": "goal",
+          "success": true,
+          "collision": false,
+          "out_of_bounds": false,
+          "timeout": false,
+          "final_x": 5.1481,
+          "final_y": 0.3156,
+          "min_clearance": 0.0583,
+          "max_abs_y": 0.3601,
+          "steps": 222,
+          "duration_s": 11.1
+        },
+        {
+          "outcome": "goal",
+          "success": true,
+          "collision": false,
+          "out_of_bounds": false,
+          "timeout": false,
+          "final_x": 5.1277,
+          "final_y": -0.3561,
+          "min_clearance": 0.0767,
+          "max_abs_y": 0.3667,
+          "steps": 226,
+          "duration_s": 11.3
+        },
+        {
+          "outcome": "goal",
+          "success": true,
+          "collision": false,
+          "out_of_bounds": false,
+          "timeout": false,
+          "final_x": 5.1498,
+          "final_y": 0.3191,
+          "min_clearance": 0.072,
+          "max_abs_y": 0.3594,
+          "steps": 222,
+          "duration_s": 11.1
+        },
+        {
+          "outcome": "goal",
+          "success": true,
+          "collision": false,
+          "out_of_bounds": false,
+          "timeout": false,
+          "final_x": 5.127,
+          "final_y": -0.3535,
+          "min_clearance": 0.0447,
+          "max_abs_y": 0.3701,
+          "steps": 226,
+          "duration_s": 11.3
+        },
+        {
+          "outcome": "goal",
+          "success": true,
+          "collision": false,
+          "out_of_bounds": false,
+          "timeout": false,
+          "final_x": 5.1268,
+          "final_y": -0.3528,
+          "min_clearance": 0.0647,
+          "max_abs_y": 0.365,
+          "steps": 226,
+          "duration_s": 11.3
+        },
+        {
+          "outcome": "goal",
+          "success": true,
+          "collision": false,
+          "out_of_bounds": false,
+          "timeout": false,
+          "final_x": 5.1281,
+          "final_y": -0.3558,
+          "min_clearance": 0.0827,
+          "max_abs_y": 0.3662,
+          "steps": 226,
+          "duration_s": 11.3
+        },
+        {
+          "outcome": "goal",
+          "success": true,
+          "collision": false,
+          "out_of_bounds": false,
+          "timeout": false,
+          "final_x": 5.1274,
+          "final_y": -0.3524,
+          "min_clearance": 0.0594,
+          "max_abs_y": 0.3707,
+          "steps": 226,
+          "duration_s": 11.3
+        },
+        {
+          "outcome": "goal",
+          "success": true,
+          "collision": false,
+          "out_of_bounds": false,
+          "timeout": false,
+          "final_x": 5.1266,
+          "final_y": 0.3223,
+          "min_clearance": 0.0665,
+          "max_abs_y": 0.3585,
+          "steps": 221,
+          "duration_s": 11.05
+        },
+        {
+          "outcome": "goal",
+          "success": true,
+          "collision": false,
+          "out_of_bounds": false,
+          "timeout": false,
+          "final_x": 5.1266,
+          "final_y": -0.3534,
+          "min_clearance": 0.0518,
+          "max_abs_y": 0.3675,
+          "steps": 226,
+          "duration_s": 11.3
+        },
+        {
+          "outcome": "goal",
+          "success": true,
+          "collision": false,
+          "out_of_bounds": false,
+          "timeout": false,
+          "final_x": 5.1265,
+          "final_y": -0.3533,
+          "min_clearance": 0.0832,
+          "max_abs_y": 0.3663,
+          "steps": 226,
+          "duration_s": 11.3
+        },
+        {
+          "outcome": "goal",
+          "success": true,
+          "collision": false,
+          "out_of_bounds": false,
+          "timeout": false,
+          "final_x": 5.1295,
+          "final_y": -0.3503,
+          "min_clearance": 0.0644,
+          "max_abs_y": 0.3649,
+          "steps": 226,
+          "duration_s": 11.3
+        },
+        {
+          "outcome": "goal",
+          "success": true,
+          "collision": false,
+          "out_of_bounds": false,
+          "timeout": false,
+          "final_x": 5.1495,
+          "final_y": -0.3588,
+          "min_clearance": 0.0571,
+          "max_abs_y": 0.3676,
+          "steps": 227,
+          "duration_s": 11.35
+        },
+        {
+          "outcome": "goal",
+          "success": true,
+          "collision": false,
+          "out_of_bounds": false,
+          "timeout": false,
+          "final_x": 5.1489,
+          "final_y": 0.3088,
+          "min_clearance": 0.0576,
+          "max_abs_y": 0.3598,
+          "steps": 222,
+          "duration_s": 11.1
+        },
+        {
+          "outcome": "goal",
+          "success": true,
+          "collision": false,
+          "out_of_bounds": false,
+          "timeout": false,
+          "final_x": 5.1281,
+          "final_y": -0.355,
+          "min_clearance": 0.0668,
+          "max_abs_y": 0.3677,
+          "steps": 226,
+          "duration_s": 11.3
+        },
+        {
+          "outcome": "goal",
+          "success": true,
+          "collision": false,
+          "out_of_bounds": false,
+          "timeout": false,
+          "final_x": 5.1307,
+          "final_y": -0.3515,
+          "min_clearance": 0.0494,
+          "max_abs_y": 0.3678,
+          "steps": 226,
+          "duration_s": 11.3
+        },
+        {
+          "outcome": "goal",
+          "success": true,
+          "collision": false,
+          "out_of_bounds": false,
+          "timeout": false,
+          "final_x": 5.1489,
+          "final_y": 0.3149,
+          "min_clearance": 0.0585,
+          "max_abs_y": 0.3592,
+          "steps": 222,
+          "duration_s": 11.1
+        },
+        {
+          "outcome": "goal",
+          "success": true,
+          "collision": false,
+          "out_of_bounds": false,
+          "timeout": false,
+          "final_x": 5.1274,
+          "final_y": -0.3511,
+          "min_clearance": 0.0499,
+          "max_abs_y": 0.368,
+          "steps": 226,
+          "duration_s": 11.3
+        },
+        {
+          "outcome": "goal",
+          "success": true,
+          "collision": false,
+          "out_of_bounds": false,
+          "timeout": false,
+          "final_x": 5.1268,
+          "final_y": -0.3537,
+          "min_clearance": 0.0644,
+          "max_abs_y": 0.3669,
+          "steps": 226,
+          "duration_s": 11.3
+        },
+        {
+          "outcome": "goal",
+          "success": true,
+          "collision": false,
+          "out_of_bounds": false,
+          "timeout": false,
+          "final_x": 5.149,
+          "final_y": 0.3231,
+          "min_clearance": 0.0506,
+          "max_abs_y": 0.3591,
+          "steps": 222,
+          "duration_s": 11.1
+        },
+        {
+          "outcome": "goal",
+          "success": true,
+          "collision": false,
+          "out_of_bounds": false,
+          "timeout": false,
+          "final_x": 5.1294,
+          "final_y": -0.3501,
+          "min_clearance": 0.043,
+          "max_abs_y": 0.367,
+          "steps": 226,
+          "duration_s": 11.3
+        },
+        {
+          "outcome": "goal",
+          "success": true,
+          "collision": false,
+          "out_of_bounds": false,
+          "timeout": false,
+          "final_x": 5.147,
+          "final_y": 0.3167,
+          "min_clearance": 0.0801,
+          "max_abs_y": 0.36,
+          "steps": 222,
+          "duration_s": 11.1
+        },
+        {
+          "outcome": "goal",
+          "success": true,
+          "collision": false,
+          "out_of_bounds": false,
+          "timeout": false,
+          "final_x": 5.1287,
+          "final_y": -0.3505,
+          "min_clearance": 0.0632,
+          "max_abs_y": 0.3667,
+          "steps": 226,
+          "duration_s": 11.3
+        },
+        {
+          "outcome": "goal",
+          "success": true,
+          "collision": false,
+          "out_of_bounds": false,
+          "timeout": false,
+          "final_x": 5.1486,
+          "final_y": 0.3239,
+          "min_clearance": 0.0596,
+          "max_abs_y": 0.3587,
+          "steps": 222,
+          "duration_s": 11.1
+        },
+        {
+          "outcome": "goal",
+          "success": true,
+          "collision": false,
+          "out_of_bounds": false,
+          "timeout": false,
+          "final_x": 5.13,
+          "final_y": -0.3521,
+          "min_clearance": 0.0464,
+          "max_abs_y": 0.365,
+          "steps": 226,
+          "duration_s": 11.3
+        },
+        {
+          "outcome": "goal",
+          "success": true,
+          "collision": false,
+          "out_of_bounds": false,
+          "timeout": false,
+          "final_x": 5.1478,
+          "final_y": -0.3627,
+          "min_clearance": 0.0794,
+          "max_abs_y": 0.3671,
+          "steps": 227,
+          "duration_s": 11.35
+        },
+        {
+          "outcome": "goal",
+          "success": true,
+          "collision": false,
+          "out_of_bounds": false,
+          "timeout": false,
+          "final_x": 5.1278,
+          "final_y": -0.3575,
+          "min_clearance": 0.0689,
+          "max_abs_y": 0.3659,
+          "steps": 226,
+          "duration_s": 11.3
+        },
+        {
+          "outcome": "goal",
+          "success": true,
+          "collision": false,
+          "out_of_bounds": false,
+          "timeout": false,
+          "final_x": 5.1475,
+          "final_y": 0.3139,
+          "min_clearance": 0.0693,
+          "max_abs_y": 0.361,
+          "steps": 222,
+          "duration_s": 11.1
+        },
+        {
+          "outcome": "goal",
+          "success": true,
+          "collision": false,
+          "out_of_bounds": false,
+          "timeout": false,
+          "final_x": 5.1498,
+          "final_y": -0.3576,
+          "min_clearance": 0.0541,
+          "max_abs_y": 0.3692,
+          "steps": 227,
+          "duration_s": 11.35
+        },
+        {
+          "outcome": "goal",
+          "success": true,
+          "collision": false,
+          "out_of_bounds": false,
+          "timeout": false,
+          "final_x": 5.1479,
+          "final_y": 0.3193,
+          "min_clearance": 0.0713,
+          "max_abs_y": 0.3584,
+          "steps": 222,
+          "duration_s": 11.1
+        },
+        {
+          "outcome": "goal",
+          "success": true,
+          "collision": false,
+          "out_of_bounds": false,
+          "timeout": false,
+          "final_x": 5.1302,
+          "final_y": -0.35,
+          "min_clearance": 0.0609,
+          "max_abs_y": 0.3655,
+          "steps": 226,
+          "duration_s": 11.3
+        },
+        {
+          "outcome": "goal",
+          "success": true,
+          "collision": false,
+          "out_of_bounds": false,
+          "timeout": false,
+          "final_x": 5.1491,
+          "final_y": -0.3657,
+          "min_clearance": 0.0782,
+          "max_abs_y": 0.3682,
+          "steps": 227,
+          "duration_s": 11.35
+        }
+      ],
+      "wiring": {
+        "wired": [
+          {
+            "key": "chassis.traction_range",
+            "location": "BodyFrameVelocityActionCfg",
+            "value": [
+              0.95,
+              0.95
+            ]
+          },
+          {
+            "key": "chassis.lateral_efficiency_range",
+            "location": "BodyFrameVelocityActionCfg",
+            "value": [
+              0.925,
+              0.925
+            ]
+          },
+          {
+            "key": "chassis.tau_range_s",
+            "location": "BodyFrameVelocityActionCfg",
+            "value": [
+              0.065,
+              0.065
+            ]
+          },
+          {
+            "key": "chassis.delay_min_lag",
+            "location": "BodyFrameVelocityActionCfg",
+            "value": 0
+          },
+          {
+            "key": "chassis.delay_max_lag",
+            "location": "BodyFrameVelocityActionCfg",
+            "value": 0
+          },
+          {
+            "key": "chassis.deadzone_lin",
+            "location": "BodyFrameVelocityActionCfg",
+            "value": 0.0
+          },
+          {
+            "key": "chassis.deadzone_ang",
+            "location": "BodyFrameVelocityActionCfg",
+            "value": 0.0
+          },
+          {
+            "key": "spawn.pose",
+            "location": "event reset_avoid_robot_spawn",
+            "value": {
+              "x": [
+                0.0,
+                0.0
+              ],
+              "y": [
+                0.0,
+                0.0
+              ],
+              "yaw": [
+                0.0,
+                0.0
+              ]
+            }
+          },
+          {
+            "key": "imu.gyro_noise",
+            "location": "obs base_ang_vel noise",
+            "value": 0.0
+          }
+        ],
+        "tensor_equiv": [
+          {
+            "key": "chassis.wheel_damping_friction",
+            "location": "动作/速度层张量级折损",
+            "value": [
+              1.0,
+              1.0
+            ]
+          },
+          {
+            "key": "chassis.torque_limit_scale",
+            "location": "限扭张量级折损",
+            "value": [
+              1.0,
+              1.0
+            ]
+          },
+          {
+            "key": "chassis.control_jitter_std",
+            "location": "动作指令高斯噪声",
+            "value": 0.0
+          },
+          {
+            "key": "battery.*",
+            "location": "速度/限扭张量级等效",
+            "value": {
+              "enabled": false,
+              "voltage_sag_scale": [
+                1.0,
+                1.0
+              ],
+              "low_speed_floor": 1.0,
+              "torque_derating": [
+                1.0,
+                1.0
+              ]
+            }
+          },
+          {
+            "key": "vision.tensor_drift",
+            "location": "观测张量 photometric/噪声/畸变",
+            "value": "brightness/contrast/saturation/gamma/noise/color/曝光/模糊/降帧"
+          }
+        ],
+        "reserved": [
+          {
+            "key": "chassis.mass/damping",
+            "location": "event layer",
+            "value": "nominal: 未注入质量/阻尼事件"
+          },
+          {
+            "key": "spawn.obstacle_layout",
+            "location": "mdp/avoid.sample_avoid_layouts 常量",
+            "value": {
+              "x_jitter": 0.0,
+              "side_offset": [
+                0.28,
+                0.28
+              ]
+            }
+          },
+          {
+            "key": "gimbal.*",
+            "location": "XML position actuators / 任务动作项",
+            "value": "策略不控制云台；kp/阻尼/力程/摩擦/τ/限位为配置登记"
+          },
+          {
+            "key": "vision.light/material/reflection",
+            "location": "渲染场景灯光/材质",
+            "value": "需渲染器层改场景；当前仅张量 photometric 可生效"
+          }
+        ]
+      },
+      "wall_time_s": 15.56
+    },
+    "robot_conservative": {
+      "profile": "robot_conservative",
+      "summary": {
+        "num_episodes": 32,
+        "success_count": 32,
+        "collision_count": 0,
+        "out_of_bounds_count": 0,
+        "timeout_count": 0,
+        "other_count": 0,
+        "success_rate": 1.0,
+        "collision_rate": 0.0,
+        "out_of_bounds_rate": 0.0,
+        "timeout_rate": 0.0,
+        "mean_final_x": 5.1365,
+        "mean_min_clearance": 0.0646,
+        "mean_max_abs_y": 0.3797,
+        "mean_steps": 229.31,
+        "mean_duration_s": 11.466,
+        "success_mean_min_clearance": 0.0646,
+        "success_max_abs_y": 0.4298,
+        "success_mean_steps": 229.31
+      },
+      "per_episode": [
+        {
+          "outcome": "goal",
+          "success": true,
+          "collision": false,
+          "out_of_bounds": false,
+          "timeout": false,
+          "final_x": 5.1402,
+          "final_y": -0.352,
+          "min_clearance": 0.0556,
+          "max_abs_y": 0.3824,
+          "steps": 233,
+          "duration_s": 11.65
+        },
+        {
+          "outcome": "goal",
+          "success": true,
+          "collision": false,
+          "out_of_bounds": false,
+          "timeout": false,
+          "final_x": 5.1272,
+          "final_y": 0.3293,
+          "min_clearance": 0.06,
+          "max_abs_y": 0.3687,
+          "steps": 227,
+          "duration_s": 11.35
+        },
+        {
+          "outcome": "goal",
+          "success": true,
+          "collision": false,
+          "out_of_bounds": false,
+          "timeout": false,
+          "final_x": 5.1437,
+          "final_y": 0.3202,
+          "min_clearance": 0.0906,
+          "max_abs_y": 0.3898,
+          "steps": 227,
+          "duration_s": 11.35
+        },
+        {
+          "outcome": "goal",
+          "success": true,
+          "collision": false,
+          "out_of_bounds": false,
+          "timeout": false,
+          "final_x": 5.1298,
+          "final_y": -0.3295,
+          "min_clearance": 0.0443,
+          "max_abs_y": 0.3708,
+          "steps": 237,
+          "duration_s": 11.85
+        },
+        {
+          "outcome": "goal",
+          "success": true,
+          "collision": false,
+          "out_of_bounds": false,
+          "timeout": false,
+          "final_x": 5.1455,
+          "final_y": 0.3215,
+          "min_clearance": 0.0792,
+          "max_abs_y": 0.3779,
+          "steps": 235,
+          "duration_s": 11.75
+        },
+        {
+          "outcome": "goal",
+          "success": true,
+          "collision": false,
+          "out_of_bounds": false,
+          "timeout": false,
+          "final_x": 5.1458,
+          "final_y": -0.3673,
+          "min_clearance": 0.0656,
+          "max_abs_y": 0.3867,
+          "steps": 231,
+          "duration_s": 11.55
+        },
+        {
+          "outcome": "goal",
+          "success": true,
+          "collision": false,
+          "out_of_bounds": false,
+          "timeout": false,
+          "final_x": 5.1366,
+          "final_y": 0.3316,
+          "min_clearance": 0.0585,
+          "max_abs_y": 0.4004,
+          "steps": 224,
+          "duration_s": 11.2
+        },
+        {
+          "outcome": "goal",
+          "success": true,
+          "collision": false,
+          "out_of_bounds": false,
+          "timeout": false,
+          "final_x": 5.1329,
+          "final_y": -0.3519,
+          "min_clearance": 0.0846,
+          "max_abs_y": 0.3912,
+          "steps": 230,
+          "duration_s": 11.5
+        },
+        {
+          "outcome": "goal",
+          "success": true,
+          "collision": false,
+          "out_of_bounds": false,
+          "timeout": false,
+          "final_x": 5.1306,
+          "final_y": -0.3545,
+          "min_clearance": 0.0829,
+          "max_abs_y": 0.366,
+          "steps": 232,
+          "duration_s": 11.6
+        },
+        {
+          "outcome": "goal",
+          "success": true,
+          "collision": false,
+          "out_of_bounds": false,
+          "timeout": false,
+          "final_x": 5.1291,
+          "final_y": -0.3406,
+          "min_clearance": 0.0511,
+          "max_abs_y": 0.3715,
+          "steps": 236,
+          "duration_s": 11.8
+        },
+        {
+          "outcome": "goal",
+          "success": true,
+          "collision": false,
+          "out_of_bounds": false,
+          "timeout": false,
+          "final_x": 5.1327,
+          "final_y": -0.3328,
+          "min_clearance": 0.0584,
+          "max_abs_y": 0.3552,
+          "steps": 239,
+          "duration_s": 11.95
+        },
+        {
+          "outcome": "goal",
+          "success": true,
+          "collision": false,
+          "out_of_bounds": false,
+          "timeout": false,
+          "final_x": 5.1386,
+          "final_y": 0.316,
+          "min_clearance": 0.0475,
+          "max_abs_y": 0.4189,
+          "steps": 225,
+          "duration_s": 11.25
+        },
+        {
+          "outcome": "goal",
+          "success": true,
+          "collision": false,
+          "out_of_bounds": false,
+          "timeout": false,
+          "final_x": 5.128,
+          "final_y": 0.3078,
+          "min_clearance": 0.0865,
+          "max_abs_y": 0.4037,
+          "steps": 227,
+          "duration_s": 11.35
+        },
+        {
+          "outcome": "goal",
+          "success": true,
+          "collision": false,
+          "out_of_bounds": false,
+          "timeout": false,
+          "final_x": 5.1356,
+          "final_y": -0.3485,
+          "min_clearance": 0.0529,
+          "max_abs_y": 0.3725,
+          "steps": 227,
+          "duration_s": 11.35
+        },
+        {
+          "outcome": "goal",
+          "success": true,
+          "collision": false,
+          "out_of_bounds": false,
+          "timeout": false,
+          "final_x": 5.1293,
+          "final_y": 0.3384,
+          "min_clearance": 0.0494,
+          "max_abs_y": 0.3605,
+          "steps": 221,
+          "duration_s": 11.05
+        },
+        {
+          "outcome": "goal",
+          "success": true,
+          "collision": false,
+          "out_of_bounds": false,
+          "timeout": false,
+          "final_x": 5.1383,
+          "final_y": -0.357,
+          "min_clearance": 0.075,
+          "max_abs_y": 0.3874,
+          "steps": 227,
+          "duration_s": 11.35
+        },
+        {
+          "outcome": "goal",
+          "success": true,
+          "collision": false,
+          "out_of_bounds": false,
+          "timeout": false,
+          "final_x": 5.1318,
+          "final_y": -0.359,
+          "min_clearance": 0.0434,
+          "max_abs_y": 0.3855,
+          "steps": 228,
+          "duration_s": 11.4
+        },
+        {
+          "outcome": "goal",
+          "success": true,
+          "collision": false,
+          "out_of_bounds": false,
+          "timeout": false,
+          "final_x": 5.1499,
+          "final_y": 0.3138,
+          "min_clearance": 0.0722,
+          "max_abs_y": 0.3896,
+          "steps": 223,
+          "duration_s": 11.15
+        },
+        {
+          "outcome": "goal",
+          "success": true,
+          "collision": false,
+          "out_of_bounds": false,
+          "timeout": false,
+          "final_x": 5.1296,
+          "final_y": 0.3392,
+          "min_clearance": 0.0633,
+          "max_abs_y": 0.3513,
+          "steps": 223,
+          "duration_s": 11.15
+        },
+        {
+          "outcome": "goal",
+          "success": true,
+          "collision": false,
+          "out_of_bounds": false,
+          "timeout": false,
+          "final_x": 5.1483,
+          "final_y": 0.3015,
+          "min_clearance": 0.0914,
+          "max_abs_y": 0.3766,
+          "steps": 229,
+          "duration_s": 11.45
+        },
+        {
+          "outcome": "goal",
+          "success": true,
+          "collision": false,
+          "out_of_bounds": false,
+          "timeout": false,
+          "final_x": 5.142,
+          "final_y": 0.3444,
+          "min_clearance": 0.0597,
+          "max_abs_y": 0.3837,
+          "steps": 235,
+          "duration_s": 11.75
+        },
+        {
+          "outcome": "goal",
+          "success": true,
+          "collision": false,
+          "out_of_bounds": false,
+          "timeout": false,
+          "final_x": 5.1467,
+          "final_y": 0.3354,
+          "min_clearance": 0.0622,
+          "max_abs_y": 0.3607,
+          "steps": 224,
+          "duration_s": 11.2
+        },
+        {
+          "outcome": "goal",
+          "success": true,
+          "collision": false,
+          "out_of_bounds": false,
+          "timeout": false,
+          "final_x": 5.1446,
+          "final_y": 0.3488,
+          "min_clearance": 0.0824,
+          "max_abs_y": 0.3802,
+          "steps": 237,
+          "duration_s": 11.85
+        },
+        {
+          "outcome": "goal",
+          "success": true,
+          "collision": false,
+          "out_of_bounds": false,
+          "timeout": false,
+          "final_x": 5.1288,
+          "final_y": -0.3501,
+          "min_clearance": 0.0619,
+          "max_abs_y": 0.3662,
+          "steps": 229,
+          "duration_s": 11.45
+        },
+        {
+          "outcome": "goal",
+          "success": true,
+          "collision": false,
+          "out_of_bounds": false,
+          "timeout": false,
+          "final_x": 5.1266,
+          "final_y": 0.3122,
+          "min_clearance": 0.0831,
+          "max_abs_y": 0.4088,
+          "steps": 231,
+          "duration_s": 11.55
+        },
+        {
+          "outcome": "goal",
+          "success": true,
+          "collision": false,
+          "out_of_bounds": false,
+          "timeout": false,
+          "final_x": 5.1276,
+          "final_y": -0.3555,
+          "min_clearance": 0.0806,
+          "max_abs_y": 0.3744,
+          "steps": 230,
+          "duration_s": 11.5
+        },
+        {
+          "outcome": "goal",
+          "success": true,
+          "collision": false,
+          "out_of_bounds": false,
+          "timeout": false,
+          "final_x": 5.1478,
+          "final_y": -0.3621,
+          "min_clearance": 0.0434,
+          "max_abs_y": 0.3707,
+          "steps": 227,
+          "duration_s": 11.35
+        },
+        {
+          "outcome": "goal",
+          "success": true,
+          "collision": false,
+          "out_of_bounds": false,
+          "timeout": false,
+          "final_x": 5.146,
+          "final_y": 0.3245,
+          "min_clearance": 0.0651,
+          "max_abs_y": 0.3643,
+          "steps": 227,
+          "duration_s": 11.35
+        },
+        {
+          "outcome": "goal",
+          "success": true,
+          "collision": false,
+          "out_of_bounds": false,
+          "timeout": false,
+          "final_x": 5.1381,
+          "final_y": -0.3528,
+          "min_clearance": 0.0433,
+          "max_abs_y": 0.3819,
+          "steps": 228,
+          "duration_s": 11.4
+        },
+        {
+          "outcome": "goal",
+          "success": true,
+          "collision": false,
+          "out_of_bounds": false,
+          "timeout": false,
+          "final_x": 5.1298,
+          "final_y": -0.3519,
+          "min_clearance": 0.0467,
+          "max_abs_y": 0.3749,
+          "steps": 231,
+          "duration_s": 11.55
+        },
+        {
+          "outcome": "goal",
+          "success": true,
+          "collision": false,
+          "out_of_bounds": false,
+          "timeout": false,
+          "final_x": 5.1344,
+          "final_y": -0.3361,
+          "min_clearance": 0.0587,
+          "max_abs_y": 0.3492,
+          "steps": 230,
+          "duration_s": 11.5
+        },
+        {
+          "outcome": "goal",
+          "success": true,
+          "collision": false,
+          "out_of_bounds": false,
+          "timeout": false,
+          "final_x": 5.1324,
+          "final_y": 0.3172,
+          "min_clearance": 0.0667,
+          "max_abs_y": 0.4298,
+          "steps": 228,
+          "duration_s": 11.4
+        }
+      ],
+      "wiring": {
+        "wired": [
+          {
+            "key": "chassis.traction_range",
+            "location": "BodyFrameVelocityActionCfg",
+            "value": [
+              0.88,
+              0.98
+            ]
+          },
+          {
+            "key": "chassis.lateral_efficiency_range",
+            "location": "BodyFrameVelocityActionCfg",
+            "value": [
+              0.85,
+              0.97
+            ]
+          },
+          {
+            "key": "chassis.tau_range_s",
+            "location": "BodyFrameVelocityActionCfg",
+            "value": [
+              0.04,
+              0.1
+            ]
+          },
+          {
+            "key": "chassis.delay_min_lag",
+            "location": "BodyFrameVelocityActionCfg",
+            "value": 0
+          },
+          {
+            "key": "chassis.delay_max_lag",
+            "location": "BodyFrameVelocityActionCfg",
+            "value": 2
+          },
+          {
+            "key": "chassis.deadzone_lin",
+            "location": "BodyFrameVelocityActionCfg",
+            "value": 0.0
+          },
+          {
+            "key": "chassis.deadzone_ang",
+            "location": "BodyFrameVelocityActionCfg",
+            "value": 0.0
+          },
+          {
+            "key": "chassis.mass_inertia_alpha",
+            "location": "event dr_mass_inertia",
+            "value": [
+              -0.05,
+              0.05
+            ]
+          },
+          {
+            "key": "chassis.joint_damping_scale",
+            "location": "event dr_damping",
+            "value": [
+              0.75,
+              1.3
+            ]
+          },
+          {
+            "key": "spawn.pose",
+            "location": "event reset_avoid_robot_spawn",
+            "value": {
+              "x": [
+                -0.08,
+                0.0
+              ],
+              "y": [
+                -0.05,
+                0.05
+              ],
+              "yaw": [
+                -0.1,
+                0.1
+              ]
+            }
+          },
+          {
+            "key": "imu.gyro_noise",
+            "location": "obs base_ang_vel noise",
+            "value": 0.03
+          }
+        ],
+        "tensor_equiv": [
+          {
+            "key": "chassis.wheel_damping_friction",
+            "location": "动作/速度层张量级折损",
+            "value": [
+              0.95,
+              1.05
+            ]
+          },
+          {
+            "key": "chassis.torque_limit_scale",
+            "location": "限扭张量级折损",
+            "value": [
+              0.95,
+              1.0
+            ]
+          },
+          {
+            "key": "chassis.control_jitter_std",
+            "location": "动作指令高斯噪声",
+            "value": 0.02
+          },
+          {
+            "key": "battery.*",
+            "location": "速度/限扭张量级等效",
+            "value": {
+              "enabled": true,
+              "voltage_sag_scale": [
+                0.95,
+                1.0
+              ],
+              "low_speed_floor": 0.85,
+              "torque_derating": [
+                0.95,
+                1.0
+              ]
+            }
+          },
+          {
+            "key": "vision.tensor_drift",
+            "location": "观测张量 photometric/噪声/畸变",
+            "value": "brightness/contrast/saturation/gamma/noise/color/曝光/模糊/降帧"
+          }
+        ],
+        "reserved": [
+          {
+            "key": "spawn.obstacle_layout",
+            "location": "mdp/avoid.sample_avoid_layouts 常量",
+            "value": {
+              "x_jitter": 0.03,
+              "side_offset": [
+                0.29,
+                0.32
+              ]
+            }
+          },
+          {
+            "key": "gimbal.*",
+            "location": "XML position actuators / 任务动作项",
+            "value": "策略不控制云台；kp/阻尼/力程/摩擦/τ/限位为配置登记"
+          },
+          {
+            "key": "vision.light/material/reflection",
+            "location": "渲染场景灯光/材质",
+            "value": "需渲染器层改场景；当前仅张量 photometric 可生效"
+          }
+        ]
+      },
+      "wall_time_s": 17.28
+    }
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "schema": "robomaster_gimbal_onnx_export/1",
+  "created_utc": "2026-12-21T07:10:21.486354+00:00",
+  "checkpoint": "D:\\robomaster project\\exports\\robomaster_gimbal_track\\distill_v4_vel6_stack2_round1\\student_best.pt",
+  "onnx": "D:\\robomaster project\\exports\\robomaster_sim2real_v3\\gimbal_track_onnx_stack2\\actor.onnx",
+  "layout": "D:\\robomaster project\\exports\\robomaster_sim2real_v3\\gimbal_track_onnx_stack2\\layout.json",
+  "opset": 17,
+  "onnx_bytes": 31618,
+  "input_shapes": {
+    "image": [
+      "batch",
+      6,
+      126,
+      224
+    ],
+    "proprio": [
+      "batch",
+      6
+    ]
+  },
+  "output_shapes": {
+    "action": [
+      "batch",
+      2
+    ]
+  },
+  "parity": {
+    "max_abs_diff_torch_vs_ort": 2.980232238769531e-07,
+    "mean_abs_diff": 8.149072527885437e-08,
+    "samples": 8,
+    "finite": true
+  },
+  "neutral_action": [
+    -0.019501829519867897,
+    0.17594482004642487
+  ],
+  "checks": {
+    "onnx_checker": true,
+    "parity_ok": true
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "xml": "D:\\robomaster project\\jumper-main\\jumper-main\\assets\\robomaster\\robomaster_s1_v5_phys.xml",
+  "tests": {
+    "drop_and_settle": {
+      "pass": true,
+      "settled_z": 0.07254,
+      "roll": 0.0,
+      "pitch": -0.0
+    },
+    "body_frame_and_strafe": {
+      "pass": true,
+      "dyaw_deg": 99.37,
+      "fwd_proj_m": 0.6304,
+      "fwd_lat_drift_m": 0.0158,
+      "strafe_lat_m": 0.4895
+    },
+    "ramp_climb": {
+      "pass": true,
+      "ramp_angle_deg": 8.0,
+      "max_z_m": 0.1838,
+      "nose_up_pitch_deg": 8.07
+    },
+    "ice_low_friction": {
+      "pass": true,
+      "stop_dist_rubber_m": 0.0413,
+      "stop_dist_ice_m": 0.2728,
+      "ratio": 6.61
+    },
+    "wall_collision_and_push_box": {
+      "pass": true,
+      "crate_pushed_m": 0.3605,
+      "robot_final_x_m": 0.5825
+    }
+  }
+}

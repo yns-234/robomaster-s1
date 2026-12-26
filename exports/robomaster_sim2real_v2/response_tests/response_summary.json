@@ -1,0 +1,48 @@
+{
+  "xml": "D:\\robomaster project\\jumper-main\\jumper-main\\assets\\robomaster\\robomaster_s1_v2.xml",
+  "timestep_s": 0.002,
+  "duration_s": 2.0,
+  "note": "MuJoCo 直连阶跃响应；真机响应需上机标定。云台目标值在官方控制/机械限位内。",
+  "tests": {
+    "A_straight_vx_step": {
+      "target": 0.3,
+      "steady_state": 0.2857142856821975,
+      "steady_state_error": -0.014285714317802511,
+      "overshoot": 0.0,
+      "rise_time_10_90_s": 0.20400000000000013,
+      "max_abs": 0.2857142857135325,
+      "name": "A_straight_vx_step",
+      "kind": "velocity"
+    },
+    "B_yaw_wz_step": {
+      "target": 0.6,
+      "steady_state": 0.5696202024930992,
+      "steady_state_error": -0.030379797506900785,
+      "overshoot": 0.0,
+      "rise_time_10_90_s": 0.0040000000000000036,
+      "max_abs": 0.5696202024931012,
+      "name": "B_yaw_wz_step",
+      "kind": "velocity"
+    },
+    "C_gimbal_yaw_step": {
+      "target": 1.0,
+      "steady_state": 1.0000000000000373,
+      "steady_state_error": 3.730349362740526e-14,
+      "overshoot": 0.005743979878378269,
+      "rise_time_10_90_s": null,
+      "max_abs": 1.0057439798783783,
+      "name": "C_gimbal_yaw_step",
+      "kind": "position"
+    },
+    "D_gimbal_pitch_step": {
+      "target": 0.3,
+      "steady_state": 0.30292604003284446,
+      "steady_state_error": 0.002926040032844468,
+      "overshoot": 0.06030316166835341,
+      "rise_time_10_90_s": null,
+      "max_abs": 0.318090948500506,
+      "name": "D_gimbal_pitch_step",
+      "kind": "position"
+    }
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "iteration": 229,
+  "total": 800,
+  "eta": "0:19:06",
+  "mean_std": 0.5802343487739563,
+  "mean_reward": -4.094918727874756,
+  "updated": "2026-12-20 19:42:04",
+  "run_dir": "D:\\robomaster project\\jumper-main\\jumper-main\\logs\\robomaster_s1\\robomaster.avoid\\2026-12-20_19-34-08"
+}

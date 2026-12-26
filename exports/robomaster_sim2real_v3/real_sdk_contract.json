@@ -1,0 +1,103 @@
+{
+  "schema": "robomaster_real_sdk_contract/1",
+  "created": "2026-12-21 15:48:53",
+  "python": "D:\\robomaster project\\jumper-main\\jumper-main\\.venv-s1\\Scripts\\python.exe",
+  "python_version": "3.8.20",
+  "network_opened": false,
+  "passed": true,
+  "checks_total": 18,
+  "checks_passed": 18,
+  "checks": [
+    {
+      "name": "loader:conn_module",
+      "passed": true,
+      "detail": "sta"
+    },
+    {
+      "name": "constant:sta",
+      "passed": true,
+      "detail": "'sta'"
+    },
+    {
+      "name": "constant:ap",
+      "passed": true,
+      "detail": "'ap'"
+    },
+    {
+      "name": "constant:free",
+      "passed": true,
+      "detail": "'free'"
+    },
+    {
+      "name": "api:Robot.initialize(conn_type)",
+      "passed": true,
+      "detail": "(self, conn_type='ap', proto_type='udp', sn=None)"
+    },
+    {
+      "name": "api:Robot.set_robot_mode(mode)",
+      "passed": true,
+      "detail": "(self, mode='gimbal_lead')"
+    },
+    {
+      "name": "api:Chassis.drive_speed(x,y,z,timeout)",
+      "passed": true,
+      "detail": "(self, x=0.0, y=0.0, z=0.0, timeout=None)"
+    },
+    {
+      "name": "api:Gimbal.drive_speed(pitch_speed,yaw_speed)",
+      "passed": true,
+      "detail": "(self, pitch_speed=30.0, yaw_speed=30.0)"
+    },
+    {
+      "name": "api:Gimbal.moveto(pitch,yaw,pitch_speed,yaw_speed)",
+      "passed": true,
+      "detail": "(self, pitch=0, yaw=0, pitch_speed=30, yaw_speed=30)"
+    },
+    {
+      "name": "api:Gimbal.sub_angle(freq,callback)",
+      "passed": true,
+      "detail": "(self, freq=5, callback=None, *args, **kw)"
+    },
+    {
+      "name": "api:EPCamera.start_video_stream(display,resolution)",
+      "passed": true,
+      "detail": "(self, display=True, resolution='720p')"
+    },
+    {
+      "name": "camera:STREAM_360P",
+      "passed": true,
+      "detail": "'360p'"
+    },
+    {
+      "name": "api:Camera.read_cv2_image(timeout,strategy)",
+      "passed": true,
+      "detail": "(self, timeout=3, strategy='pipeline')"
+    },
+    {
+      "name": "conn:sta_branch_no_exception",
+      "passed": true,
+      "detail": "(True, ('192.168.2.23', 10157), ('192.168.2.1', 20020))"
+    },
+    {
+      "name": "conn:sta_remote_addr_192.168.2.1:20020",
+      "passed": true,
+      "detail": "('192.168.2.1', 20020)"
+    },
+    {
+      "name": "conn:sta_local_ip_from_handshake",
+      "passed": true,
+      "detail": "('192.168.2.23', 10157)"
+    },
+    {
+      "name": "conn:proxy_addr_30030",
+      "passed": true,
+      "detail": "[('192.168.2.1', 30030)]"
+    },
+    {
+      "name": "conn:raw_str_identity_is_false_documented",
+      "passed": true,
+      "detail": "SDK 用 is 比较，因此适配器必须传 SDK 常量对象"
+    }
+  ],
+  "elapsed_s": 0.2
+}

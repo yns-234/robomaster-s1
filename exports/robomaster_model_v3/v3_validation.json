@@ -1,0 +1,675 @@
+{
+  "v2": {
+    "xml": "D:\\robomaster project\\jumper-main\\jumper-main\\assets\\robomaster\\robomaster_s1_v2.xml",
+    "nbody": 4,
+    "njnt": 5,
+    "nu": 5,
+    "nq": 5,
+    "nv": 5,
+    "ngeom": 9,
+    "total_mass_kg": 3.1,
+    "joints": {
+      "base_x": {
+        "type": 2,
+        "axis": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "limited": false,
+        "range": [
+          0.0,
+          0.0
+        ],
+        "qposadr": 0,
+        "dofadr": 0,
+        "damping": 2.0,
+        "armature": 0.01,
+        "frictionloss": 0.0
+      },
+      "base_y": {
+        "type": 2,
+        "axis": [
+          0.0,
+          1.0,
+          0.0
+        ],
+        "limited": false,
+        "range": [
+          0.0,
+          0.0
+        ],
+        "qposadr": 1,
+        "dofadr": 1,
+        "damping": 2.0,
+        "armature": 0.01,
+        "frictionloss": 0.0
+      },
+      "base_yaw": {
+        "type": 3,
+        "axis": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "limited": false,
+        "range": [
+          0.0,
+          0.0
+        ],
+        "qposadr": 2,
+        "dofadr": 2,
+        "damping": 0.8,
+        "armature": 0.01,
+        "frictionloss": 0.0
+      },
+      "gimbal_yaw": {
+        "type": 3,
+        "axis": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "limited": true,
+        "range": [
+          -4.712389,
+          4.712389
+        ],
+        "qposadr": 3,
+        "dofadr": 3,
+        "damping": 0.5,
+        "armature": 0.01,
+        "frictionloss": 0.0
+      },
+      "gimbal_pitch": {
+        "type": 3,
+        "axis": [
+          0.0,
+          1.0,
+          0.0
+        ],
+        "limited": true,
+        "range": [
+          -0.418879,
+          0.715585
+        ],
+        "qposadr": 4,
+        "dofadr": 4,
+        "damping": 0.4,
+        "armature": 0.01,
+        "frictionloss": 0.0
+      }
+    },
+    "actuators": {
+      "act_bx": {
+        "trnid_joint": 0,
+        "gaintype": 0,
+        "biastype": 1,
+        "gainprm": [
+          40.0,
+          0.0,
+          0.0
+        ],
+        "biasprm": [
+          0.0,
+          0.0,
+          -40.0
+        ],
+        "ctrlrange": [
+          -0.36,
+          0.5
+        ],
+        "forcerange": [
+          -30.0,
+          30.0
+        ],
+        "ctrllimited": true,
+        "forcelimited": true
+      },
+      "act_by": {
+        "trnid_joint": 1,
+        "gaintype": 0,
+        "biastype": 1,
+        "gainprm": [
+          40.0,
+          0.0,
+          0.0
+        ],
+        "biasprm": [
+          0.0,
+          0.0,
+          -40.0
+        ],
+        "ctrlrange": [
+          -0.4,
+          0.4
+        ],
+        "forcerange": [
+          -30.0,
+          30.0
+        ],
+        "ctrllimited": true,
+        "forcelimited": true
+      },
+      "act_byaw": {
+        "trnid_joint": 2,
+        "gaintype": 0,
+        "biastype": 1,
+        "gainprm": [
+          15.0,
+          0.0,
+          0.0
+        ],
+        "biasprm": [
+          0.0,
+          0.0,
+          -15.0
+        ],
+        "ctrlrange": [
+          -1.5,
+          1.5
+        ],
+        "forcerange": [
+          -10.0,
+          10.0
+        ],
+        "ctrllimited": true,
+        "forcelimited": true
+      },
+      "act_gyaw": {
+        "trnid_joint": 3,
+        "gaintype": 0,
+        "biastype": 1,
+        "gainprm": [
+          8.0,
+          0.0,
+          0.0
+        ],
+        "biasprm": [
+          0.0,
+          -8.0,
+          0.0
+        ],
+        "ctrlrange": [
+          -4.363323,
+          4.363323
+        ],
+        "forcerange": [
+          -5.0,
+          5.0
+        ],
+        "ctrllimited": true,
+        "forcelimited": true
+      },
+      "act_gpitch": {
+        "trnid_joint": 4,
+        "gaintype": 0,
+        "biastype": 1,
+        "gainprm": [
+          8.0,
+          0.0,
+          0.0
+        ],
+        "biasprm": [
+          0.0,
+          -8.0,
+          0.0
+        ],
+        "ctrlrange": [
+          -0.349066,
+          0.610865
+        ],
+        "forcerange": [
+          -5.0,
+          5.0
+        ],
+        "ctrllimited": true,
+        "forcelimited": true
+      }
+    },
+    "bodies": {
+      "base_link": {
+        "mass": 2.55,
+        "inerta": [
+          0.014,
+          0.0235,
+          0.034
+        ],
+        "ipos": [
+          0.0,
+          0.0,
+          0.025
+        ],
+        "pos": [
+          0.0,
+          0.0,
+          0.09
+        ],
+        "parent": [
+          "world"
+        ]
+      },
+      "gimbal_yaw_link": {
+        "mass": 0.3,
+        "inerta": [
+          0.0003,
+          0.0003,
+          0.0003
+        ],
+        "ipos": [
+          0.0,
+          0.0,
+          0.015
+        ],
+        "pos": [
+          0.02,
+          0.0,
+          0.075
+        ],
+        "parent": [
+          "base_link"
+        ]
+      },
+      "gimbal_pitch_link": {
+        "mass": 0.25,
+        "inerta": [
+          6e-05,
+          9e-05,
+          9e-05
+        ],
+        "ipos": [
+          0.01,
+          0.0,
+          0.0
+        ],
+        "pos": [
+          0.0,
+          0.0,
+          0.05
+        ],
+        "parent": [
+          "gimbal_yaw_link"
+        ]
+      }
+    },
+    "aabb_all_visual": {
+      "min": [
+        -0.172,
+        -0.182,
+        -0.007
+      ],
+      "max": [
+        0.177,
+        0.182,
+        0.2611
+      ],
+      "size_xyz_mm": [
+        349.0,
+        364.0,
+        268.1
+      ]
+    }
+  },
+  "v3": {
+    "xml": "D:\\robomaster project\\jumper-main\\jumper-main\\assets\\robomaster\\robomaster_s1_v3.xml",
+    "nbody": 4,
+    "njnt": 5,
+    "nu": 5,
+    "nq": 5,
+    "nv": 5,
+    "ngeom": 166,
+    "total_mass_kg": 3.3,
+    "joints": {
+      "base_x": {
+        "type": 2,
+        "axis": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "limited": false,
+        "range": [
+          0.0,
+          0.0
+        ],
+        "qposadr": 0,
+        "dofadr": 0,
+        "damping": 2.0,
+        "armature": 0.01,
+        "frictionloss": 0.0
+      },
+      "base_y": {
+        "type": 2,
+        "axis": [
+          0.0,
+          1.0,
+          0.0
+        ],
+        "limited": false,
+        "range": [
+          0.0,
+          0.0
+        ],
+        "qposadr": 1,
+        "dofadr": 1,
+        "damping": 2.0,
+        "armature": 0.01,
+        "frictionloss": 0.0
+      },
+      "base_yaw": {
+        "type": 3,
+        "axis": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "limited": false,
+        "range": [
+          0.0,
+          0.0
+        ],
+        "qposadr": 2,
+        "dofadr": 2,
+        "damping": 0.8,
+        "armature": 0.01,
+        "frictionloss": 0.0
+      },
+      "gimbal_yaw": {
+        "type": 3,
+        "axis": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "limited": true,
+        "range": [
+          -4.712389,
+          4.712389
+        ],
+        "qposadr": 3,
+        "dofadr": 3,
+        "damping": 0.5,
+        "armature": 0.01,
+        "frictionloss": 0.0
+      },
+      "gimbal_pitch": {
+        "type": 3,
+        "axis": [
+          0.0,
+          1.0,
+          0.0
+        ],
+        "limited": true,
+        "range": [
+          -0.418879,
+          0.715585
+        ],
+        "qposadr": 4,
+        "dofadr": 4,
+        "damping": 0.4,
+        "armature": 0.01,
+        "frictionloss": 0.0
+      }
+    },
+    "actuators": {
+      "act_bx": {
+        "trnid_joint": 0,
+        "gaintype": 0,
+        "biastype": 1,
+        "gainprm": [
+          40.0,
+          0.0,
+          0.0
+        ],
+        "biasprm": [
+          0.0,
+          0.0,
+          -40.0
+        ],
+        "ctrlrange": [
+          -0.36,
+          0.5
+        ],
+        "forcerange": [
+          -30.0,
+          30.0
+        ],
+        "ctrllimited": true,
+        "forcelimited": true
+      },
+      "act_by": {
+        "trnid_joint": 1,
+        "gaintype": 0,
+        "biastype": 1,
+        "gainprm": [
+          40.0,
+          0.0,
+          0.0
+        ],
+        "biasprm": [
+          0.0,
+          0.0,
+          -40.0
+        ],
+        "ctrlrange": [
+          -0.4,
+          0.4
+        ],
+        "forcerange": [
+          -30.0,
+          30.0
+        ],
+        "ctrllimited": true,
+        "forcelimited": true
+      },
+      "act_byaw": {
+        "trnid_joint": 2,
+        "gaintype": 0,
+        "biastype": 1,
+        "gainprm": [
+          15.0,
+          0.0,
+          0.0
+        ],
+        "biasprm": [
+          0.0,
+          0.0,
+          -15.0
+        ],
+        "ctrlrange": [
+          -1.5,
+          1.5
+        ],
+        "forcerange": [
+          -10.0,
+          10.0
+        ],
+        "ctrllimited": true,
+        "forcelimited": true
+      },
+      "act_gyaw": {
+        "trnid_joint": 3,
+        "gaintype": 0,
+        "biastype": 1,
+        "gainprm": [
+          8.0,
+          0.0,
+          0.0
+        ],
+        "biasprm": [
+          0.0,
+          -8.0,
+          0.0
+        ],
+        "ctrlrange": [
+          -4.363323,
+          4.363323
+        ],
+        "forcerange": [
+          -5.0,
+          5.0
+        ],
+        "ctrllimited": true,
+        "forcelimited": true
+      },
+      "act_gpitch": {
+        "trnid_joint": 4,
+        "gaintype": 0,
+        "biastype": 1,
+        "gainprm": [
+          8.0,
+          0.0,
+          0.0
+        ],
+        "biasprm": [
+          0.0,
+          -8.0,
+          0.0
+        ],
+        "ctrlrange": [
+          -0.349066,
+          0.610865
+        ],
+        "forcerange": [
+          -5.0,
+          5.0
+        ],
+        "ctrllimited": true,
+        "forcelimited": true
+      }
+    },
+    "bodies": {
+      "base_link": {
+        "mass": 2.72,
+        "inerta": [
+          0.0145,
+          0.0245,
+          0.0355
+        ],
+        "ipos": [
+          0.0,
+          0.0,
+          0.025
+        ],
+        "pos": [
+          0.0,
+          0.0,
+          0.09
+        ],
+        "parent": [
+          "world"
+        ]
+      },
+      "gimbal_yaw_link": {
+        "mass": 0.33,
+        "inerta": [
+          0.00034,
+          0.00034,
+          0.00034
+        ],
+        "ipos": [
+          0.0,
+          0.0,
+          0.015
+        ],
+        "pos": [
+          0.02,
+          0.0,
+          0.075
+        ],
+        "parent": [
+          "base_link"
+        ]
+      },
+      "gimbal_pitch_link": {
+        "mass": 0.25,
+        "inerta": [
+          6e-05,
+          9e-05,
+          9e-05
+        ],
+        "ipos": [
+          0.01,
+          0.0,
+          0.0
+        ],
+        "pos": [
+          0.0,
+          0.0,
+          0.05
+        ],
+        "parent": [
+          "gimbal_yaw_link"
+        ]
+      }
+    },
+    "aabb_all_visual": {
+      "min": [
+        -0.197,
+        -0.1811,
+        -0.039
+      ],
+      "max": [
+        0.2171,
+        0.1811,
+        0.415
+      ],
+      "size_xyz_mm": [
+        414.1,
+        362.3,
+        454.0
+      ]
+    }
+  },
+  "checks": {
+    "joints_identical": true,
+    "actuator_names_by_joint_identical": true,
+    "actuator_params_identical": true,
+    "dof_counts_identical": true,
+    "total_mass_v2_kg": 3.1,
+    "total_mass_v3_kg": 3.3,
+    "total_mass_about_3p3kg": true,
+    "camera_render_mean_abs_diff_v2_v3": 6.93,
+    "camera_flat_fraction_v2": 0.377,
+    "camera_flat_fraction_v3": 0.375,
+    "camera_view_usable_v3": true,
+    "camera_follows_gimbal_diff": 27.87,
+    "camera_follows_gimbal": true,
+    "collision_proxies_v3": [
+      "chassis_lower",
+      "chassis_mid",
+      "chassis_top_deck",
+      "chassis_front_slope",
+      "chassis_front_bumper",
+      "chassis_rear_slope",
+      "chassis_rear_bumper",
+      "chassis_side_skirt_l",
+      "chassis_fender_front_l",
+      "chassis_fender_rear_l",
+      "chassis_side_skirt_r",
+      "chassis_fender_front_r",
+      "chassis_fender_rear_r",
+      "wheel_fl_rim",
+      "wheel_fl_accent",
+      "wheel_fl_inner",
+      "wheel_fl_cap",
+      "wheel_fl_axle",
+      "wheel_fr_rim",
+      "wheel_fr_accent",
+      "wheel_fr_inner",
+      "wheel_fr_cap",
+      "wheel_fr_axle",
+      "wheel_rl_rim",
+      "wheel_rl_accent",
+      "wheel_rl_inner",
+      "wheel_rl_cap",
+      "wheel_rl_axle",
+      "wheel_rr_rim",
+      "wheel_rr_accent",
+      "wheel_rr_inner",
+      "wheel_rr_cap",
+      "wheel_rr_axle"
+    ]
+  },
+  "all_pass": true
+}

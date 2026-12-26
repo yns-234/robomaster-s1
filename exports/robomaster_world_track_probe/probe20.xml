@@ -1,0 +1,943 @@
+<mujoco model="probe20">
+  <compiler angle="radian" autolimits="true" meshdir="D:/robomaster project/jumper-main/jumper-main/assets/robomaster/meshes_v4" />
+  <default>
+    <geom contype="0" conaffinity="0" condim="1" />
+    <joint damping="1.0" armature="0.01" />
+  </default>
+  <asset>
+    <material name="s1_body_dark" rgba="0.045 0.050 0.060 1" metallic="0.35" roughness="0.52" />
+    <material name="s1_body_gray" rgba="0.115 0.125 0.145 1" metallic="0.30" roughness="0.50" />
+    <material name="s1_wheel_rubber" rgba="0.060 0.062 0.068 1" metallic="0.0" roughness="0.88" />
+    <material name="s1_wheel_metal" rgba="0.205 0.215 0.235 1" metallic="0.55" roughness="0.48" />
+    <material name="s1_gimbal_gray" rgba="0.300 0.315 0.340 1" metallic="0.35" roughness="0.44" />
+    <material name="s1_gimbal_dark" rgba="0.085 0.092 0.108 1" metallic="0.40" roughness="0.48" />
+    <material name="s1_barrel" rgba="0.075 0.082 0.095 1" metallic="0.55" roughness="0.40" />
+    <material name="s1_camera_bezel" rgba="0.165 0.175 0.190 1" metallic="0.40" roughness="0.40" />
+    <material name="s1_lens" rgba="0.008 0.012 0.020 1" metallic="0.10" roughness="0.06" />
+    <material name="s1_muzzle" rgba="0.980 0.400 0.035 1" metallic="0.10" roughness="0.38" emission="0.45" />
+    <material name="s1_antenna" rgba="0.060 0.065 0.075 1" metallic="0.15" roughness="0.62" />
+    <material name="s1_cyan" rgba="0.030 0.780 1.000 1" metallic="0.0" roughness="0.25" emission="0.95" />
+    <material name="s1_armor_glass" rgba="0.030 0.085 0.125 1" metallic="0.25" roughness="0.22" />
+    <mesh name="base_shell" file="base_shell.stl" />
+    <mesh name="base_trim" file="base_trim.stl" />
+    <mesh name="wheels_rubber" file="wheels_rubber.stl" />
+    <mesh name="wheels_metal" file="wheels_metal.stl" />
+    <mesh name="uarm" file="uarm.stl" />
+    <mesh name="turret_shell" file="turret_shell.stl" />
+    <mesh name="turret_barrel" file="turret_barrel.stl" />
+    <mesh name="turret_dark" file="turret_dark.stl" />
+    <mesh name="camera_bezel" file="camera_bezel.stl" />
+    <mesh name="camera_lens" file="camera_lens.stl" />
+    <mesh name="muzzle" file="muzzle.stl" />
+    <mesh name="antenna" file="antenna.stl" />
+    <mesh name="armor_ring" file="armor_ring.obj" />
+    <mesh name="armor_plate" file="armor_plate.obj" />
+    <mesh name="gimbal_ring" file="turret_ring.obj" />
+  </asset>
+  <worldbody>
+    <light name="sun" directional="true" pos="0 0 10" dir="-0.2 0.2 -1" diffuse="0.8 0.85 0.9" />
+    <geom name="ground" type="plane" pos="0 0 0" size="30 30 0.1" rgba="0.10 0.16 0.24 1" contype="0" conaffinity="0" />
+    <body name="e00_carrier" pos="0.0 0.0 0">
+      <body name="e00_base_link" pos="0 0 0.073610">
+        <joint name="e00_base_x" type="slide" axis="1 0 0" limited="false" damping="2.0" />
+        <joint name="e00_base_y" type="slide" axis="0 1 0" limited="false" damping="2.0" />
+        <joint name="e00_base_yaw" type="hinge" axis="0 0 1" limited="false" damping="0.8" />
+        <inertial pos="0.000 0.000 -0.005" mass="2.72" diaginertia="0.0150 0.0290 0.0376" quat="1 0 0 0" />
+        <geom name="e00_base_shell" type="mesh" mesh="base_shell" material="s1_body_dark" mass="0" />
+        <geom name="e00_base_trim" type="mesh" mesh="base_trim" material="s1_body_gray" mass="0" />
+        <geom name="e00_wheels_rubber" type="mesh" mesh="wheels_rubber" material="s1_wheel_rubber" mass="0" />
+        <geom name="e00_wheels_metal" type="mesh" mesh="wheels_metal" material="s1_wheel_metal" mass="0" />
+        <geom name="e00_base_armor_front_glass" type="mesh" mesh="armor_plate" material="s1_armor_glass" pos="0.16007 0.00000 -0.00200" quat="0.500000 0.500000 0.500000 0.500000" mass="0" />
+        <geom name="e00_base_armor_front_led" type="mesh" mesh="armor_ring" material="s1_cyan" pos="0.16117 0.00000 -0.00200" quat="0.500000 0.500000 0.500000 0.500000" mass="0" />
+        <geom name="e00_base_armor_rear_glass" type="mesh" mesh="armor_plate" material="s1_armor_glass" pos="-0.16423 0.00000 -0.00200" quat="-0.500000 -0.500000 0.500000 0.500000" mass="0" />
+        <geom name="e00_base_armor_rear_led" type="mesh" mesh="armor_ring" material="s1_cyan" pos="-0.16533 0.00000 -0.00200" quat="-0.500000 -0.500000 0.500000 0.500000" mass="0" />
+        <geom name="e00_base_armor_side_l_glass" type="mesh" mesh="armor_plate" material="s1_armor_glass" pos="0.00000 0.08060 -0.00200" quat="0.000000 0.000000 0.707107 0.707107" mass="0" />
+        <geom name="e00_base_armor_side_l_led" type="mesh" mesh="armor_ring" material="s1_cyan" pos="0.00000 0.08170 -0.00200" quat="0.000000 0.000000 0.707107 0.707107" mass="0" />
+        <geom name="e00_base_armor_side_r_glass" type="mesh" mesh="armor_plate" material="s1_armor_glass" pos="0.00000 -0.08060 -0.00200" quat="0.707107 0.707107 0.000000 0.000000" mass="0" />
+        <geom name="e00_base_armor_side_r_led" type="mesh" mesh="armor_ring" material="s1_cyan" pos="0.00000 -0.08170 -0.00200" quat="0.707107 0.707107 0.000000 0.000000" mass="0" />
+        <body name="e00_gimbal_yaw_link" pos="0.000000000 0 0.035000000">
+          <joint name="e00_gimbal_yaw" type="hinge" axis="0 0 1" limited="true" range="-4.712389 4.712389" damping="0.5" />
+          <inertial pos="-0.026303848 0.000 0.060" mass="0.33" diaginertia="0.0010 0.0012 0.0005" quat="1 0 0 0" />
+          <geom name="e00_uarm" type="mesh" mesh="uarm" material="s1_gimbal_gray" pos="-0.027303848 0 0" mass="0" />
+          <geom name="e00_uarm_ring_l" type="mesh" mesh="gimbal_ring" material="s1_cyan" pos="-0.022303848 0.08920 0.09500" quat="0.000000 0.000000 0.707107 0.707107" mass="0" />
+          <geom name="e00_uarm_ring_r" type="mesh" mesh="gimbal_ring" material="s1_cyan" pos="-0.022303848 -0.08920 0.09500" quat="0.707107 0.707107 0.000000 0.000000" mass="0" />
+          <body name="e00_gimbal_pitch_link" pos="-0.028101734 0 0.084258286">
+            <joint name="e00_gimbal_pitch" type="hinge" axis="0 1 0" limited="true" range="-0.418879 0.715585" damping="0.4" />
+            <inertial pos="0.015 0.000 0.012" mass="0.25" diaginertia="0.0007 0.0016 0.0012" quat="1 0 0 0" />
+            <geom name="e00_turret_shell" type="mesh" mesh="turret_shell" material="s1_gimbal_gray" mass="0" />
+            <geom name="e00_turret_barrel" type="mesh" mesh="turret_barrel" material="s1_barrel" mass="0" />
+            <geom name="e00_turret_dark" type="mesh" mesh="turret_dark" material="s1_gimbal_dark" mass="0" />
+            <geom name="e00_camera_bezel" type="mesh" mesh="camera_bezel" material="s1_camera_bezel" mass="0" />
+            <geom name="e00_camera_lens" type="mesh" mesh="camera_lens" material="s1_lens" mass="0" />
+            <geom name="e00_muzzle" type="mesh" mesh="muzzle" material="s1_muzzle" mass="0" />
+            <geom name="e00_antenna" type="mesh" mesh="antenna" material="s1_antenna" mass="0" />
+            <camera name="e00_cam" pos="0.068 0 0.050" quat="0.541675 0.454519 -0.454519 -0.541675" fovy="80.7" />
+          </body>
+        </body>
+      </body>
+    </body>
+    <geom name="e00_pad" type="box" pos="0.0 0.0 0.005" size="0.8 0.8 0.01" rgba="0.18 0.30 0.44 1" contype="0" conaffinity="0" />
+    <body name="e01_carrier" pos="3.2 0.0 0">
+      <body name="e01_base_link" pos="0 0 0.073610">
+        <joint name="e01_base_x" type="slide" axis="1 0 0" limited="false" damping="2.0" />
+        <joint name="e01_base_y" type="slide" axis="0 1 0" limited="false" damping="2.0" />
+        <joint name="e01_base_yaw" type="hinge" axis="0 0 1" limited="false" damping="0.8" />
+        <inertial pos="0.000 0.000 -0.005" mass="2.72" diaginertia="0.0150 0.0290 0.0376" quat="1 0 0 0" />
+        <geom name="e01_base_shell" type="mesh" mesh="base_shell" material="s1_body_dark" mass="0" />
+        <geom name="e01_base_trim" type="mesh" mesh="base_trim" material="s1_body_gray" mass="0" />
+        <geom name="e01_wheels_rubber" type="mesh" mesh="wheels_rubber" material="s1_wheel_rubber" mass="0" />
+        <geom name="e01_wheels_metal" type="mesh" mesh="wheels_metal" material="s1_wheel_metal" mass="0" />
+        <geom name="e01_base_armor_front_glass" type="mesh" mesh="armor_plate" material="s1_armor_glass" pos="0.16007 0.00000 -0.00200" quat="0.500000 0.500000 0.500000 0.500000" mass="0" />
+        <geom name="e01_base_armor_front_led" type="mesh" mesh="armor_ring" material="s1_cyan" pos="0.16117 0.00000 -0.00200" quat="0.500000 0.500000 0.500000 0.500000" mass="0" />
+        <geom name="e01_base_armor_rear_glass" type="mesh" mesh="armor_plate" material="s1_armor_glass" pos="-0.16423 0.00000 -0.00200" quat="-0.500000 -0.500000 0.500000 0.500000" mass="0" />
+        <geom name="e01_base_armor_rear_led" type="mesh" mesh="armor_ring" material="s1_cyan" pos="-0.16533 0.00000 -0.00200" quat="-0.500000 -0.500000 0.500000 0.500000" mass="0" />
+        <geom name="e01_base_armor_side_l_glass" type="mesh" mesh="armor_plate" material="s1_armor_glass" pos="0.00000 0.08060 -0.00200" quat="0.000000 0.000000 0.707107 0.707107" mass="0" />
+        <geom name="e01_base_armor_side_l_led" type="mesh" mesh="armor_ring" material="s1_cyan" pos="0.00000 0.08170 -0.00200" quat="0.000000 0.000000 0.707107 0.707107" mass="0" />
+        <geom name="e01_base_armor_side_r_glass" type="mesh" mesh="armor_plate" material="s1_armor_glass" pos="0.00000 -0.08060 -0.00200" quat="0.707107 0.707107 0.000000 0.000000" mass="0" />
+        <geom name="e01_base_armor_side_r_led" type="mesh" mesh="armor_ring" material="s1_cyan" pos="0.00000 -0.08170 -0.00200" quat="0.707107 0.707107 0.000000 0.000000" mass="0" />
+        <body name="e01_gimbal_yaw_link" pos="0.000000000 0 0.035000000">
+          <joint name="e01_gimbal_yaw" type="hinge" axis="0 0 1" limited="true" range="-4.712389 4.712389" damping="0.5" />
+          <inertial pos="-0.026303848 0.000 0.060" mass="0.33" diaginertia="0.0010 0.0012 0.0005" quat="1 0 0 0" />
+          <geom name="e01_uarm" type="mesh" mesh="uarm" material="s1_gimbal_gray" pos="-0.027303848 0 0" mass="0" />
+          <geom name="e01_uarm_ring_l" type="mesh" mesh="gimbal_ring" material="s1_cyan" pos="-0.022303848 0.08920 0.09500" quat="0.000000 0.000000 0.707107 0.707107" mass="0" />
+          <geom name="e01_uarm_ring_r" type="mesh" mesh="gimbal_ring" material="s1_cyan" pos="-0.022303848 -0.08920 0.09500" quat="0.707107 0.707107 0.000000 0.000000" mass="0" />
+          <body name="e01_gimbal_pitch_link" pos="-0.028101734 0 0.084258286">
+            <joint name="e01_gimbal_pitch" type="hinge" axis="0 1 0" limited="true" range="-0.418879 0.715585" damping="0.4" />
+            <inertial pos="0.015 0.000 0.012" mass="0.25" diaginertia="0.0007 0.0016 0.0012" quat="1 0 0 0" />
+            <geom name="e01_turret_shell" type="mesh" mesh="turret_shell" material="s1_gimbal_gray" mass="0" />
+            <geom name="e01_turret_barrel" type="mesh" mesh="turret_barrel" material="s1_barrel" mass="0" />
+            <geom name="e01_turret_dark" type="mesh" mesh="turret_dark" material="s1_gimbal_dark" mass="0" />
+            <geom name="e01_camera_bezel" type="mesh" mesh="camera_bezel" material="s1_camera_bezel" mass="0" />
+            <geom name="e01_camera_lens" type="mesh" mesh="camera_lens" material="s1_lens" mass="0" />
+            <geom name="e01_muzzle" type="mesh" mesh="muzzle" material="s1_muzzle" mass="0" />
+            <geom name="e01_antenna" type="mesh" mesh="antenna" material="s1_antenna" mass="0" />
+            <camera name="e01_cam" pos="0.068 0 0.050" quat="0.541675 0.454519 -0.454519 -0.541675" fovy="80.7" />
+          </body>
+        </body>
+      </body>
+    </body>
+    <geom name="e01_pad" type="box" pos="3.2 0.0 0.005" size="0.8 0.8 0.01" rgba="0.18 0.30 0.44 1" contype="0" conaffinity="0" />
+    <body name="e02_carrier" pos="6.4 0.0 0">
+      <body name="e02_base_link" pos="0 0 0.073610">
+        <joint name="e02_base_x" type="slide" axis="1 0 0" limited="false" damping="2.0" />
+        <joint name="e02_base_y" type="slide" axis="0 1 0" limited="false" damping="2.0" />
+        <joint name="e02_base_yaw" type="hinge" axis="0 0 1" limited="false" damping="0.8" />
+        <inertial pos="0.000 0.000 -0.005" mass="2.72" diaginertia="0.0150 0.0290 0.0376" quat="1 0 0 0" />
+        <geom name="e02_base_shell" type="mesh" mesh="base_shell" material="s1_body_dark" mass="0" />
+        <geom name="e02_base_trim" type="mesh" mesh="base_trim" material="s1_body_gray" mass="0" />
+        <geom name="e02_wheels_rubber" type="mesh" mesh="wheels_rubber" material="s1_wheel_rubber" mass="0" />
+        <geom name="e02_wheels_metal" type="mesh" mesh="wheels_metal" material="s1_wheel_metal" mass="0" />
+        <geom name="e02_base_armor_front_glass" type="mesh" mesh="armor_plate" material="s1_armor_glass" pos="0.16007 0.00000 -0.00200" quat="0.500000 0.500000 0.500000 0.500000" mass="0" />
+        <geom name="e02_base_armor_front_led" type="mesh" mesh="armor_ring" material="s1_cyan" pos="0.16117 0.00000 -0.00200" quat="0.500000 0.500000 0.500000 0.500000" mass="0" />
+        <geom name="e02_base_armor_rear_glass" type="mesh" mesh="armor_plate" material="s1_armor_glass" pos="-0.16423 0.00000 -0.00200" quat="-0.500000 -0.500000 0.500000 0.500000" mass="0" />
+        <geom name="e02_base_armor_rear_led" type="mesh" mesh="armor_ring" material="s1_cyan" pos="-0.16533 0.00000 -0.00200" quat="-0.500000 -0.500000 0.500000 0.500000" mass="0" />
+        <geom name="e02_base_armor_side_l_glass" type="mesh" mesh="armor_plate" material="s1_armor_glass" pos="0.00000 0.08060 -0.00200" quat="0.000000 0.000000 0.707107 0.707107" mass="0" />
+        <geom name="e02_base_armor_side_l_led" type="mesh" mesh="armor_ring" material="s1_cyan" pos="0.00000 0.08170 -0.00200" quat="0.000000 0.000000 0.707107 0.707107" mass="0" />
+        <geom name="e02_base_armor_side_r_glass" type="mesh" mesh="armor_plate" material="s1_armor_glass" pos="0.00000 -0.08060 -0.00200" quat="0.707107 0.707107 0.000000 0.000000" mass="0" />
+        <geom name="e02_base_armor_side_r_led" type="mesh" mesh="armor_ring" material="s1_cyan" pos="0.00000 -0.08170 -0.00200" quat="0.707107 0.707107 0.000000 0.000000" mass="0" />
+        <body name="e02_gimbal_yaw_link" pos="0.000000000 0 0.035000000">
+          <joint name="e02_gimbal_yaw" type="hinge" axis="0 0 1" limited="true" range="-4.712389 4.712389" damping="0.5" />
+          <inertial pos="-0.026303848 0.000 0.060" mass="0.33" diaginertia="0.0010 0.0012 0.0005" quat="1 0 0 0" />
+          <geom name="e02_uarm" type="mesh" mesh="uarm" material="s1_gimbal_gray" pos="-0.027303848 0 0" mass="0" />
+          <geom name="e02_uarm_ring_l" type="mesh" mesh="gimbal_ring" material="s1_cyan" pos="-0.022303848 0.08920 0.09500" quat="0.000000 0.000000 0.707107 0.707107" mass="0" />
+          <geom name="e02_uarm_ring_r" type="mesh" mesh="gimbal_ring" material="s1_cyan" pos="-0.022303848 -0.08920 0.09500" quat="0.707107 0.707107 0.000000 0.000000" mass="0" />
+          <body name="e02_gimbal_pitch_link" pos="-0.028101734 0 0.084258286">
+            <joint name="e02_gimbal_pitch" type="hinge" axis="0 1 0" limited="true" range="-0.418879 0.715585" damping="0.4" />
+            <inertial pos="0.015 0.000 0.012" mass="0.25" diaginertia="0.0007 0.0016 0.0012" quat="1 0 0 0" />
+            <geom name="e02_turret_shell" type="mesh" mesh="turret_shell" material="s1_gimbal_gray" mass="0" />
+            <geom name="e02_turret_barrel" type="mesh" mesh="turret_barrel" material="s1_barrel" mass="0" />
+            <geom name="e02_turret_dark" type="mesh" mesh="turret_dark" material="s1_gimbal_dark" mass="0" />
+            <geom name="e02_camera_bezel" type="mesh" mesh="camera_bezel" material="s1_camera_bezel" mass="0" />
+            <geom name="e02_camera_lens" type="mesh" mesh="camera_lens" material="s1_lens" mass="0" />
+            <geom name="e02_muzzle" type="mesh" mesh="muzzle" material="s1_muzzle" mass="0" />
+            <geom name="e02_antenna" type="mesh" mesh="antenna" material="s1_antenna" mass="0" />
+            <camera name="e02_cam" pos="0.068 0 0.050" quat="0.541675 0.454519 -0.454519 -0.541675" fovy="80.7" />
+          </body>
+        </body>
+      </body>
+    </body>
+    <geom name="e02_pad" type="box" pos="6.4 0.0 0.005" size="0.8 0.8 0.01" rgba="0.18 0.30 0.44 1" contype="0" conaffinity="0" />
+    <body name="e03_carrier" pos="9.600000000000001 0.0 0">
+      <body name="e03_base_link" pos="0 0 0.073610">
+        <joint name="e03_base_x" type="slide" axis="1 0 0" limited="false" damping="2.0" />
+        <joint name="e03_base_y" type="slide" axis="0 1 0" limited="false" damping="2.0" />
+        <joint name="e03_base_yaw" type="hinge" axis="0 0 1" limited="false" damping="0.8" />
+        <inertial pos="0.000 0.000 -0.005" mass="2.72" diaginertia="0.0150 0.0290 0.0376" quat="1 0 0 0" />
+        <geom name="e03_base_shell" type="mesh" mesh="base_shell" material="s1_body_dark" mass="0" />
+        <geom name="e03_base_trim" type="mesh" mesh="base_trim" material="s1_body_gray" mass="0" />
+        <geom name="e03_wheels_rubber" type="mesh" mesh="wheels_rubber" material="s1_wheel_rubber" mass="0" />
+        <geom name="e03_wheels_metal" type="mesh" mesh="wheels_metal" material="s1_wheel_metal" mass="0" />
+        <geom name="e03_base_armor_front_glass" type="mesh" mesh="armor_plate" material="s1_armor_glass" pos="0.16007 0.00000 -0.00200" quat="0.500000 0.500000 0.500000 0.500000" mass="0" />
+        <geom name="e03_base_armor_front_led" type="mesh" mesh="armor_ring" material="s1_cyan" pos="0.16117 0.00000 -0.00200" quat="0.500000 0.500000 0.500000 0.500000" mass="0" />
+        <geom name="e03_base_armor_rear_glass" type="mesh" mesh="armor_plate" material="s1_armor_glass" pos="-0.16423 0.00000 -0.00200" quat="-0.500000 -0.500000 0.500000 0.500000" mass="0" />
+        <geom name="e03_base_armor_rear_led" type="mesh" mesh="armor_ring" material="s1_cyan" pos="-0.16533 0.00000 -0.00200" quat="-0.500000 -0.500000 0.500000 0.500000" mass="0" />
+        <geom name="e03_base_armor_side_l_glass" type="mesh" mesh="armor_plate" material="s1_armor_glass" pos="0.00000 0.08060 -0.00200" quat="0.000000 0.000000 0.707107 0.707107" mass="0" />
+        <geom name="e03_base_armor_side_l_led" type="mesh" mesh="armor_ring" material="s1_cyan" pos="0.00000 0.08170 -0.00200" quat="0.000000 0.000000 0.707107 0.707107" mass="0" />
+        <geom name="e03_base_armor_side_r_glass" type="mesh" mesh="armor_plate" material="s1_armor_glass" pos="0.00000 -0.08060 -0.00200" quat="0.707107 0.707107 0.000000 0.000000" mass="0" />
+        <geom name="e03_base_armor_side_r_led" type="mesh" mesh="armor_ring" material="s1_cyan" pos="0.00000 -0.08170 -0.00200" quat="0.707107 0.707107 0.000000 0.000000" mass="0" />
+        <body name="e03_gimbal_yaw_link" pos="0.000000000 0 0.035000000">
+          <joint name="e03_gimbal_yaw" type="hinge" axis="0 0 1" limited="true" range="-4.712389 4.712389" damping="0.5" />
+          <inertial pos="-0.026303848 0.000 0.060" mass="0.33" diaginertia="0.0010 0.0012 0.0005" quat="1 0 0 0" />
+          <geom name="e03_uarm" type="mesh" mesh="uarm" material="s1_gimbal_gray" pos="-0.027303848 0 0" mass="0" />
+          <geom name="e03_uarm_ring_l" type="mesh" mesh="gimbal_ring" material="s1_cyan" pos="-0.022303848 0.08920 0.09500" quat="0.000000 0.000000 0.707107 0.707107" mass="0" />
+          <geom name="e03_uarm_ring_r" type="mesh" mesh="gimbal_ring" material="s1_cyan" pos="-0.022303848 -0.08920 0.09500" quat="0.707107 0.707107 0.000000 0.000000" mass="0" />
+          <body name="e03_gimbal_pitch_link" pos="-0.028101734 0 0.084258286">
+            <joint name="e03_gimbal_pitch" type="hinge" axis="0 1 0" limited="true" range="-0.418879 0.715585" damping="0.4" />
+            <inertial pos="0.015 0.000 0.012" mass="0.25" diaginertia="0.0007 0.0016 0.0012" quat="1 0 0 0" />
+            <geom name="e03_turret_shell" type="mesh" mesh="turret_shell" material="s1_gimbal_gray" mass="0" />
+            <geom name="e03_turret_barrel" type="mesh" mesh="turret_barrel" material="s1_barrel" mass="0" />
+            <geom name="e03_turret_dark" type="mesh" mesh="turret_dark" material="s1_gimbal_dark" mass="0" />
+            <geom name="e03_camera_bezel" type="mesh" mesh="camera_bezel" material="s1_camera_bezel" mass="0" />
+            <geom name="e03_camera_lens" type="mesh" mesh="camera_lens" material="s1_lens" mass="0" />
+            <geom name="e03_muzzle" type="mesh" mesh="muzzle" material="s1_muzzle" mass="0" />
+            <geom name="e03_antenna" type="mesh" mesh="antenna" material="s1_antenna" mass="0" />
+            <camera name="e03_cam" pos="0.068 0 0.050" quat="0.541675 0.454519 -0.454519 -0.541675" fovy="80.7" />
+          </body>
+        </body>
+      </body>
+    </body>
+    <geom name="e03_pad" type="box" pos="9.600000000000001 0.0 0.005" size="0.8 0.8 0.01" rgba="0.18 0.30 0.44 1" contype="0" conaffinity="0" />
+    <body name="e04_carrier" pos="12.8 0.0 0">
+      <body name="e04_base_link" pos="0 0 0.073610">
+        <joint name="e04_base_x" type="slide" axis="1 0 0" limited="false" damping="2.0" />
+        <joint name="e04_base_y" type="slide" axis="0 1 0" limited="false" damping="2.0" />
+        <joint name="e04_base_yaw" type="hinge" axis="0 0 1" limited="false" damping="0.8" />
+        <inertial pos="0.000 0.000 -0.005" mass="2.72" diaginertia="0.0150 0.0290 0.0376" quat="1 0 0 0" />
+        <geom name="e04_base_shell" type="mesh" mesh="base_shell" material="s1_body_dark" mass="0" />
+        <geom name="e04_base_trim" type="mesh" mesh="base_trim" material="s1_body_gray" mass="0" />
+        <geom name="e04_wheels_rubber" type="mesh" mesh="wheels_rubber" material="s1_wheel_rubber" mass="0" />
+        <geom name="e04_wheels_metal" type="mesh" mesh="wheels_metal" material="s1_wheel_metal" mass="0" />
+        <geom name="e04_base_armor_front_glass" type="mesh" mesh="armor_plate" material="s1_armor_glass" pos="0.16007 0.00000 -0.00200" quat="0.500000 0.500000 0.500000 0.500000" mass="0" />
+        <geom name="e04_base_armor_front_led" type="mesh" mesh="armor_ring" material="s1_cyan" pos="0.16117 0.00000 -0.00200" quat="0.500000 0.500000 0.500000 0.500000" mass="0" />
+        <geom name="e04_base_armor_rear_glass" type="mesh" mesh="armor_plate" material="s1_armor_glass" pos="-0.16423 0.00000 -0.00200" quat="-0.500000 -0.500000 0.500000 0.500000" mass="0" />
+        <geom name="e04_base_armor_rear_led" type="mesh" mesh="armor_ring" material="s1_cyan" pos="-0.16533 0.00000 -0.00200" quat="-0.500000 -0.500000 0.500000 0.500000" mass="0" />
+        <geom name="e04_base_armor_side_l_glass" type="mesh" mesh="armor_plate" material="s1_armor_glass" pos="0.00000 0.08060 -0.00200" quat="0.000000 0.000000 0.707107 0.707107" mass="0" />
+        <geom name="e04_base_armor_side_l_led" type="mesh" mesh="armor_ring" material="s1_cyan" pos="0.00000 0.08170 -0.00200" quat="0.000000 0.000000 0.707107 0.707107" mass="0" />
+        <geom name="e04_base_armor_side_r_glass" type="mesh" mesh="armor_plate" material="s1_armor_glass" pos="0.00000 -0.08060 -0.00200" quat="0.707107 0.707107 0.000000 0.000000" mass="0" />
+        <geom name="e04_base_armor_side_r_led" type="mesh" mesh="armor_ring" material="s1_cyan" pos="0.00000 -0.08170 -0.00200" quat="0.707107 0.707107 0.000000 0.000000" mass="0" />
+        <body name="e04_gimbal_yaw_link" pos="0.000000000 0 0.035000000">
+          <joint name="e04_gimbal_yaw" type="hinge" axis="0 0 1" limited="true" range="-4.712389 4.712389" damping="0.5" />
+          <inertial pos="-0.026303848 0.000 0.060" mass="0.33" diaginertia="0.0010 0.0012 0.0005" quat="1 0 0 0" />
+          <geom name="e04_uarm" type="mesh" mesh="uarm" material="s1_gimbal_gray" pos="-0.027303848 0 0" mass="0" />
+          <geom name="e04_uarm_ring_l" type="mesh" mesh="gimbal_ring" material="s1_cyan" pos="-0.022303848 0.08920 0.09500" quat="0.000000 0.000000 0.707107 0.707107" mass="0" />
+          <geom name="e04_uarm_ring_r" type="mesh" mesh="gimbal_ring" material="s1_cyan" pos="-0.022303848 -0.08920 0.09500" quat="0.707107 0.707107 0.000000 0.000000" mass="0" />
+          <body name="e04_gimbal_pitch_link" pos="-0.028101734 0 0.084258286">
+            <joint name="e04_gimbal_pitch" type="hinge" axis="0 1 0" limited="true" range="-0.418879 0.715585" damping="0.4" />
+            <inertial pos="0.015 0.000 0.012" mass="0.25" diaginertia="0.0007 0.0016 0.0012" quat="1 0 0 0" />
+            <geom name="e04_turret_shell" type="mesh" mesh="turret_shell" material="s1_gimbal_gray" mass="0" />
+            <geom name="e04_turret_barrel" type="mesh" mesh="turret_barrel" material="s1_barrel" mass="0" />
+            <geom name="e04_turret_dark" type="mesh" mesh="turret_dark" material="s1_gimbal_dark" mass="0" />
+            <geom name="e04_camera_bezel" type="mesh" mesh="camera_bezel" material="s1_camera_bezel" mass="0" />
+            <geom name="e04_camera_lens" type="mesh" mesh="camera_lens" material="s1_lens" mass="0" />
+            <geom name="e04_muzzle" type="mesh" mesh="muzzle" material="s1_muzzle" mass="0" />
+            <geom name="e04_antenna" type="mesh" mesh="antenna" material="s1_antenna" mass="0" />
+            <camera name="e04_cam" pos="0.068 0 0.050" quat="0.541675 0.454519 -0.454519 -0.541675" fovy="80.7" />
+          </body>
+        </body>
+      </body>
+    </body>
+    <geom name="e04_pad" type="box" pos="12.8 0.0 0.005" size="0.8 0.8 0.01" rgba="0.18 0.30 0.44 1" contype="0" conaffinity="0" />
+    <body name="e05_carrier" pos="0.0 2.6 0">
+      <body name="e05_base_link" pos="0 0 0.073610">
+        <joint name="e05_base_x" type="slide" axis="1 0 0" limited="false" damping="2.0" />
+        <joint name="e05_base_y" type="slide" axis="0 1 0" limited="false" damping="2.0" />
+        <joint name="e05_base_yaw" type="hinge" axis="0 0 1" limited="false" damping="0.8" />
+        <inertial pos="0.000 0.000 -0.005" mass="2.72" diaginertia="0.0150 0.0290 0.0376" quat="1 0 0 0" />
+        <geom name="e05_base_shell" type="mesh" mesh="base_shell" material="s1_body_dark" mass="0" />
+        <geom name="e05_base_trim" type="mesh" mesh="base_trim" material="s1_body_gray" mass="0" />
+        <geom name="e05_wheels_rubber" type="mesh" mesh="wheels_rubber" material="s1_wheel_rubber" mass="0" />
+        <geom name="e05_wheels_metal" type="mesh" mesh="wheels_metal" material="s1_wheel_metal" mass="0" />
+        <geom name="e05_base_armor_front_glass" type="mesh" mesh="armor_plate" material="s1_armor_glass" pos="0.16007 0.00000 -0.00200" quat="0.500000 0.500000 0.500000 0.500000" mass="0" />
+        <geom name="e05_base_armor_front_led" type="mesh" mesh="armor_ring" material="s1_cyan" pos="0.16117 0.00000 -0.00200" quat="0.500000 0.500000 0.500000 0.500000" mass="0" />
+        <geom name="e05_base_armor_rear_glass" type="mesh" mesh="armor_plate" material="s1_armor_glass" pos="-0.16423 0.00000 -0.00200" quat="-0.500000 -0.500000 0.500000 0.500000" mass="0" />
+        <geom name="e05_base_armor_rear_led" type="mesh" mesh="armor_ring" material="s1_cyan" pos="-0.16533 0.00000 -0.00200" quat="-0.500000 -0.500000 0.500000 0.500000" mass="0" />
+        <geom name="e05_base_armor_side_l_glass" type="mesh" mesh="armor_plate" material="s1_armor_glass" pos="0.00000 0.08060 -0.00200" quat="0.000000 0.000000 0.707107 0.707107" mass="0" />
+        <geom name="e05_base_armor_side_l_led" type="mesh" mesh="armor_ring" material="s1_cyan" pos="0.00000 0.08170 -0.00200" quat="0.000000 0.000000 0.707107 0.707107" mass="0" />
+        <geom name="e05_base_armor_side_r_glass" type="mesh" mesh="armor_plate" material="s1_armor_glass" pos="0.00000 -0.08060 -0.00200" quat="0.707107 0.707107 0.000000 0.000000" mass="0" />
+        <geom name="e05_base_armor_side_r_led" type="mesh" mesh="armor_ring" material="s1_cyan" pos="0.00000 -0.08170 -0.00200" quat="0.707107 0.707107 0.000000 0.000000" mass="0" />
+        <body name="e05_gimbal_yaw_link" pos="0.000000000 0 0.035000000">
+          <joint name="e05_gimbal_yaw" type="hinge" axis="0 0 1" limited="true" range="-4.712389 4.712389" damping="0.5" />
+          <inertial pos="-0.026303848 0.000 0.060" mass="0.33" diaginertia="0.0010 0.0012 0.0005" quat="1 0 0 0" />
+          <geom name="e05_uarm" type="mesh" mesh="uarm" material="s1_gimbal_gray" pos="-0.027303848 0 0" mass="0" />
+          <geom name="e05_uarm_ring_l" type="mesh" mesh="gimbal_ring" material="s1_cyan" pos="-0.022303848 0.08920 0.09500" quat="0.000000 0.000000 0.707107 0.707107" mass="0" />
+          <geom name="e05_uarm_ring_r" type="mesh" mesh="gimbal_ring" material="s1_cyan" pos="-0.022303848 -0.08920 0.09500" quat="0.707107 0.707107 0.000000 0.000000" mass="0" />
+          <body name="e05_gimbal_pitch_link" pos="-0.028101734 0 0.084258286">
+            <joint name="e05_gimbal_pitch" type="hinge" axis="0 1 0" limited="true" range="-0.418879 0.715585" damping="0.4" />
+            <inertial pos="0.015 0.000 0.012" mass="0.25" diaginertia="0.0007 0.0016 0.0012" quat="1 0 0 0" />
+            <geom name="e05_turret_shell" type="mesh" mesh="turret_shell" material="s1_gimbal_gray" mass="0" />
+            <geom name="e05_turret_barrel" type="mesh" mesh="turret_barrel" material="s1_barrel" mass="0" />
+            <geom name="e05_turret_dark" type="mesh" mesh="turret_dark" material="s1_gimbal_dark" mass="0" />
+            <geom name="e05_camera_bezel" type="mesh" mesh="camera_bezel" material="s1_camera_bezel" mass="0" />
+            <geom name="e05_camera_lens" type="mesh" mesh="camera_lens" material="s1_lens" mass="0" />
+            <geom name="e05_muzzle" type="mesh" mesh="muzzle" material="s1_muzzle" mass="0" />
+            <geom name="e05_antenna" type="mesh" mesh="antenna" material="s1_antenna" mass="0" />
+            <camera name="e05_cam" pos="0.068 0 0.050" quat="0.541675 0.454519 -0.454519 -0.541675" fovy="80.7" />
+          </body>
+        </body>
+      </body>
+    </body>
+    <geom name="e05_pad" type="box" pos="0.0 2.6 0.005" size="0.8 0.8 0.01" rgba="0.18 0.30 0.44 1" contype="0" conaffinity="0" />
+    <body name="e06_carrier" pos="3.2 2.6 0">
+      <body name="e06_base_link" pos="0 0 0.073610">
+        <joint name="e06_base_x" type="slide" axis="1 0 0" limited="false" damping="2.0" />
+        <joint name="e06_base_y" type="slide" axis="0 1 0" limited="false" damping="2.0" />
+        <joint name="e06_base_yaw" type="hinge" axis="0 0 1" limited="false" damping="0.8" />
+        <inertial pos="0.000 0.000 -0.005" mass="2.72" diaginertia="0.0150 0.0290 0.0376" quat="1 0 0 0" />
+        <geom name="e06_base_shell" type="mesh" mesh="base_shell" material="s1_body_dark" mass="0" />
+        <geom name="e06_base_trim" type="mesh" mesh="base_trim" material="s1_body_gray" mass="0" />
+        <geom name="e06_wheels_rubber" type="mesh" mesh="wheels_rubber" material="s1_wheel_rubber" mass="0" />
+        <geom name="e06_wheels_metal" type="mesh" mesh="wheels_metal" material="s1_wheel_metal" mass="0" />
+        <geom name="e06_base_armor_front_glass" type="mesh" mesh="armor_plate" material="s1_armor_glass" pos="0.16007 0.00000 -0.00200" quat="0.500000 0.500000 0.500000 0.500000" mass="0" />
+        <geom name="e06_base_armor_front_led" type="mesh" mesh="armor_ring" material="s1_cyan" pos="0.16117 0.00000 -0.00200" quat="0.500000 0.500000 0.500000 0.500000" mass="0" />
+        <geom name="e06_base_armor_rear_glass" type="mesh" mesh="armor_plate" material="s1_armor_glass" pos="-0.16423 0.00000 -0.00200" quat="-0.500000 -0.500000 0.500000 0.500000" mass="0" />
+        <geom name="e06_base_armor_rear_led" type="mesh" mesh="armor_ring" material="s1_cyan" pos="-0.16533 0.00000 -0.00200" quat="-0.500000 -0.500000 0.500000 0.500000" mass="0" />
+        <geom name="e06_base_armor_side_l_glass" type="mesh" mesh="armor_plate" material="s1_armor_glass" pos="0.00000 0.08060 -0.00200" quat="0.000000 0.000000 0.707107 0.707107" mass="0" />
+        <geom name="e06_base_armor_side_l_led" type="mesh" mesh="armor_ring" material="s1_cyan" pos="0.00000 0.08170 -0.00200" quat="0.000000 0.000000 0.707107 0.707107" mass="0" />
+        <geom name="e06_base_armor_side_r_glass" type="mesh" mesh="armor_plate" material="s1_armor_glass" pos="0.00000 -0.08060 -0.00200" quat="0.707107 0.707107 0.000000 0.000000" mass="0" />
+        <geom name="e06_base_armor_side_r_led" type="mesh" mesh="armor_ring" material="s1_cyan" pos="0.00000 -0.08170 -0.00200" quat="0.707107 0.707107 0.000000 0.000000" mass="0" />
+        <body name="e06_gimbal_yaw_link" pos="0.000000000 0 0.035000000">
+          <joint name="e06_gimbal_yaw" type="hinge" axis="0 0 1" limited="true" range="-4.712389 4.712389" damping="0.5" />
+          <inertial pos="-0.026303848 0.000 0.060" mass="0.33" diaginertia="0.0010 0.0012 0.0005" quat="1 0 0 0" />
+          <geom name="e06_uarm" type="mesh" mesh="uarm" material="s1_gimbal_gray" pos="-0.027303848 0 0" mass="0" />
+          <geom name="e06_uarm_ring_l" type="mesh" mesh="gimbal_ring" material="s1_cyan" pos="-0.022303848 0.08920 0.09500" quat="0.000000 0.000000 0.707107 0.707107" mass="0" />
+          <geom name="e06_uarm_ring_r" type="mesh" mesh="gimbal_ring" material="s1_cyan" pos="-0.022303848 -0.08920 0.09500" quat="0.707107 0.707107 0.000000 0.000000" mass="0" />
+          <body name="e06_gimbal_pitch_link" pos="-0.028101734 0 0.084258286">
+            <joint name="e06_gimbal_pitch" type="hinge" axis="0 1 0" limited="true" range="-0.418879 0.715585" damping="0.4" />
+            <inertial pos="0.015 0.000 0.012" mass="0.25" diaginertia="0.0007 0.0016 0.0012" quat="1 0 0 0" />
+            <geom name="e06_turret_shell" type="mesh" mesh="turret_shell" material="s1_gimbal_gray" mass="0" />
+            <geom name="e06_turret_barrel" type="mesh" mesh="turret_barrel" material="s1_barrel" mass="0" />
+            <geom name="e06_turret_dark" type="mesh" mesh="turret_dark" material="s1_gimbal_dark" mass="0" />
+            <geom name="e06_camera_bezel" type="mesh" mesh="camera_bezel" material="s1_camera_bezel" mass="0" />
+            <geom name="e06_camera_lens" type="mesh" mesh="camera_lens" material="s1_lens" mass="0" />
+            <geom name="e06_muzzle" type="mesh" mesh="muzzle" material="s1_muzzle" mass="0" />
+            <geom name="e06_antenna" type="mesh" mesh="antenna" material="s1_antenna" mass="0" />
+            <camera name="e06_cam" pos="0.068 0 0.050" quat="0.541675 0.454519 -0.454519 -0.541675" fovy="80.7" />
+          </body>
+        </body>
+      </body>
+    </body>
+    <geom name="e06_pad" type="box" pos="3.2 2.6 0.005" size="0.8 0.8 0.01" rgba="0.18 0.30 0.44 1" contype="0" conaffinity="0" />
+    <body name="e07_carrier" pos="6.4 2.6 0">
+      <body name="e07_base_link" pos="0 0 0.073610">
+        <joint name="e07_base_x" type="slide" axis="1 0 0" limited="false" damping="2.0" />
+        <joint name="e07_base_y" type="slide" axis="0 1 0" limited="false" damping="2.0" />
+        <joint name="e07_base_yaw" type="hinge" axis="0 0 1" limited="false" damping="0.8" />
+        <inertial pos="0.000 0.000 -0.005" mass="2.72" diaginertia="0.0150 0.0290 0.0376" quat="1 0 0 0" />
+        <geom name="e07_base_shell" type="mesh" mesh="base_shell" material="s1_body_dark" mass="0" />
+        <geom name="e07_base_trim" type="mesh" mesh="base_trim" material="s1_body_gray" mass="0" />
+        <geom name="e07_wheels_rubber" type="mesh" mesh="wheels_rubber" material="s1_wheel_rubber" mass="0" />
+        <geom name="e07_wheels_metal" type="mesh" mesh="wheels_metal" material="s1_wheel_metal" mass="0" />
+        <geom name="e07_base_armor_front_glass" type="mesh" mesh="armor_plate" material="s1_armor_glass" pos="0.16007 0.00000 -0.00200" quat="0.500000 0.500000 0.500000 0.500000" mass="0" />
+        <geom name="e07_base_armor_front_led" type="mesh" mesh="armor_ring" material="s1_cyan" pos="0.16117 0.00000 -0.00200" quat="0.500000 0.500000 0.500000 0.500000" mass="0" />
+        <geom name="e07_base_armor_rear_glass" type="mesh" mesh="armor_plate" material="s1_armor_glass" pos="-0.16423 0.00000 -0.00200" quat="-0.500000 -0.500000 0.500000 0.500000" mass="0" />
+        <geom name="e07_base_armor_rear_led" type="mesh" mesh="armor_ring" material="s1_cyan" pos="-0.16533 0.00000 -0.00200" quat="-0.500000 -0.500000 0.500000 0.500000" mass="0" />
+        <geom name="e07_base_armor_side_l_glass" type="mesh" mesh="armor_plate" material="s1_armor_glass" pos="0.00000 0.08060 -0.00200" quat="0.000000 0.000000 0.707107 0.707107" mass="0" />
+        <geom name="e07_base_armor_side_l_led" type="mesh" mesh="armor_ring" material="s1_cyan" pos="0.00000 0.08170 -0.00200" quat="0.000000 0.000000 0.707107 0.707107" mass="0" />
+        <geom name="e07_base_armor_side_r_glass" type="mesh" mesh="armor_plate" material="s1_armor_glass" pos="0.00000 -0.08060 -0.00200" quat="0.707107 0.707107 0.000000 0.000000" mass="0" />
+        <geom name="e07_base_armor_side_r_led" type="mesh" mesh="armor_ring" material="s1_cyan" pos="0.00000 -0.08170 -0.00200" quat="0.707107 0.707107 0.000000 0.000000" mass="0" />
+        <body name="e07_gimbal_yaw_link" pos="0.000000000 0 0.035000000">
+          <joint name="e07_gimbal_yaw" type="hinge" axis="0 0 1" limited="true" range="-4.712389 4.712389" damping="0.5" />
+          <inertial pos="-0.026303848 0.000 0.060" mass="0.33" diaginertia="0.0010 0.0012 0.0005" quat="1 0 0 0" />
+          <geom name="e07_uarm" type="mesh" mesh="uarm" material="s1_gimbal_gray" pos="-0.027303848 0 0" mass="0" />
+          <geom name="e07_uarm_ring_l" type="mesh" mesh="gimbal_ring" material="s1_cyan" pos="-0.022303848 0.08920 0.09500" quat="0.000000 0.000000 0.707107 0.707107" mass="0" />
+          <geom name="e07_uarm_ring_r" type="mesh" mesh="gimbal_ring" material="s1_cyan" pos="-0.022303848 -0.08920 0.09500" quat="0.707107 0.707107 0.000000 0.000000" mass="0" />
+          <body name="e07_gimbal_pitch_link" pos="-0.028101734 0 0.084258286">
+            <joint name="e07_gimbal_pitch" type="hinge" axis="0 1 0" limited="true" range="-0.418879 0.715585" damping="0.4" />
+            <inertial pos="0.015 0.000 0.012" mass="0.25" diaginertia="0.0007 0.0016 0.0012" quat="1 0 0 0" />
+            <geom name="e07_turret_shell" type="mesh" mesh="turret_shell" material="s1_gimbal_gray" mass="0" />
+            <geom name="e07_turret_barrel" type="mesh" mesh="turret_barrel" material="s1_barrel" mass="0" />
+            <geom name="e07_turret_dark" type="mesh" mesh="turret_dark" material="s1_gimbal_dark" mass="0" />
+            <geom name="e07_camera_bezel" type="mesh" mesh="camera_bezel" material="s1_camera_bezel" mass="0" />
+            <geom name="e07_camera_lens" type="mesh" mesh="camera_lens" material="s1_lens" mass="0" />
+            <geom name="e07_muzzle" type="mesh" mesh="muzzle" material="s1_muzzle" mass="0" />
+            <geom name="e07_antenna" type="mesh" mesh="antenna" material="s1_antenna" mass="0" />
+            <camera name="e07_cam" pos="0.068 0 0.050" quat="0.541675 0.454519 -0.454519 -0.541675" fovy="80.7" />
+          </body>
+        </body>
+      </body>
+    </body>
+    <geom name="e07_pad" type="box" pos="6.4 2.6 0.005" size="0.8 0.8 0.01" rgba="0.18 0.30 0.44 1" contype="0" conaffinity="0" />
+    <body name="e08_carrier" pos="9.600000000000001 2.6 0">
+      <body name="e08_base_link" pos="0 0 0.073610">
+        <joint name="e08_base_x" type="slide" axis="1 0 0" limited="false" damping="2.0" />
+        <joint name="e08_base_y" type="slide" axis="0 1 0" limited="false" damping="2.0" />
+        <joint name="e08_base_yaw" type="hinge" axis="0 0 1" limited="false" damping="0.8" />
+        <inertial pos="0.000 0.000 -0.005" mass="2.72" diaginertia="0.0150 0.0290 0.0376" quat="1 0 0 0" />
+        <geom name="e08_base_shell" type="mesh" mesh="base_shell" material="s1_body_dark" mass="0" />
+        <geom name="e08_base_trim" type="mesh" mesh="base_trim" material="s1_body_gray" mass="0" />
+        <geom name="e08_wheels_rubber" type="mesh" mesh="wheels_rubber" material="s1_wheel_rubber" mass="0" />
+        <geom name="e08_wheels_metal" type="mesh" mesh="wheels_metal" material="s1_wheel_metal" mass="0" />
+        <geom name="e08_base_armor_front_glass" type="mesh" mesh="armor_plate" material="s1_armor_glass" pos="0.16007 0.00000 -0.00200" quat="0.500000 0.500000 0.500000 0.500000" mass="0" />
+        <geom name="e08_base_armor_front_led" type="mesh" mesh="armor_ring" material="s1_cyan" pos="0.16117 0.00000 -0.00200" quat="0.500000 0.500000 0.500000 0.500000" mass="0" />
+        <geom name="e08_base_armor_rear_glass" type="mesh" mesh="armor_plate" material="s1_armor_glass" pos="-0.16423 0.00000 -0.00200" quat="-0.500000 -0.500000 0.500000 0.500000" mass="0" />
+        <geom name="e08_base_armor_rear_led" type="mesh" mesh="armor_ring" material="s1_cyan" pos="-0.16533 0.00000 -0.00200" quat="-0.500000 -0.500000 0.500000 0.500000" mass="0" />
+        <geom name="e08_base_armor_side_l_glass" type="mesh" mesh="armor_plate" material="s1_armor_glass" pos="0.00000 0.08060 -0.00200" quat="0.000000 0.000000 0.707107 0.707107" mass="0" />
+        <geom name="e08_base_armor_side_l_led" type="mesh" mesh="armor_ring" material="s1_cyan" pos="0.00000 0.08170 -0.00200" quat="0.000000 0.000000 0.707107 0.707107" mass="0" />
+        <geom name="e08_base_armor_side_r_glass" type="mesh" mesh="armor_plate" material="s1_armor_glass" pos="0.00000 -0.08060 -0.00200" quat="0.707107 0.707107 0.000000 0.000000" mass="0" />
+        <geom name="e08_base_armor_side_r_led" type="mesh" mesh="armor_ring" material="s1_cyan" pos="0.00000 -0.08170 -0.00200" quat="0.707107 0.707107 0.000000 0.000000" mass="0" />
+        <body name="e08_gimbal_yaw_link" pos="0.000000000 0 0.035000000">
+          <joint name="e08_gimbal_yaw" type="hinge" axis="0 0 1" limited="true" range="-4.712389 4.712389" damping="0.5" />
+          <inertial pos="-0.026303848 0.000 0.060" mass="0.33" diaginertia="0.0010 0.0012 0.0005" quat="1 0 0 0" />
+          <geom name="e08_uarm" type="mesh" mesh="uarm" material="s1_gimbal_gray" pos="-0.027303848 0 0" mass="0" />
+          <geom name="e08_uarm_ring_l" type="mesh" mesh="gimbal_ring" material="s1_cyan" pos="-0.022303848 0.08920 0.09500" quat="0.000000 0.000000 0.707107 0.707107" mass="0" />
+          <geom name="e08_uarm_ring_r" type="mesh" mesh="gimbal_ring" material="s1_cyan" pos="-0.022303848 -0.08920 0.09500" quat="0.707107 0.707107 0.000000 0.000000" mass="0" />
+          <body name="e08_gimbal_pitch_link" pos="-0.028101734 0 0.084258286">
+            <joint name="e08_gimbal_pitch" type="hinge" axis="0 1 0" limited="true" range="-0.418879 0.715585" damping="0.4" />
+            <inertial pos="0.015 0.000 0.012" mass="0.25" diaginertia="0.0007 0.0016 0.0012" quat="1 0 0 0" />
+            <geom name="e08_turret_shell" type="mesh" mesh="turret_shell" material="s1_gimbal_gray" mass="0" />
+            <geom name="e08_turret_barrel" type="mesh" mesh="turret_barrel" material="s1_barrel" mass="0" />
+            <geom name="e08_turret_dark" type="mesh" mesh="turret_dark" material="s1_gimbal_dark" mass="0" />
+            <geom name="e08_camera_bezel" type="mesh" mesh="camera_bezel" material="s1_camera_bezel" mass="0" />
+            <geom name="e08_camera_lens" type="mesh" mesh="camera_lens" material="s1_lens" mass="0" />
+            <geom name="e08_muzzle" type="mesh" mesh="muzzle" material="s1_muzzle" mass="0" />
+            <geom name="e08_antenna" type="mesh" mesh="antenna" material="s1_antenna" mass="0" />
+            <camera name="e08_cam" pos="0.068 0 0.050" quat="0.541675 0.454519 -0.454519 -0.541675" fovy="80.7" />
+          </body>
+        </body>
+      </body>
+    </body>
+    <geom name="e08_pad" type="box" pos="9.600000000000001 2.6 0.005" size="0.8 0.8 0.01" rgba="0.18 0.30 0.44 1" contype="0" conaffinity="0" />
+    <body name="e09_carrier" pos="12.8 2.6 0">
+      <body name="e09_base_link" pos="0 0 0.073610">
+        <joint name="e09_base_x" type="slide" axis="1 0 0" limited="false" damping="2.0" />
+        <joint name="e09_base_y" type="slide" axis="0 1 0" limited="false" damping="2.0" />
+        <joint name="e09_base_yaw" type="hinge" axis="0 0 1" limited="false" damping="0.8" />
+        <inertial pos="0.000 0.000 -0.005" mass="2.72" diaginertia="0.0150 0.0290 0.0376" quat="1 0 0 0" />
+        <geom name="e09_base_shell" type="mesh" mesh="base_shell" material="s1_body_dark" mass="0" />
+        <geom name="e09_base_trim" type="mesh" mesh="base_trim" material="s1_body_gray" mass="0" />
+        <geom name="e09_wheels_rubber" type="mesh" mesh="wheels_rubber" material="s1_wheel_rubber" mass="0" />
+        <geom name="e09_wheels_metal" type="mesh" mesh="wheels_metal" material="s1_wheel_metal" mass="0" />
+        <geom name="e09_base_armor_front_glass" type="mesh" mesh="armor_plate" material="s1_armor_glass" pos="0.16007 0.00000 -0.00200" quat="0.500000 0.500000 0.500000 0.500000" mass="0" />
+        <geom name="e09_base_armor_front_led" type="mesh" mesh="armor_ring" material="s1_cyan" pos="0.16117 0.00000 -0.00200" quat="0.500000 0.500000 0.500000 0.500000" mass="0" />
+        <geom name="e09_base_armor_rear_glass" type="mesh" mesh="armor_plate" material="s1_armor_glass" pos="-0.16423 0.00000 -0.00200" quat="-0.500000 -0.500000 0.500000 0.500000" mass="0" />
+        <geom name="e09_base_armor_rear_led" type="mesh" mesh="armor_ring" material="s1_cyan" pos="-0.16533 0.00000 -0.00200" quat="-0.500000 -0.500000 0.500000 0.500000" mass="0" />
+        <geom name="e09_base_armor_side_l_glass" type="mesh" mesh="armor_plate" material="s1_armor_glass" pos="0.00000 0.08060 -0.00200" quat="0.000000 0.000000 0.707107 0.707107" mass="0" />
+        <geom name="e09_base_armor_side_l_led" type="mesh" mesh="armor_ring" material="s1_cyan" pos="0.00000 0.08170 -0.00200" quat="0.000000 0.000000 0.707107 0.707107" mass="0" />
+        <geom name="e09_base_armor_side_r_glass" type="mesh" mesh="armor_plate" material="s1_armor_glass" pos="0.00000 -0.08060 -0.00200" quat="0.707107 0.707107 0.000000 0.000000" mass="0" />
+        <geom name="e09_base_armor_side_r_led" type="mesh" mesh="armor_ring" material="s1_cyan" pos="0.00000 -0.08170 -0.00200" quat="0.707107 0.707107 0.000000 0.000000" mass="0" />
+        <body name="e09_gimbal_yaw_link" pos="0.000000000 0 0.035000000">
+          <joint name="e09_gimbal_yaw" type="hinge" axis="0 0 1" limited="true" range="-4.712389 4.712389" damping="0.5" />
+          <inertial pos="-0.026303848 0.000 0.060" mass="0.33" diaginertia="0.0010 0.0012 0.0005" quat="1 0 0 0" />
+          <geom name="e09_uarm" type="mesh" mesh="uarm" material="s1_gimbal_gray" pos="-0.027303848 0 0" mass="0" />
+          <geom name="e09_uarm_ring_l" type="mesh" mesh="gimbal_ring" material="s1_cyan" pos="-0.022303848 0.08920 0.09500" quat="0.000000 0.000000 0.707107 0.707107" mass="0" />
+          <geom name="e09_uarm_ring_r" type="mesh" mesh="gimbal_ring" material="s1_cyan" pos="-0.022303848 -0.08920 0.09500" quat="0.707107 0.707107 0.000000 0.000000" mass="0" />
+          <body name="e09_gimbal_pitch_link" pos="-0.028101734 0 0.084258286">
+            <joint name="e09_gimbal_pitch" type="hinge" axis="0 1 0" limited="true" range="-0.418879 0.715585" damping="0.4" />
+            <inertial pos="0.015 0.000 0.012" mass="0.25" diaginertia="0.0007 0.0016 0.0012" quat="1 0 0 0" />
+            <geom name="e09_turret_shell" type="mesh" mesh="turret_shell" material="s1_gimbal_gray" mass="0" />
+            <geom name="e09_turret_barrel" type="mesh" mesh="turret_barrel" material="s1_barrel" mass="0" />
+            <geom name="e09_turret_dark" type="mesh" mesh="turret_dark" material="s1_gimbal_dark" mass="0" />
+            <geom name="e09_camera_bezel" type="mesh" mesh="camera_bezel" material="s1_camera_bezel" mass="0" />
+            <geom name="e09_camera_lens" type="mesh" mesh="camera_lens" material="s1_lens" mass="0" />
+            <geom name="e09_muzzle" type="mesh" mesh="muzzle" material="s1_muzzle" mass="0" />
+            <geom name="e09_antenna" type="mesh" mesh="antenna" material="s1_antenna" mass="0" />
+            <camera name="e09_cam" pos="0.068 0 0.050" quat="0.541675 0.454519 -0.454519 -0.541675" fovy="80.7" />
+          </body>
+        </body>
+      </body>
+    </body>
+    <geom name="e09_pad" type="box" pos="12.8 2.6 0.005" size="0.8 0.8 0.01" rgba="0.18 0.30 0.44 1" contype="0" conaffinity="0" />
+    <body name="e10_carrier" pos="0.0 5.2 0">
+      <body name="e10_base_link" pos="0 0 0.073610">
+        <joint name="e10_base_x" type="slide" axis="1 0 0" limited="false" damping="2.0" />
+        <joint name="e10_base_y" type="slide" axis="0 1 0" limited="false" damping="2.0" />
+        <joint name="e10_base_yaw" type="hinge" axis="0 0 1" limited="false" damping="0.8" />
+        <inertial pos="0.000 0.000 -0.005" mass="2.72" diaginertia="0.0150 0.0290 0.0376" quat="1 0 0 0" />
+        <geom name="e10_base_shell" type="mesh" mesh="base_shell" material="s1_body_dark" mass="0" />
+        <geom name="e10_base_trim" type="mesh" mesh="base_trim" material="s1_body_gray" mass="0" />
+        <geom name="e10_wheels_rubber" type="mesh" mesh="wheels_rubber" material="s1_wheel_rubber" mass="0" />
+        <geom name="e10_wheels_metal" type="mesh" mesh="wheels_metal" material="s1_wheel_metal" mass="0" />
+        <geom name="e10_base_armor_front_glass" type="mesh" mesh="armor_plate" material="s1_armor_glass" pos="0.16007 0.00000 -0.00200" quat="0.500000 0.500000 0.500000 0.500000" mass="0" />
+        <geom name="e10_base_armor_front_led" type="mesh" mesh="armor_ring" material="s1_cyan" pos="0.16117 0.00000 -0.00200" quat="0.500000 0.500000 0.500000 0.500000" mass="0" />
+        <geom name="e10_base_armor_rear_glass" type="mesh" mesh="armor_plate" material="s1_armor_glass" pos="-0.16423 0.00000 -0.00200" quat="-0.500000 -0.500000 0.500000 0.500000" mass="0" />
+        <geom name="e10_base_armor_rear_led" type="mesh" mesh="armor_ring" material="s1_cyan" pos="-0.16533 0.00000 -0.00200" quat="-0.500000 -0.500000 0.500000 0.500000" mass="0" />
+        <geom name="e10_base_armor_side_l_glass" type="mesh" mesh="armor_plate" material="s1_armor_glass" pos="0.00000 0.08060 -0.00200" quat="0.000000 0.000000 0.707107 0.707107" mass="0" />
+        <geom name="e10_base_armor_side_l_led" type="mesh" mesh="armor_ring" material="s1_cyan" pos="0.00000 0.08170 -0.00200" quat="0.000000 0.000000 0.707107 0.707107" mass="0" />
+        <geom name="e10_base_armor_side_r_glass" type="mesh" mesh="armor_plate" material="s1_armor_glass" pos="0.00000 -0.08060 -0.00200" quat="0.707107 0.707107 0.000000 0.000000" mass="0" />
+        <geom name="e10_base_armor_side_r_led" type="mesh" mesh="armor_ring" material="s1_cyan" pos="0.00000 -0.08170 -0.00200" quat="0.707107 0.707107 0.000000 0.000000" mass="0" />
+        <body name="e10_gimbal_yaw_link" pos="0.000000000 0 0.035000000">
+          <joint name="e10_gimbal_yaw" type="hinge" axis="0 0 1" limited="true" range="-4.712389 4.712389" damping="0.5" />
+          <inertial pos="-0.026303848 0.000 0.060" mass="0.33" diaginertia="0.0010 0.0012 0.0005" quat="1 0 0 0" />
+          <geom name="e10_uarm" type="mesh" mesh="uarm" material="s1_gimbal_gray" pos="-0.027303848 0 0" mass="0" />
+          <geom name="e10_uarm_ring_l" type="mesh" mesh="gimbal_ring" material="s1_cyan" pos="-0.022303848 0.08920 0.09500" quat="0.000000 0.000000 0.707107 0.707107" mass="0" />
+          <geom name="e10_uarm_ring_r" type="mesh" mesh="gimbal_ring" material="s1_cyan" pos="-0.022303848 -0.08920 0.09500" quat="0.707107 0.707107 0.000000 0.000000" mass="0" />
+          <body name="e10_gimbal_pitch_link" pos="-0.028101734 0 0.084258286">
+            <joint name="e10_gimbal_pitch" type="hinge" axis="0 1 0" limited="true" range="-0.418879 0.715585" damping="0.4" />
+            <inertial pos="0.015 0.000 0.012" mass="0.25" diaginertia="0.0007 0.0016 0.0012" quat="1 0 0 0" />
+            <geom name="e10_turret_shell" type="mesh" mesh="turret_shell" material="s1_gimbal_gray" mass="0" />
+            <geom name="e10_turret_barrel" type="mesh" mesh="turret_barrel" material="s1_barrel" mass="0" />
+            <geom name="e10_turret_dark" type="mesh" mesh="turret_dark" material="s1_gimbal_dark" mass="0" />
+            <geom name="e10_camera_bezel" type="mesh" mesh="camera_bezel" material="s1_camera_bezel" mass="0" />
+            <geom name="e10_camera_lens" type="mesh" mesh="camera_lens" material="s1_lens" mass="0" />
+            <geom name="e10_muzzle" type="mesh" mesh="muzzle" material="s1_muzzle" mass="0" />
+            <geom name="e10_antenna" type="mesh" mesh="antenna" material="s1_antenna" mass="0" />
+            <camera name="e10_cam" pos="0.068 0 0.050" quat="0.541675 0.454519 -0.454519 -0.541675" fovy="80.7" />
+          </body>
+        </body>
+      </body>
+    </body>
+    <geom name="e10_pad" type="box" pos="0.0 5.2 0.005" size="0.8 0.8 0.01" rgba="0.18 0.30 0.44 1" contype="0" conaffinity="0" />
+    <body name="e11_carrier" pos="3.2 5.2 0">
+      <body name="e11_base_link" pos="0 0 0.073610">
+        <joint name="e11_base_x" type="slide" axis="1 0 0" limited="false" damping="2.0" />
+        <joint name="e11_base_y" type="slide" axis="0 1 0" limited="false" damping="2.0" />
+        <joint name="e11_base_yaw" type="hinge" axis="0 0 1" limited="false" damping="0.8" />
+        <inertial pos="0.000 0.000 -0.005" mass="2.72" diaginertia="0.0150 0.0290 0.0376" quat="1 0 0 0" />
+        <geom name="e11_base_shell" type="mesh" mesh="base_shell" material="s1_body_dark" mass="0" />
+        <geom name="e11_base_trim" type="mesh" mesh="base_trim" material="s1_body_gray" mass="0" />
+        <geom name="e11_wheels_rubber" type="mesh" mesh="wheels_rubber" material="s1_wheel_rubber" mass="0" />
+        <geom name="e11_wheels_metal" type="mesh" mesh="wheels_metal" material="s1_wheel_metal" mass="0" />
+        <geom name="e11_base_armor_front_glass" type="mesh" mesh="armor_plate" material="s1_armor_glass" pos="0.16007 0.00000 -0.00200" quat="0.500000 0.500000 0.500000 0.500000" mass="0" />
+        <geom name="e11_base_armor_front_led" type="mesh" mesh="armor_ring" material="s1_cyan" pos="0.16117 0.00000 -0.00200" quat="0.500000 0.500000 0.500000 0.500000" mass="0" />
+        <geom name="e11_base_armor_rear_glass" type="mesh" mesh="armor_plate" material="s1_armor_glass" pos="-0.16423 0.00000 -0.00200" quat="-0.500000 -0.500000 0.500000 0.500000" mass="0" />
+        <geom name="e11_base_armor_rear_led" type="mesh" mesh="armor_ring" material="s1_cyan" pos="-0.16533 0.00000 -0.00200" quat="-0.500000 -0.500000 0.500000 0.500000" mass="0" />
+        <geom name="e11_base_armor_side_l_glass" type="mesh" mesh="armor_plate" material="s1_armor_glass" pos="0.00000 0.08060 -0.00200" quat="0.000000 0.000000 0.707107 0.707107" mass="0" />
+        <geom name="e11_base_armor_side_l_led" type="mesh" mesh="armor_ring" material="s1_cyan" pos="0.00000 0.08170 -0.00200" quat="0.000000 0.000000 0.707107 0.707107" mass="0" />
+        <geom name="e11_base_armor_side_r_glass" type="mesh" mesh="armor_plate" material="s1_armor_glass" pos="0.00000 -0.08060 -0.00200" quat="0.707107 0.707107 0.000000 0.000000" mass="0" />
+        <geom name="e11_base_armor_side_r_led" type="mesh" mesh="armor_ring" material="s1_cyan" pos="0.00000 -0.08170 -0.00200" quat="0.707107 0.707107 0.000000 0.000000" mass="0" />
+        <body name="e11_gimbal_yaw_link" pos="0.000000000 0 0.035000000">
+          <joint name="e11_gimbal_yaw" type="hinge" axis="0 0 1" limited="true" range="-4.712389 4.712389" damping="0.5" />
+          <inertial pos="-0.026303848 0.000 0.060" mass="0.33" diaginertia="0.0010 0.0012 0.0005" quat="1 0 0 0" />
+          <geom name="e11_uarm" type="mesh" mesh="uarm" material="s1_gimbal_gray" pos="-0.027303848 0 0" mass="0" />
+          <geom name="e11_uarm_ring_l" type="mesh" mesh="gimbal_ring" material="s1_cyan" pos="-0.022303848 0.08920 0.09500" quat="0.000000 0.000000 0.707107 0.707107" mass="0" />
+          <geom name="e11_uarm_ring_r" type="mesh" mesh="gimbal_ring" material="s1_cyan" pos="-0.022303848 -0.08920 0.09500" quat="0.707107 0.707107 0.000000 0.000000" mass="0" />
+          <body name="e11_gimbal_pitch_link" pos="-0.028101734 0 0.084258286">
+            <joint name="e11_gimbal_pitch" type="hinge" axis="0 1 0" limited="true" range="-0.418879 0.715585" damping="0.4" />
+            <inertial pos="0.015 0.000 0.012" mass="0.25" diaginertia="0.0007 0.0016 0.0012" quat="1 0 0 0" />
+            <geom name="e11_turret_shell" type="mesh" mesh="turret_shell" material="s1_gimbal_gray" mass="0" />
+            <geom name="e11_turret_barrel" type="mesh" mesh="turret_barrel" material="s1_barrel" mass="0" />
+            <geom name="e11_turret_dark" type="mesh" mesh="turret_dark" material="s1_gimbal_dark" mass="0" />
+            <geom name="e11_camera_bezel" type="mesh" mesh="camera_bezel" material="s1_camera_bezel" mass="0" />
+            <geom name="e11_camera_lens" type="mesh" mesh="camera_lens" material="s1_lens" mass="0" />
+            <geom name="e11_muzzle" type="mesh" mesh="muzzle" material="s1_muzzle" mass="0" />
+            <geom name="e11_antenna" type="mesh" mesh="antenna" material="s1_antenna" mass="0" />
+            <camera name="e11_cam" pos="0.068 0 0.050" quat="0.541675 0.454519 -0.454519 -0.541675" fovy="80.7" />
+          </body>
+        </body>
+      </body>
+    </body>
+    <geom name="e11_pad" type="box" pos="3.2 5.2 0.005" size="0.8 0.8 0.01" rgba="0.18 0.30 0.44 1" contype="0" conaffinity="0" />
+    <body name="e12_carrier" pos="6.4 5.2 0">
+      <body name="e12_base_link" pos="0 0 0.073610">
+        <joint name="e12_base_x" type="slide" axis="1 0 0" limited="false" damping="2.0" />
+        <joint name="e12_base_y" type="slide" axis="0 1 0" limited="false" damping="2.0" />
+        <joint name="e12_base_yaw" type="hinge" axis="0 0 1" limited="false" damping="0.8" />
+        <inertial pos="0.000 0.000 -0.005" mass="2.72" diaginertia="0.0150 0.0290 0.0376" quat="1 0 0 0" />
+        <geom name="e12_base_shell" type="mesh" mesh="base_shell" material="s1_body_dark" mass="0" />
+        <geom name="e12_base_trim" type="mesh" mesh="base_trim" material="s1_body_gray" mass="0" />
+        <geom name="e12_wheels_rubber" type="mesh" mesh="wheels_rubber" material="s1_wheel_rubber" mass="0" />
+        <geom name="e12_wheels_metal" type="mesh" mesh="wheels_metal" material="s1_wheel_metal" mass="0" />
+        <geom name="e12_base_armor_front_glass" type="mesh" mesh="armor_plate" material="s1_armor_glass" pos="0.16007 0.00000 -0.00200" quat="0.500000 0.500000 0.500000 0.500000" mass="0" />
+        <geom name="e12_base_armor_front_led" type="mesh" mesh="armor_ring" material="s1_cyan" pos="0.16117 0.00000 -0.00200" quat="0.500000 0.500000 0.500000 0.500000" mass="0" />
+        <geom name="e12_base_armor_rear_glass" type="mesh" mesh="armor_plate" material="s1_armor_glass" pos="-0.16423 0.00000 -0.00200" quat="-0.500000 -0.500000 0.500000 0.500000" mass="0" />
+        <geom name="e12_base_armor_rear_led" type="mesh" mesh="armor_ring" material="s1_cyan" pos="-0.16533 0.00000 -0.00200" quat="-0.500000 -0.500000 0.500000 0.500000" mass="0" />
+        <geom name="e12_base_armor_side_l_glass" type="mesh" mesh="armor_plate" material="s1_armor_glass" pos="0.00000 0.08060 -0.00200" quat="0.000000 0.000000 0.707107 0.707107" mass="0" />
+        <geom name="e12_base_armor_side_l_led" type="mesh" mesh="armor_ring" material="s1_cyan" pos="0.00000 0.08170 -0.00200" quat="0.000000 0.000000 0.707107 0.707107" mass="0" />
+        <geom name="e12_base_armor_side_r_glass" type="mesh" mesh="armor_plate" material="s1_armor_glass" pos="0.00000 -0.08060 -0.00200" quat="0.707107 0.707107 0.000000 0.000000" mass="0" />
+        <geom name="e12_base_armor_side_r_led" type="mesh" mesh="armor_ring" material="s1_cyan" pos="0.00000 -0.08170 -0.00200" quat="0.707107 0.707107 0.000000 0.000000" mass="0" />
+        <body name="e12_gimbal_yaw_link" pos="0.000000000 0 0.035000000">
+          <joint name="e12_gimbal_yaw" type="hinge" axis="0 0 1" limited="true" range="-4.712389 4.712389" damping="0.5" />
+          <inertial pos="-0.026303848 0.000 0.060" mass="0.33" diaginertia="0.0010 0.0012 0.0005" quat="1 0 0 0" />
+          <geom name="e12_uarm" type="mesh" mesh="uarm" material="s1_gimbal_gray" pos="-0.027303848 0 0" mass="0" />
+          <geom name="e12_uarm_ring_l" type="mesh" mesh="gimbal_ring" material="s1_cyan" pos="-0.022303848 0.08920 0.09500" quat="0.000000 0.000000 0.707107 0.707107" mass="0" />
+          <geom name="e12_uarm_ring_r" type="mesh" mesh="gimbal_ring" material="s1_cyan" pos="-0.022303848 -0.08920 0.09500" quat="0.707107 0.707107 0.000000 0.000000" mass="0" />
+          <body name="e12_gimbal_pitch_link" pos="-0.028101734 0 0.084258286">
+            <joint name="e12_gimbal_pitch" type="hinge" axis="0 1 0" limited="true" range="-0.418879 0.715585" damping="0.4" />
+            <inertial pos="0.015 0.000 0.012" mass="0.25" diaginertia="0.0007 0.0016 0.0012" quat="1 0 0 0" />
+            <geom name="e12_turret_shell" type="mesh" mesh="turret_shell" material="s1_gimbal_gray" mass="0" />
+            <geom name="e12_turret_barrel" type="mesh" mesh="turret_barrel" material="s1_barrel" mass="0" />
+            <geom name="e12_turret_dark" type="mesh" mesh="turret_dark" material="s1_gimbal_dark" mass="0" />
+            <geom name="e12_camera_bezel" type="mesh" mesh="camera_bezel" material="s1_camera_bezel" mass="0" />
+            <geom name="e12_camera_lens" type="mesh" mesh="camera_lens" material="s1_lens" mass="0" />
+            <geom name="e12_muzzle" type="mesh" mesh="muzzle" material="s1_muzzle" mass="0" />
+            <geom name="e12_antenna" type="mesh" mesh="antenna" material="s1_antenna" mass="0" />
+            <camera name="e12_cam" pos="0.068 0 0.050" quat="0.541675 0.454519 -0.454519 -0.541675" fovy="80.7" />
+          </body>
+        </body>
+      </body>
+    </body>
+    <geom name="e12_pad" type="box" pos="6.4 5.2 0.005" size="0.8 0.8 0.01" rgba="0.18 0.30 0.44 1" contype="0" conaffinity="0" />
+    <body name="e13_carrier" pos="9.600000000000001 5.2 0">
+      <body name="e13_base_link" pos="0 0 0.073610">
+        <joint name="e13_base_x" type="slide" axis="1 0 0" limited="false" damping="2.0" />
+        <joint name="e13_base_y" type="slide" axis="0 1 0" limited="false" damping="2.0" />
+        <joint name="e13_base_yaw" type="hinge" axis="0 0 1" limited="false" damping="0.8" />
+        <inertial pos="0.000 0.000 -0.005" mass="2.72" diaginertia="0.0150 0.0290 0.0376" quat="1 0 0 0" />
+        <geom name="e13_base_shell" type="mesh" mesh="base_shell" material="s1_body_dark" mass="0" />
+        <geom name="e13_base_trim" type="mesh" mesh="base_trim" material="s1_body_gray" mass="0" />
+        <geom name="e13_wheels_rubber" type="mesh" mesh="wheels_rubber" material="s1_wheel_rubber" mass="0" />
+        <geom name="e13_wheels_metal" type="mesh" mesh="wheels_metal" material="s1_wheel_metal" mass="0" />
+        <geom name="e13_base_armor_front_glass" type="mesh" mesh="armor_plate" material="s1_armor_glass" pos="0.16007 0.00000 -0.00200" quat="0.500000 0.500000 0.500000 0.500000" mass="0" />
+        <geom name="e13_base_armor_front_led" type="mesh" mesh="armor_ring" material="s1_cyan" pos="0.16117 0.00000 -0.00200" quat="0.500000 0.500000 0.500000 0.500000" mass="0" />
+        <geom name="e13_base_armor_rear_glass" type="mesh" mesh="armor_plate" material="s1_armor_glass" pos="-0.16423 0.00000 -0.00200" quat="-0.500000 -0.500000 0.500000 0.500000" mass="0" />
+        <geom name="e13_base_armor_rear_led" type="mesh" mesh="armor_ring" material="s1_cyan" pos="-0.16533 0.00000 -0.00200" quat="-0.500000 -0.500000 0.500000 0.500000" mass="0" />
+        <geom name="e13_base_armor_side_l_glass" type="mesh" mesh="armor_plate" material="s1_armor_glass" pos="0.00000 0.08060 -0.00200" quat="0.000000 0.000000 0.707107 0.707107" mass="0" />
+        <geom name="e13_base_armor_side_l_led" type="mesh" mesh="armor_ring" material="s1_cyan" pos="0.00000 0.08170 -0.00200" quat="0.000000 0.000000 0.707107 0.707107" mass="0" />
+        <geom name="e13_base_armor_side_r_glass" type="mesh" mesh="armor_plate" material="s1_armor_glass" pos="0.00000 -0.08060 -0.00200" quat="0.707107 0.707107 0.000000 0.000000" mass="0" />
+        <geom name="e13_base_armor_side_r_led" type="mesh" mesh="armor_ring" material="s1_cyan" pos="0.00000 -0.08170 -0.00200" quat="0.707107 0.707107 0.000000 0.000000" mass="0" />
+        <body name="e13_gimbal_yaw_link" pos="0.000000000 0 0.035000000">
+          <joint name="e13_gimbal_yaw" type="hinge" axis="0 0 1" limited="true" range="-4.712389 4.712389" damping="0.5" />
+          <inertial pos="-0.026303848 0.000 0.060" mass="0.33" diaginertia="0.0010 0.0012 0.0005" quat="1 0 0 0" />
+          <geom name="e13_uarm" type="mesh" mesh="uarm" material="s1_gimbal_gray" pos="-0.027303848 0 0" mass="0" />
+          <geom name="e13_uarm_ring_l" type="mesh" mesh="gimbal_ring" material="s1_cyan" pos="-0.022303848 0.08920 0.09500" quat="0.000000 0.000000 0.707107 0.707107" mass="0" />
+          <geom name="e13_uarm_ring_r" type="mesh" mesh="gimbal_ring" material="s1_cyan" pos="-0.022303848 -0.08920 0.09500" quat="0.707107 0.707107 0.000000 0.000000" mass="0" />
+          <body name="e13_gimbal_pitch_link" pos="-0.028101734 0 0.084258286">
+            <joint name="e13_gimbal_pitch" type="hinge" axis="0 1 0" limited="true" range="-0.418879 0.715585" damping="0.4" />
+            <inertial pos="0.015 0.000 0.012" mass="0.25" diaginertia="0.0007 0.0016 0.0012" quat="1 0 0 0" />
+            <geom name="e13_turret_shell" type="mesh" mesh="turret_shell" material="s1_gimbal_gray" mass="0" />
+            <geom name="e13_turret_barrel" type="mesh" mesh="turret_barrel" material="s1_barrel" mass="0" />
+            <geom name="e13_turret_dark" type="mesh" mesh="turret_dark" material="s1_gimbal_dark" mass="0" />
+            <geom name="e13_camera_bezel" type="mesh" mesh="camera_bezel" material="s1_camera_bezel" mass="0" />
+            <geom name="e13_camera_lens" type="mesh" mesh="camera_lens" material="s1_lens" mass="0" />
+            <geom name="e13_muzzle" type="mesh" mesh="muzzle" material="s1_muzzle" mass="0" />
+            <geom name="e13_antenna" type="mesh" mesh="antenna" material="s1_antenna" mass="0" />
+            <camera name="e13_cam" pos="0.068 0 0.050" quat="0.541675 0.454519 -0.454519 -0.541675" fovy="80.7" />
+          </body>
+        </body>
+      </body>
+    </body>
+    <geom name="e13_pad" type="box" pos="9.600000000000001 5.2 0.005" size="0.8 0.8 0.01" rgba="0.18 0.30 0.44 1" contype="0" conaffinity="0" />
+    <body name="e14_carrier" pos="12.8 5.2 0">
+      <body name="e14_base_link" pos="0 0 0.073610">
+        <joint name="e14_base_x" type="slide" axis="1 0 0" limited="false" damping="2.0" />
+        <joint name="e14_base_y" type="slide" axis="0 1 0" limited="false" damping="2.0" />
+        <joint name="e14_base_yaw" type="hinge" axis="0 0 1" limited="false" damping="0.8" />
+        <inertial pos="0.000 0.000 -0.005" mass="2.72" diaginertia="0.0150 0.0290 0.0376" quat="1 0 0 0" />
+        <geom name="e14_base_shell" type="mesh" mesh="base_shell" material="s1_body_dark" mass="0" />
+        <geom name="e14_base_trim" type="mesh" mesh="base_trim" material="s1_body_gray" mass="0" />
+        <geom name="e14_wheels_rubber" type="mesh" mesh="wheels_rubber" material="s1_wheel_rubber" mass="0" />
+        <geom name="e14_wheels_metal" type="mesh" mesh="wheels_metal" material="s1_wheel_metal" mass="0" />
+        <geom name="e14_base_armor_front_glass" type="mesh" mesh="armor_plate" material="s1_armor_glass" pos="0.16007 0.00000 -0.00200" quat="0.500000 0.500000 0.500000 0.500000" mass="0" />
+        <geom name="e14_base_armor_front_led" type="mesh" mesh="armor_ring" material="s1_cyan" pos="0.16117 0.00000 -0.00200" quat="0.500000 0.500000 0.500000 0.500000" mass="0" />
+        <geom name="e14_base_armor_rear_glass" type="mesh" mesh="armor_plate" material="s1_armor_glass" pos="-0.16423 0.00000 -0.00200" quat="-0.500000 -0.500000 0.500000 0.500000" mass="0" />
+        <geom name="e14_base_armor_rear_led" type="mesh" mesh="armor_ring" material="s1_cyan" pos="-0.16533 0.00000 -0.00200" quat="-0.500000 -0.500000 0.500000 0.500000" mass="0" />
+        <geom name="e14_base_armor_side_l_glass" type="mesh" mesh="armor_plate" material="s1_armor_glass" pos="0.00000 0.08060 -0.00200" quat="0.000000 0.000000 0.707107 0.707107" mass="0" />
+        <geom name="e14_base_armor_side_l_led" type="mesh" mesh="armor_ring" material="s1_cyan" pos="0.00000 0.08170 -0.00200" quat="0.000000 0.000000 0.707107 0.707107" mass="0" />
+        <geom name="e14_base_armor_side_r_glass" type="mesh" mesh="armor_plate" material="s1_armor_glass" pos="0.00000 -0.08060 -0.00200" quat="0.707107 0.707107 0.000000 0.000000" mass="0" />
+        <geom name="e14_base_armor_side_r_led" type="mesh" mesh="armor_ring" material="s1_cyan" pos="0.00000 -0.08170 -0.00200" quat="0.707107 0.707107 0.000000 0.000000" mass="0" />
+        <body name="e14_gimbal_yaw_link" pos="0.000000000 0 0.035000000">
+          <joint name="e14_gimbal_yaw" type="hinge" axis="0 0 1" limited="true" range="-4.712389 4.712389" damping="0.5" />
+          <inertial pos="-0.026303848 0.000 0.060" mass="0.33" diaginertia="0.0010 0.0012 0.0005" quat="1 0 0 0" />
+          <geom name="e14_uarm" type="mesh" mesh="uarm" material="s1_gimbal_gray" pos="-0.027303848 0 0" mass="0" />
+          <geom name="e14_uarm_ring_l" type="mesh" mesh="gimbal_ring" material="s1_cyan" pos="-0.022303848 0.08920 0.09500" quat="0.000000 0.000000 0.707107 0.707107" mass="0" />
+          <geom name="e14_uarm_ring_r" type="mesh" mesh="gimbal_ring" material="s1_cyan" pos="-0.022303848 -0.08920 0.09500" quat="0.707107 0.707107 0.000000 0.000000" mass="0" />
+          <body name="e14_gimbal_pitch_link" pos="-0.028101734 0 0.084258286">
+            <joint name="e14_gimbal_pitch" type="hinge" axis="0 1 0" limited="true" range="-0.418879 0.715585" damping="0.4" />
+            <inertial pos="0.015 0.000 0.012" mass="0.25" diaginertia="0.0007 0.0016 0.0012" quat="1 0 0 0" />
+            <geom name="e14_turret_shell" type="mesh" mesh="turret_shell" material="s1_gimbal_gray" mass="0" />
+            <geom name="e14_turret_barrel" type="mesh" mesh="turret_barrel" material="s1_barrel" mass="0" />
+            <geom name="e14_turret_dark" type="mesh" mesh="turret_dark" material="s1_gimbal_dark" mass="0" />
+            <geom name="e14_camera_bezel" type="mesh" mesh="camera_bezel" material="s1_camera_bezel" mass="0" />
+            <geom name="e14_camera_lens" type="mesh" mesh="camera_lens" material="s1_lens" mass="0" />
+            <geom name="e14_muzzle" type="mesh" mesh="muzzle" material="s1_muzzle" mass="0" />
+            <geom name="e14_antenna" type="mesh" mesh="antenna" material="s1_antenna" mass="0" />
+            <camera name="e14_cam" pos="0.068 0 0.050" quat="0.541675 0.454519 -0.454519 -0.541675" fovy="80.7" />
+          </body>
+        </body>
+      </body>
+    </body>
+    <geom name="e14_pad" type="box" pos="12.8 5.2 0.005" size="0.8 0.8 0.01" rgba="0.18 0.30 0.44 1" contype="0" conaffinity="0" />
+    <body name="e15_carrier" pos="0.0 7.800000000000001 0">
+      <body name="e15_base_link" pos="0 0 0.073610">
+        <joint name="e15_base_x" type="slide" axis="1 0 0" limited="false" damping="2.0" />
+        <joint name="e15_base_y" type="slide" axis="0 1 0" limited="false" damping="2.0" />
+        <joint name="e15_base_yaw" type="hinge" axis="0 0 1" limited="false" damping="0.8" />
+        <inertial pos="0.000 0.000 -0.005" mass="2.72" diaginertia="0.0150 0.0290 0.0376" quat="1 0 0 0" />
+        <geom name="e15_base_shell" type="mesh" mesh="base_shell" material="s1_body_dark" mass="0" />
+        <geom name="e15_base_trim" type="mesh" mesh="base_trim" material="s1_body_gray" mass="0" />
+        <geom name="e15_wheels_rubber" type="mesh" mesh="wheels_rubber" material="s1_wheel_rubber" mass="0" />
+        <geom name="e15_wheels_metal" type="mesh" mesh="wheels_metal" material="s1_wheel_metal" mass="0" />
+        <geom name="e15_base_armor_front_glass" type="mesh" mesh="armor_plate" material="s1_armor_glass" pos="0.16007 0.00000 -0.00200" quat="0.500000 0.500000 0.500000 0.500000" mass="0" />
+        <geom name="e15_base_armor_front_led" type="mesh" mesh="armor_ring" material="s1_cyan" pos="0.16117 0.00000 -0.00200" quat="0.500000 0.500000 0.500000 0.500000" mass="0" />
+        <geom name="e15_base_armor_rear_glass" type="mesh" mesh="armor_plate" material="s1_armor_glass" pos="-0.16423 0.00000 -0.00200" quat="-0.500000 -0.500000 0.500000 0.500000" mass="0" />
+        <geom name="e15_base_armor_rear_led" type="mesh" mesh="armor_ring" material="s1_cyan" pos="-0.16533 0.00000 -0.00200" quat="-0.500000 -0.500000 0.500000 0.500000" mass="0" />
+        <geom name="e15_base_armor_side_l_glass" type="mesh" mesh="armor_plate" material="s1_armor_glass" pos="0.00000 0.08060 -0.00200" quat="0.000000 0.000000 0.707107 0.707107" mass="0" />
+        <geom name="e15_base_armor_side_l_led" type="mesh" mesh="armor_ring" material="s1_cyan" pos="0.00000 0.08170 -0.00200" quat="0.000000 0.000000 0.707107 0.707107" mass="0" />
+        <geom name="e15_base_armor_side_r_glass" type="mesh" mesh="armor_plate" material="s1_armor_glass" pos="0.00000 -0.08060 -0.00200" quat="0.707107 0.707107 0.000000 0.000000" mass="0" />
+        <geom name="e15_base_armor_side_r_led" type="mesh" mesh="armor_ring" material="s1_cyan" pos="0.00000 -0.08170 -0.00200" quat="0.707107 0.707107 0.000000 0.000000" mass="0" />
+        <body name="e15_gimbal_yaw_link" pos="0.000000000 0 0.035000000">
+          <joint name="e15_gimbal_yaw" type="hinge" axis="0 0 1" limited="true" range="-4.712389 4.712389" damping="0.5" />
+          <inertial pos="-0.026303848 0.000 0.060" mass="0.33" diaginertia="0.0010 0.0012 0.0005" quat="1 0 0 0" />
+          <geom name="e15_uarm" type="mesh" mesh="uarm" material="s1_gimbal_gray" pos="-0.027303848 0 0" mass="0" />
+          <geom name="e15_uarm_ring_l" type="mesh" mesh="gimbal_ring" material="s1_cyan" pos="-0.022303848 0.08920 0.09500" quat="0.000000 0.000000 0.707107 0.707107" mass="0" />
+          <geom name="e15_uarm_ring_r" type="mesh" mesh="gimbal_ring" material="s1_cyan" pos="-0.022303848 -0.08920 0.09500" quat="0.707107 0.707107 0.000000 0.000000" mass="0" />
+          <body name="e15_gimbal_pitch_link" pos="-0.028101734 0 0.084258286">
+            <joint name="e15_gimbal_pitch" type="hinge" axis="0 1 0" limited="true" range="-0.418879 0.715585" damping="0.4" />
+            <inertial pos="0.015 0.000 0.012" mass="0.25" diaginertia="0.0007 0.0016 0.0012" quat="1 0 0 0" />
+            <geom name="e15_turret_shell" type="mesh" mesh="turret_shell" material="s1_gimbal_gray" mass="0" />
+            <geom name="e15_turret_barrel" type="mesh" mesh="turret_barrel" material="s1_barrel" mass="0" />
+            <geom name="e15_turret_dark" type="mesh" mesh="turret_dark" material="s1_gimbal_dark" mass="0" />
+            <geom name="e15_camera_bezel" type="mesh" mesh="camera_bezel" material="s1_camera_bezel" mass="0" />
+            <geom name="e15_camera_lens" type="mesh" mesh="camera_lens" material="s1_lens" mass="0" />
+            <geom name="e15_muzzle" type="mesh" mesh="muzzle" material="s1_muzzle" mass="0" />
+            <geom name="e15_antenna" type="mesh" mesh="antenna" material="s1_antenna" mass="0" />
+            <camera name="e15_cam" pos="0.068 0 0.050" quat="0.541675 0.454519 -0.454519 -0.541675" fovy="80.7" />
+          </body>
+        </body>
+      </body>
+    </body>
+    <geom name="e15_pad" type="box" pos="0.0 7.800000000000001 0.005" size="0.8 0.8 0.01" rgba="0.18 0.30 0.44 1" contype="0" conaffinity="0" />
+    <body name="e16_carrier" pos="3.2 7.800000000000001 0">
+      <body name="e16_base_link" pos="0 0 0.073610">
+        <joint name="e16_base_x" type="slide" axis="1 0 0" limited="false" damping="2.0" />
+        <joint name="e16_base_y" type="slide" axis="0 1 0" limited="false" damping="2.0" />
+        <joint name="e16_base_yaw" type="hinge" axis="0 0 1" limited="false" damping="0.8" />
+        <inertial pos="0.000 0.000 -0.005" mass="2.72" diaginertia="0.0150 0.0290 0.0376" quat="1 0 0 0" />
+        <geom name="e16_base_shell" type="mesh" mesh="base_shell" material="s1_body_dark" mass="0" />
+        <geom name="e16_base_trim" type="mesh" mesh="base_trim" material="s1_body_gray" mass="0" />
+        <geom name="e16_wheels_rubber" type="mesh" mesh="wheels_rubber" material="s1_wheel_rubber" mass="0" />
+        <geom name="e16_wheels_metal" type="mesh" mesh="wheels_metal" material="s1_wheel_metal" mass="0" />
+        <geom name="e16_base_armor_front_glass" type="mesh" mesh="armor_plate" material="s1_armor_glass" pos="0.16007 0.00000 -0.00200" quat="0.500000 0.500000 0.500000 0.500000" mass="0" />
+        <geom name="e16_base_armor_front_led" type="mesh" mesh="armor_ring" material="s1_cyan" pos="0.16117 0.00000 -0.00200" quat="0.500000 0.500000 0.500000 0.500000" mass="0" />
+        <geom name="e16_base_armor_rear_glass" type="mesh" mesh="armor_plate" material="s1_armor_glass" pos="-0.16423 0.00000 -0.00200" quat="-0.500000 -0.500000 0.500000 0.500000" mass="0" />
+        <geom name="e16_base_armor_rear_led" type="mesh" mesh="armor_ring" material="s1_cyan" pos="-0.16533 0.00000 -0.00200" quat="-0.500000 -0.500000 0.500000 0.500000" mass="0" />
+        <geom name="e16_base_armor_side_l_glass" type="mesh" mesh="armor_plate" material="s1_armor_glass" pos="0.00000 0.08060 -0.00200" quat="0.000000 0.000000 0.707107 0.707107" mass="0" />
+        <geom name="e16_base_armor_side_l_led" type="mesh" mesh="armor_ring" material="s1_cyan" pos="0.00000 0.08170 -0.00200" quat="0.000000 0.000000 0.707107 0.707107" mass="0" />
+        <geom name="e16_base_armor_side_r_glass" type="mesh" mesh="armor_plate" material="s1_armor_glass" pos="0.00000 -0.08060 -0.00200" quat="0.707107 0.707107 0.000000 0.000000" mass="0" />
+        <geom name="e16_base_armor_side_r_led" type="mesh" mesh="armor_ring" material="s1_cyan" pos="0.00000 -0.08170 -0.00200" quat="0.707107 0.707107 0.000000 0.000000" mass="0" />
+        <body name="e16_gimbal_yaw_link" pos="0.000000000 0 0.035000000">
+          <joint name="e16_gimbal_yaw" type="hinge" axis="0 0 1" limited="true" range="-4.712389 4.712389" damping="0.5" />
+          <inertial pos="-0.026303848 0.000 0.060" mass="0.33" diaginertia="0.0010 0.0012 0.0005" quat="1 0 0 0" />
+          <geom name="e16_uarm" type="mesh" mesh="uarm" material="s1_gimbal_gray" pos="-0.027303848 0 0" mass="0" />
+          <geom name="e16_uarm_ring_l" type="mesh" mesh="gimbal_ring" material="s1_cyan" pos="-0.022303848 0.08920 0.09500" quat="0.000000 0.000000 0.707107 0.707107" mass="0" />
+          <geom name="e16_uarm_ring_r" type="mesh" mesh="gimbal_ring" material="s1_cyan" pos="-0.022303848 -0.08920 0.09500" quat="0.707107 0.707107 0.000000 0.000000" mass="0" />
+          <body name="e16_gimbal_pitch_link" pos="-0.028101734 0 0.084258286">
+            <joint name="e16_gimbal_pitch" type="hinge" axis="0 1 0" limited="true" range="-0.418879 0.715585" damping="0.4" />
+            <inertial pos="0.015 0.000 0.012" mass="0.25" diaginertia="0.0007 0.0016 0.0012" quat="1 0 0 0" />
+            <geom name="e16_turret_shell" type="mesh" mesh="turret_shell" material="s1_gimbal_gray" mass="0" />
+            <geom name="e16_turret_barrel" type="mesh" mesh="turret_barrel" material="s1_barrel" mass="0" />
+            <geom name="e16_turret_dark" type="mesh" mesh="turret_dark" material="s1_gimbal_dark" mass="0" />
+            <geom name="e16_camera_bezel" type="mesh" mesh="camera_bezel" material="s1_camera_bezel" mass="0" />
+            <geom name="e16_camera_lens" type="mesh" mesh="camera_lens" material="s1_lens" mass="0" />
+            <geom name="e16_muzzle" type="mesh" mesh="muzzle" material="s1_muzzle" mass="0" />
+            <geom name="e16_antenna" type="mesh" mesh="antenna" material="s1_antenna" mass="0" />
+            <camera name="e16_cam" pos="0.068 0 0.050" quat="0.541675 0.454519 -0.454519 -0.541675" fovy="80.7" />
+          </body>
+        </body>
+      </body>
+    </body>
+    <geom name="e16_pad" type="box" pos="3.2 7.800000000000001 0.005" size="0.8 0.8 0.01" rgba="0.18 0.30 0.44 1" contype="0" conaffinity="0" />
+    <body name="e17_carrier" pos="6.4 7.800000000000001 0">
+      <body name="e17_base_link" pos="0 0 0.073610">
+        <joint name="e17_base_x" type="slide" axis="1 0 0" limited="false" damping="2.0" />
+        <joint name="e17_base_y" type="slide" axis="0 1 0" limited="false" damping="2.0" />
+        <joint name="e17_base_yaw" type="hinge" axis="0 0 1" limited="false" damping="0.8" />
+        <inertial pos="0.000 0.000 -0.005" mass="2.72" diaginertia="0.0150 0.0290 0.0376" quat="1 0 0 0" />
+        <geom name="e17_base_shell" type="mesh" mesh="base_shell" material="s1_body_dark" mass="0" />
+        <geom name="e17_base_trim" type="mesh" mesh="base_trim" material="s1_body_gray" mass="0" />
+        <geom name="e17_wheels_rubber" type="mesh" mesh="wheels_rubber" material="s1_wheel_rubber" mass="0" />
+        <geom name="e17_wheels_metal" type="mesh" mesh="wheels_metal" material="s1_wheel_metal" mass="0" />
+        <geom name="e17_base_armor_front_glass" type="mesh" mesh="armor_plate" material="s1_armor_glass" pos="0.16007 0.00000 -0.00200" quat="0.500000 0.500000 0.500000 0.500000" mass="0" />
+        <geom name="e17_base_armor_front_led" type="mesh" mesh="armor_ring" material="s1_cyan" pos="0.16117 0.00000 -0.00200" quat="0.500000 0.500000 0.500000 0.500000" mass="0" />
+        <geom name="e17_base_armor_rear_glass" type="mesh" mesh="armor_plate" material="s1_armor_glass" pos="-0.16423 0.00000 -0.00200" quat="-0.500000 -0.500000 0.500000 0.500000" mass="0" />
+        <geom name="e17_base_armor_rear_led" type="mesh" mesh="armor_ring" material="s1_cyan" pos="-0.16533 0.00000 -0.00200" quat="-0.500000 -0.500000 0.500000 0.500000" mass="0" />
+        <geom name="e17_base_armor_side_l_glass" type="mesh" mesh="armor_plate" material="s1_armor_glass" pos="0.00000 0.08060 -0.00200" quat="0.000000 0.000000 0.707107 0.707107" mass="0" />
+        <geom name="e17_base_armor_side_l_led" type="mesh" mesh="armor_ring" material="s1_cyan" pos="0.00000 0.08170 -0.00200" quat="0.000000 0.000000 0.707107 0.707107" mass="0" />
+        <geom name="e17_base_armor_side_r_glass" type="mesh" mesh="armor_plate" material="s1_armor_glass" pos="0.00000 -0.08060 -0.00200" quat="0.707107 0.707107 0.000000 0.000000" mass="0" />
+        <geom name="e17_base_armor_side_r_led" type="mesh" mesh="armor_ring" material="s1_cyan" pos="0.00000 -0.08170 -0.00200" quat="0.707107 0.707107 0.000000 0.000000" mass="0" />
+        <body name="e17_gimbal_yaw_link" pos="0.000000000 0 0.035000000">
+          <joint name="e17_gimbal_yaw" type="hinge" axis="0 0 1" limited="true" range="-4.712389 4.712389" damping="0.5" />
+          <inertial pos="-0.026303848 0.000 0.060" mass="0.33" diaginertia="0.0010 0.0012 0.0005" quat="1 0 0 0" />
+          <geom name="e17_uarm" type="mesh" mesh="uarm" material="s1_gimbal_gray" pos="-0.027303848 0 0" mass="0" />
+          <geom name="e17_uarm_ring_l" type="mesh" mesh="gimbal_ring" material="s1_cyan" pos="-0.022303848 0.08920 0.09500" quat="0.000000 0.000000 0.707107 0.707107" mass="0" />
+          <geom name="e17_uarm_ring_r" type="mesh" mesh="gimbal_ring" material="s1_cyan" pos="-0.022303848 -0.08920 0.09500" quat="0.707107 0.707107 0.000000 0.000000" mass="0" />
+          <body name="e17_gimbal_pitch_link" pos="-0.028101734 0 0.084258286">
+            <joint name="e17_gimbal_pitch" type="hinge" axis="0 1 0" limited="true" range="-0.418879 0.715585" damping="0.4" />
+            <inertial pos="0.015 0.000 0.012" mass="0.25" diaginertia="0.0007 0.0016 0.0012" quat="1 0 0 0" />
+            <geom name="e17_turret_shell" type="mesh" mesh="turret_shell" material="s1_gimbal_gray" mass="0" />
+            <geom name="e17_turret_barrel" type="mesh" mesh="turret_barrel" material="s1_barrel" mass="0" />
+            <geom name="e17_turret_dark" type="mesh" mesh="turret_dark" material="s1_gimbal_dark" mass="0" />
+            <geom name="e17_camera_bezel" type="mesh" mesh="camera_bezel" material="s1_camera_bezel" mass="0" />
+            <geom name="e17_camera_lens" type="mesh" mesh="camera_lens" material="s1_lens" mass="0" />
+            <geom name="e17_muzzle" type="mesh" mesh="muzzle" material="s1_muzzle" mass="0" />
+            <geom name="e17_antenna" type="mesh" mesh="antenna" material="s1_antenna" mass="0" />
+            <camera name="e17_cam" pos="0.068 0 0.050" quat="0.541675 0.454519 -0.454519 -0.541675" fovy="80.7" />
+          </body>
+        </body>
+      </body>
+    </body>
+    <geom name="e17_pad" type="box" pos="6.4 7.800000000000001 0.005" size="0.8 0.8 0.01" rgba="0.18 0.30 0.44 1" contype="0" conaffinity="0" />
+    <body name="e18_carrier" pos="9.600000000000001 7.800000000000001 0">
+      <body name="e18_base_link" pos="0 0 0.073610">
+        <joint name="e18_base_x" type="slide" axis="1 0 0" limited="false" damping="2.0" />
+        <joint name="e18_base_y" type="slide" axis="0 1 0" limited="false" damping="2.0" />
+        <joint name="e18_base_yaw" type="hinge" axis="0 0 1" limited="false" damping="0.8" />
+        <inertial pos="0.000 0.000 -0.005" mass="2.72" diaginertia="0.0150 0.0290 0.0376" quat="1 0 0 0" />
+        <geom name="e18_base_shell" type="mesh" mesh="base_shell" material="s1_body_dark" mass="0" />
+        <geom name="e18_base_trim" type="mesh" mesh="base_trim" material="s1_body_gray" mass="0" />
+        <geom name="e18_wheels_rubber" type="mesh" mesh="wheels_rubber" material="s1_wheel_rubber" mass="0" />
+        <geom name="e18_wheels_metal" type="mesh" mesh="wheels_metal" material="s1_wheel_metal" mass="0" />
+        <geom name="e18_base_armor_front_glass" type="mesh" mesh="armor_plate" material="s1_armor_glass" pos="0.16007 0.00000 -0.00200" quat="0.500000 0.500000 0.500000 0.500000" mass="0" />
+        <geom name="e18_base_armor_front_led" type="mesh" mesh="armor_ring" material="s1_cyan" pos="0.16117 0.00000 -0.00200" quat="0.500000 0.500000 0.500000 0.500000" mass="0" />
+        <geom name="e18_base_armor_rear_glass" type="mesh" mesh="armor_plate" material="s1_armor_glass" pos="-0.16423 0.00000 -0.00200" quat="-0.500000 -0.500000 0.500000 0.500000" mass="0" />
+        <geom name="e18_base_armor_rear_led" type="mesh" mesh="armor_ring" material="s1_cyan" pos="-0.16533 0.00000 -0.00200" quat="-0.500000 -0.500000 0.500000 0.500000" mass="0" />
+        <geom name="e18_base_armor_side_l_glass" type="mesh" mesh="armor_plate" material="s1_armor_glass" pos="0.00000 0.08060 -0.00200" quat="0.000000 0.000000 0.707107 0.707107" mass="0" />
+        <geom name="e18_base_armor_side_l_led" type="mesh" mesh="armor_ring" material="s1_cyan" pos="0.00000 0.08170 -0.00200" quat="0.000000 0.000000 0.707107 0.707107" mass="0" />
+        <geom name="e18_base_armor_side_r_glass" type="mesh" mesh="armor_plate" material="s1_armor_glass" pos="0.00000 -0.08060 -0.00200" quat="0.707107 0.707107 0.000000 0.000000" mass="0" />
+        <geom name="e18_base_armor_side_r_led" type="mesh" mesh="armor_ring" material="s1_cyan" pos="0.00000 -0.08170 -0.00200" quat="0.707107 0.707107 0.000000 0.000000" mass="0" />
+        <body name="e18_gimbal_yaw_link" pos="0.000000000 0 0.035000000">
+          <joint name="e18_gimbal_yaw" type="hinge" axis="0 0 1" limited="true" range="-4.712389 4.712389" damping="0.5" />
+          <inertial pos="-0.026303848 0.000 0.060" mass="0.33" diaginertia="0.0010 0.0012 0.0005" quat="1 0 0 0" />
+          <geom name="e18_uarm" type="mesh" mesh="uarm" material="s1_gimbal_gray" pos="-0.027303848 0 0" mass="0" />
+          <geom name="e18_uarm_ring_l" type="mesh" mesh="gimbal_ring" material="s1_cyan" pos="-0.022303848 0.08920 0.09500" quat="0.000000 0.000000 0.707107 0.707107" mass="0" />
+          <geom name="e18_uarm_ring_r" type="mesh" mesh="gimbal_ring" material="s1_cyan" pos="-0.022303848 -0.08920 0.09500" quat="0.707107 0.707107 0.000000 0.000000" mass="0" />
+          <body name="e18_gimbal_pitch_link" pos="-0.028101734 0 0.084258286">
+            <joint name="e18_gimbal_pitch" type="hinge" axis="0 1 0" limited="true" range="-0.418879 0.715585" damping="0.4" />
+            <inertial pos="0.015 0.000 0.012" mass="0.25" diaginertia="0.0007 0.0016 0.0012" quat="1 0 0 0" />
+            <geom name="e18_turret_shell" type="mesh" mesh="turret_shell" material="s1_gimbal_gray" mass="0" />
+            <geom name="e18_turret_barrel" type="mesh" mesh="turret_barrel" material="s1_barrel" mass="0" />
+            <geom name="e18_turret_dark" type="mesh" mesh="turret_dark" material="s1_gimbal_dark" mass="0" />
+            <geom name="e18_camera_bezel" type="mesh" mesh="camera_bezel" material="s1_camera_bezel" mass="0" />
+            <geom name="e18_camera_lens" type="mesh" mesh="camera_lens" material="s1_lens" mass="0" />
+            <geom name="e18_muzzle" type="mesh" mesh="muzzle" material="s1_muzzle" mass="0" />
+            <geom name="e18_antenna" type="mesh" mesh="antenna" material="s1_antenna" mass="0" />
+            <camera name="e18_cam" pos="0.068 0 0.050" quat="0.541675 0.454519 -0.454519 -0.541675" fovy="80.7" />
+          </body>
+        </body>
+      </body>
+    </body>
+    <geom name="e18_pad" type="box" pos="9.600000000000001 7.800000000000001 0.005" size="0.8 0.8 0.01" rgba="0.18 0.30 0.44 1" contype="0" conaffinity="0" />
+    <body name="e19_carrier" pos="12.8 7.800000000000001 0">
+      <body name="e19_base_link" pos="0 0 0.073610">
+        <joint name="e19_base_x" type="slide" axis="1 0 0" limited="false" damping="2.0" />
+        <joint name="e19_base_y" type="slide" axis="0 1 0" limited="false" damping="2.0" />
+        <joint name="e19_base_yaw" type="hinge" axis="0 0 1" limited="false" damping="0.8" />
+        <inertial pos="0.000 0.000 -0.005" mass="2.72" diaginertia="0.0150 0.0290 0.0376" quat="1 0 0 0" />
+        <geom name="e19_base_shell" type="mesh" mesh="base_shell" material="s1_body_dark" mass="0" />
+        <geom name="e19_base_trim" type="mesh" mesh="base_trim" material="s1_body_gray" mass="0" />
+        <geom name="e19_wheels_rubber" type="mesh" mesh="wheels_rubber" material="s1_wheel_rubber" mass="0" />
+        <geom name="e19_wheels_metal" type="mesh" mesh="wheels_metal" material="s1_wheel_metal" mass="0" />
+        <geom name="e19_base_armor_front_glass" type="mesh" mesh="armor_plate" material="s1_armor_glass" pos="0.16007 0.00000 -0.00200" quat="0.500000 0.500000 0.500000 0.500000" mass="0" />
+        <geom name="e19_base_armor_front_led" type="mesh" mesh="armor_ring" material="s1_cyan" pos="0.16117 0.00000 -0.00200" quat="0.500000 0.500000 0.500000 0.500000" mass="0" />
+        <geom name="e19_base_armor_rear_glass" type="mesh" mesh="armor_plate" material="s1_armor_glass" pos="-0.16423 0.00000 -0.00200" quat="-0.500000 -0.500000 0.500000 0.500000" mass="0" />
+        <geom name="e19_base_armor_rear_led" type="mesh" mesh="armor_ring" material="s1_cyan" pos="-0.16533 0.00000 -0.00200" quat="-0.500000 -0.500000 0.500000 0.500000" mass="0" />
+        <geom name="e19_base_armor_side_l_glass" type="mesh" mesh="armor_plate" material="s1_armor_glass" pos="0.00000 0.08060 -0.00200" quat="0.000000 0.000000 0.707107 0.707107" mass="0" />
+        <geom name="e19_base_armor_side_l_led" type="mesh" mesh="armor_ring" material="s1_cyan" pos="0.00000 0.08170 -0.00200" quat="0.000000 0.000000 0.707107 0.707107" mass="0" />
+        <geom name="e19_base_armor_side_r_glass" type="mesh" mesh="armor_plate" material="s1_armor_glass" pos="0.00000 -0.08060 -0.00200" quat="0.707107 0.707107 0.000000 0.000000" mass="0" />
+        <geom name="e19_base_armor_side_r_led" type="mesh" mesh="armor_ring" material="s1_cyan" pos="0.00000 -0.08170 -0.00200" quat="0.707107 0.707107 0.000000 0.000000" mass="0" />
+        <body name="e19_gimbal_yaw_link" pos="0.000000000 0 0.035000000">
+          <joint name="e19_gimbal_yaw" type="hinge" axis="0 0 1" limited="true" range="-4.712389 4.712389" damping="0.5" />
+          <inertial pos="-0.026303848 0.000 0.060" mass="0.33" diaginertia="0.0010 0.0012 0.0005" quat="1 0 0 0" />
+          <geom name="e19_uarm" type="mesh" mesh="uarm" material="s1_gimbal_gray" pos="-0.027303848 0 0" mass="0" />
+          <geom name="e19_uarm_ring_l" type="mesh" mesh="gimbal_ring" material="s1_cyan" pos="-0.022303848 0.08920 0.09500" quat="0.000000 0.000000 0.707107 0.707107" mass="0" />
+          <geom name="e19_uarm_ring_r" type="mesh" mesh="gimbal_ring" material="s1_cyan" pos="-0.022303848 -0.08920 0.09500" quat="0.707107 0.707107 0.000000 0.000000" mass="0" />
+          <body name="e19_gimbal_pitch_link" pos="-0.028101734 0 0.084258286">
+            <joint name="e19_gimbal_pitch" type="hinge" axis="0 1 0" limited="true" range="-0.418879 0.715585" damping="0.4" />
+            <inertial pos="0.015 0.000 0.012" mass="0.25" diaginertia="0.0007 0.0016 0.0012" quat="1 0 0 0" />
+            <geom name="e19_turret_shell" type="mesh" mesh="turret_shell" material="s1_gimbal_gray" mass="0" />
+            <geom name="e19_turret_barrel" type="mesh" mesh="turret_barrel" material="s1_barrel" mass="0" />
+            <geom name="e19_turret_dark" type="mesh" mesh="turret_dark" material="s1_gimbal_dark" mass="0" />
+            <geom name="e19_camera_bezel" type="mesh" mesh="camera_bezel" material="s1_camera_bezel" mass="0" />
+            <geom name="e19_camera_lens" type="mesh" mesh="camera_lens" material="s1_lens" mass="0" />
+            <geom name="e19_muzzle" type="mesh" mesh="muzzle" material="s1_muzzle" mass="0" />
+            <geom name="e19_antenna" type="mesh" mesh="antenna" material="s1_antenna" mass="0" />
+            <camera name="e19_cam" pos="0.068 0 0.050" quat="0.541675 0.454519 -0.454519 -0.541675" fovy="80.7" />
+          </body>
+        </body>
+      </body>
+    </body>
+    <geom name="e19_pad" type="box" pos="12.8 7.800000000000001 0.005" size="0.8 0.8 0.01" rgba="0.18 0.30 0.44 1" contype="0" conaffinity="0" />
+  </worldbody>
+  <actuator>
+    <velocity name="e00_act_bx" joint="e00_base_x" kv="40.0" ctrlrange="-0.36 0.5" forcerange="-30 30" />
+    <velocity name="e00_act_by" joint="e00_base_y" kv="40.0" ctrlrange="-0.40 0.40" forcerange="-30 30" />
+    <velocity name="e00_act_byaw" joint="e00_base_yaw" kv="15.0" ctrlrange="-1.5 1.5" forcerange="-10 10" />
+    <position name="e00_act_gyaw" joint="e00_gimbal_yaw" kp="8.0" ctrlrange="-4.363323 4.363323" forcerange="-5 5" />
+    <position name="e00_act_gpitch" joint="e00_gimbal_pitch" kp="8.0" ctrlrange="-0.349066 0.610865" forcerange="-5 5" />
+    <velocity name="e01_act_bx" joint="e01_base_x" kv="40.0" ctrlrange="-0.36 0.5" forcerange="-30 30" />
+    <velocity name="e01_act_by" joint="e01_base_y" kv="40.0" ctrlrange="-0.40 0.40" forcerange="-30 30" />
+    <velocity name="e01_act_byaw" joint="e01_base_yaw" kv="15.0" ctrlrange="-1.5 1.5" forcerange="-10 10" />
+    <position name="e01_act_gyaw" joint="e01_gimbal_yaw" kp="8.0" ctrlrange="-4.363323 4.363323" forcerange="-5 5" />
+    <position name="e01_act_gpitch" joint="e01_gimbal_pitch" kp="8.0" ctrlrange="-0.349066 0.610865" forcerange="-5 5" />
+    <velocity name="e02_act_bx" joint="e02_base_x" kv="40.0" ctrlrange="-0.36 0.5" forcerange="-30 30" />
+    <velocity name="e02_act_by" joint="e02_base_y" kv="40.0" ctrlrange="-0.40 0.40" forcerange="-30 30" />
+    <velocity name="e02_act_byaw" joint="e02_base_yaw" kv="15.0" ctrlrange="-1.5 1.5" forcerange="-10 10" />
+    <position name="e02_act_gyaw" joint="e02_gimbal_yaw" kp="8.0" ctrlrange="-4.363323 4.363323" forcerange="-5 5" />
+    <position name="e02_act_gpitch" joint="e02_gimbal_pitch" kp="8.0" ctrlrange="-0.349066 0.610865" forcerange="-5 5" />
+    <velocity name="e03_act_bx" joint="e03_base_x" kv="40.0" ctrlrange="-0.36 0.5" forcerange="-30 30" />
+    <velocity name="e03_act_by" joint="e03_base_y" kv="40.0" ctrlrange="-0.40 0.40" forcerange="-30 30" />
+    <velocity name="e03_act_byaw" joint="e03_base_yaw" kv="15.0" ctrlrange="-1.5 1.5" forcerange="-10 10" />
+    <position name="e03_act_gyaw" joint="e03_gimbal_yaw" kp="8.0" ctrlrange="-4.363323 4.363323" forcerange="-5 5" />
+    <position name="e03_act_gpitch" joint="e03_gimbal_pitch" kp="8.0" ctrlrange="-0.349066 0.610865" forcerange="-5 5" />
+    <velocity name="e04_act_bx" joint="e04_base_x" kv="40.0" ctrlrange="-0.36 0.5" forcerange="-30 30" />
+    <velocity name="e04_act_by" joint="e04_base_y" kv="40.0" ctrlrange="-0.40 0.40" forcerange="-30 30" />
+    <velocity name="e04_act_byaw" joint="e04_base_yaw" kv="15.0" ctrlrange="-1.5 1.5" forcerange="-10 10" />
+    <position name="e04_act_gyaw" joint="e04_gimbal_yaw" kp="8.0" ctrlrange="-4.363323 4.363323" forcerange="-5 5" />
+    <position name="e04_act_gpitch" joint="e04_gimbal_pitch" kp="8.0" ctrlrange="-0.349066 0.610865" forcerange="-5 5" />
+    <velocity name="e05_act_bx" joint="e05_base_x" kv="40.0" ctrlrange="-0.36 0.5" forcerange="-30 30" />
+    <velocity name="e05_act_by" joint="e05_base_y" kv="40.0" ctrlrange="-0.40 0.40" forcerange="-30 30" />
+    <velocity name="e05_act_byaw" joint="e05_base_yaw" kv="15.0" ctrlrange="-1.5 1.5" forcerange="-10 10" />
+    <position name="e05_act_gyaw" joint="e05_gimbal_yaw" kp="8.0" ctrlrange="-4.363323 4.363323" forcerange="-5 5" />
+    <position name="e05_act_gpitch" joint="e05_gimbal_pitch" kp="8.0" ctrlrange="-0.349066 0.610865" forcerange="-5 5" />
+    <velocity name="e06_act_bx" joint="e06_base_x" kv="40.0" ctrlrange="-0.36 0.5" forcerange="-30 30" />
+    <velocity name="e06_act_by" joint="e06_base_y" kv="40.0" ctrlrange="-0.40 0.40" forcerange="-30 30" />
+    <velocity name="e06_act_byaw" joint="e06_base_yaw" kv="15.0" ctrlrange="-1.5 1.5" forcerange="-10 10" />
+    <position name="e06_act_gyaw" joint="e06_gimbal_yaw" kp="8.0" ctrlrange="-4.363323 4.363323" forcerange="-5 5" />
+    <position name="e06_act_gpitch" joint="e06_gimbal_pitch" kp="8.0" ctrlrange="-0.349066 0.610865" forcerange="-5 5" />
+    <velocity name="e07_act_bx" joint="e07_base_x" kv="40.0" ctrlrange="-0.36 0.5" forcerange="-30 30" />
+    <velocity name="e07_act_by" joint="e07_base_y" kv="40.0" ctrlrange="-0.40 0.40" forcerange="-30 30" />
+    <velocity name="e07_act_byaw" joint="e07_base_yaw" kv="15.0" ctrlrange="-1.5 1.5" forcerange="-10 10" />
+    <position name="e07_act_gyaw" joint="e07_gimbal_yaw" kp="8.0" ctrlrange="-4.363323 4.363323" forcerange="-5 5" />
+    <position name="e07_act_gpitch" joint="e07_gimbal_pitch" kp="8.0" ctrlrange="-0.349066 0.610865" forcerange="-5 5" />
+    <velocity name="e08_act_bx" joint="e08_base_x" kv="40.0" ctrlrange="-0.36 0.5" forcerange="-30 30" />
+    <velocity name="e08_act_by" joint="e08_base_y" kv="40.0" ctrlrange="-0.40 0.40" forcerange="-30 30" />
+    <velocity name="e08_act_byaw" joint="e08_base_yaw" kv="15.0" ctrlrange="-1.5 1.5" forcerange="-10 10" />
+    <position name="e08_act_gyaw" joint="e08_gimbal_yaw" kp="8.0" ctrlrange="-4.363323 4.363323" forcerange="-5 5" />
+    <position name="e08_act_gpitch" joint="e08_gimbal_pitch" kp="8.0" ctrlrange="-0.349066 0.610865" forcerange="-5 5" />
+    <velocity name="e09_act_bx" joint="e09_base_x" kv="40.0" ctrlrange="-0.36 0.5" forcerange="-30 30" />
+    <velocity name="e09_act_by" joint="e09_base_y" kv="40.0" ctrlrange="-0.40 0.40" forcerange="-30 30" />
+    <velocity name="e09_act_byaw" joint="e09_base_yaw" kv="15.0" ctrlrange="-1.5 1.5" forcerange="-10 10" />
+    <position name="e09_act_gyaw" joint="e09_gimbal_yaw" kp="8.0" ctrlrange="-4.363323 4.363323" forcerange="-5 5" />
+    <position name="e09_act_gpitch" joint="e09_gimbal_pitch" kp="8.0" ctrlrange="-0.349066 0.610865" forcerange="-5 5" />
+    <velocity name="e10_act_bx" joint="e10_base_x" kv="40.0" ctrlrange="-0.36 0.5" forcerange="-30 30" />
+    <velocity name="e10_act_by" joint="e10_base_y" kv="40.0" ctrlrange="-0.40 0.40" forcerange="-30 30" />
+    <velocity name="e10_act_byaw" joint="e10_base_yaw" kv="15.0" ctrlrange="-1.5 1.5" forcerange="-10 10" />
+    <position name="e10_act_gyaw" joint="e10_gimbal_yaw" kp="8.0" ctrlrange="-4.363323 4.363323" forcerange="-5 5" />
+    <position name="e10_act_gpitch" joint="e10_gimbal_pitch" kp="8.0" ctrlrange="-0.349066 0.610865" forcerange="-5 5" />
+    <velocity name="e11_act_bx" joint="e11_base_x" kv="40.0" ctrlrange="-0.36 0.5" forcerange="-30 30" />
+    <velocity name="e11_act_by" joint="e11_base_y" kv="40.0" ctrlrange="-0.40 0.40" forcerange="-30 30" />
+    <velocity name="e11_act_byaw" joint="e11_base_yaw" kv="15.0" ctrlrange="-1.5 1.5" forcerange="-10 10" />
+    <position name="e11_act_gyaw" joint="e11_gimbal_yaw" kp="8.0" ctrlrange="-4.363323 4.363323" forcerange="-5 5" />
+    <position name="e11_act_gpitch" joint="e11_gimbal_pitch" kp="8.0" ctrlrange="-0.349066 0.610865" forcerange="-5 5" />
+    <velocity name="e12_act_bx" joint="e12_base_x" kv="40.0" ctrlrange="-0.36 0.5" forcerange="-30 30" />
+    <velocity name="e12_act_by" joint="e12_base_y" kv="40.0" ctrlrange="-0.40 0.40" forcerange="-30 30" />
+    <velocity name="e12_act_byaw" joint="e12_base_yaw" kv="15.0" ctrlrange="-1.5 1.5" forcerange="-10 10" />
+    <position name="e12_act_gyaw" joint="e12_gimbal_yaw" kp="8.0" ctrlrange="-4.363323 4.363323" forcerange="-5 5" />
+    <position name="e12_act_gpitch" joint="e12_gimbal_pitch" kp="8.0" ctrlrange="-0.349066 0.610865" forcerange="-5 5" />
+    <velocity name="e13_act_bx" joint="e13_base_x" kv="40.0" ctrlrange="-0.36 0.5" forcerange="-30 30" />
+    <velocity name="e13_act_by" joint="e13_base_y" kv="40.0" ctrlrange="-0.40 0.40" forcerange="-30 30" />
+    <velocity name="e13_act_byaw" joint="e13_base_yaw" kv="15.0" ctrlrange="-1.5 1.5" forcerange="-10 10" />
+    <position name="e13_act_gyaw" joint="e13_gimbal_yaw" kp="8.0" ctrlrange="-4.363323 4.363323" forcerange="-5 5" />
+    <position name="e13_act_gpitch" joint="e13_gimbal_pitch" kp="8.0" ctrlrange="-0.349066 0.610865" forcerange="-5 5" />
+    <velocity name="e14_act_bx" joint="e14_base_x" kv="40.0" ctrlrange="-0.36 0.5" forcerange="-30 30" />
+    <velocity name="e14_act_by" joint="e14_base_y" kv="40.0" ctrlrange="-0.40 0.40" forcerange="-30 30" />
+    <velocity name="e14_act_byaw" joint="e14_base_yaw" kv="15.0" ctrlrange="-1.5 1.5" forcerange="-10 10" />
+    <position name="e14_act_gyaw" joint="e14_gimbal_yaw" kp="8.0" ctrlrange="-4.363323 4.363323" forcerange="-5 5" />
+    <position name="e14_act_gpitch" joint="e14_gimbal_pitch" kp="8.0" ctrlrange="-0.349066 0.610865" forcerange="-5 5" />
+    <velocity name="e15_act_bx" joint="e15_base_x" kv="40.0" ctrlrange="-0.36 0.5" forcerange="-30 30" />
+    <velocity name="e15_act_by" joint="e15_base_y" kv="40.0" ctrlrange="-0.40 0.40" forcerange="-30 30" />
+    <velocity name="e15_act_byaw" joint="e15_base_yaw" kv="15.0" ctrlrange="-1.5 1.5" forcerange="-10 10" />
+    <position name="e15_act_gyaw" joint="e15_gimbal_yaw" kp="8.0" ctrlrange="-4.363323 4.363323" forcerange="-5 5" />
+    <position name="e15_act_gpitch" joint="e15_gimbal_pitch" kp="8.0" ctrlrange="-0.349066 0.610865" forcerange="-5 5" />
+    <velocity name="e16_act_bx" joint="e16_base_x" kv="40.0" ctrlrange="-0.36 0.5" forcerange="-30 30" />
+    <velocity name="e16_act_by" joint="e16_base_y" kv="40.0" ctrlrange="-0.40 0.40" forcerange="-30 30" />
+    <velocity name="e16_act_byaw" joint="e16_base_yaw" kv="15.0" ctrlrange="-1.5 1.5" forcerange="-10 10" />
+    <position name="e16_act_gyaw" joint="e16_gimbal_yaw" kp="8.0" ctrlrange="-4.363323 4.363323" forcerange="-5 5" />
+    <position name="e16_act_gpitch" joint="e16_gimbal_pitch" kp="8.0" ctrlrange="-0.349066 0.610865" forcerange="-5 5" />
+    <velocity name="e17_act_bx" joint="e17_base_x" kv="40.0" ctrlrange="-0.36 0.5" forcerange="-30 30" />
+    <velocity name="e17_act_by" joint="e17_base_y" kv="40.0" ctrlrange="-0.40 0.40" forcerange="-30 30" />
+    <velocity name="e17_act_byaw" joint="e17_base_yaw" kv="15.0" ctrlrange="-1.5 1.5" forcerange="-10 10" />
+    <position name="e17_act_gyaw" joint="e17_gimbal_yaw" kp="8.0" ctrlrange="-4.363323 4.363323" forcerange="-5 5" />
+    <position name="e17_act_gpitch" joint="e17_gimbal_pitch" kp="8.0" ctrlrange="-0.349066 0.610865" forcerange="-5 5" />
+    <velocity name="e18_act_bx" joint="e18_base_x" kv="40.0" ctrlrange="-0.36 0.5" forcerange="-30 30" />
+    <velocity name="e18_act_by" joint="e18_base_y" kv="40.0" ctrlrange="-0.40 0.40" forcerange="-30 30" />
+    <velocity name="e18_act_byaw" joint="e18_base_yaw" kv="15.0" ctrlrange="-1.5 1.5" forcerange="-10 10" />
+    <position name="e18_act_gyaw" joint="e18_gimbal_yaw" kp="8.0" ctrlrange="-4.363323 4.363323" forcerange="-5 5" />
+    <position name="e18_act_gpitch" joint="e18_gimbal_pitch" kp="8.0" ctrlrange="-0.349066 0.610865" forcerange="-5 5" />
+    <velocity name="e19_act_bx" joint="e19_base_x" kv="40.0" ctrlrange="-0.36 0.5" forcerange="-30 30" />
+    <velocity name="e19_act_by" joint="e19_base_y" kv="40.0" ctrlrange="-0.40 0.40" forcerange="-30 30" />
+    <velocity name="e19_act_byaw" joint="e19_base_yaw" kv="15.0" ctrlrange="-1.5 1.5" forcerange="-10 10" />
+    <position name="e19_act_gyaw" joint="e19_gimbal_yaw" kp="8.0" ctrlrange="-4.363323 4.363323" forcerange="-5 5" />
+    <position name="e19_act_gpitch" joint="e19_gimbal_pitch" kp="8.0" ctrlrange="-0.349066 0.610865" forcerange="-5 5" />
+  </actuator>
+</mujoco>

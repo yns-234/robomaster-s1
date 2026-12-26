@@ -1,0 +1,57 @@
+{
+  "summary": {
+    "model_path": "assets\\robomaster\\robomaster_s1_v2.xml",
+    "total_mass_kg": 3.0999999999999996,
+    "nq": 5,
+    "njnt": 5,
+    "joints": [
+      "base_x",
+      "base_y",
+      "base_yaw",
+      "gimbal_yaw",
+      "gimbal_pitch"
+    ],
+    "gimbal_official_max_speed_deg_s": 540.0
+  },
+  "tests": {
+    "forward_step": {
+      "command": 0.5,
+      "steady_state": 0.47619047619047583,
+      "steady_ratio": 0.9523809523809517,
+      "overshoot": -0.04761904761904834,
+      "rise_time_s": 0.2
+    },
+    "lateral_step": {
+      "command": 0.4,
+      "steady_state": 0.3809523809523806,
+      "steady_ratio": 0.9523809523809514,
+      "overshoot": -0.04761904761904856,
+      "rise_time_s": 0.2
+    },
+    "yaw_step": {
+      "command": 1.5,
+      "steady_state": 1.4240498479960053,
+      "steady_ratio": 0.9493665653306702,
+      "overshoot": -0.04689764881999858,
+      "rise_time_s": 0.0
+    },
+    "gimbal_yaw_step": {
+      "command": 0.5,
+      "steady_state": 0.5000000000000007,
+      "steady_error": 6.661338147750939e-16,
+      "overshoot": 0.01107473601915765,
+      "peak_speed_rps": 5.346437511943086,
+      "peak_speed_deg_s": 306.3283048647635,
+      "within_official_gimbal_limit": true
+    },
+    "gimbal_pitch_step": {
+      "command": 0.3,
+      "steady_state": 0.30292604003284934,
+      "steady_error": 0.002926040032849353,
+      "overshoot": 0.06819344834970135,
+      "peak_speed_rps": 3.7491537768025984,
+      "peak_speed_deg_s": 214.81068815632153,
+      "within_official_gimbal_limit": true
+    }
+  }
+}

@@ -1,0 +1,2425 @@
+{
+  "schema": "robomaster_vision_distill_hard/1",
+  "created": "2026-12-20T13:46:12+00:00",
+  "task": "robomaster.vision_avoid_hard",
+  "mode": "bc",
+  "teacher_checkpoint": "D:\\robomaster project\\jumper-main\\jumper-main\\logs\\robomaster_s1_v2\\robomaster.vision_avoid_hard\\2026-12-20_20-55-06\\model_799.pt",
+  "config": {
+    "image_width": 96,
+    "image_height": 54,
+    "num_envs": 64,
+    "iterations": 250,
+    "rollout_steps": 24,
+    "batch_size": 256,
+    "epochs_per_iter": 4,
+    "lr": 0.001,
+    "buffer_size": 30000,
+    "seed": 42,
+    "teacher_obs_dim": 33
+  },
+  "iterations": [
+    {
+      "iter": 1,
+      "loss": 29.394718170166016,
+      "buffer_size": 1536
+    },
+    {
+      "iter": 2,
+      "loss": 22.329759120941162,
+      "buffer_size": 3072
+    },
+    {
+      "iter": 3,
+      "loss": 27.629268169403076,
+      "buffer_size": 4608
+    },
+    {
+      "iter": 4,
+      "loss": 25.643885612487793,
+      "buffer_size": 6144
+    },
+    {
+      "iter": 5,
+      "loss": 21.063170909881592,
+      "buffer_size": 7680
+    },
+    {
+      "iter": 6,
+      "loss": 22.000157356262207,
+      "buffer_size": 9216
+    },
+    {
+      "iter": 7,
+      "loss": 22.537278175354004,
+      "buffer_size": 10752
+    },
+    {
+      "iter": 8,
+      "loss": 25.433645725250244,
+      "buffer_size": 12288
+    },
+    {
+      "iter": 9,
+      "loss": 31.35503387451172,
+      "buffer_size": 13824
+    },
+    {
+      "iter": 10,
+      "loss": 37.40688228607178,
+      "buffer_size": 15360
+    },
+    {
+      "iter": 11,
+      "loss": 45.71371078491211,
+      "buffer_size": 16896
+    },
+    {
+      "iter": 12,
+      "loss": 48.683393478393555,
+      "buffer_size": 18432
+    },
+    {
+      "iter": 13,
+      "loss": 51.30883026123047,
+      "buffer_size": 19968
+    },
+    {
+      "iter": 14,
+      "loss": 54.29223442077637,
+      "buffer_size": 21504
+    },
+    {
+      "iter": 15,
+      "loss": 56.68040370941162,
+      "buffer_size": 23040
+    },
+    {
+      "iter": 16,
+      "loss": 53.837626457214355,
+      "buffer_size": 24576
+    },
+    {
+      "iter": 17,
+      "loss": 53.20459747314453,
+      "buffer_size": 26112
+    },
+    {
+      "iter": 18,
+      "loss": 49.84578990936279,
+      "buffer_size": 27648
+    },
+    {
+      "iter": 19,
+      "loss": 47.1590518951416,
+      "buffer_size": 29184
+    },
+    {
+      "iter": 20,
+      "loss": 46.95211982727051,
+      "buffer_size": 30000
+    },
+    {
+      "iter": 21,
+      "loss": 45.80588245391846,
+      "buffer_size": 30000
+    },
+    {
+      "iter": 22,
+      "loss": 48.206146240234375,
+      "buffer_size": 30000
+    },
+    {
+      "iter": 23,
+      "loss": 49.22392177581787,
+      "buffer_size": 30000
+    },
+    {
+      "iter": 24,
+      "loss": 48.28875923156738,
+      "buffer_size": 30000
+    },
+    {
+      "iter": 25,
+      "loss": 42.70965576171875,
+      "buffer_size": 30000
+    },
+    {
+      "iter": 26,
+      "loss": 46.82068920135498,
+      "buffer_size": 30000
+    },
+    {
+      "iter": 27,
+      "loss": 43.189510345458984,
+      "buffer_size": 30000
+    },
+    {
+      "iter": 28,
+      "loss": 36.235148429870605,
+      "buffer_size": 30000
+    },
+    {
+      "iter": 29,
+      "loss": 37.420127868652344,
+      "buffer_size": 30000
+    },
+    {
+      "iter": 30,
+      "loss": 37.52049160003662,
+      "buffer_size": 30000
+    },
+    {
+      "iter": 31,
+      "loss": 36.784064292907715,
+      "buffer_size": 30000
+    },
+    {
+      "iter": 32,
+      "loss": 37.840603828430176,
+      "buffer_size": 30000
+    },
+    {
+      "iter": 33,
+      "loss": 36.301456451416016,
+      "buffer_size": 30000
+    },
+    {
+      "iter": 34,
+      "loss": 32.63642692565918,
+      "buffer_size": 30000
+    },
+    {
+      "iter": 35,
+      "loss": 31.73627233505249,
+      "buffer_size": 30000
+    },
+    {
+      "iter": 36,
+      "loss": 34.53531265258789,
+      "buffer_size": 30000
+    },
+    {
+      "iter": 37,
+      "loss": 32.57044696807861,
+      "buffer_size": 30000
+    },
+    {
+      "iter": 38,
+      "loss": 31.91511058807373,
+      "buffer_size": 30000
+    },
+    {
+      "iter": 39,
+      "loss": 33.873233795166016,
+      "buffer_size": 30000
+    },
+    {
+      "iter": 40,
+      "loss": 35.236127853393555,
+      "buffer_size": 30000
+    },
+    {
+      "iter": 41,
+      "loss": 30.26440954208374,
+      "buffer_size": 30000
+    },
+    {
+      "iter": 42,
+      "loss": 30.928844928741455,
+      "buffer_size": 30000
+    },
+    {
+      "iter": 43,
+      "loss": 30.09626817703247,
+      "buffer_size": 30000
+    },
+    {
+      "iter": 44,
+      "loss": 28.41734266281128,
+      "buffer_size": 30000
+    },
+    {
+      "iter": 45,
+      "loss": 28.402220726013184,
+      "buffer_size": 30000
+    },
+    {
+      "iter": 46,
+      "loss": 26.16953992843628,
+      "buffer_size": 30000
+    },
+    {
+      "iter": 47,
+      "loss": 23.986360549926758,
+      "buffer_size": 30000
+    },
+    {
+      "iter": 48,
+      "loss": 26.376003742218018,
+      "buffer_size": 30000
+    },
+    {
+      "iter": 49,
+      "loss": 24.71891975402832,
+      "buffer_size": 30000
+    },
+    {
+      "iter": 50,
+      "loss": 27.139692783355713,
+      "buffer_size": 30000
+    },
+    {
+      "iter": 51,
+      "loss": 26.634904384613037,
+      "buffer_size": 30000
+    },
+    {
+      "iter": 52,
+      "loss": 25.133854389190674,
+      "buffer_size": 30000
+    },
+    {
+      "iter": 53,
+      "loss": 24.582804679870605,
+      "buffer_size": 30000
+    },
+    {
+      "iter": 54,
+      "loss": 24.50578212738037,
+      "buffer_size": 30000
+    },
+    {
+      "iter": 55,
+      "loss": 26.080801010131836,
+      "buffer_size": 30000
+    },
+    {
+      "iter": 56,
+      "loss": 24.958725452423096,
+      "buffer_size": 30000
+    },
+    {
+      "iter": 57,
+      "loss": 24.260581493377686,
+      "buffer_size": 30000
+    },
+    {
+      "iter": 58,
+      "loss": 22.90726375579834,
+      "buffer_size": 30000
+    },
+    {
+      "iter": 59,
+      "loss": 24.00162935256958,
+      "buffer_size": 30000
+    },
+    {
+      "iter": 60,
+      "loss": 22.982393264770508,
+      "buffer_size": 30000
+    },
+    {
+      "iter": 61,
+      "loss": 22.732011318206787,
+      "buffer_size": 30000
+    },
+    {
+      "iter": 62,
+      "loss": 22.870816230773926,
+      "buffer_size": 30000
+    },
+    {
+      "iter": 63,
+      "loss": 21.86610698699951,
+      "buffer_size": 30000
+    },
+    {
+      "iter": 64,
+      "loss": 21.446667671203613,
+      "buffer_size": 30000
+    },
+    {
+      "iter": 65,
+      "loss": 21.05180597305298,
+      "buffer_size": 30000
+    },
+    {
+      "iter": 66,
+      "loss": 22.03398561477661,
+      "buffer_size": 30000
+    },
+    {
+      "iter": 67,
+      "loss": 21.326043128967285,
+      "buffer_size": 30000
+    },
+    {
+      "iter": 68,
+      "loss": 20.4873948097229,
+      "buffer_size": 30000
+    },
+    {
+      "iter": 69,
+      "loss": 19.04721164703369,
+      "buffer_size": 30000
+    },
+    {
+      "iter": 70,
+      "loss": 22.257140159606934,
+      "buffer_size": 30000
+    },
+    {
+      "iter": 71,
+      "loss": 21.2864727973938,
+      "buffer_size": 30000
+    },
+    {
+      "iter": 72,
+      "loss": 20.420040130615234,
+      "buffer_size": 30000
+    },
+    {
+      "iter": 73,
+      "loss": 20.986035346984863,
+      "buffer_size": 30000
+    },
+    {
+      "iter": 74,
+      "loss": 18.51185703277588,
+      "buffer_size": 30000
+    },
+    {
+      "iter": 75,
+      "loss": 16.231775999069214,
+      "buffer_size": 30000
+    },
+    {
+      "iter": 76,
+      "loss": 16.94234824180603,
+      "buffer_size": 30000
+    },
+    {
+      "iter": 77,
+      "loss": 18.089989185333252,
+      "buffer_size": 30000
+    },
+    {
+      "iter": 78,
+      "loss": 17.094036102294922,
+      "buffer_size": 30000
+    },
+    {
+      "iter": 79,
+      "loss": 15.143860101699829,
+      "buffer_size": 30000
+    },
+    {
+      "iter": 80,
+      "loss": 16.787148475646973,
+      "buffer_size": 30000
+    },
+    {
+      "iter": 81,
+      "loss": 19.679145336151123,
+      "buffer_size": 30000
+    },
+    {
+      "iter": 82,
+      "loss": 18.53982639312744,
+      "buffer_size": 30000
+    },
+    {
+      "iter": 83,
+      "loss": 16.414517402648926,
+      "buffer_size": 30000
+    },
+    {
+      "iter": 84,
+      "loss": 16.787271738052368,
+      "buffer_size": 30000
+    },
+    {
+      "iter": 85,
+      "loss": 17.796982288360596,
+      "buffer_size": 30000
+    },
+    {
+      "iter": 86,
+      "loss": 17.00903820991516,
+      "buffer_size": 30000
+    },
+    {
+      "iter": 87,
+      "loss": 15.519607782363892,
+      "buffer_size": 30000
+    },
+    {
+      "iter": 88,
+      "loss": 17.092408895492554,
+      "buffer_size": 30000
+    },
+    {
+      "iter": 89,
+      "loss": 18.17353057861328,
+      "buffer_size": 30000
+    },
+    {
+      "iter": 90,
+      "loss": 15.122567653656006,
+      "buffer_size": 30000
+    },
+    {
+      "iter": 91,
+      "loss": 14.489296674728394,
+      "buffer_size": 30000
+    },
+    {
+      "iter": 92,
+      "loss": 15.245232820510864,
+      "buffer_size": 30000
+    },
+    {
+      "iter": 93,
+      "loss": 14.250921726226807,
+      "buffer_size": 30000
+    },
+    {
+      "iter": 94,
+      "loss": 13.167653560638428,
+      "buffer_size": 30000
+    },
+    {
+      "iter": 95,
+      "loss": 14.589913129806519,
+      "buffer_size": 30000
+    },
+    {
+      "iter": 96,
+      "loss": 16.06056571006775,
+      "buffer_size": 30000
+    },
+    {
+      "iter": 97,
+      "loss": 13.722975969314575,
+      "buffer_size": 30000
+    },
+    {
+      "iter": 98,
+      "loss": 13.851210355758667,
+      "buffer_size": 30000
+    },
+    {
+      "iter": 99,
+      "loss": 13.751450777053833,
+      "buffer_size": 30000
+    },
+    {
+      "iter": 100,
+      "loss": 14.365853548049927,
+      "buffer_size": 30000
+    },
+    {
+      "iter": 101,
+      "loss": 13.149871349334717,
+      "buffer_size": 30000
+    },
+    {
+      "iter": 102,
+      "loss": 13.59432339668274,
+      "buffer_size": 30000
+    },
+    {
+      "iter": 103,
+      "loss": 13.937010288238525,
+      "buffer_size": 30000
+    },
+    {
+      "iter": 104,
+      "loss": 13.451077699661255,
+      "buffer_size": 30000
+    },
+    {
+      "iter": 105,
+      "loss": 13.956804275512695,
+      "buffer_size": 30000
+    },
+    {
+      "iter": 106,
+      "loss": 11.203094244003296,
+      "buffer_size": 30000
+    },
+    {
+      "iter": 107,
+      "loss": 12.605693101882935,
+      "buffer_size": 30000
+    },
+    {
+      "iter": 108,
+      "loss": 13.078001499176025,
+      "buffer_size": 30000
+    },
+    {
+      "iter": 109,
+      "loss": 12.227173805236816,
+      "buffer_size": 30000
+    },
+    {
+      "iter": 110,
+      "loss": 11.737015962600708,
+      "buffer_size": 30000
+    },
+    {
+      "iter": 111,
+      "loss": 10.077956438064575,
+      "buffer_size": 30000
+    },
+    {
+      "iter": 112,
+      "loss": 10.532083988189697,
+      "buffer_size": 30000
+    },
+    {
+      "iter": 113,
+      "loss": 10.935309410095215,
+      "buffer_size": 30000
+    },
+    {
+      "iter": 114,
+      "loss": 10.783578395843506,
+      "buffer_size": 30000
+    },
+    {
+      "iter": 115,
+      "loss": 10.67243766784668,
+      "buffer_size": 30000
+    },
+    {
+      "iter": 116,
+      "loss": 12.568718671798706,
+      "buffer_size": 30000
+    },
+    {
+      "iter": 117,
+      "loss": 12.413698434829712,
+      "buffer_size": 30000
+    },
+    {
+      "iter": 118,
+      "loss": 9.991618394851685,
+      "buffer_size": 30000
+    },
+    {
+      "iter": 119,
+      "loss": 11.045389652252197,
+      "buffer_size": 30000
+    },
+    {
+      "iter": 120,
+      "loss": 11.497660160064697,
+      "buffer_size": 30000
+    },
+    {
+      "iter": 121,
+      "loss": 10.73579454421997,
+      "buffer_size": 30000
+    },
+    {
+      "iter": 122,
+      "loss": 10.677881956100464,
+      "buffer_size": 30000
+    },
+    {
+      "iter": 123,
+      "loss": 9.89106297492981,
+      "buffer_size": 30000
+    },
+    {
+      "iter": 124,
+      "loss": 11.072436809539795,
+      "buffer_size": 30000
+    },
+    {
+      "iter": 125,
+      "loss": 9.553437948226929,
+      "buffer_size": 30000
+    },
+    {
+      "iter": 126,
+      "loss": 9.743571519851685,
+      "buffer_size": 30000
+    },
+    {
+      "iter": 127,
+      "loss": 8.887526035308838,
+      "buffer_size": 30000
+    },
+    {
+      "iter": 128,
+      "loss": 9.848591327667236,
+      "buffer_size": 30000
+    },
+    {
+      "iter": 129,
+      "loss": 10.129267692565918,
+      "buffer_size": 30000
+    },
+    {
+      "iter": 130,
+      "loss": 10.292176723480225,
+      "buffer_size": 30000
+    },
+    {
+      "iter": 131,
+      "loss": 11.167620658874512,
+      "buffer_size": 30000
+    },
+    {
+      "iter": 132,
+      "loss": 10.200243949890137,
+      "buffer_size": 30000
+    },
+    {
+      "iter": 133,
+      "loss": 10.82204532623291,
+      "buffer_size": 30000
+    },
+    {
+      "iter": 134,
+      "loss": 10.506033897399902,
+      "buffer_size": 30000
+    },
+    {
+      "iter": 135,
+      "loss": 10.545769929885864,
+      "buffer_size": 30000
+    },
+    {
+      "iter": 136,
+      "loss": 10.780683755874634,
+      "buffer_size": 30000
+    },
+    {
+      "iter": 137,
+      "loss": 9.431250810623169,
+      "buffer_size": 30000
+    },
+    {
+      "iter": 138,
+      "loss": 9.900965452194214,
+      "buffer_size": 30000
+    },
+    {
+      "iter": 139,
+      "loss": 8.87404990196228,
+      "buffer_size": 30000
+    },
+    {
+      "iter": 140,
+      "loss": 10.071286916732788,
+      "buffer_size": 30000
+    },
+    {
+      "iter": 141,
+      "loss": 8.958856344223022,
+      "buffer_size": 30000
+    },
+    {
+      "iter": 142,
+      "loss": 10.47680115699768,
+      "buffer_size": 30000
+    },
+    {
+      "iter": 143,
+      "loss": 9.58920955657959,
+      "buffer_size": 30000
+    },
+    {
+      "iter": 144,
+      "loss": 8.562718391418457,
+      "buffer_size": 30000
+    },
+    {
+      "iter": 145,
+      "loss": 9.300036907196045,
+      "buffer_size": 30000
+    },
+    {
+      "iter": 146,
+      "loss": 9.238230109214783,
+      "buffer_size": 30000
+    },
+    {
+      "iter": 147,
+      "loss": 8.367663264274597,
+      "buffer_size": 30000
+    },
+    {
+      "iter": 148,
+      "loss": 8.552491903305054,
+      "buffer_size": 30000
+    },
+    {
+      "iter": 149,
+      "loss": 9.752097845077515,
+      "buffer_size": 30000
+    },
+    {
+      "iter": 150,
+      "loss": 8.634614944458008,
+      "buffer_size": 30000
+    },
+    {
+      "iter": 151,
+      "loss": 9.234041690826416,
+      "buffer_size": 30000
+    },
+    {
+      "iter": 152,
+      "loss": 7.707193851470947,
+      "buffer_size": 30000
+    },
+    {
+      "iter": 153,
+      "loss": 7.922880172729492,
+      "buffer_size": 30000
+    },
+    {
+      "iter": 154,
+      "loss": 8.361839532852173,
+      "buffer_size": 30000
+    },
+    {
+      "iter": 155,
+      "loss": 7.564643859863281,
+      "buffer_size": 30000
+    },
+    {
+      "iter": 156,
+      "loss": 7.884015798568726,
+      "buffer_size": 30000
+    },
+    {
+      "iter": 157,
+      "loss": 8.588261723518372,
+      "buffer_size": 30000
+    },
+    {
+      "iter": 158,
+      "loss": 8.955492734909058,
+      "buffer_size": 30000
+    },
+    {
+      "iter": 159,
+      "loss": 9.151997566223145,
+      "buffer_size": 30000
+    },
+    {
+      "iter": 160,
+      "loss": 8.59650206565857,
+      "buffer_size": 30000
+    },
+    {
+      "iter": 161,
+      "loss": 8.295435905456543,
+      "buffer_size": 30000
+    },
+    {
+      "iter": 162,
+      "loss": 8.734272956848145,
+      "buffer_size": 30000
+    },
+    {
+      "iter": 163,
+      "loss": 7.456731677055359,
+      "buffer_size": 30000
+    },
+    {
+      "iter": 164,
+      "loss": 8.55419373512268,
+      "buffer_size": 30000
+    },
+    {
+      "iter": 165,
+      "loss": 9.792041540145874,
+      "buffer_size": 30000
+    },
+    {
+      "iter": 166,
+      "loss": 8.874131679534912,
+      "buffer_size": 30000
+    },
+    {
+      "iter": 167,
+      "loss": 8.47159206867218,
+      "buffer_size": 30000
+    },
+    {
+      "iter": 168,
+      "loss": 8.361640095710754,
+      "buffer_size": 30000
+    },
+    {
+      "iter": 169,
+      "loss": 7.067500948905945,
+      "buffer_size": 30000
+    },
+    {
+      "iter": 170,
+      "loss": 7.894407153129578,
+      "buffer_size": 30000
+    },
+    {
+      "iter": 171,
+      "loss": 8.238874793052673,
+      "buffer_size": 30000
+    },
+    {
+      "iter": 172,
+      "loss": 7.960175514221191,
+      "buffer_size": 30000
+    },
+    {
+      "iter": 173,
+      "loss": 7.664117097854614,
+      "buffer_size": 30000
+    },
+    {
+      "iter": 174,
+      "loss": 7.2657212018966675,
+      "buffer_size": 30000
+    },
+    {
+      "iter": 175,
+      "loss": 7.925694227218628,
+      "buffer_size": 30000
+    },
+    {
+      "iter": 176,
+      "loss": 7.5096083879470825,
+      "buffer_size": 30000
+    },
+    {
+      "iter": 177,
+      "loss": 8.470181226730347,
+      "buffer_size": 30000
+    },
+    {
+      "iter": 178,
+      "loss": 7.931940078735352,
+      "buffer_size": 30000
+    },
+    {
+      "iter": 179,
+      "loss": 8.288913011550903,
+      "buffer_size": 30000
+    },
+    {
+      "iter": 180,
+      "loss": 8.077779650688171,
+      "buffer_size": 30000
+    },
+    {
+      "iter": 181,
+      "loss": 7.992257833480835,
+      "buffer_size": 30000
+    },
+    {
+      "iter": 182,
+      "loss": 8.21697473526001,
+      "buffer_size": 30000
+    },
+    {
+      "iter": 183,
+      "loss": 8.58934772014618,
+      "buffer_size": 30000
+    },
+    {
+      "iter": 184,
+      "loss": 8.476885795593262,
+      "buffer_size": 30000
+    },
+    {
+      "iter": 185,
+      "loss": 8.302111864089966,
+      "buffer_size": 30000
+    },
+    {
+      "iter": 186,
+      "loss": 7.565731644630432,
+      "buffer_size": 30000
+    },
+    {
+      "iter": 187,
+      "loss": 8.057037591934204,
+      "buffer_size": 30000
+    },
+    {
+      "iter": 188,
+      "loss": 7.865299224853516,
+      "buffer_size": 30000
+    },
+    {
+      "iter": 189,
+      "loss": 7.899016261100769,
+      "buffer_size": 30000
+    },
+    {
+      "iter": 190,
+      "loss": 8.159306645393372,
+      "buffer_size": 30000
+    },
+    {
+      "iter": 191,
+      "loss": 7.225871920585632,
+      "buffer_size": 30000
+    },
+    {
+      "iter": 192,
+      "loss": 6.9084861278533936,
+      "buffer_size": 30000
+    },
+    {
+      "iter": 193,
+      "loss": 6.376589894294739,
+      "buffer_size": 30000
+    },
+    {
+      "iter": 194,
+      "loss": 6.705761432647705,
+      "buffer_size": 30000
+    },
+    {
+      "iter": 195,
+      "loss": 8.181188821792603,
+      "buffer_size": 30000
+    },
+    {
+      "iter": 196,
+      "loss": 7.9518797397613525,
+      "buffer_size": 30000
+    },
+    {
+      "iter": 197,
+      "loss": 6.6029980182647705,
+      "buffer_size": 30000
+    },
+    {
+      "iter": 198,
+      "loss": 6.072606325149536,
+      "buffer_size": 30000
+    },
+    {
+      "iter": 199,
+      "loss": 6.5910855531692505,
+      "buffer_size": 30000
+    },
+    {
+      "iter": 200,
+      "loss": 5.894509673118591,
+      "buffer_size": 30000
+    },
+    {
+      "iter": 201,
+      "loss": 6.525730729103088,
+      "buffer_size": 30000
+    },
+    {
+      "iter": 202,
+      "loss": 6.0431729555130005,
+      "buffer_size": 30000
+    },
+    {
+      "iter": 203,
+      "loss": 5.7419610023498535,
+      "buffer_size": 30000
+    },
+    {
+      "iter": 204,
+      "loss": 6.23052453994751,
+      "buffer_size": 30000
+    },
+    {
+      "iter": 205,
+      "loss": 6.271842360496521,
+      "buffer_size": 30000
+    },
+    {
+      "iter": 206,
+      "loss": 6.068702697753906,
+      "buffer_size": 30000
+    },
+    {
+      "iter": 207,
+      "loss": 6.435094952583313,
+      "buffer_size": 30000
+    },
+    {
+      "iter": 208,
+      "loss": 6.770636320114136,
+      "buffer_size": 30000
+    },
+    {
+      "iter": 209,
+      "loss": 6.571948289871216,
+      "buffer_size": 30000
+    },
+    {
+      "iter": 210,
+      "loss": 6.346192717552185,
+      "buffer_size": 30000
+    },
+    {
+      "iter": 211,
+      "loss": 7.228605151176453,
+      "buffer_size": 30000
+    },
+    {
+      "iter": 212,
+      "loss": 6.414892196655273,
+      "buffer_size": 30000
+    },
+    {
+      "iter": 213,
+      "loss": 5.695759296417236,
+      "buffer_size": 30000
+    },
+    {
+      "iter": 214,
+      "loss": 6.556702613830566,
+      "buffer_size": 30000
+    },
+    {
+      "iter": 215,
+      "loss": 6.731651306152344,
+      "buffer_size": 30000
+    },
+    {
+      "iter": 216,
+      "loss": 5.875121712684631,
+      "buffer_size": 30000
+    },
+    {
+      "iter": 217,
+      "loss": 7.246964693069458,
+      "buffer_size": 30000
+    },
+    {
+      "iter": 218,
+      "loss": 6.784761548042297,
+      "buffer_size": 30000
+    },
+    {
+      "iter": 219,
+      "loss": 6.884658694267273,
+      "buffer_size": 30000
+    },
+    {
+      "iter": 220,
+      "loss": 7.052986979484558,
+      "buffer_size": 30000
+    },
+    {
+      "iter": 221,
+      "loss": 6.931666731834412,
+      "buffer_size": 30000
+    },
+    {
+      "iter": 222,
+      "loss": 6.157564043998718,
+      "buffer_size": 30000
+    },
+    {
+      "iter": 223,
+      "loss": 5.88205361366272,
+      "buffer_size": 30000
+    },
+    {
+      "iter": 224,
+      "loss": 6.882638335227966,
+      "buffer_size": 30000
+    },
+    {
+      "iter": 225,
+      "loss": 6.315907120704651,
+      "buffer_size": 30000
+    },
+    {
+      "iter": 226,
+      "loss": 5.952436089515686,
+      "buffer_size": 30000
+    },
+    {
+      "iter": 227,
+      "loss": 6.1959874629974365,
+      "buffer_size": 30000
+    },
+    {
+      "iter": 228,
+      "loss": 6.100420236587524,
+      "buffer_size": 30000
+    },
+    {
+      "iter": 229,
+      "loss": 6.56008517742157,
+      "buffer_size": 30000
+    },
+    {
+      "iter": 230,
+      "loss": 6.095932245254517,
+      "buffer_size": 30000
+    },
+    {
+      "iter": 231,
+      "loss": 6.8626954555511475,
+      "buffer_size": 30000
+    },
+    {
+      "iter": 232,
+      "loss": 6.8525989055633545,
+      "buffer_size": 30000
+    },
+    {
+      "iter": 233,
+      "loss": 6.230846405029297,
+      "buffer_size": 30000
+    },
+    {
+      "iter": 234,
+      "loss": 6.237070202827454,
+      "buffer_size": 30000
+    },
+    {
+      "iter": 235,
+      "loss": 6.18813419342041,
+      "buffer_size": 30000
+    },
+    {
+      "iter": 236,
+      "loss": 6.375726819038391,
+      "buffer_size": 30000
+    },
+    {
+      "iter": 237,
+      "loss": 6.347137451171875,
+      "buffer_size": 30000
+    },
+    {
+      "iter": 238,
+      "loss": 5.747513771057129,
+      "buffer_size": 30000
+    },
+    {
+      "iter": 239,
+      "loss": 6.470695972442627,
+      "buffer_size": 30000
+    },
+    {
+      "iter": 240,
+      "loss": 6.1227757930755615,
+      "buffer_size": 30000
+    },
+    {
+      "iter": 241,
+      "loss": 5.039200663566589,
+      "buffer_size": 30000
+    },
+    {
+      "iter": 242,
+      "loss": 5.254285395145416,
+      "buffer_size": 30000
+    },
+    {
+      "iter": 243,
+      "loss": 5.5859421491622925,
+      "buffer_size": 30000
+    },
+    {
+      "iter": 244,
+      "loss": 5.7681790590286255,
+      "buffer_size": 30000
+    },
+    {
+      "iter": 245,
+      "loss": 6.256787419319153,
+      "buffer_size": 30000
+    },
+    {
+      "iter": 246,
+      "loss": 6.286070108413696,
+      "buffer_size": 30000
+    },
+    {
+      "iter": 247,
+      "loss": 6.113110780715942,
+      "buffer_size": 30000
+    },
+    {
+      "iter": 248,
+      "loss": 6.637839436531067,
+      "buffer_size": 30000
+    },
+    {
+      "iter": 249,
+      "loss": 5.40381133556366,
+      "buffer_size": 30000
+    },
+    {
+      "iter": 250,
+      "loss": 6.100630164146423,
+      "buffer_size": 30000
+    }
+  ],
+  "last_eval": {
+    "canonical": {
+      "outcome": "collision",
+      "success": false,
+      "collision": true,
+      "out_of_bounds": false,
+      "timeout": false,
+      "final_x": 0.9152,
+      "final_y": 0.0077,
+      "min_clearance": 0.0119,
+      "max_abs_y": 0.1828,
+      "steps": 47,
+      "duration_s": 2.35,
+      "mean_fwd_speed": 0.3934,
+      "layout_xy": [
+        [
+          1.05,
+          0.3
+        ],
+        [
+          2.1,
+          -0.3
+        ],
+        [
+          3.15,
+          0.3
+        ],
+        [
+          4.2,
+          -0.3
+        ],
+        [
+          5.25,
+          0.3
+        ],
+        [
+          6.3,
+          -0.3
+        ],
+        [
+          7.35,
+          0.3
+        ]
+      ],
+      "trajectory_xy": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.0028,
+          -0.0021
+        ],
+        [
+          0.0106,
+          -0.0079
+        ],
+        [
+          0.0228,
+          -0.0172
+        ],
+        [
+          0.0383,
+          -0.0293
+        ],
+        [
+          0.0559,
+          -0.0437
+        ],
+        [
+          0.0748,
+          -0.0596
+        ],
+        [
+          0.0943,
+          -0.0769
+        ],
+        [
+          0.1138,
+          -0.095
+        ],
+        [
+          0.1332,
+          -0.1136
+        ],
+        [
+          0.1529,
+          -0.1289
+        ],
+        [
+          0.1741,
+          -0.1386
+        ],
+        [
+          0.1964,
+          -0.1433
+        ],
+        [
+          0.2195,
+          -0.1446
+        ],
+        [
+          0.2429,
+          -0.1442
+        ],
+        [
+          0.2665,
+          -0.1432
+        ],
+        [
+          0.2902,
+          -0.1424
+        ],
+        [
+          0.3139,
+          -0.1422
+        ],
+        [
+          0.3377,
+          -0.1429
+        ],
+        [
+          0.3615,
+          -0.1445
+        ],
+        [
+          0.3854,
+          -0.1474
+        ],
+        [
+          0.4092,
+          -0.1518
+        ],
+        [
+          0.4331,
+          -0.1578
+        ],
+        [
+          0.4569,
+          -0.1645
+        ],
+        [
+          0.4805,
+          -0.1713
+        ],
+        [
+          0.5033,
+          -0.1783
+        ],
+        [
+          0.5242,
+          -0.1828
+        ],
+        [
+          0.5426,
+          -0.1821
+        ],
+        [
+          0.5591,
+          -0.1762
+        ],
+        [
+          0.5747,
+          -0.1664
+        ],
+        [
+          0.5902,
+          -0.1541
+        ],
+        [
+          0.6062,
+          -0.1404
+        ],
+        [
+          0.6229,
+          -0.1263
+        ],
+        [
+          0.6404,
+          -0.1125
+        ],
+        [
+          0.6589,
+          -0.0992
+        ],
+        [
+          0.6782,
+          -0.0869
+        ],
+        [
+          0.6982,
+          -0.0756
+        ],
+        [
+          0.7188,
+          -0.0653
+        ],
+        [
+          0.7399,
+          -0.0556
+        ],
+        [
+          0.7612,
+          -0.0464
+        ],
+        [
+          0.7828,
+          -0.0377
+        ],
+        [
+          0.8045,
+          -0.0292
+        ],
+        [
+          0.8264,
+          -0.021
+        ],
+        [
+          0.8483,
+          -0.0131
+        ],
+        [
+          0.8705,
+          -0.0057
+        ],
+        [
+          0.8928,
+          0.0013
+        ],
+        [
+          0.9152,
+          0.0077
+        ]
+      ]
+    },
+    "random_layouts": {
+      "num_episodes": 64,
+      "success_count": 0,
+      "collision_count": 60,
+      "out_of_bounds_count": 4,
+      "timeout_count": 0,
+      "other_count": 0,
+      "success_rate": 0.0,
+      "collision_rate": 0.9375,
+      "out_of_bounds_rate": 0.0625,
+      "timeout_rate": 0.0,
+      "mean_final_x": 2.6113,
+      "mean_min_clearance": 0.009,
+      "mean_max_abs_y": 0.3045,
+      "mean_steps": 135.44,
+      "mean_duration_s": 6.772,
+      "mean_fwd_speed": 0.4163
+    },
+    "random_layouts_per_episode": [
+      {
+        "outcome": "collision",
+        "success": false,
+        "collision": true,
+        "out_of_bounds": false,
+        "timeout": false,
+        "final_x": 0.8741,
+        "final_y": -0.0171,
+        "min_clearance": 0.0136,
+        "max_abs_y": 0.1885,
+        "steps": 45,
+        "duration_s": 2.25,
+        "mean_fwd_speed": 0.3925
+      },
+      {
+        "outcome": "collision",
+        "success": false,
+        "collision": true,
+        "out_of_bounds": false,
+        "timeout": false,
+        "final_x": 5.1082,
+        "final_y": 0.0526,
+        "min_clearance": 0.0009,
+        "max_abs_y": 0.361,
+        "steps": 256,
+        "duration_s": 12.8,
+        "mean_fwd_speed": 0.4218
+      },
+      {
+        "outcome": "collision",
+        "success": false,
+        "collision": true,
+        "out_of_bounds": false,
+        "timeout": false,
+        "final_x": 3.9831,
+        "final_y": 0.0372,
+        "min_clearance": 0.0152,
+        "max_abs_y": 0.3584,
+        "steps": 180,
+        "duration_s": 9.0,
+        "mean_fwd_speed": 0.4434
+      },
+      {
+        "outcome": "collision",
+        "success": false,
+        "collision": true,
+        "out_of_bounds": false,
+        "timeout": false,
+        "final_x": 5.1197,
+        "final_y": 0.1075,
+        "min_clearance": 0.0101,
+        "max_abs_y": 0.3791,
+        "steps": 255,
+        "duration_s": 12.75,
+        "mean_fwd_speed": 0.4218
+      },
+      {
+        "outcome": "collision",
+        "success": false,
+        "collision": true,
+        "out_of_bounds": false,
+        "timeout": false,
+        "final_x": 2.231,
+        "final_y": -0.1074,
+        "min_clearance": 0.003,
+        "max_abs_y": 0.3769,
+        "steps": 100,
+        "duration_s": 5.0,
+        "mean_fwd_speed": 0.4481
+      },
+      {
+        "outcome": "collision",
+        "success": false,
+        "collision": true,
+        "out_of_bounds": false,
+        "timeout": false,
+        "final_x": 0.9471,
+        "final_y": 0.0083,
+        "min_clearance": 0.0057,
+        "max_abs_y": 0.1635,
+        "steps": 48,
+        "duration_s": 2.4,
+        "mean_fwd_speed": 0.3985
+      },
+      {
+        "outcome": "collision",
+        "success": false,
+        "collision": true,
+        "out_of_bounds": false,
+        "timeout": false,
+        "final_x": 0.9442,
+        "final_y": -0.0034,
+        "min_clearance": 0.0074,
+        "max_abs_y": 0.1888,
+        "steps": 48,
+        "duration_s": 2.4,
+        "mean_fwd_speed": 0.3973
+      },
+      {
+        "outcome": "collision",
+        "success": false,
+        "collision": true,
+        "out_of_bounds": false,
+        "timeout": false,
+        "final_x": 4.1859,
+        "final_y": -0.0105,
+        "min_clearance": 0.0087,
+        "max_abs_y": 0.3676,
+        "steps": 188,
+        "duration_s": 9.4,
+        "mean_fwd_speed": 0.4462
+      },
+      {
+        "outcome": "collision",
+        "success": false,
+        "collision": true,
+        "out_of_bounds": false,
+        "timeout": false,
+        "final_x": 0.9469,
+        "final_y": -0.0084,
+        "min_clearance": 0.0086,
+        "max_abs_y": 0.1903,
+        "steps": 48,
+        "duration_s": 2.4,
+        "mean_fwd_speed": 0.3984
+      },
+      {
+        "outcome": "collision",
+        "success": false,
+        "collision": true,
+        "out_of_bounds": false,
+        "timeout": false,
+        "final_x": 0.9456,
+        "final_y": 0.016,
+        "min_clearance": 0.0062,
+        "max_abs_y": 0.1629,
+        "steps": 48,
+        "duration_s": 2.4,
+        "mean_fwd_speed": 0.3978
+      },
+      {
+        "outcome": "collision",
+        "success": false,
+        "collision": true,
+        "out_of_bounds": false,
+        "timeout": false,
+        "final_x": 0.9458,
+        "final_y": -0.0058,
+        "min_clearance": 0.0007,
+        "max_abs_y": 0.179,
+        "steps": 48,
+        "duration_s": 2.4,
+        "mean_fwd_speed": 0.3979
+      },
+      {
+        "outcome": "collision",
+        "success": false,
+        "collision": true,
+        "out_of_bounds": false,
+        "timeout": false,
+        "final_x": 3.941,
+        "final_y": 0.1076,
+        "min_clearance": 0.0092,
+        "max_abs_y": 0.361,
+        "steps": 177,
+        "duration_s": 8.85,
+        "mean_fwd_speed": 0.4462
+      },
+      {
+        "outcome": "collision",
+        "success": false,
+        "collision": true,
+        "out_of_bounds": false,
+        "timeout": false,
+        "final_x": 0.9429,
+        "final_y": -0.0036,
+        "min_clearance": 0.0056,
+        "max_abs_y": 0.1909,
+        "steps": 48,
+        "duration_s": 2.4,
+        "mean_fwd_speed": 0.3968
+      },
+      {
+        "outcome": "collision",
+        "success": false,
+        "collision": true,
+        "out_of_bounds": false,
+        "timeout": false,
+        "final_x": 3.9508,
+        "final_y": 0.0962,
+        "min_clearance": 0.0105,
+        "max_abs_y": 0.3829,
+        "steps": 179,
+        "duration_s": 8.95,
+        "mean_fwd_speed": 0.4423
+      },
+      {
+        "outcome": "collision",
+        "success": false,
+        "collision": true,
+        "out_of_bounds": false,
+        "timeout": false,
+        "final_x": 1.9186,
+        "final_y": 0.0396,
+        "min_clearance": 0.0005,
+        "max_abs_y": 0.1936,
+        "steps": 95,
+        "duration_s": 4.75,
+        "mean_fwd_speed": 0.4042
+      },
+      {
+        "outcome": "collision",
+        "success": false,
+        "collision": true,
+        "out_of_bounds": false,
+        "timeout": false,
+        "final_x": 1.0151,
+        "final_y": 0.0068,
+        "min_clearance": 0.0009,
+        "max_abs_y": 0.1824,
+        "steps": 51,
+        "duration_s": 2.55,
+        "mean_fwd_speed": 0.4018
+      },
+      {
+        "outcome": "collision",
+        "success": false,
+        "collision": true,
+        "out_of_bounds": false,
+        "timeout": false,
+        "final_x": 3.229,
+        "final_y": 0.1626,
+        "min_clearance": 0.0077,
+        "max_abs_y": 0.3951,
+        "steps": 255,
+        "duration_s": 12.75,
+        "mean_fwd_speed": 0.4017
+      },
+      {
+        "outcome": "collision",
+        "success": false,
+        "collision": true,
+        "out_of_bounds": false,
+        "timeout": false,
+        "final_x": 3.9183,
+        "final_y": 0.052,
+        "min_clearance": 0.0063,
+        "max_abs_y": 0.3731,
+        "steps": 177,
+        "duration_s": 8.85,
+        "mean_fwd_speed": 0.4436
+      },
+      {
+        "outcome": "collision",
+        "success": false,
+        "collision": true,
+        "out_of_bounds": false,
+        "timeout": false,
+        "final_x": 1.0166,
+        "final_y": 0.0025,
+        "min_clearance": 0.0072,
+        "max_abs_y": 0.1891,
+        "steps": 51,
+        "duration_s": 2.55,
+        "mean_fwd_speed": 0.4024
+      },
+      {
+        "outcome": "collision",
+        "success": false,
+        "collision": true,
+        "out_of_bounds": false,
+        "timeout": false,
+        "final_x": 0.9223,
+        "final_y": -0.0039,
+        "min_clearance": 0.0001,
+        "max_abs_y": 0.1751,
+        "steps": 47,
+        "duration_s": 2.35,
+        "mean_fwd_speed": 0.3964
+      },
+      {
+        "outcome": "collision",
+        "success": false,
+        "collision": true,
+        "out_of_bounds": false,
+        "timeout": false,
+        "final_x": 0.879,
+        "final_y": -0.0037,
+        "min_clearance": 0.0129,
+        "max_abs_y": 0.1646,
+        "steps": 45,
+        "duration_s": 2.25,
+        "mean_fwd_speed": 0.3947
+      },
+      {
+        "outcome": "collision",
+        "success": false,
+        "collision": true,
+        "out_of_bounds": false,
+        "timeout": false,
+        "final_x": 3.966,
+        "final_y": 0.1349,
+        "min_clearance": 0.0072,
+        "max_abs_y": 0.3698,
+        "steps": 179,
+        "duration_s": 8.95,
+        "mean_fwd_speed": 0.4439
+      },
+      {
+        "outcome": "collision",
+        "success": false,
+        "collision": true,
+        "out_of_bounds": false,
+        "timeout": false,
+        "final_x": 4.1718,
+        "final_y": 0.003,
+        "min_clearance": 0.002,
+        "max_abs_y": 0.3554,
+        "steps": 184,
+        "duration_s": 9.2,
+        "mean_fwd_speed": 0.4544
+      },
+      {
+        "outcome": "collision",
+        "success": false,
+        "collision": true,
+        "out_of_bounds": false,
+        "timeout": false,
+        "final_x": 3.9367,
+        "final_y": 0.1616,
+        "min_clearance": 0.0086,
+        "max_abs_y": 0.3612,
+        "steps": 178,
+        "duration_s": 8.9,
+        "mean_fwd_speed": 0.443
+      },
+      {
+        "outcome": "collision",
+        "success": false,
+        "collision": true,
+        "out_of_bounds": false,
+        "timeout": false,
+        "final_x": 3.553,
+        "final_y": -0.1215,
+        "min_clearance": 0.0107,
+        "max_abs_y": 0.3686,
+        "steps": 234,
+        "duration_s": 11.7,
+        "mean_fwd_speed": 0.4046
+      },
+      {
+        "outcome": "collision",
+        "success": false,
+        "collision": true,
+        "out_of_bounds": false,
+        "timeout": false,
+        "final_x": 3.9243,
+        "final_y": 0.1076,
+        "min_clearance": 0.0182,
+        "max_abs_y": 0.371,
+        "steps": 177,
+        "duration_s": 8.85,
+        "mean_fwd_speed": 0.4443
+      },
+      {
+        "outcome": "collision",
+        "success": false,
+        "collision": true,
+        "out_of_bounds": false,
+        "timeout": false,
+        "final_x": 0.9004,
+        "final_y": 0.0035,
+        "min_clearance": 0.011,
+        "max_abs_y": 0.1639,
+        "steps": 46,
+        "duration_s": 2.3,
+        "mean_fwd_speed": 0.3954
+      },
+      {
+        "outcome": "collision",
+        "success": false,
+        "collision": true,
+        "out_of_bounds": false,
+        "timeout": false,
+        "final_x": 3.4086,
+        "final_y": 0.0844,
+        "min_clearance": 0.0144,
+        "max_abs_y": 0.3634,
+        "steps": 359,
+        "duration_s": 17.95,
+        "mean_fwd_speed": 0.3957
+      },
+      {
+        "outcome": "collision",
+        "success": false,
+        "collision": true,
+        "out_of_bounds": false,
+        "timeout": false,
+        "final_x": 0.8885,
+        "final_y": -0.0094,
+        "min_clearance": 0.0114,
+        "max_abs_y": 0.1768,
+        "steps": 46,
+        "duration_s": 2.3,
+        "mean_fwd_speed": 0.3903
+      },
+      {
+        "outcome": "out_of_bounds",
+        "success": false,
+        "collision": false,
+        "out_of_bounds": true,
+        "timeout": false,
+        "final_x": 3.6252,
+        "final_y": -0.6557,
+        "min_clearance": 0.038,
+        "max_abs_y": 0.6557,
+        "steps": 213,
+        "duration_s": 10.65,
+        "mean_fwd_speed": 0.4093
+      },
+      {
+        "outcome": "collision",
+        "success": false,
+        "collision": true,
+        "out_of_bounds": false,
+        "timeout": false,
+        "final_x": 7.0107,
+        "final_y": -0.3134,
+        "min_clearance": 0.008,
+        "max_abs_y": 0.4919,
+        "steps": 336,
+        "duration_s": 16.8,
+        "mean_fwd_speed": 0.4178
+      },
+      {
+        "outcome": "collision",
+        "success": false,
+        "collision": true,
+        "out_of_bounds": false,
+        "timeout": false,
+        "final_x": 4.0627,
+        "final_y": -0.0072,
+        "min_clearance": 0.014,
+        "max_abs_y": 0.3554,
+        "steps": 184,
+        "duration_s": 9.2,
+        "mean_fwd_speed": 0.4425
+      },
+      {
+        "outcome": "collision",
+        "success": false,
+        "collision": true,
+        "out_of_bounds": false,
+        "timeout": false,
+        "final_x": 3.9158,
+        "final_y": 0.1816,
+        "min_clearance": 0.0126,
+        "max_abs_y": 0.3701,
+        "steps": 177,
+        "duration_s": 8.85,
+        "mean_fwd_speed": 0.4432
+      },
+      {
+        "outcome": "collision",
+        "success": false,
+        "collision": true,
+        "out_of_bounds": false,
+        "timeout": false,
+        "final_x": 0.9201,
+        "final_y": -0.0073,
+        "min_clearance": 0.0055,
+        "max_abs_y": 0.1815,
+        "steps": 47,
+        "duration_s": 2.35,
+        "mean_fwd_speed": 0.3955
+      },
+      {
+        "outcome": "collision",
+        "success": false,
+        "collision": true,
+        "out_of_bounds": false,
+        "timeout": false,
+        "final_x": 0.9073,
+        "final_y": 0.0117,
+        "min_clearance": 0.0033,
+        "max_abs_y": 0.1711,
+        "steps": 47,
+        "duration_s": 2.35,
+        "mean_fwd_speed": 0.39
+      },
+      {
+        "outcome": "collision",
+        "success": false,
+        "collision": true,
+        "out_of_bounds": false,
+        "timeout": false,
+        "final_x": 3.4053,
+        "final_y": 0.0914,
+        "min_clearance": 0.0147,
+        "max_abs_y": 0.3627,
+        "steps": 365,
+        "duration_s": 18.25,
+        "mean_fwd_speed": 0.3946
+      },
+      {
+        "outcome": "out_of_bounds",
+        "success": false,
+        "collision": false,
+        "out_of_bounds": true,
+        "timeout": false,
+        "final_x": 3.4189,
+        "final_y": -0.647,
+        "min_clearance": 0.0226,
+        "max_abs_y": 0.647,
+        "steps": 194,
+        "duration_s": 9.7,
+        "mean_fwd_speed": 0.4125
+      },
+      {
+        "outcome": "collision",
+        "success": false,
+        "collision": true,
+        "out_of_bounds": false,
+        "timeout": false,
+        "final_x": 4.118,
+        "final_y": -0.0289,
+        "min_clearance": 0.0063,
+        "max_abs_y": 0.3935,
+        "steps": 182,
+        "duration_s": 9.1,
+        "mean_fwd_speed": 0.4534
+      },
+      {
+        "outcome": "collision",
+        "success": false,
+        "collision": true,
+        "out_of_bounds": false,
+        "timeout": false,
+        "final_x": 0.9081,
+        "final_y": 0.0107,
+        "min_clearance": 0.0059,
+        "max_abs_y": 0.1686,
+        "steps": 47,
+        "duration_s": 2.35,
+        "mean_fwd_speed": 0.3903
+      },
+      {
+        "outcome": "collision",
+        "success": false,
+        "collision": true,
+        "out_of_bounds": false,
+        "timeout": false,
+        "final_x": 3.5326,
+        "final_y": -0.4528,
+        "min_clearance": 0.0014,
+        "max_abs_y": 0.4528,
+        "steps": 183,
+        "duration_s": 9.15,
+        "mean_fwd_speed": 0.4185
+      },
+      {
+        "outcome": "collision",
+        "success": false,
+        "collision": true,
+        "out_of_bounds": false,
+        "timeout": false,
+        "final_x": 4.0929,
+        "final_y": -0.0205,
+        "min_clearance": 0.0073,
+        "max_abs_y": 0.3753,
+        "steps": 181,
+        "duration_s": 9.05,
+        "mean_fwd_speed": 0.4532
+      },
+      {
+        "outcome": "out_of_bounds",
+        "success": false,
+        "collision": false,
+        "out_of_bounds": true,
+        "timeout": false,
+        "final_x": 3.4508,
+        "final_y": -0.6495,
+        "min_clearance": 0.0224,
+        "max_abs_y": 0.6495,
+        "steps": 194,
+        "duration_s": 9.7,
+        "mean_fwd_speed": 0.4112
+      },
+      {
+        "outcome": "collision",
+        "success": false,
+        "collision": true,
+        "out_of_bounds": false,
+        "timeout": false,
+        "final_x": 1.0403,
+        "final_y": 0.0015,
+        "min_clearance": 0.0032,
+        "max_abs_y": 0.1902,
+        "steps": 52,
+        "duration_s": 2.6,
+        "mean_fwd_speed": 0.4038
+      },
+      {
+        "outcome": "collision",
+        "success": false,
+        "collision": true,
+        "out_of_bounds": false,
+        "timeout": false,
+        "final_x": 3.9742,
+        "final_y": 0.0676,
+        "min_clearance": 0.0035,
+        "max_abs_y": 0.3634,
+        "steps": 179,
+        "duration_s": 8.95,
+        "mean_fwd_speed": 0.4449
+      },
+      {
+        "outcome": "collision",
+        "success": false,
+        "collision": true,
+        "out_of_bounds": false,
+        "timeout": false,
+        "final_x": 0.9972,
+        "final_y": 0.0119,
+        "min_clearance": 0.0037,
+        "max_abs_y": 0.1772,
+        "steps": 50,
+        "duration_s": 2.5,
+        "mean_fwd_speed": 0.4027
+      },
+      {
+        "outcome": "collision",
+        "success": false,
+        "collision": true,
+        "out_of_bounds": false,
+        "timeout": false,
+        "final_x": 0.967,
+        "final_y": 0.0012,
+        "min_clearance": 0.0051,
+        "max_abs_y": 0.1852,
+        "steps": 49,
+        "duration_s": 2.45,
+        "mean_fwd_speed": 0.3985
+      },
+      {
+        "outcome": "collision",
+        "success": false,
+        "collision": true,
+        "out_of_bounds": false,
+        "timeout": false,
+        "final_x": 3.9135,
+        "final_y": 0.1731,
+        "min_clearance": 0.0024,
+        "max_abs_y": 0.3609,
+        "steps": 177,
+        "duration_s": 8.85,
+        "mean_fwd_speed": 0.4429
+      },
+      {
+        "outcome": "collision",
+        "success": false,
+        "collision": true,
+        "out_of_bounds": false,
+        "timeout": false,
+        "final_x": 4.073,
+        "final_y": 0.0226,
+        "min_clearance": 0.0062,
+        "max_abs_y": 0.3613,
+        "steps": 187,
+        "duration_s": 9.35,
+        "mean_fwd_speed": 0.4365
+      },
+      {
+        "outcome": "collision",
+        "success": false,
+        "collision": true,
+        "out_of_bounds": false,
+        "timeout": false,
+        "final_x": 3.9234,
+        "final_y": 0.1539,
+        "min_clearance": 0.0069,
+        "max_abs_y": 0.3628,
+        "steps": 178,
+        "duration_s": 8.9,
+        "mean_fwd_speed": 0.4416
+      },
+      {
+        "outcome": "collision",
+        "success": false,
+        "collision": true,
+        "out_of_bounds": false,
+        "timeout": false,
+        "final_x": 0.972,
+        "final_y": 0.002,
+        "min_clearance": 0.005,
+        "max_abs_y": 0.1738,
+        "steps": 49,
+        "duration_s": 2.45,
+        "mean_fwd_speed": 0.4005
+      },
+      {
+        "outcome": "collision",
+        "success": false,
+        "collision": true,
+        "out_of_bounds": false,
+        "timeout": false,
+        "final_x": 3.9478,
+        "final_y": 0.1349,
+        "min_clearance": 0.0118,
+        "max_abs_y": 0.3749,
+        "steps": 178,
+        "duration_s": 8.9,
+        "mean_fwd_speed": 0.4444
+      },
+      {
+        "outcome": "collision",
+        "success": false,
+        "collision": true,
+        "out_of_bounds": false,
+        "timeout": false,
+        "final_x": 0.9889,
+        "final_y": 0.0081,
+        "min_clearance": 0.0056,
+        "max_abs_y": 0.184,
+        "steps": 50,
+        "duration_s": 2.5,
+        "mean_fwd_speed": 0.3993
+      },
+      {
+        "outcome": "collision",
+        "success": false,
+        "collision": true,
+        "out_of_bounds": false,
+        "timeout": false,
+        "final_x": 3.3899,
+        "final_y": 0.1058,
+        "min_clearance": 0.0171,
+        "max_abs_y": 0.3901,
+        "steps": 267,
+        "duration_s": 13.35,
+        "mean_fwd_speed": 0.3943
+      },
+      {
+        "outcome": "collision",
+        "success": false,
+        "collision": true,
+        "out_of_bounds": false,
+        "timeout": false,
+        "final_x": 0.9008,
+        "final_y": -0.0009,
+        "min_clearance": 0.012,
+        "max_abs_y": 0.1663,
+        "steps": 46,
+        "duration_s": 2.3,
+        "mean_fwd_speed": 0.3956
+      },
+      {
+        "outcome": "out_of_bounds",
+        "success": false,
+        "collision": false,
+        "out_of_bounds": true,
+        "timeout": false,
+        "final_x": 3.4411,
+        "final_y": -0.6592,
+        "min_clearance": 0.0307,
+        "max_abs_y": 0.6592,
+        "steps": 195,
+        "duration_s": 9.75,
+        "mean_fwd_speed": 0.4101
+      },
+      {
+        "outcome": "collision",
+        "success": false,
+        "collision": true,
+        "out_of_bounds": false,
+        "timeout": false,
+        "final_x": 0.9403,
+        "final_y": -0.0005,
+        "min_clearance": 0.0033,
+        "max_abs_y": 0.1854,
+        "steps": 48,
+        "duration_s": 2.4,
+        "mean_fwd_speed": 0.3957
+      },
+      {
+        "outcome": "collision",
+        "success": false,
+        "collision": true,
+        "out_of_bounds": false,
+        "timeout": false,
+        "final_x": 0.9652,
+        "final_y": -0.0022,
+        "min_clearance": 0.0052,
+        "max_abs_y": 0.1842,
+        "steps": 49,
+        "duration_s": 2.45,
+        "mean_fwd_speed": 0.3977
+      },
+      {
+        "outcome": "collision",
+        "success": false,
+        "collision": true,
+        "out_of_bounds": false,
+        "timeout": false,
+        "final_x": 0.9228,
+        "final_y": -0.014,
+        "min_clearance": 0.0096,
+        "max_abs_y": 0.1909,
+        "steps": 47,
+        "duration_s": 2.35,
+        "mean_fwd_speed": 0.3966
+      },
+      {
+        "outcome": "collision",
+        "success": false,
+        "collision": true,
+        "out_of_bounds": false,
+        "timeout": false,
+        "final_x": 0.978,
+        "final_y": -0.0066,
+        "min_clearance": 0.0001,
+        "max_abs_y": 0.177,
+        "steps": 49,
+        "duration_s": 2.45,
+        "mean_fwd_speed": 0.403
+      },
+      {
+        "outcome": "collision",
+        "success": false,
+        "collision": true,
+        "out_of_bounds": false,
+        "timeout": false,
+        "final_x": 1.9441,
+        "final_y": 0.0831,
+        "min_clearance": 0.0148,
+        "max_abs_y": 0.1778,
+        "steps": 93,
+        "duration_s": 4.65,
+        "mean_fwd_speed": 0.4187
+      },
+      {
+        "outcome": "collision",
+        "success": false,
+        "collision": true,
+        "out_of_bounds": false,
+        "timeout": false,
+        "final_x": 0.9143,
+        "final_y": 0.0092,
+        "min_clearance": 0.0033,
+        "max_abs_y": 0.1812,
+        "steps": 47,
+        "duration_s": 2.35,
+        "mean_fwd_speed": 0.3929
+      },
+      {
+        "outcome": "collision",
+        "success": false,
+        "collision": true,
+        "out_of_bounds": false,
+        "timeout": false,
+        "final_x": 3.9552,
+        "final_y": 0.1256,
+        "min_clearance": 0.0162,
+        "max_abs_y": 0.3636,
+        "steps": 179,
+        "duration_s": 8.95,
+        "mean_fwd_speed": 0.4428
+      },
+      {
+        "outcome": "collision",
+        "success": false,
+        "collision": true,
+        "out_of_bounds": false,
+        "timeout": false,
+        "final_x": 3.9197,
+        "final_y": 0.1852,
+        "min_clearance": 0.0057,
+        "max_abs_y": 0.375,
+        "steps": 177,
+        "duration_s": 8.85,
+        "mean_fwd_speed": 0.4436
+      },
+      {
+        "outcome": "collision",
+        "success": false,
+        "collision": true,
+        "out_of_bounds": false,
+        "timeout": false,
+        "final_x": 3.9736,
+        "final_y": 0.0715,
+        "min_clearance": 0.0157,
+        "max_abs_y": 0.3751,
+        "steps": 180,
+        "duration_s": 9.0,
+        "mean_fwd_speed": 0.4423
+      }
+    ]
+  },
+  "best_random_success": 0.0
+}

@@ -1,0 +1,53 @@
+{
+  "schema": "robomaster_gimbal_manifest/1",
+  "stage": "A - robomaster.gimbal static-target pointing",
+  "repo_root": "D:\\robomaster project\\jumper-main\\jumper-main",
+  "export_dir": "D:\\robomaster project\\exports\\robomaster_gimbal",
+  "protected_unchanged": [
+    "rl/mjlab",
+    "rl/rsl_rl",
+    "scripts",
+    "tasks/robomaster/avoid",
+    "tasks/robomaster/flat",
+    "tasks/robomaster/vision_avoid",
+    "tasks/robomaster/vision_avoid_hard",
+    "exports/robomaster_avoid_v2",
+    "exports/robomaster_vision_4b",
+    "exports/robomaster_sim2real",
+    "exports/README.md"
+  ],
+  "repo_files": [
+    {"path": "tasks/robomaster/common/constants.py", "type": "created", "note": "官方限位/相机常量、S1 资产 cfg、XML 路径"},
+    {"path": "tasks/robomaster/common/mdp/gimbal.py", "type": "created", "note": "FK/逆解/角度包络/限位常量/GimbalPositionAction 位置动作项"},
+    {"path": "tasks/robomaster/gimbal/__init__.py", "type": "created", "note": "注册任务 id robomaster.gimbal"},
+    {"path": "tasks/robomaster/gimbal/env_cfg.py", "type": "created+modified", "note": "观测/奖励/终止/事件/ViewerConfig；本轮收窄对齐 sigma、目标球放大到 0.09、viewer 离屏参数"},
+    {"path": "tasks/robomaster/gimbal/rl_cfg.py", "type": "created+modified", "note": "PPO 基线；本轮 init_std 0.1、std_range(0.03,0.30)、entropy 0.005、lr 5e-4"},
+    {"path": "tasks/robomaster/gimbal/mdp/__init__.py", "type": "created", "note": "空包"},
+    {"path": "tasks/robomaster/gimbal/mdp/gimbal.py", "type": "created+modified", "note": "课程采样/观测项/奖励项/成功判定/缓冲；本轮加 _gimbal_force_full_range 全范围评估开关"},
+    {"path": "tasks/robomaster/gimbal_track/__init__.py", "type": "created", "note": "阶段 C 占位注册（任务本体待阶段 C 实现）"},
+    {"path": "tools/robomaster/probe_gimbal_kinematics.py", "type": "created", "note": "FK 符号探针"},
+    {"path": "tools/robomaster/diag_gimbal.py", "type": "created", "note": "scripted/policy 双模式尾差诊断"},
+    {"path": "tools/robomaster/bc_warmup_gimbal.py", "type": "created", "note": "BC 监督热启动 actor 并出可续训 checkpoint"},
+    {"path": "tools/robomaster/eval_gimbal.py", "type": "created+modified", "note": "128+ 回合评估/指标/summary.png/视频；本轮加稳态尾差均值+p95、全范围开关、修复汇总空数组与 episode_length 误用"},
+    {"path": "tools/robomaster/capture_gimbal_demo.py", "type": "created", "note": "固定可见目标的离屏静帧与 demo.mp4 采集（WORLD 自由相机）"},
+    {"path": "tools/robomaster/gimbal_live_dashboard.py", "type": "created+modified", "note": "tfevents 看板 + 周期抓窗；本轮改为按 PID(含子进程) 严格匹配，禁止回退首个 MuJoCo 窗"},
+    {"path": "tools/robomaster/_launch_gimbal_train.py", "type": "created", "note": "detached 训练启动器"}
+  ],
+  "export_files": [
+    {"path": "model/best.pt", "type": "created", "note": "交付 actor（BC 热启动）"},
+    {"path": "eval_gimbal.json", "type": "created", "note": "128 回合指标 + 逐回合记录"},
+    {"path": "summary.png", "type": "created", "note": "误差分布与范围覆盖图"},
+    {"path": "demo.mp4", "type": "created", "note": "离屏回放演示"},
+    {"path": "window_latest.png", "type": "created", "note": "稳态静帧"},
+    {"path": "README.md", "type": "created", "note": "方法/指标/复现/仿真-真机对应表/局限"},
+    {"path": "live/progress.png", "type": "created", "note": "首轮 PPO 看板"},
+    {"path": "live/status.json", "type": "created", "note": "训练快照"},
+    {"path": "live/train.log", "type": "created", "note": "首轮 PPO 日志"},
+    {"path": "live/window_latest.png", "type": "created", "note": "静帧副本"},
+    {"path": "change_manifest.json", "type": "created", "note": "本清单"}
+  ],
+  "diagnostic_evidence_retained": [
+    "logs/robomaster_s1/robomaster.gimbal/ 下首轮 PPO 各时间戳目录（model_0..399.pt 与 events），未删除"
+  ],
+  "gpu_lock": "D:\\robomaster project\\.gpu_train.lock 归属并发阶段 vision_avoid_hard_distill_bc（非本阶段），未改动、未释放"
+}

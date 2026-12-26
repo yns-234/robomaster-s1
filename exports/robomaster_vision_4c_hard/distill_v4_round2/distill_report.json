@@ -1,0 +1,2342 @@
+{
+  "schema": "robomaster_vision_distill_hard/1",
+  "created": "2026-12-20T18:32:57+00:00",
+  "task": "robomaster.vision_avoid_hard",
+  "asset": "D:\\robomaster project\\jumper-main\\jumper-main\\assets\\robomaster\\robomaster_s1_v4_cad.xml",
+  "mode": "dagger",
+  "teacher_checkpoint": "D:\\robomaster project\\jumper-main\\jumper-main\\logs\\robomaster_s1_v2\\robomaster.vision_avoid_hard\\2026-12-20_20-55-06\\model_799.pt",
+  "config": {
+    "image_width": 96,
+    "image_height": 54,
+    "num_envs": 32,
+    "iterations": 400,
+    "rollout_steps": 24,
+    "batch_size": 256,
+    "epochs_per_iter": 4,
+    "lr": 0.0005,
+    "buffer_size": 30000,
+    "seed": 44,
+    "teacher_obs_dim": 33,
+    "dagger_noise": 0.05,
+    "lr_min_frac": 0.1
+  },
+  "iterations": [
+    {
+      "iter": 1,
+      "loss": 0.13728601299226284,
+      "buffer_size": 768,
+      "elapsed_min": 0.02,
+      "lr": 0.0005
+    },
+    {
+      "iter": 2,
+      "loss": 0.12706313282251358,
+      "buffer_size": 1536,
+      "elapsed_min": 0.03,
+      "lr": 0.0004999930604700776
+    },
+    {
+      "iter": 3,
+      "loss": 0.10680759884417057,
+      "buffer_size": 2304,
+      "elapsed_min": 0.04,
+      "lr": 0.0004999722423083736
+    },
+    {
+      "iter": 4,
+      "loss": 0.09020765870809555,
+      "buffer_size": 3072,
+      "elapsed_min": 0.06,
+      "lr": 0.00049993754679905
+    },
+    {
+      "iter": 5,
+      "loss": 0.07812799513339996,
+      "buffer_size": 3840,
+      "elapsed_min": 0.07,
+      "lr": 0.0004998889760822895
+    },
+    {
+      "iter": 6,
+      "loss": 0.07667438685894012,
+      "buffer_size": 4608,
+      "elapsed_min": 0.08,
+      "lr": 0.0004998265331541625
+    },
+    {
+      "iter": 7,
+      "loss": 0.0802827849984169,
+      "buffer_size": 5376,
+      "elapsed_min": 0.1,
+      "lr": 0.0004997502218664431
+    },
+    {
+      "iter": 8,
+      "loss": 0.09160006605088711,
+      "buffer_size": 6144,
+      "elapsed_min": 0.12,
+      "lr": 0.0004996600469263707
+    },
+    {
+      "iter": 9,
+      "loss": 0.12209442630410194,
+      "buffer_size": 6912,
+      "elapsed_min": 0.13,
+      "lr": 0.0004995560138963608
+    },
+    {
+      "iter": 10,
+      "loss": 0.13719290122389793,
+      "buffer_size": 7680,
+      "elapsed_min": 0.15,
+      "lr": 0.0004994381291936605
+    },
+    {
+      "iter": 11,
+      "loss": 0.15297170355916023,
+      "buffer_size": 8448,
+      "elapsed_min": 0.17,
+      "lr": 0.0004993064000899535
+    },
+    {
+      "iter": 12,
+      "loss": 0.15302365645766258,
+      "buffer_size": 9216,
+      "elapsed_min": 0.18,
+      "lr": 0.0004991608347109114
+    },
+    {
+      "iter": 13,
+      "loss": 0.14378539845347404,
+      "buffer_size": 9984,
+      "elapsed_min": 0.3,
+      "lr": 0.0004990014420356926
+    },
+    {
+      "iter": 14,
+      "loss": 0.1507234126329422,
+      "buffer_size": 10752,
+      "elapsed_min": 0.83,
+      "lr": 0.000498828231896388
+    },
+    {
+      "iter": 15,
+      "loss": 0.16030508652329445,
+      "buffer_size": 11520,
+      "elapsed_min": 0.87,
+      "lr": 0.000498641214977415
+    },
+    {
+      "iter": 16,
+      "loss": 0.16123152151703835,
+      "buffer_size": 12288,
+      "elapsed_min": 1.01,
+      "lr": 0.0004984404028148579
+    },
+    {
+      "iter": 17,
+      "loss": 0.15326057374477386,
+      "buffer_size": 13056,
+      "elapsed_min": 1.08,
+      "lr": 0.000498225807795757
+    },
+    {
+      "iter": 18,
+      "loss": 0.14990926906466484,
+      "buffer_size": 13824,
+      "elapsed_min": 1.12,
+      "lr": 0.0004979974431573437
+    },
+    {
+      "iter": 19,
+      "loss": 0.1742190383374691,
+      "buffer_size": 14592,
+      "elapsed_min": 1.2,
+      "lr": 0.0004977553229862248
+    },
+    {
+      "iter": 20,
+      "loss": 0.15898560360074043,
+      "buffer_size": 15360,
+      "elapsed_min": 1.27,
+      "lr": 0.0004974994622175128
+    },
+    {
+      "iter": 21,
+      "loss": 0.15441012009978294,
+      "buffer_size": 16128,
+      "elapsed_min": 2.07,
+      "lr": 0.0004972298766339052
+    },
+    {
+      "iter": 22,
+      "loss": 0.14893776550889015,
+      "buffer_size": 16896,
+      "elapsed_min": 2.14,
+      "lr": 0.0004969465828647107
+    },
+    {
+      "iter": 23,
+      "loss": 0.1541799232363701,
+      "buffer_size": 17664,
+      "elapsed_min": 2.18,
+      "lr": 0.0004966495983848233
+    },
+    {
+      "iter": 24,
+      "loss": 0.1410237681120634,
+      "buffer_size": 18432,
+      "elapsed_min": 2.24,
+      "lr": 0.0004963389415136447
+    },
+    {
+      "iter": 25,
+      "loss": 0.15635249391198158,
+      "buffer_size": 19200,
+      "elapsed_min": 2.35,
+      "lr": 0.0004960146314139541
+    },
+    {
+      "iter": 26,
+      "loss": 0.149067934602499,
+      "buffer_size": 19968,
+      "elapsed_min": 2.44,
+      "lr": 0.0004956766880907259
+    },
+    {
+      "iter": 27,
+      "loss": 0.15267418697476387,
+      "buffer_size": 20736,
+      "elapsed_min": 2.48,
+      "lr": 0.0004953251323898964
+    },
+    {
+      "iter": 28,
+      "loss": 0.16350344195961952,
+      "buffer_size": 21504,
+      "elapsed_min": 2.55,
+      "lr": 0.000494959985997077
+    },
+    {
+      "iter": 29,
+      "loss": 0.14982837066054344,
+      "buffer_size": 22272,
+      "elapsed_min": 2.63,
+      "lr": 0.0004945812714362172
+    },
+    {
+      "iter": 30,
+      "loss": 0.14293407276272774,
+      "buffer_size": 23040,
+      "elapsed_min": 2.72,
+      "lr": 0.000494189012068215
+    },
+    {
+      "iter": 31,
+      "loss": 0.13721757382154465,
+      "buffer_size": 23808,
+      "elapsed_min": 2.78,
+      "lr": 0.0004937832320894761
+    },
+    {
+      "iter": 32,
+      "loss": 0.139108931645751,
+      "buffer_size": 24576,
+      "elapsed_min": 2.85,
+      "lr": 0.000493363956530421
+    },
+    {
+      "iter": 33,
+      "loss": 0.13316725194454193,
+      "buffer_size": 25344,
+      "elapsed_min": 2.89,
+      "lr": 0.0004929312112539409
+    },
+    {
+      "iter": 34,
+      "loss": 0.13538997061550617,
+      "buffer_size": 26112,
+      "elapsed_min": 2.96,
+      "lr": 0.000492485022953803
+    },
+    {
+      "iter": 35,
+      "loss": 0.1311792228370905,
+      "buffer_size": 26880,
+      "elapsed_min": 3.02,
+      "lr": 0.0004920254191530034
+    },
+    {
+      "iter": 36,
+      "loss": 0.13870611786842346,
+      "buffer_size": 27648,
+      "elapsed_min": 3.2,
+      "lr": 0.0004915524282020694
+    },
+    {
+      "iter": 37,
+      "loss": 0.13832738436758518,
+      "buffer_size": 28416,
+      "elapsed_min": 4.0,
+      "lr": 0.0004910660792773109
+    },
+    {
+      "iter": 38,
+      "loss": 0.1509944461286068,
+      "buffer_size": 29184,
+      "elapsed_min": 4.58,
+      "lr": 0.0004905664023790205
+    },
+    {
+      "iter": 39,
+      "loss": 0.1333207581192255,
+      "buffer_size": 29952,
+      "elapsed_min": 5.12,
+      "lr": 0.0004900534283296229
+    },
+    {
+      "iter": 40,
+      "loss": 0.1443464308977127,
+      "buffer_size": 30000,
+      "elapsed_min": 5.26,
+      "lr": 0.000489527188771774
+    },
+    {
+      "iter": 41,
+      "loss": 0.13653100095689297,
+      "buffer_size": 30000,
+      "elapsed_min": 9.13,
+      "lr": 0.0004889877161664083
+    },
+    {
+      "iter": 42,
+      "loss": 0.13850043900310993,
+      "buffer_size": 30000,
+      "elapsed_min": 9.2,
+      "lr": 0.0004884350437907372
+    },
+    {
+      "iter": 43,
+      "loss": 0.13586298376321793,
+      "buffer_size": 30000,
+      "elapsed_min": 9.28,
+      "lr": 0.00048786920573619635
+    },
+    {
+      "iter": 44,
+      "loss": 0.13596458360552788,
+      "buffer_size": 30000,
+      "elapsed_min": 9.34,
+      "lr": 0.00048729023690634223
+    },
+    {
+      "iter": 45,
+      "loss": 0.1335243433713913,
+      "buffer_size": 30000,
+      "elapsed_min": 9.41,
+      "lr": 0.00048669817301469944
+    },
+    {
+      "iter": 46,
+      "loss": 0.1338064707815647,
+      "buffer_size": 30000,
+      "elapsed_min": 9.47,
+      "lr": 0.00048609305058255767
+    },
+    {
+      "iter": 47,
+      "loss": 0.12593826092779636,
+      "buffer_size": 30000,
+      "elapsed_min": 9.54,
+      "lr": 0.00048547490693671893
+    },
+    {
+      "iter": 48,
+      "loss": 0.13416700437664986,
+      "buffer_size": 30000,
+      "elapsed_min": 9.64,
+      "lr": 0.00048484378020719496
+    },
+    {
+      "iter": 49,
+      "loss": 0.12558751553297043,
+      "buffer_size": 30000,
+      "elapsed_min": 9.71,
+      "lr": 0.00048419970932485535
+    },
+    {
+      "iter": 50,
+      "loss": 0.1152797993272543,
+      "buffer_size": 30000,
+      "elapsed_min": 9.78,
+      "lr": 0.00048354273401902595
+    },
+    {
+      "iter": 51,
+      "loss": 0.11757645197212696,
+      "buffer_size": 30000,
+      "elapsed_min": 9.85,
+      "lr": 0.0004828728948150383
+    },
+    {
+      "iter": 52,
+      "loss": 0.11071188561618328,
+      "buffer_size": 30000,
+      "elapsed_min": 9.92,
+      "lr": 0.0004821902330317297
+    },
+    {
+      "iter": 53,
+      "loss": 0.124058673158288,
+      "buffer_size": 30000,
+      "elapsed_min": 9.98,
+      "lr": 0.0004814947907788945
+    },
+    {
+      "iter": 54,
+      "loss": 0.12334024906158447,
+      "buffer_size": 30000,
+      "elapsed_min": 10.05,
+      "lr": 0.0004807866109546869
+    },
+    {
+      "iter": 55,
+      "loss": 0.11716608516871929,
+      "buffer_size": 30000,
+      "elapsed_min": 10.12,
+      "lr": 0.000480065737242974
+    },
+    {
+      "iter": 56,
+      "loss": 0.1201930120587349,
+      "buffer_size": 30000,
+      "elapsed_min": 10.18,
+      "lr": 0.0004793322141106421
+    },
+    {
+      "iter": 57,
+      "loss": 0.1253288984298706,
+      "buffer_size": 30000,
+      "elapsed_min": 10.25,
+      "lr": 0.00047858608680485316
+    },
+    {
+      "iter": 58,
+      "loss": 0.12002770230174065,
+      "buffer_size": 30000,
+      "elapsed_min": 10.32,
+      "lr": 0.00047782740135025403
+    },
+    {
+      "iter": 59,
+      "loss": 0.1101840753108263,
+      "buffer_size": 30000,
+      "elapsed_min": 10.43,
+      "lr": 0.0004770562045461373
+    },
+    {
+      "iter": 60,
+      "loss": 0.1158314011991024,
+      "buffer_size": 30000,
+      "elapsed_min": 12.01,
+      "lr": 0.00047627254396355445
+    }
+  ],
+  "last_eval": {
+    "canonical": {
+      "outcome": "collision",
+      "success": false,
+      "collision": true,
+      "out_of_bounds": false,
+      "timeout": false,
+      "final_x": 4.9711,
+      "final_y": 0.0205,
+      "min_clearance": 0.0045,
+      "max_abs_y": 0.3867,
+      "steps": 233,
+      "duration_s": 11.65,
+      "mean_fwd_speed": 0.4274,
+      "layout_xy": [
+        [
+          1.05,
+          0.3
+        ],
+        [
+          2.1,
+          -0.3
+        ],
+        [
+          3.15,
+          0.3
+        ],
+        [
+          4.2,
+          -0.3
+        ],
+        [
+          5.25,
+          0.3
+        ],
+        [
+          6.3,
+          -0.3
+        ],
+        [
+          7.35,
+          0.3
+        ]
+      ],
+      "trajectory_xy": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.0027,
+          -0.0021
+        ],
+        [
+          0.0101,
+          -0.0079
+        ],
+        [
+          0.0215,
+          -0.0175
+        ],
+        [
+          0.0359,
+          -0.0303
+        ],
+        [
+          0.0521,
+          -0.0457
+        ],
+        [
+          0.0694,
+          -0.0627
+        ],
+        [
+          0.0873,
+          -0.0806
+        ],
+        [
+          0.1058,
+          -0.099
+        ],
+        [
+          0.1249,
+          -0.1177
+        ],
+        [
+          0.1446,
+          -0.1365
+        ],
+        [
+          0.1648,
+          -0.1552
+        ],
+        [
+          0.1856,
+          -0.1736
+        ],
+        [
+          0.2069,
+          -0.1915
+        ],
+        [
+          0.2286,
+          -0.209
+        ],
+        [
+          0.2506,
+          -0.226
+        ],
+        [
+          0.2728,
+          -0.2427
+        ],
+        [
+          0.2951,
+          -0.2592
+        ],
+        [
+          0.3174,
+          -0.2756
+        ],
+        [
+          0.3395,
+          -0.2921
+        ],
+        [
+          0.3613,
+          -0.3077
+        ],
+        [
+          0.3828,
+          -0.3202
+        ],
+        [
+          0.4043,
+          -0.3282
+        ],
+        [
+          0.4263,
+          -0.3318
+        ],
+        [
+          0.449,
+          -0.3314
+        ],
+        [
+          0.4722,
+          -0.3281
+        ],
+        [
+          0.4957,
+          -0.323
+        ],
+        [
+          0.5193,
+          -0.3172
+        ],
+        [
+          0.543,
+          -0.3116
+        ],
+        [
+          0.5668,
+          -0.3065
+        ],
+        [
+          0.5906,
+          -0.3023
+        ],
+        [
+          0.6144,
+          -0.299
+        ],
+        [
+          0.6382,
+          -0.2967
+        ],
+        [
+          0.662,
+          -0.2951
+        ],
+        [
+          0.6858,
+          -0.2942
+        ],
+        [
+          0.7096,
+          -0.2938
+        ],
+        [
+          0.7335,
+          -0.2939
+        ],
+        [
+          0.7573,
+          -0.2943
+        ],
+        [
+          0.7811,
+          -0.2947
+        ],
+        [
+          0.8049,
+          -0.295
+        ],
+        [
+          0.8288,
+          -0.2952
+        ],
+        [
+          0.8526,
+          -0.2951
+        ],
+        [
+          0.8764,
+          -0.2945
+        ],
+        [
+          0.9002,
+          -0.2935
+        ],
+        [
+          0.9241,
+          -0.2918
+        ],
+        [
+          0.9479,
+          -0.2893
+        ],
+        [
+          0.9717,
+          -0.2859
+        ],
+        [
+          0.9955,
+          -0.2814
+        ],
+        [
+          1.0193,
+          -0.2758
+        ],
+        [
+          1.0431,
+          -0.269
+        ],
+        [
+          1.0669,
+          -0.2611
+        ],
+        [
+          1.0907,
+          -0.252
+        ],
+        [
+          1.1145,
+          -0.242
+        ],
+        [
+          1.1383,
+          -0.2311
+        ],
+        [
+          1.1621,
+          -0.2195
+        ],
+        [
+          1.1859,
+          -0.2075
+        ],
+        [
+          1.2097,
+          -0.1951
+        ],
+        [
+          1.2335,
+          -0.1825
+        ],
+        [
+          1.2573,
+          -0.1696
+        ],
+        [
+          1.2811,
+          -0.1564
+        ],
+        [
+          1.3049,
+          -0.143
+        ],
+        [
+          1.3286,
+          -0.1292
+        ],
+        [
+          1.3521,
+          -0.1152
+        ],
+        [
+          1.3752,
+          -0.1008
+        ],
+        [
+          1.3978,
+          -0.0862
+        ],
+        [
+          1.4201,
+          -0.0713
+        ],
+        [
+          1.4421,
+          -0.0562
+        ],
+        [
+          1.4637,
+          -0.0411
+        ],
+        [
+          1.4847,
+          -0.0259
+        ],
+        [
+          1.5053,
+          -0.0106
+        ],
+        [
+          1.5255,
+          0.0045
+        ],
+        [
+          1.5455,
+          0.0196
+        ],
+        [
+          1.5655,
+          0.0346
+        ],
+        [
+          1.5858,
+          0.0494
+        ],
+        [
+          1.6061,
+          0.0642
+        ],
+        [
+          1.6264,
+          0.079
+        ],
+        [
+          1.6468,
+          0.0936
+        ],
+        [
+          1.6675,
+          0.1081
+        ],
+        [
+          1.6885,
+          0.1223
+        ],
+        [
+          1.71,
+          0.1363
+        ],
+        [
+          1.7319,
+          0.1499
+        ],
+        [
+          1.7544,
+          0.163
+        ],
+        [
+          1.7774,
+          0.1757
+        ],
+        [
+          1.8007,
+          0.1876
+        ],
+        [
+          1.8242,
+          0.1989
+        ],
+        [
+          1.8479,
+          0.2094
+        ],
+        [
+          1.8716,
+          0.2191
+        ],
+        [
+          1.8954,
+          0.2278
+        ],
+        [
+          1.9191,
+          0.2355
+        ],
+        [
+          1.9429,
+          0.2421
+        ],
+        [
+          1.9667,
+          0.2477
+        ],
+        [
+          1.9905,
+          0.2521
+        ],
+        [
+          2.0143,
+          0.2554
+        ],
+        [
+          2.0381,
+          0.2575
+        ],
+        [
+          2.0619,
+          0.2585
+        ],
+        [
+          2.0857,
+          0.2583
+        ],
+        [
+          2.1095,
+          0.2571
+        ],
+        [
+          2.1333,
+          0.255
+        ],
+        [
+          2.1572,
+          0.2519
+        ],
+        [
+          2.181,
+          0.2479
+        ],
+        [
+          2.2048,
+          0.2429
+        ],
+        [
+          2.2286,
+          0.2369
+        ],
+        [
+          2.2524,
+          0.2297
+        ],
+        [
+          2.2762,
+          0.2215
+        ],
+        [
+          2.3,
+          0.2121
+        ],
+        [
+          2.3238,
+          0.2017
+        ],
+        [
+          2.3476,
+          0.1902
+        ],
+        [
+          2.3714,
+          0.1778
+        ],
+        [
+          2.3952,
+          0.1645
+        ],
+        [
+          2.419,
+          0.1505
+        ],
+        [
+          2.4425,
+          0.1358
+        ],
+        [
+          2.4658,
+          0.1207
+        ],
+        [
+          2.4888,
+          0.1053
+        ],
+        [
+          2.5115,
+          0.0899
+        ],
+        [
+          2.534,
+          0.0746
+        ],
+        [
+          2.5564,
+          0.0595
+        ],
+        [
+          2.5785,
+          0.0448
+        ],
+        [
+          2.6004,
+          0.0303
+        ],
+        [
+          2.6221,
+          0.016
+        ],
+        [
+          2.6436,
+          0.0019
+        ],
+        [
+          2.6648,
+          -0.012
+        ],
+        [
+          2.6858,
+          -0.026
+        ],
+        [
+          2.7066,
+          -0.0398
+        ],
+        [
+          2.7273,
+          -0.0536
+        ],
+        [
+          2.748,
+          -0.0672
+        ],
+        [
+          2.7686,
+          -0.0808
+        ],
+        [
+          2.7893,
+          -0.0943
+        ],
+        [
+          2.8101,
+          -0.1076
+        ],
+        [
+          2.831,
+          -0.1207
+        ],
+        [
+          2.852,
+          -0.1336
+        ],
+        [
+          2.8732,
+          -0.1462
+        ],
+        [
+          2.8946,
+          -0.1585
+        ],
+        [
+          2.9162,
+          -0.1703
+        ],
+        [
+          2.9382,
+          -0.1815
+        ],
+        [
+          2.9605,
+          -0.192
+        ],
+        [
+          2.9831,
+          -0.2017
+        ],
+        [
+          3.0061,
+          -0.2105
+        ],
+        [
+          3.0294,
+          -0.2183
+        ],
+        [
+          3.053,
+          -0.225
+        ],
+        [
+          3.0766,
+          -0.2305
+        ],
+        [
+          3.1004,
+          -0.2347
+        ],
+        [
+          3.1242,
+          -0.2374
+        ],
+        [
+          3.1479,
+          -0.2385
+        ],
+        [
+          3.1717,
+          -0.238
+        ],
+        [
+          3.1955,
+          -0.2359
+        ],
+        [
+          3.2193,
+          -0.2321
+        ],
+        [
+          3.243,
+          -0.2268
+        ],
+        [
+          3.2665,
+          -0.2199
+        ],
+        [
+          3.2898,
+          -0.2114
+        ],
+        [
+          3.3128,
+          -0.2016
+        ],
+        [
+          3.3356,
+          -0.1905
+        ],
+        [
+          3.3581,
+          -0.1781
+        ],
+        [
+          3.3803,
+          -0.1646
+        ],
+        [
+          3.4022,
+          -0.15
+        ],
+        [
+          3.4237,
+          -0.1342
+        ],
+        [
+          3.4447,
+          -0.1174
+        ],
+        [
+          3.4648,
+          -0.0997
+        ],
+        [
+          3.484,
+          -0.0814
+        ],
+        [
+          3.5021,
+          -0.0628
+        ],
+        [
+          3.5194,
+          -0.044
+        ],
+        [
+          3.5359,
+          -0.0251
+        ],
+        [
+          3.5517,
+          -0.0062
+        ],
+        [
+          3.567,
+          0.0128
+        ],
+        [
+          3.582,
+          0.0318
+        ],
+        [
+          3.5968,
+          0.0508
+        ],
+        [
+          3.6116,
+          0.0698
+        ],
+        [
+          3.6266,
+          0.0888
+        ],
+        [
+          3.6421,
+          0.1076
+        ],
+        [
+          3.6579,
+          0.1262
+        ],
+        [
+          3.6742,
+          0.1445
+        ],
+        [
+          3.6909,
+          0.1625
+        ],
+        [
+          3.7082,
+          0.1803
+        ],
+        [
+          3.7262,
+          0.1977
+        ],
+        [
+          3.745,
+          0.2147
+        ],
+        [
+          3.7646,
+          0.2312
+        ],
+        [
+          3.7851,
+          0.2472
+        ],
+        [
+          3.8065,
+          0.2626
+        ],
+        [
+          3.8287,
+          0.2772
+        ],
+        [
+          3.8516,
+          0.291
+        ],
+        [
+          3.8749,
+          0.304
+        ],
+        [
+          3.8984,
+          0.3162
+        ],
+        [
+          3.9221,
+          0.3274
+        ],
+        [
+          3.9458,
+          0.3378
+        ],
+        [
+          3.9696,
+          0.3473
+        ],
+        [
+          3.9934,
+          0.3559
+        ],
+        [
+          4.0172,
+          0.3636
+        ],
+        [
+          4.041,
+          0.3702
+        ],
+        [
+          4.0648,
+          0.3759
+        ],
+        [
+          4.0885,
+          0.3804
+        ],
+        [
+          4.1123,
+          0.3838
+        ],
+        [
+          4.1361,
+          0.3859
+        ],
+        [
+          4.1599,
+          0.3867
+        ],
+        [
+          4.1837,
+          0.3861
+        ],
+        [
+          4.2075,
+          0.384
+        ],
+        [
+          4.2313,
+          0.3803
+        ],
+        [
+          4.255,
+          0.3752
+        ],
+        [
+          4.2788,
+          0.3691
+        ],
+        [
+          4.3024,
+          0.3627
+        ],
+        [
+          4.3254,
+          0.3559
+        ],
+        [
+          4.3481,
+          0.348
+        ],
+        [
+          4.3706,
+          0.3384
+        ],
+        [
+          4.3928,
+          0.3273
+        ],
+        [
+          4.4149,
+          0.3151
+        ],
+        [
+          4.4367,
+          0.3021
+        ],
+        [
+          4.4582,
+          0.2886
+        ],
+        [
+          4.4792,
+          0.2748
+        ],
+        [
+          4.4999,
+          0.2607
+        ],
+        [
+          4.5201,
+          0.2463
+        ],
+        [
+          4.5399,
+          0.2315
+        ],
+        [
+          4.5593,
+          0.2161
+        ],
+        [
+          4.5782,
+          0.2002
+        ],
+        [
+          4.5965,
+          0.1836
+        ],
+        [
+          4.6144,
+          0.1669
+        ],
+        [
+          4.6317,
+          0.1498
+        ],
+        [
+          4.6485,
+          0.1327
+        ],
+        [
+          4.6646,
+          0.1154
+        ],
+        [
+          4.6802,
+          0.098
+        ],
+        [
+          4.6953,
+          0.0809
+        ],
+        [
+          4.7098,
+          0.0645
+        ],
+        [
+          4.7241,
+          0.0494
+        ],
+        [
+          4.7383,
+          0.0359
+        ],
+        [
+          4.7527,
+          0.0248
+        ],
+        [
+          4.7681,
+          0.0169
+        ],
+        [
+          4.7849,
+          0.0122
+        ],
+        [
+          4.8029,
+          0.0101
+        ],
+        [
+          4.8222,
+          0.0099
+        ],
+        [
+          4.8425,
+          0.011
+        ],
+        [
+          4.8635,
+          0.0127
+        ],
+        [
+          4.8848,
+          0.0145
+        ],
+        [
+          4.9062,
+          0.0162
+        ],
+        [
+          4.9277,
+          0.0177
+        ],
+        [
+          4.9493,
+          0.0191
+        ],
+        [
+          4.9711,
+          0.0205
+        ]
+      ]
+    },
+    "random_layouts": {
+      "num_episodes": 64,
+      "success_count": 15,
+      "collision_count": 49,
+      "out_of_bounds_count": 0,
+      "timeout_count": 0,
+      "other_count": 0,
+      "success_rate": 0.2344,
+      "collision_rate": 0.7656,
+      "out_of_bounds_rate": 0.0,
+      "timeout_rate": 0.0,
+      "mean_final_x": 6.1376,
+      "mean_min_clearance": 0.0101,
+      "mean_max_abs_y": 0.4293,
+      "mean_steps": 292.59,
+      "mean_duration_s": 14.63,
+      "mean_fwd_speed": 0.4215
+    },
+    "random_layouts_per_episode": [
+      {
+        "outcome": "goal",
+        "success": true,
+        "collision": false,
+        "out_of_bounds": false,
+        "timeout": false,
+        "final_x": 8.0853,
+        "final_y": 0.5697,
+        "min_clearance": 0.043,
+        "max_abs_y": 0.5697,
+        "steps": 391,
+        "duration_s": 19.55,
+        "mean_fwd_speed": 0.414
+      },
+      {
+        "outcome": "collision",
+        "success": false,
+        "collision": true,
+        "out_of_bounds": false,
+        "timeout": false,
+        "final_x": 4.9144,
+        "final_y": 0.0229,
+        "min_clearance": 0.0172,
+        "max_abs_y": 0.3637,
+        "steps": 230,
+        "duration_s": 11.5,
+        "mean_fwd_speed": 0.4281
+      },
+      {
+        "outcome": "collision",
+        "success": false,
+        "collision": true,
+        "out_of_bounds": false,
+        "timeout": false,
+        "final_x": 4.9455,
+        "final_y": 0.0451,
+        "min_clearance": 0.01,
+        "max_abs_y": 0.3932,
+        "steps": 232,
+        "duration_s": 11.6,
+        "mean_fwd_speed": 0.427
+      },
+      {
+        "outcome": "collision",
+        "success": false,
+        "collision": true,
+        "out_of_bounds": false,
+        "timeout": false,
+        "final_x": 5.0063,
+        "final_y": -0.0024,
+        "min_clearance": 0.0122,
+        "max_abs_y": 0.3833,
+        "steps": 235,
+        "duration_s": 11.75,
+        "mean_fwd_speed": 0.4268
+      },
+      {
+        "outcome": "goal",
+        "success": true,
+        "collision": false,
+        "out_of_bounds": false,
+        "timeout": false,
+        "final_x": 8.0887,
+        "final_y": 0.5764,
+        "min_clearance": 0.0316,
+        "max_abs_y": 0.5764,
+        "steps": 396,
+        "duration_s": 19.8,
+        "mean_fwd_speed": 0.4089
+      },
+      {
+        "outcome": "collision",
+        "success": false,
+        "collision": true,
+        "out_of_bounds": false,
+        "timeout": false,
+        "final_x": 6.5387,
+        "final_y": -0.0706,
+        "min_clearance": 0.0008,
+        "max_abs_y": 0.3644,
+        "steps": 317,
+        "duration_s": 15.85,
+        "mean_fwd_speed": 0.413
+      },
+      {
+        "outcome": "collision",
+        "success": false,
+        "collision": true,
+        "out_of_bounds": false,
+        "timeout": false,
+        "final_x": 4.9398,
+        "final_y": 0.0574,
+        "min_clearance": 0.0197,
+        "max_abs_y": 0.3804,
+        "steps": 231,
+        "duration_s": 11.55,
+        "mean_fwd_speed": 0.4284
+      },
+      {
+        "outcome": "collision",
+        "success": false,
+        "collision": true,
+        "out_of_bounds": false,
+        "timeout": false,
+        "final_x": 4.9026,
+        "final_y": 0.0267,
+        "min_clearance": 0.0194,
+        "max_abs_y": 0.3644,
+        "steps": 229,
+        "duration_s": 11.45,
+        "mean_fwd_speed": 0.4289
+      },
+      {
+        "outcome": "collision",
+        "success": false,
+        "collision": true,
+        "out_of_bounds": false,
+        "timeout": false,
+        "final_x": 6.4636,
+        "final_y": -0.1313,
+        "min_clearance": 0.0058,
+        "max_abs_y": 0.3784,
+        "steps": 305,
+        "duration_s": 15.25,
+        "mean_fwd_speed": 0.4243
+      },
+      {
+        "outcome": "collision",
+        "success": false,
+        "collision": true,
+        "out_of_bounds": false,
+        "timeout": false,
+        "final_x": 4.9764,
+        "final_y": 0.0373,
+        "min_clearance": 0.0084,
+        "max_abs_y": 0.4032,
+        "steps": 234,
+        "duration_s": 11.7,
+        "mean_fwd_speed": 0.426
+      },
+      {
+        "outcome": "collision",
+        "success": false,
+        "collision": true,
+        "out_of_bounds": false,
+        "timeout": false,
+        "final_x": 4.9743,
+        "final_y": 0.0126,
+        "min_clearance": 0.0086,
+        "max_abs_y": 0.3811,
+        "steps": 233,
+        "duration_s": 11.65,
+        "mean_fwd_speed": 0.4277
+      },
+      {
+        "outcome": "goal",
+        "success": true,
+        "collision": false,
+        "out_of_bounds": false,
+        "timeout": false,
+        "final_x": 8.0971,
+        "final_y": 0.5863,
+        "min_clearance": 0.0017,
+        "max_abs_y": 0.5863,
+        "steps": 393,
+        "duration_s": 19.65,
+        "mean_fwd_speed": 0.4125
+      },
+      {
+        "outcome": "goal",
+        "success": true,
+        "collision": false,
+        "out_of_bounds": false,
+        "timeout": false,
+        "final_x": 8.0984,
+        "final_y": 0.6013,
+        "min_clearance": 0.0269,
+        "max_abs_y": 0.6013,
+        "steps": 392,
+        "duration_s": 19.6,
+        "mean_fwd_speed": 0.4136
+      },
+      {
+        "outcome": "collision",
+        "success": false,
+        "collision": true,
+        "out_of_bounds": false,
+        "timeout": false,
+        "final_x": 5.0913,
+        "final_y": -0.0306,
+        "min_clearance": 0.0063,
+        "max_abs_y": 0.3891,
+        "steps": 239,
+        "duration_s": 11.95,
+        "mean_fwd_speed": 0.4268
+      },
+      {
+        "outcome": "collision",
+        "success": false,
+        "collision": true,
+        "out_of_bounds": false,
+        "timeout": false,
+        "final_x": 4.959,
+        "final_y": 0.0529,
+        "min_clearance": 0.0152,
+        "max_abs_y": 0.3686,
+        "steps": 231,
+        "duration_s": 11.55,
+        "mean_fwd_speed": 0.4301
+      },
+      {
+        "outcome": "collision",
+        "success": false,
+        "collision": true,
+        "out_of_bounds": false,
+        "timeout": false,
+        "final_x": 4.961,
+        "final_y": 0.0211,
+        "min_clearance": 0.0155,
+        "max_abs_y": 0.3985,
+        "steps": 233,
+        "duration_s": 11.65,
+        "mean_fwd_speed": 0.4265
+      },
+      {
+        "outcome": "collision",
+        "success": false,
+        "collision": true,
+        "out_of_bounds": false,
+        "timeout": false,
+        "final_x": 6.3838,
+        "final_y": -0.1591,
+        "min_clearance": 0.0009,
+        "max_abs_y": 0.4029,
+        "steps": 306,
+        "duration_s": 15.3,
+        "mean_fwd_speed": 0.4177
+      },
+      {
+        "outcome": "goal",
+        "success": true,
+        "collision": false,
+        "out_of_bounds": false,
+        "timeout": false,
+        "final_x": 8.0905,
+        "final_y": 0.5732,
+        "min_clearance": 0.0569,
+        "max_abs_y": 0.5732,
+        "steps": 398,
+        "duration_s": 19.9,
+        "mean_fwd_speed": 0.4069
+      },
+      {
+        "outcome": "collision",
+        "success": false,
+        "collision": true,
+        "out_of_bounds": false,
+        "timeout": false,
+        "final_x": 4.9491,
+        "final_y": 0.0263,
+        "min_clearance": 0.0134,
+        "max_abs_y": 0.3662,
+        "steps": 232,
+        "duration_s": 11.6,
+        "mean_fwd_speed": 0.4274
+      },
+      {
+        "outcome": "collision",
+        "success": false,
+        "collision": true,
+        "out_of_bounds": false,
+        "timeout": false,
+        "final_x": 6.5251,
+        "final_y": -0.1085,
+        "min_clearance": 0.0013,
+        "max_abs_y": 0.3715,
+        "steps": 306,
+        "duration_s": 15.3,
+        "mean_fwd_speed": 0.4269
+      },
+      {
+        "outcome": "collision",
+        "success": false,
+        "collision": true,
+        "out_of_bounds": false,
+        "timeout": false,
+        "final_x": 4.9314,
+        "final_y": 0.0151,
+        "min_clearance": 0.006,
+        "max_abs_y": 0.3936,
+        "steps": 232,
+        "duration_s": 11.6,
+        "mean_fwd_speed": 0.4258
+      },
+      {
+        "outcome": "collision",
+        "success": false,
+        "collision": true,
+        "out_of_bounds": false,
+        "timeout": false,
+        "final_x": 4.9631,
+        "final_y": 0.0349,
+        "min_clearance": 0.0112,
+        "max_abs_y": 0.3912,
+        "steps": 233,
+        "duration_s": 11.65,
+        "mean_fwd_speed": 0.4267
+      },
+      {
+        "outcome": "collision",
+        "success": false,
+        "collision": true,
+        "out_of_bounds": false,
+        "timeout": false,
+        "final_x": 4.9502,
+        "final_y": 0.0185,
+        "min_clearance": 0.0023,
+        "max_abs_y": 0.3598,
+        "steps": 231,
+        "duration_s": 11.55,
+        "mean_fwd_speed": 0.4293
+      },
+      {
+        "outcome": "collision",
+        "success": false,
+        "collision": true,
+        "out_of_bounds": false,
+        "timeout": false,
+        "final_x": 4.9295,
+        "final_y": 0.04,
+        "min_clearance": 0.0052,
+        "max_abs_y": 0.3644,
+        "steps": 230,
+        "duration_s": 11.5,
+        "mean_fwd_speed": 0.4294
+      },
+      {
+        "outcome": "collision",
+        "success": false,
+        "collision": true,
+        "out_of_bounds": false,
+        "timeout": false,
+        "final_x": 6.4171,
+        "final_y": -0.1177,
+        "min_clearance": 0.0002,
+        "max_abs_y": 0.3531,
+        "steps": 300,
+        "duration_s": 15.0,
+        "mean_fwd_speed": 0.4283
+      },
+      {
+        "outcome": "collision",
+        "success": false,
+        "collision": true,
+        "out_of_bounds": false,
+        "timeout": false,
+        "final_x": 5.039,
+        "final_y": -0.0035,
+        "min_clearance": 0.0012,
+        "max_abs_y": 0.4149,
+        "steps": 238,
+        "duration_s": 11.9,
+        "mean_fwd_speed": 0.4241
+      },
+      {
+        "outcome": "goal",
+        "success": true,
+        "collision": false,
+        "out_of_bounds": false,
+        "timeout": false,
+        "final_x": 8.0863,
+        "final_y": 0.5888,
+        "min_clearance": 0.0082,
+        "max_abs_y": 0.5888,
+        "steps": 395,
+        "duration_s": 19.75,
+        "mean_fwd_speed": 0.4098
+      },
+      {
+        "outcome": "goal",
+        "success": true,
+        "collision": false,
+        "out_of_bounds": false,
+        "timeout": false,
+        "final_x": 8.0859,
+        "final_y": 0.5917,
+        "min_clearance": 0.0066,
+        "max_abs_y": 0.5917,
+        "steps": 403,
+        "duration_s": 20.15,
+        "mean_fwd_speed": 0.4017
+      },
+      {
+        "outcome": "collision",
+        "success": false,
+        "collision": true,
+        "out_of_bounds": false,
+        "timeout": false,
+        "final_x": 6.3418,
+        "final_y": -0.1689,
+        "min_clearance": 0.0023,
+        "max_abs_y": 0.3808,
+        "steps": 296,
+        "duration_s": 14.8,
+        "mean_fwd_speed": 0.429
+      },
+      {
+        "outcome": "collision",
+        "success": false,
+        "collision": true,
+        "out_of_bounds": false,
+        "timeout": false,
+        "final_x": 4.9594,
+        "final_y": 0.0472,
+        "min_clearance": 0.0073,
+        "max_abs_y": 0.4107,
+        "steps": 234,
+        "duration_s": 11.7,
+        "mean_fwd_speed": 0.4246
+      },
+      {
+        "outcome": "goal",
+        "success": true,
+        "collision": false,
+        "out_of_bounds": false,
+        "timeout": false,
+        "final_x": 8.0953,
+        "final_y": 0.5966,
+        "min_clearance": 0.0028,
+        "max_abs_y": 0.5966,
+        "steps": 396,
+        "duration_s": 19.8,
+        "mean_fwd_speed": 0.4092
+      },
+      {
+        "outcome": "collision",
+        "success": false,
+        "collision": true,
+        "out_of_bounds": false,
+        "timeout": false,
+        "final_x": 5.0002,
+        "final_y": 0.0233,
+        "min_clearance": 0.0002,
+        "max_abs_y": 0.4141,
+        "steps": 236,
+        "duration_s": 11.8,
+        "mean_fwd_speed": 0.4244
+      },
+      {
+        "outcome": "goal",
+        "success": true,
+        "collision": false,
+        "out_of_bounds": false,
+        "timeout": false,
+        "final_x": 8.0884,
+        "final_y": 0.5324,
+        "min_clearance": 0.0505,
+        "max_abs_y": 0.5324,
+        "steps": 392,
+        "duration_s": 19.6,
+        "mean_fwd_speed": 0.4131
+      },
+      {
+        "outcome": "collision",
+        "success": false,
+        "collision": true,
+        "out_of_bounds": false,
+        "timeout": false,
+        "final_x": 5.0769,
+        "final_y": -0.0017,
+        "min_clearance": 0.0044,
+        "max_abs_y": 0.4062,
+        "steps": 239,
+        "duration_s": 11.95,
+        "mean_fwd_speed": 0.4255
+      },
+      {
+        "outcome": "collision",
+        "success": false,
+        "collision": true,
+        "out_of_bounds": false,
+        "timeout": false,
+        "final_x": 6.4905,
+        "final_y": -0.1039,
+        "min_clearance": 0.0008,
+        "max_abs_y": 0.3967,
+        "steps": 316,
+        "duration_s": 15.8,
+        "mean_fwd_speed": 0.4112
+      },
+      {
+        "outcome": "collision",
+        "success": false,
+        "collision": true,
+        "out_of_bounds": false,
+        "timeout": false,
+        "final_x": 6.421,
+        "final_y": -0.1356,
+        "min_clearance": 0.0028,
+        "max_abs_y": 0.4203,
+        "steps": 313,
+        "duration_s": 15.65,
+        "mean_fwd_speed": 0.4108
+      },
+      {
+        "outcome": "collision",
+        "success": false,
+        "collision": true,
+        "out_of_bounds": false,
+        "timeout": false,
+        "final_x": 5.0129,
+        "final_y": -0.0095,
+        "min_clearance": 0.0084,
+        "max_abs_y": 0.413,
+        "steps": 236,
+        "duration_s": 11.8,
+        "mean_fwd_speed": 0.4255
+      },
+      {
+        "outcome": "collision",
+        "success": false,
+        "collision": true,
+        "out_of_bounds": false,
+        "timeout": false,
+        "final_x": 5.061,
+        "final_y": -0.0224,
+        "min_clearance": 0.0052,
+        "max_abs_y": 0.4024,
+        "steps": 238,
+        "duration_s": 11.9,
+        "mean_fwd_speed": 0.426
+      },
+      {
+        "outcome": "goal",
+        "success": true,
+        "collision": false,
+        "out_of_bounds": false,
+        "timeout": false,
+        "final_x": 8.097,
+        "final_y": 0.5982,
+        "min_clearance": 0.0117,
+        "max_abs_y": 0.5982,
+        "steps": 396,
+        "duration_s": 19.8,
+        "mean_fwd_speed": 0.4093
+      },
+      {
+        "outcome": "goal",
+        "success": true,
+        "collision": false,
+        "out_of_bounds": false,
+        "timeout": false,
+        "final_x": 8.0834,
+        "final_y": 0.563,
+        "min_clearance": 0.0357,
+        "max_abs_y": 0.563,
+        "steps": 391,
+        "duration_s": 19.55,
+        "mean_fwd_speed": 0.4139
+      },
+      {
+        "outcome": "collision",
+        "success": false,
+        "collision": true,
+        "out_of_bounds": false,
+        "timeout": false,
+        "final_x": 6.4158,
+        "final_y": -0.1377,
+        "min_clearance": 0.0008,
+        "max_abs_y": 0.3563,
+        "steps": 304,
+        "duration_s": 15.2,
+        "mean_fwd_speed": 0.4226
+      },
+      {
+        "outcome": "collision",
+        "success": false,
+        "collision": true,
+        "out_of_bounds": false,
+        "timeout": false,
+        "final_x": 6.2963,
+        "final_y": -0.1619,
+        "min_clearance": 0.0031,
+        "max_abs_y": 0.3594,
+        "steps": 297,
+        "duration_s": 14.85,
+        "mean_fwd_speed": 0.4245
+      },
+      {
+        "outcome": "collision",
+        "success": false,
+        "collision": true,
+        "out_of_bounds": false,
+        "timeout": false,
+        "final_x": 4.9557,
+        "final_y": 0.0376,
+        "min_clearance": 0.005,
+        "max_abs_y": 0.3711,
+        "steps": 231,
+        "duration_s": 11.55,
+        "mean_fwd_speed": 0.4298
+      },
+      {
+        "outcome": "goal",
+        "success": true,
+        "collision": false,
+        "out_of_bounds": false,
+        "timeout": false,
+        "final_x": 8.0859,
+        "final_y": 0.622,
+        "min_clearance": 0.0102,
+        "max_abs_y": 0.622,
+        "steps": 401,
+        "duration_s": 20.05,
+        "mean_fwd_speed": 0.4036
+      },
+      {
+        "outcome": "collision",
+        "success": false,
+        "collision": true,
+        "out_of_bounds": false,
+        "timeout": false,
+        "final_x": 4.9555,
+        "final_y": -0.021,
+        "min_clearance": 0.0028,
+        "max_abs_y": 0.3883,
+        "steps": 233,
+        "duration_s": 11.65,
+        "mean_fwd_speed": 0.4261
+      },
+      {
+        "outcome": "collision",
+        "success": false,
+        "collision": true,
+        "out_of_bounds": false,
+        "timeout": false,
+        "final_x": 4.9796,
+        "final_y": 0.0434,
+        "min_clearance": 0.0156,
+        "max_abs_y": 0.4015,
+        "steps": 234,
+        "duration_s": 11.7,
+        "mean_fwd_speed": 0.4263
+      },
+      {
+        "outcome": "collision",
+        "success": false,
+        "collision": true,
+        "out_of_bounds": false,
+        "timeout": false,
+        "final_x": 4.962,
+        "final_y": -0.001,
+        "min_clearance": 0.009,
+        "max_abs_y": 0.3868,
+        "steps": 233,
+        "duration_s": 11.65,
+        "mean_fwd_speed": 0.4266
+      },
+      {
+        "outcome": "collision",
+        "success": false,
+        "collision": true,
+        "out_of_bounds": false,
+        "timeout": false,
+        "final_x": 6.3525,
+        "final_y": -0.1631,
+        "min_clearance": 0.0008,
+        "max_abs_y": 0.4181,
+        "steps": 301,
+        "duration_s": 15.05,
+        "mean_fwd_speed": 0.4226
+      },
+      {
+        "outcome": "collision",
+        "success": false,
+        "collision": true,
+        "out_of_bounds": false,
+        "timeout": false,
+        "final_x": 6.5476,
+        "final_y": -0.1073,
+        "min_clearance": 0.0023,
+        "max_abs_y": 0.3586,
+        "steps": 310,
+        "duration_s": 15.5,
+        "mean_fwd_speed": 0.4229
+      },
+      {
+        "outcome": "collision",
+        "success": false,
+        "collision": true,
+        "out_of_bounds": false,
+        "timeout": false,
+        "final_x": 4.9036,
+        "final_y": 0.0388,
+        "min_clearance": 0.0162,
+        "max_abs_y": 0.3632,
+        "steps": 229,
+        "duration_s": 11.45,
+        "mean_fwd_speed": 0.429
+      },
+      {
+        "outcome": "collision",
+        "success": false,
+        "collision": true,
+        "out_of_bounds": false,
+        "timeout": false,
+        "final_x": 6.3242,
+        "final_y": -0.158,
+        "min_clearance": 0.0017,
+        "max_abs_y": 0.3484,
+        "steps": 301,
+        "duration_s": 15.05,
+        "mean_fwd_speed": 0.4207
+      },
+      {
+        "outcome": "goal",
+        "success": true,
+        "collision": false,
+        "out_of_bounds": false,
+        "timeout": false,
+        "final_x": 8.0964,
+        "final_y": 0.5885,
+        "min_clearance": 0.0171,
+        "max_abs_y": 0.5885,
+        "steps": 394,
+        "duration_s": 19.7,
+        "mean_fwd_speed": 0.4114
+      },
+      {
+        "outcome": "goal",
+        "success": true,
+        "collision": false,
+        "out_of_bounds": false,
+        "timeout": false,
+        "final_x": 8.0914,
+        "final_y": 0.5786,
+        "min_clearance": 0.0226,
+        "max_abs_y": 0.5786,
+        "steps": 404,
+        "duration_s": 20.2,
+        "mean_fwd_speed": 0.4009
+      },
+      {
+        "outcome": "collision",
+        "success": false,
+        "collision": true,
+        "out_of_bounds": false,
+        "timeout": false,
+        "final_x": 4.9635,
+        "final_y": 0.0533,
+        "min_clearance": 0.0134,
+        "max_abs_y": 0.379,
+        "steps": 233,
+        "duration_s": 11.65,
+        "mean_fwd_speed": 0.4268
+      },
+      {
+        "outcome": "collision",
+        "success": false,
+        "collision": true,
+        "out_of_bounds": false,
+        "timeout": false,
+        "final_x": 5.0324,
+        "final_y": 0.0009,
+        "min_clearance": 0.0101,
+        "max_abs_y": 0.4113,
+        "steps": 238,
+        "duration_s": 11.9,
+        "mean_fwd_speed": 0.4235
+      },
+      {
+        "outcome": "collision",
+        "success": false,
+        "collision": true,
+        "out_of_bounds": false,
+        "timeout": false,
+        "final_x": 6.3422,
+        "final_y": -0.1722,
+        "min_clearance": 0.0016,
+        "max_abs_y": 0.4093,
+        "steps": 300,
+        "duration_s": 15.0,
+        "mean_fwd_speed": 0.4233
+      },
+      {
+        "outcome": "collision",
+        "success": false,
+        "collision": true,
+        "out_of_bounds": false,
+        "timeout": false,
+        "final_x": 6.493,
+        "final_y": -0.1069,
+        "min_clearance": 0.0001,
+        "max_abs_y": 0.3986,
+        "steps": 308,
+        "duration_s": 15.4,
+        "mean_fwd_speed": 0.4221
+      },
+      {
+        "outcome": "collision",
+        "success": false,
+        "collision": true,
+        "out_of_bounds": false,
+        "timeout": false,
+        "final_x": 6.5287,
+        "final_y": -0.0976,
+        "min_clearance": 0.0019,
+        "max_abs_y": 0.3876,
+        "steps": 309,
+        "duration_s": 15.45,
+        "mean_fwd_speed": 0.423
+      },
+      {
+        "outcome": "goal",
+        "success": true,
+        "collision": false,
+        "out_of_bounds": false,
+        "timeout": false,
+        "final_x": 8.0881,
+        "final_y": -0.0936,
+        "min_clearance": 0.0071,
+        "max_abs_y": 0.4013,
+        "steps": 380,
+        "duration_s": 19.0,
+        "mean_fwd_speed": 0.4261
+      },
+      {
+        "outcome": "collision",
+        "success": false,
+        "collision": true,
+        "out_of_bounds": false,
+        "timeout": false,
+        "final_x": 6.4172,
+        "final_y": -0.1287,
+        "min_clearance": 0.0007,
+        "max_abs_y": 0.3999,
+        "steps": 301,
+        "duration_s": 15.05,
+        "mean_fwd_speed": 0.4269
+      },
+      {
+        "outcome": "collision",
+        "success": false,
+        "collision": true,
+        "out_of_bounds": false,
+        "timeout": false,
+        "final_x": 5.0708,
+        "final_y": -0.0402,
+        "min_clearance": 0.0085,
+        "max_abs_y": 0.4075,
+        "steps": 239,
+        "duration_s": 11.95,
+        "mean_fwd_speed": 0.425
+      },
+      {
+        "outcome": "collision",
+        "success": false,
+        "collision": true,
+        "out_of_bounds": false,
+        "timeout": false,
+        "final_x": 6.381,
+        "final_y": -0.1421,
+        "min_clearance": 0.005,
+        "max_abs_y": 0.3792,
+        "steps": 302,
+        "duration_s": 15.1,
+        "mean_fwd_speed": 0.4231
+      },
+      {
+        "outcome": "collision",
+        "success": false,
+        "collision": true,
+        "out_of_bounds": false,
+        "timeout": false,
+        "final_x": 4.9924,
+        "final_y": -0.0089,
+        "min_clearance": 0.0016,
+        "max_abs_y": 0.3725,
+        "steps": 234,
+        "duration_s": 11.7,
+        "mean_fwd_speed": 0.4274
+      },
+      {
+        "outcome": "collision",
+        "success": false,
+        "collision": true,
+        "out_of_bounds": false,
+        "timeout": false,
+        "final_x": 6.4107,
+        "final_y": -0.162,
+        "min_clearance": 0.0034,
+        "max_abs_y": 0.3801,
+        "steps": 302,
+        "duration_s": 15.1,
+        "mean_fwd_speed": 0.4251
+      }
+    ]
+  },
+  "best_random_success": 0.2344
+}

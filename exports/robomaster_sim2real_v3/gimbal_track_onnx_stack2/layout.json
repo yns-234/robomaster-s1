@@ -1,0 +1,112 @@
+{
+  "schema": "robomaster_gimbal_track_onnx_layout/1",
+  "task": "robomaster.gimbal_track",
+  "created_utc": "2026-12-21T07:10:21.483355+00:00",
+  "model_file": "actor.onnx",
+  "checkpoint": "D:\\robomaster project\\exports\\robomaster_gimbal_track\\distill_v4_vel6_stack2_round1\\student_best.pt",
+  "checkpoint_sha256": "eb6f05deb56fd030cabf2d6a45c26544b4d493164aa7b4073d4fe19168b05412",
+  "checkpoint_iter": 260,
+  "train_config": {
+    "image_width": 224,
+    "image_height": 126,
+    "action_dim": 2,
+    "latent_dim": 256,
+    "proprio_dim": 6,
+    "residual_proprio": true,
+    "spatial_softmax": true,
+    "frame_stack": 2,
+    "model_class": "VisionActor"
+  },
+  "inputs": {
+    "image": {
+      "name": "image",
+      "shape": [
+        1,
+        6,
+        126,
+        224
+      ],
+      "dtype": "float32",
+      "color_order": "RGB",
+      "value_range": [
+        0.0,
+        1.0
+      ],
+      "resize": [
+        224,
+        126
+      ],
+      "frame_stack": 2,
+      "frame_order": "current, prev, ..."
+    },
+    "proprio": {
+      "name": "proprio",
+      "shape": [
+        1,
+        6
+      ],
+      "dtype": "float32",
+      "order": [
+        "pos_yaw",
+        "pos_pitch",
+        "vel_yaw",
+        "vel_pitch",
+        "act_yaw",
+        "act_pitch"
+      ],
+      "normalization": {
+        "pos_yaw": "yaw_rad / (250 deg in rad)",
+        "pos_pitch": "(pitch_rad - 7.5 deg) / (27.5 deg)",
+        "vel_yaw": "vel_yaw_rad_s / 2.5",
+        "vel_pitch": "vel_pitch_rad_s / 2.5",
+        "act_yaw": "previous normalized action[0], 0 at first step",
+        "act_pitch": "previous normalized action[1], 0 at first step"
+      }
+    }
+  },
+  "outputs": {
+    "action": {
+      "name": "action",
+      "shape": [
+        1,
+        2
+      ],
+      "order": [
+        "yaw_norm",
+        "pitch_norm"
+      ],
+      "note": "归一化绝对云台目标；真机使用前按 limits 裁剪并做每拍步长限速。"
+    }
+  },
+  "normalization": {
+    "yaw_limit_rad": 4.363323129985824,
+    "pitch_range_rad": [
+      -0.3490658503988659,
+      0.6108652381980153
+    ],
+    "pitch_mid_rad": 0.1308996938995747,
+    "pitch_half_rad": 0.4799655442984406,
+    "vel_norm_rad_s": 2.5
+  },
+  "action_to_target_rad": {
+    "yaw": "clip(yaw_norm, -1, 1) * yaw_limit_rad",
+    "pitch": "clip(pitch_norm, -1, 1) * pitch_half_rad + pitch_mid_rad",
+    "clip_yaw_rad": [
+      -4.363323129985824,
+      4.363323129985824
+    ],
+    "clip_pitch_rad": [
+      -0.3490658503988659,
+      0.6108652381980153
+    ],
+    "max_step_rad_per_control_step": 0.47123889803846897,
+    "control_hz": 20.0,
+    "note": "仿真与真车云台 pitch 符号/零位需按 CALIBRATION.md 实测，配置 sign 后生效。"
+  },
+  "parity": {
+    "max_abs_diff_torch_vs_ort": 2.980232238769531e-07,
+    "mean_abs_diff": 8.149072527885437e-08,
+    "samples": 8,
+    "finite": true
+  }
+}

@@ -1,0 +1,736 @@
+{
+  "schema": "robomaster_sim2real_dr_v2/1",
+  "control_dt_s": 0.05,
+  "gimbal_limits": {
+    "yaw_control_rad": 4.363323129985823,
+    "yaw_mech_rad": 4.71238898038469,
+    "pitch_control_rad": [
+      -0.3490658503988659,
+      0.6108652381980153
+    ],
+    "pitch_mech_rad": [
+      -0.41887902047863906,
+      0.715584993317675
+    ],
+    "max_speed_rps": 9.42477796076938
+  },
+  "profiles": {
+    "eval": {
+      "name": "eval",
+      "description": "标称评测档：所有区间坍缩到标称值，延迟 0、零偏 0，与 play=True 行为一致。",
+      "chassis": {
+        "mass_inertia_alpha": [
+          0.0,
+          0.0
+        ],
+        "joint_damping_scale": [
+          1.0,
+          1.0
+        ],
+        "joint_friction": [
+          1.0,
+          1.0
+        ],
+        "traction": [
+          0.95,
+          0.95
+        ],
+        "lateral_efficiency": [
+          0.925,
+          0.925
+        ],
+        "wheel_damping_friction": [
+          1.0,
+          1.0
+        ],
+        "motor_tau_s": [
+          0.065,
+          0.065
+        ],
+        "delay_min_steps": 0,
+        "delay_max_steps": 0,
+        "delay_distribution": "uniform",
+        "deadzone_lin": 0.0,
+        "deadzone_ang": 0.0,
+        "torque_limit_scale": [
+          1.0,
+          1.0
+        ],
+        "control_jitter_std": 0.0
+      },
+      "gimbal": {
+        "enabled": false,
+        "kp_scale": [
+          1.0,
+          1.0
+        ],
+        "damping_scale": [
+          1.0,
+          1.0
+        ],
+        "forcerange_scale": [
+          1.0,
+          1.0
+        ],
+        "friction": [
+          1.0,
+          1.0
+        ],
+        "tau_s": [
+          0.0,
+          0.0
+        ],
+        "velocity_limit_rps": 9.42477796076938,
+        "yaw_control_rad": 4.363323129985823,
+        "yaw_mech_rad": 4.71238898038469,
+        "pitch_control_rad": [
+          -0.3490658503988659,
+          0.6108652381980153
+        ],
+        "pitch_mech_rad": [
+          -0.41887902047863906,
+          0.715584993317675
+        ]
+      },
+      "vision": {
+        "enabled": false,
+        "brightness_range": [
+          1.0,
+          1.0
+        ],
+        "contrast_range": [
+          1.0,
+          1.0
+        ],
+        "saturation_range": [
+          1.0,
+          1.0
+        ],
+        "gamma_range": [
+          1.0,
+          1.0
+        ],
+        "noise_std": 0.0,
+        "color_temp_range": [
+          6500.0,
+          6500.0
+        ],
+        "white_balance_gain": [
+          1.0,
+          1.0
+        ],
+        "color_cast": [
+          0.0,
+          0.0
+        ],
+        "light_dir_jitter_deg": [
+          0.0,
+          0.0
+        ],
+        "light_intensity_range": [
+          1.0,
+          1.0
+        ],
+        "shadow_gradient": [
+          0.0,
+          0.0
+        ],
+        "obstacle_color_jitter": false,
+        "texture_jitter": false,
+        "radial_distortion": [
+          0.0,
+          0.0
+        ],
+        "exposure_range": [
+          1.0,
+          1.0
+        ],
+        "motion_blur_sigma": 0.0,
+        "low_frame_rate_drop": 0,
+        "reflection_jitter": false
+      },
+      "imu": {
+        "gyro_noise": 0.0,
+        "gyro_bias": [
+          0.0,
+          0.0
+        ],
+        "accel_noise": 0.0,
+        "accel_bias": [
+          0.0,
+          0.0
+        ]
+      },
+      "spawn": {
+        "spawn_x": [
+          0.0,
+          0.0
+        ],
+        "spawn_y": [
+          0.0,
+          0.0
+        ],
+        "spawn_yaw": [
+          0.0,
+          0.0
+        ],
+        "obstacle_x_jitter": 0.0,
+        "obstacle_side_offset": [
+          0.28,
+          0.28
+        ]
+      },
+      "battery": {
+        "enabled": false,
+        "voltage_sag_scale": [
+          1.0,
+          1.0
+        ],
+        "low_speed_floor": 1.0,
+        "torque_derating": [
+          1.0,
+          1.0
+        ]
+      },
+      "envelope": {
+        "max_lin_vel_mps": 0.5,
+        "max_lin_vel_bwd_mps": 0.36,
+        "max_lin_vel_lat_mps": 0.4,
+        "max_ang_vel_rps": 1.5
+      },
+      "legacy": {
+        "mass_inertia_alpha": [
+          0.0,
+          0.0
+        ],
+        "joint_damping_scale": [
+          1.0,
+          1.0
+        ],
+        "joint_friction": [
+          1.0,
+          1.0
+        ],
+        "traction": [
+          0.95,
+          0.95
+        ],
+        "lateral_efficiency": [
+          0.925,
+          0.925
+        ],
+        "motor_tau_s": [
+          0.065,
+          0.065
+        ],
+        "delay_min_steps": 0,
+        "delay_max_steps": 0,
+        "delay_distribution": "uniform",
+        "imu_gyro_noise": 0.0,
+        "imu_gyro_bias": [
+          0.0,
+          0.0
+        ],
+        "spawn_x": [
+          0.0,
+          0.0
+        ],
+        "spawn_y": [
+          0.0,
+          0.0
+        ],
+        "spawn_yaw": [
+          0.0,
+          0.0
+        ],
+        "obstacle_x_jitter": 0.0,
+        "obstacle_side_offset": [
+          0.28,
+          0.28
+        ],
+        "max_lin_vel_mps": 0.5,
+        "max_lin_vel_bwd_mps": 0.36,
+        "max_lin_vel_lat_mps": 0.4,
+        "max_ang_vel_rps": 1.5
+      }
+    },
+    "robot_conservative": {
+      "name": "robot_conservative",
+      "description": "真机保守演练档：扰动区间收窄、速度包络约 0.7×，延迟上限 2 步；上机前先在该档跑通仿真。",
+      "chassis": {
+        "mass_inertia_alpha": [
+          -0.05,
+          0.05
+        ],
+        "joint_damping_scale": [
+          0.75,
+          1.3
+        ],
+        "joint_friction": [
+          0.95,
+          1.05
+        ],
+        "traction": [
+          0.88,
+          0.98
+        ],
+        "lateral_efficiency": [
+          0.85,
+          0.97
+        ],
+        "wheel_damping_friction": [
+          0.95,
+          1.05
+        ],
+        "motor_tau_s": [
+          0.04,
+          0.1
+        ],
+        "delay_min_steps": 0,
+        "delay_max_steps": 2,
+        "delay_distribution": "uniform",
+        "deadzone_lin": 0.0,
+        "deadzone_ang": 0.0,
+        "torque_limit_scale": [
+          0.95,
+          1.0
+        ],
+        "control_jitter_std": 0.02
+      },
+      "gimbal": {
+        "enabled": true,
+        "kp_scale": [
+          0.9,
+          1.1
+        ],
+        "damping_scale": [
+          0.9,
+          1.1
+        ],
+        "forcerange_scale": [
+          0.95,
+          1.05
+        ],
+        "friction": [
+          0.95,
+          1.05
+        ],
+        "tau_s": [
+          0.02,
+          0.06
+        ],
+        "velocity_limit_rps": 9.42477796076938,
+        "yaw_control_rad": 4.363323129985823,
+        "yaw_mech_rad": 4.71238898038469,
+        "pitch_control_rad": [
+          -0.3490658503988659,
+          0.6108652381980153
+        ],
+        "pitch_mech_rad": [
+          -0.41887902047863906,
+          0.715584993317675
+        ]
+      },
+      "vision": {
+        "enabled": true,
+        "brightness_range": [
+          0.9,
+          1.1
+        ],
+        "contrast_range": [
+          0.9,
+          1.1
+        ],
+        "saturation_range": [
+          0.85,
+          1.15
+        ],
+        "gamma_range": [
+          0.9,
+          1.1
+        ],
+        "noise_std": 4.0,
+        "color_temp_range": [
+          5500.0,
+          7500.0
+        ],
+        "white_balance_gain": [
+          0.95,
+          1.05
+        ],
+        "color_cast": [
+          -0.03,
+          0.03
+        ],
+        "light_dir_jitter_deg": [
+          -10.0,
+          10.0
+        ],
+        "light_intensity_range": [
+          0.9,
+          1.1
+        ],
+        "shadow_gradient": [
+          0.0,
+          0.05
+        ],
+        "obstacle_color_jitter": true,
+        "texture_jitter": true,
+        "radial_distortion": [
+          0.0,
+          0.02
+        ],
+        "exposure_range": [
+          0.92,
+          1.08
+        ],
+        "motion_blur_sigma": 0.4,
+        "low_frame_rate_drop": 1,
+        "reflection_jitter": true
+      },
+      "imu": {
+        "gyro_noise": 0.03,
+        "gyro_bias": [
+          -0.01,
+          0.01
+        ],
+        "accel_noise": 0.02,
+        "accel_bias": [
+          -0.01,
+          0.01
+        ]
+      },
+      "spawn": {
+        "spawn_x": [
+          -0.08,
+          0.0
+        ],
+        "spawn_y": [
+          -0.05,
+          0.05
+        ],
+        "spawn_yaw": [
+          -0.1,
+          0.1
+        ],
+        "obstacle_x_jitter": 0.03,
+        "obstacle_side_offset": [
+          0.29,
+          0.32
+        ]
+      },
+      "battery": {
+        "enabled": true,
+        "voltage_sag_scale": [
+          0.95,
+          1.0
+        ],
+        "low_speed_floor": 0.85,
+        "torque_derating": [
+          0.95,
+          1.0
+        ]
+      },
+      "envelope": {
+        "max_lin_vel_mps": 0.35,
+        "max_lin_vel_bwd_mps": 0.25,
+        "max_lin_vel_lat_mps": 0.28,
+        "max_ang_vel_rps": 1.0
+      },
+      "legacy": {
+        "mass_inertia_alpha": [
+          -0.05,
+          0.05
+        ],
+        "joint_damping_scale": [
+          0.75,
+          1.3
+        ],
+        "joint_friction": [
+          0.95,
+          1.05
+        ],
+        "traction": [
+          0.88,
+          0.98
+        ],
+        "lateral_efficiency": [
+          0.85,
+          0.97
+        ],
+        "motor_tau_s": [
+          0.04,
+          0.1
+        ],
+        "delay_min_steps": 0,
+        "delay_max_steps": 2,
+        "delay_distribution": "uniform",
+        "imu_gyro_noise": 0.03,
+        "imu_gyro_bias": [
+          -0.01,
+          0.01
+        ],
+        "spawn_x": [
+          -0.08,
+          0.0
+        ],
+        "spawn_y": [
+          -0.05,
+          0.05
+        ],
+        "spawn_yaw": [
+          -0.1,
+          0.1
+        ],
+        "obstacle_x_jitter": 0.03,
+        "obstacle_side_offset": [
+          0.29,
+          0.32
+        ],
+        "max_lin_vel_mps": 0.35,
+        "max_lin_vel_bwd_mps": 0.25,
+        "max_lin_vel_lat_mps": 0.28,
+        "max_ang_vel_rps": 1.0
+      }
+    },
+    "train": {
+      "name": "train",
+      "description": "强 DR 训练档：放开动力学/传动/延迟/传感/位姿/布局扰动，覆盖真机到仿真的差距。",
+      "chassis": {
+        "mass_inertia_alpha": [
+          -0.1,
+          0.1
+        ],
+        "joint_damping_scale": [
+          0.5,
+          2.0
+        ],
+        "joint_friction": [
+          0.9,
+          1.1
+        ],
+        "traction": [
+          0.85,
+          1.0
+        ],
+        "lateral_efficiency": [
+          0.8,
+          1.0
+        ],
+        "wheel_damping_friction": [
+          0.9,
+          1.1
+        ],
+        "motor_tau_s": [
+          0.03,
+          0.12
+        ],
+        "delay_min_steps": 0,
+        "delay_max_steps": 3,
+        "delay_distribution": "uniform",
+        "deadzone_lin": 0.0,
+        "deadzone_ang": 0.0,
+        "torque_limit_scale": [
+          0.85,
+          1.0
+        ],
+        "control_jitter_std": 0.04
+      },
+      "gimbal": {
+        "enabled": true,
+        "kp_scale": [
+          0.8,
+          1.2
+        ],
+        "damping_scale": [
+          0.8,
+          1.2
+        ],
+        "forcerange_scale": [
+          0.9,
+          1.1
+        ],
+        "friction": [
+          0.9,
+          1.1
+        ],
+        "tau_s": [
+          0.02,
+          0.1
+        ],
+        "velocity_limit_rps": 9.42477796076938,
+        "yaw_control_rad": 4.363323129985823,
+        "yaw_mech_rad": 4.71238898038469,
+        "pitch_control_rad": [
+          -0.3490658503988659,
+          0.6108652381980153
+        ],
+        "pitch_mech_rad": [
+          -0.41887902047863906,
+          0.715584993317675
+        ]
+      },
+      "vision": {
+        "enabled": true,
+        "brightness_range": [
+          0.8,
+          1.2
+        ],
+        "contrast_range": [
+          0.8,
+          1.2
+        ],
+        "saturation_range": [
+          0.7,
+          1.3
+        ],
+        "gamma_range": [
+          0.85,
+          1.15
+        ],
+        "noise_std": 8.0,
+        "color_temp_range": [
+          4500.0,
+          8500.0
+        ],
+        "white_balance_gain": [
+          0.95,
+          1.05
+        ],
+        "color_cast": [
+          -0.06,
+          0.06
+        ],
+        "light_dir_jitter_deg": [
+          -25.0,
+          25.0
+        ],
+        "light_intensity_range": [
+          0.75,
+          1.25
+        ],
+        "shadow_gradient": [
+          0.0,
+          0.12
+        ],
+        "obstacle_color_jitter": true,
+        "texture_jitter": true,
+        "radial_distortion": [
+          0.0,
+          0.05
+        ],
+        "exposure_range": [
+          0.8,
+          1.2
+        ],
+        "motion_blur_sigma": 1.0,
+        "low_frame_rate_drop": 2,
+        "reflection_jitter": true
+      },
+      "imu": {
+        "gyro_noise": 0.05,
+        "gyro_bias": [
+          -0.02,
+          0.02
+        ],
+        "accel_noise": 0.05,
+        "accel_bias": [
+          -0.02,
+          0.02
+        ]
+      },
+      "spawn": {
+        "spawn_x": [
+          -0.15,
+          0.0
+        ],
+        "spawn_y": [
+          -0.08,
+          0.08
+        ],
+        "spawn_yaw": [
+          -0.15,
+          0.15
+        ],
+        "obstacle_x_jitter": 0.04,
+        "obstacle_side_offset": [
+          0.28,
+          0.33
+        ]
+      },
+      "battery": {
+        "enabled": true,
+        "voltage_sag_scale": [
+          0.85,
+          1.0
+        ],
+        "low_speed_floor": 0.7,
+        "torque_derating": [
+          0.85,
+          1.0
+        ]
+      },
+      "envelope": {
+        "max_lin_vel_mps": 0.5,
+        "max_lin_vel_bwd_mps": 0.36,
+        "max_lin_vel_lat_mps": 0.4,
+        "max_ang_vel_rps": 1.5
+      },
+      "legacy": {
+        "mass_inertia_alpha": [
+          -0.1,
+          0.1
+        ],
+        "joint_damping_scale": [
+          0.5,
+          2.0
+        ],
+        "joint_friction": [
+          0.9,
+          1.1
+        ],
+        "traction": [
+          0.85,
+          1.0
+        ],
+        "lateral_efficiency": [
+          0.8,
+          1.0
+        ],
+        "motor_tau_s": [
+          0.03,
+          0.12
+        ],
+        "delay_min_steps": 0,
+        "delay_max_steps": 3,
+        "delay_distribution": "uniform",
+        "imu_gyro_noise": 0.05,
+        "imu_gyro_bias": [
+          -0.02,
+          0.02
+        ],
+        "spawn_x": [
+          -0.15,
+          0.0
+        ],
+        "spawn_y": [
+          -0.08,
+          0.08
+        ],
+        "spawn_yaw": [
+          -0.15,
+          0.15
+        ],
+        "obstacle_x_jitter": 0.04,
+        "obstacle_side_offset": [
+          0.28,
+          0.33
+        ],
+        "max_lin_vel_mps": 0.5,
+        "max_lin_vel_bwd_mps": 0.36,
+        "max_lin_vel_lat_mps": 0.4,
+        "max_ang_vel_rps": 1.5
+      }
+    }
+  }
+}

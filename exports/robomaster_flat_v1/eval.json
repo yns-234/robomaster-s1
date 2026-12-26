@@ -1,0 +1,301 @@
+{
+  "schema": "robomaster_flat_eval/1",
+  "created": "2026-12-20T09:20:20+00:00",
+  "task": "robomaster.flat",
+  "model": "robomaster_s1",
+  "checkpoint": "D:\\robomaster project\\jumper-main\\jumper-main\\logs\\robomaster_s1\\robomaster.flat\\2026-12-20_17-16-53\\model_399.pt",
+  "control_hz": 20.0,
+  "step_dt": 0.05,
+  "duration_s": 3.0,
+  "warmup_s": 0.5,
+  "command_frame": "body (x forward, y left, yaw CCW positive; rad/s)",
+  "velocity_source": "chassis joint states (chassis_lin_vel_b / chassis_ang_vel_b)",
+  "root_link_vel_degenerate": {
+    "max_norm_mps_or_radps": 0.0,
+    "note": "root_link_lin_vel_b is always 0 on the fixed-base S1 model; that is why this script does not use scripts/play.py's evaluator"
+  },
+  "steady_pass_thresholds": {
+    "lin_mps": 0.03,
+    "yaw_rad_s": 0.08
+  },
+  "summary": {
+    "max_abs_ss_error_vx": 0.0048,
+    "max_abs_ss_error_vy": 0.0052,
+    "max_abs_ss_error_wz": 0.0139,
+    "mean_rmse_xy_norm": 0.0033,
+    "mean_rmse_wz": 0.0078,
+    "all_steady_pass": true
+  },
+  "commands": [
+    {
+      "name": "forward_0.20",
+      "command": {
+        "vx": 0.2,
+        "vy": 0.0,
+        "wz": 0.0
+      },
+      "achieved_steady_mean": {
+        "vx": 0.2001,
+        "vy": 0.0014,
+        "wz": -0.0079,
+        "wz_deg_s": -0.45
+      },
+      "steady_state_error": {
+        "vx": 0.0001,
+        "vy": 0.0014,
+        "wz": -0.0079
+      },
+      "rmse": {
+        "vx": 0.0001,
+        "vy": 0.0014,
+        "wz": 0.0079,
+        "xy_norm": 0.0014
+      },
+      "mean_xy_tracking_error": 0.0014,
+      "rise_time_90_s": 0.1,
+      "overshoot_pct": 0.06,
+      "command_held_exactly": true,
+      "steady_pass": true
+    },
+    {
+      "name": "backward_0.20",
+      "command": {
+        "vx": -0.2,
+        "vy": 0.0,
+        "wz": 0.0
+      },
+      "achieved_steady_mean": {
+        "vx": -0.2026,
+        "vy": -0.0034,
+        "wz": 0.0107,
+        "wz_deg_s": 0.61
+      },
+      "steady_state_error": {
+        "vx": -0.0026,
+        "vy": -0.0034,
+        "wz": 0.0107
+      },
+      "rmse": {
+        "vx": 0.0027,
+        "vy": 0.0034,
+        "wz": 0.0107,
+        "xy_norm": 0.0044
+      },
+      "mean_xy_tracking_error": 0.0044,
+      "rise_time_90_s": 0.2,
+      "overshoot_pct": 1.33,
+      "command_held_exactly": true,
+      "steady_pass": true
+    },
+    {
+      "name": "left_0.20",
+      "command": {
+        "vx": 0.0,
+        "vy": 0.2,
+        "wz": 0.0
+      },
+      "achieved_steady_mean": {
+        "vx": -0.0045,
+        "vy": 0.2031,
+        "wz": -0.0053,
+        "wz_deg_s": -0.3
+      },
+      "steady_state_error": {
+        "vx": -0.0045,
+        "vy": 0.0031,
+        "wz": -0.0053
+      },
+      "rmse": {
+        "vx": 0.0045,
+        "vy": 0.0031,
+        "wz": 0.0053,
+        "xy_norm": 0.0055
+      },
+      "mean_xy_tracking_error": 0.0055,
+      "rise_time_90_s": 0.1,
+      "overshoot_pct": 1.54,
+      "command_held_exactly": true,
+      "steady_pass": true
+    },
+    {
+      "name": "right_0.20",
+      "command": {
+        "vx": 0.0,
+        "vy": -0.2,
+        "wz": 0.0
+      },
+      "achieved_steady_mean": {
+        "vx": -0.0016,
+        "vy": -0.1997,
+        "wz": 0.0043,
+        "wz_deg_s": 0.24
+      },
+      "steady_state_error": {
+        "vx": -0.0016,
+        "vy": 0.0003,
+        "wz": 0.0043
+      },
+      "rmse": {
+        "vx": 0.0016,
+        "vy": 0.0003,
+        "wz": 0.0043,
+        "xy_norm": 0.0016
+      },
+      "mean_xy_tracking_error": 0.0016,
+      "rise_time_90_s": 0.2,
+      "overshoot_pct": 0.0,
+      "command_held_exactly": true,
+      "steady_pass": true
+    },
+    {
+      "name": "yaw_left_0.50",
+      "command": {
+        "vx": 0.0,
+        "vy": 0.0,
+        "wz": 0.5
+      },
+      "achieved_steady_mean": {
+        "vx": -0.0004,
+        "vy": -0.0002,
+        "wz": 0.5139,
+        "wz_deg_s": 29.44
+      },
+      "steady_state_error": {
+        "vx": -0.0004,
+        "vy": -0.0002,
+        "wz": 0.0139
+      },
+      "rmse": {
+        "vx": 0.0004,
+        "vy": 0.0002,
+        "wz": 0.0139,
+        "xy_norm": 0.0004
+      },
+      "mean_xy_tracking_error": 0.0004,
+      "rise_time_90_s": 0.0,
+      "overshoot_pct": 4.08,
+      "command_held_exactly": true,
+      "steady_pass": true
+    },
+    {
+      "name": "yaw_right_0.50",
+      "command": {
+        "vx": 0.0,
+        "vy": 0.0,
+        "wz": -0.5
+      },
+      "achieved_steady_mean": {
+        "vx": -0.0041,
+        "vy": 0.0005,
+        "wz": -0.5085,
+        "wz_deg_s": -29.14
+      },
+      "steady_state_error": {
+        "vx": -0.0041,
+        "vy": 0.0005,
+        "wz": -0.0085
+      },
+      "rmse": {
+        "vx": 0.0041,
+        "vy": 0.0005,
+        "wz": 0.0085,
+        "xy_norm": 0.0041
+      },
+      "mean_xy_tracking_error": 0.0041,
+      "rise_time_90_s": 0.0,
+      "overshoot_pct": 1.74,
+      "command_held_exactly": true,
+      "steady_pass": true
+    },
+    {
+      "name": "diag_fwd_left_0.20",
+      "command": {
+        "vx": 0.2,
+        "vy": 0.2,
+        "wz": 0.0
+      },
+      "achieved_steady_mean": {
+        "vx": 0.2004,
+        "vy": 0.2052,
+        "wz": -0.0111,
+        "wz_deg_s": -0.64
+      },
+      "steady_state_error": {
+        "vx": 0.0004,
+        "vy": 0.0052,
+        "wz": -0.0111
+      },
+      "rmse": {
+        "vx": 0.0004,
+        "vy": 0.0052,
+        "wz": 0.0111,
+        "xy_norm": 0.0053
+      },
+      "mean_xy_tracking_error": 0.0053,
+      "rise_time_90_s": 0.1,
+      "overshoot_pct": 1.42,
+      "command_held_exactly": true,
+      "steady_pass": true
+    },
+    {
+      "name": "combined_0.20_yaw_0.40",
+      "command": {
+        "vx": 0.2,
+        "vy": 0.0,
+        "wz": 0.4
+      },
+      "achieved_steady_mean": {
+        "vx": 0.2048,
+        "vy": 0.0023,
+        "wz": 0.4042,
+        "wz_deg_s": 23.16
+      },
+      "steady_state_error": {
+        "vx": 0.0048,
+        "vy": 0.0023,
+        "wz": 0.0042
+      },
+      "rmse": {
+        "vx": 0.0048,
+        "vy": 0.0023,
+        "wz": 0.0042,
+        "xy_norm": 0.0054
+      },
+      "mean_xy_tracking_error": 0.0054,
+      "rise_time_90_s": 0.0,
+      "overshoot_pct": 3.48,
+      "command_held_exactly": true,
+      "steady_pass": true
+    },
+    {
+      "name": "stand_0",
+      "command": {
+        "vx": 0.0,
+        "vy": 0.0,
+        "wz": 0.0
+      },
+      "achieved_steady_mean": {
+        "vx": 0.0004,
+        "vy": 0.0015,
+        "wz": -0.0043,
+        "wz_deg_s": -0.25
+      },
+      "steady_state_error": {
+        "vx": 0.0004,
+        "vy": 0.0015,
+        "wz": -0.0043
+      },
+      "rmse": {
+        "vx": 0.0004,
+        "vy": 0.0015,
+        "wz": 0.0043,
+        "xy_norm": 0.0016
+      },
+      "mean_xy_tracking_error": 0.0016,
+      "rise_time_90_s": null,
+      "overshoot_pct": null,
+      "command_held_exactly": true,
+      "steady_pass": true
+    }
+  ]
+}

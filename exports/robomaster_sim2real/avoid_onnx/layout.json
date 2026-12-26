@@ -1,0 +1,122 @@
+{
+  "_schema": "robomaster_s1_avoid_velocity_contract/1",
+  "_source": "tools/robomaster/export_onnx_avoid.py — 环境/策略配置或 checkpoint 变更后需重新导出",
+  "_checkpoint": {
+    "path": "logs\\robomaster_s1\\robomaster.avoid\\2026-12-20_19-52-59\\model_799.pt",
+    "run": "logs\\robomaster_s1\\robomaster.avoid\\2026-12-20_19-52-59",
+    "iteration": "model_799"
+  },
+  "created": "2026-12-20T12:23:55+00:00",
+  "task": "robomaster.avoid",
+  "model": "robomaster_s1",
+  "control": {
+    "control_hz": 20.0,
+    "control_dt": 0.05,
+    "physics_dt": 0.005,
+    "decimation": 10
+  },
+  "observation": {
+    "dim": 27,
+    "normalization": "baked_into_onnx",
+    "assembly": "按下方顺序拼接项 -> float32[1, dim] -> actor.onnx",
+    "terms": [
+      {
+        "name": "base_ang_vel",
+        "dim": 3,
+        "offset": 0,
+        "hardware_source": "S1 IMU 陀螺角速度 (rad/s)，body frame；上机前核对轴向与符号"
+      },
+      {
+        "name": "obstacles",
+        "dim": 15,
+        "offset": 3,
+        "hardware_source": "5 个障碍在 body frame 的相对 (dx/4, dy/4, r/0.3)；4a 为教师特权量，真机视觉模型（4b）需自行输出等价量"
+      },
+      {
+        "name": "goal",
+        "dim": 3,
+        "offset": 18,
+        "hardware_source": "目标方向单位向量 + 归一化距离 (goal_x, 0)"
+      },
+      {
+        "name": "corridor",
+        "dim": 3,
+        "offset": 21,
+        "hardware_source": "走廊状态 (y/half_width, sin yaw, cos yaw)"
+      },
+      {
+        "name": "actions",
+        "dim": 3,
+        "offset": 24,
+        "hardware_source": "上一拍策略原始输出 a_{t-1}；第一拍填 [0, 0, 0]"
+      }
+    ],
+    "initial_values": {
+      "actions": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "note": "actions 项是上一拍策略**原始输出**；下一拍把 ONNX 输出回填。"
+    }
+  },
+  "action": {
+    "term": "chassis_vel",
+    "dim": 3,
+    "joint_order": [
+      "base_x",
+      "base_y",
+      "base_yaw"
+    ],
+    "names": [
+      "vx",
+      "vy",
+      "wz"
+    ],
+    "units": [
+      "m/s",
+      "m/s",
+      "rad/s"
+    ],
+    "frame": "底盘 body frame（x 前、y 左、yaw 逆时针为正）；上机前在支架/空转测试中核对轴向与符号",
+    "scale": {
+      "vx": 0.5,
+      "vy": 0.5,
+      "wz": 1.5
+    },
+    "clip_after_scale": {
+      "vx": [
+        -0.36,
+        0.5
+      ],
+      "vy": [
+        -0.4,
+        0.4
+      ],
+      "wz": [
+        -1.5,
+        1.5
+      ]
+    },
+    "transform": "body_cmd[i] = clip(raw_action[i] * scale[i], clip_after_scale[i])",
+    "raw_action_clip": null
+  },
+  "network": {
+    "actor_hidden_dims": [
+      256,
+      128,
+      64
+    ],
+    "activation": "elu",
+    "obs_normalization": true
+  },
+  "deploy_notes": [
+    "直接喂**原始观测**给 actor.onnx：观测归一化已烘进图里，不要再归一化一次。",
+    "观测顺序：['base_ang_vel', 'obstacles', 'goal', 'corridor', 'actions']。",
+    "ONNX 输出为裁剪到 [-1, 1] 的平均动作；再按 action.scale / action.clip_after_scale 映射成 body-frame 速度。",
+    "wz 训练单位为 rad/s；S1 速度接口若用 deg/s，需 ×57.2957795。",
+    "轴向与符号（前 +x、左 +y、逆时针 +yaw）必须先在支架/空转测试中核对，再上地面。",
+    "云台关节不由本策略控制；4a 不含相机渲染，真机视觉（4b）接口在 PC 桥接服务里预留。",
+    "本契约仅用于 S1 蛇形避障速度任务；定位导航/视觉任务是后续独立契约。"
+  ]
+}

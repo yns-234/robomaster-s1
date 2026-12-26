@@ -1,0 +1,9 @@
+{
+  "iteration": 399,
+  "total": 400,
+  "eta": "0:00:00",
+  "mean_std": 0.20000001788139343,
+  "mean_reward": 49.272953033447266,
+  "updated": "2026-12-20 21:39:06",
+  "run_dir": "D:\\robomaster project\\jumper-main\\jumper-main\\logs\\robomaster_s1\\robomaster.gimbal\\2026-12-20_21-16-07"
+}

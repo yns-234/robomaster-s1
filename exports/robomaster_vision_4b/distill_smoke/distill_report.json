@@ -1,0 +1,293 @@
+{
+  "schema": "robomaster_vision_distill/1",
+  "created": "2026-12-20T12:22:30+00:00",
+  "task": "robomaster.vision_avoid",
+  "mode": "bc",
+  "teacher_checkpoint": "D:\\robomaster project\\jumper-main\\jumper-main\\logs\\robomaster_s1\\robomaster.avoid\\2026-12-20_19-52-59\\model_799.pt",
+  "config": {
+    "image_width": 96,
+    "image_height": 54,
+    "num_envs": 4,
+    "iterations": 2,
+    "rollout_steps": 8,
+    "batch_size": 16,
+    "epochs_per_iter": 4,
+    "lr": 0.001,
+    "buffer_size": 20000,
+    "seed": 42
+  },
+  "iterations": [
+    {
+      "iter": 1,
+      "loss": 17.7338547706604,
+      "buffer_size": 32
+    },
+    {
+      "iter": 2,
+      "loss": 8.50537097454071,
+      "buffer_size": 64
+    }
+  ],
+  "last_eval": {
+    "canonical": {
+      "outcome": "out_of_bounds",
+      "success": false,
+      "collision": false,
+      "out_of_bounds": true,
+      "timeout": false,
+      "final_x": 0.2547,
+      "final_y": -0.6102,
+      "min_clearance": 0.4026,
+      "max_abs_y": 0.6102,
+      "steps": 36,
+      "duration_s": 1.8,
+      "layout_xy": [
+        [
+          0.9,
+          0.3
+        ],
+        [
+          1.85,
+          -0.3
+        ],
+        [
+          2.8,
+          0.3
+        ],
+        [
+          3.75,
+          -0.3
+        ],
+        [
+          4.7,
+          0.3
+        ]
+      ],
+      "obstacle_radii": [
+        0.2408,
+        0.15,
+        0.2267,
+        0.16,
+        0.18
+      ],
+      "trajectory_xy": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.0027,
+          -0.002
+        ],
+        [
+          0.0101,
+          -0.0076
+        ],
+        [
+          0.0218,
+          -0.0168
+        ],
+        [
+          0.0366,
+          -0.0291
+        ],
+        [
+          0.0533,
+          -0.0439
+        ],
+        [
+          0.0711,
+          -0.0605
+        ],
+        [
+          0.0893,
+          -0.0783
+        ],
+        [
+          0.1075,
+          -0.0966
+        ],
+        [
+          0.1253,
+          -0.1153
+        ],
+        [
+          0.1425,
+          -0.1341
+        ],
+        [
+          0.159,
+          -0.153
+        ],
+        [
+          0.1747,
+          -0.172
+        ],
+        [
+          0.1895,
+          -0.191
+        ],
+        [
+          0.2034,
+          -0.2101
+        ],
+        [
+          0.2163,
+          -0.2291
+        ],
+        [
+          0.2283,
+          -0.2482
+        ],
+        [
+          0.2394,
+          -0.2672
+        ],
+        [
+          0.2494,
+          -0.2863
+        ],
+        [
+          0.2583,
+          -0.3053
+        ],
+        [
+          0.2663,
+          -0.3244
+        ],
+        [
+          0.2732,
+          -0.3434
+        ],
+        [
+          0.279,
+          -0.3625
+        ],
+        [
+          0.2837,
+          -0.3815
+        ],
+        [
+          0.2874,
+          -0.4006
+        ],
+        [
+          0.29,
+          -0.4197
+        ],
+        [
+          0.2914,
+          -0.4387
+        ],
+        [
+          0.2918,
+          -0.4578
+        ],
+        [
+          0.2911,
+          -0.4768
+        ],
+        [
+          0.2892,
+          -0.4959
+        ],
+        [
+          0.2862,
+          -0.5149
+        ],
+        [
+          0.2822,
+          -0.534
+        ],
+        [
+          0.277,
+          -0.5531
+        ],
+        [
+          0.2707,
+          -0.5721
+        ],
+        [
+          0.2632,
+          -0.5912
+        ],
+        [
+          0.2547,
+          -0.6102
+        ]
+      ]
+    },
+    "random_layouts": {
+      "num_episodes": 4,
+      "success_count": 0,
+      "collision_count": 0,
+      "out_of_bounds_count": 4,
+      "timeout_count": 0,
+      "other_count": 0,
+      "success_rate": 0.0,
+      "collision_rate": 0.0,
+      "out_of_bounds_rate": 1.0,
+      "timeout_rate": 0.0,
+      "mean_final_x": 0.2552,
+      "mean_min_clearance": 0.3577,
+      "mean_max_abs_y": 0.6102,
+      "mean_steps": 36.0,
+      "mean_duration_s": 1.8
+    },
+    "random_layouts_per_episode": [
+      {
+        "outcome": "out_of_bounds",
+        "success": false,
+        "collision": false,
+        "out_of_bounds": true,
+        "timeout": false,
+        "final_x": 0.255,
+        "final_y": -0.6102,
+        "min_clearance": 0.4291,
+        "max_abs_y": 0.6102,
+        "steps": 36,
+        "duration_s": 1.8
+      },
+      {
+        "outcome": "out_of_bounds",
+        "success": false,
+        "collision": false,
+        "out_of_bounds": true,
+        "timeout": false,
+        "final_x": 0.2549,
+        "final_y": -0.6102,
+        "min_clearance": 0.4184,
+        "max_abs_y": 0.6102,
+        "steps": 36,
+        "duration_s": 1.8
+      },
+      {
+        "outcome": "out_of_bounds",
+        "success": false,
+        "collision": false,
+        "out_of_bounds": true,
+        "timeout": false,
+        "final_x": 0.2558,
+        "final_y": -0.6102,
+        "min_clearance": 0.1522,
+        "max_abs_y": 0.6102,
+        "steps": 36,
+        "duration_s": 1.8
+      },
+      {
+        "outcome": "out_of_bounds",
+        "success": false,
+        "collision": false,
+        "out_of_bounds": true,
+        "timeout": false,
+        "final_x": 0.255,
+        "final_y": -0.6102,
+        "min_clearance": 0.431,
+        "max_abs_y": 0.6102,
+        "steps": 36,
+        "duration_s": 1.8
+      }
+    ]
+  },
+  "best_random_success": 0.0
+}

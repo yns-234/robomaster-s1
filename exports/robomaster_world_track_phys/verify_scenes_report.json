@@ -1,0 +1,110 @@
+{
+  "xml": "D:\\robomaster project\\jumper-main\\jumper-main\\assets\\robomaster\\robomaster_s1_v5_phys.xml",
+  "scenes": [
+    {
+      "sid": 1,
+      "key": "phys_s1_ramps_loop",
+      "compile_s": 0.045,
+      "nbody": 8,
+      "ngeom": 75,
+      "max_slope_deg": 7.13,
+      "min_bridge_clearance_m": 0.13,
+      "enroll_ray_hit_m": null,
+      "enroll_ray_hit_geom": null,
+      "sightline_clear": true,
+      "rollout_x_delta_m": 0.235,
+      "rollout_z_m": 0.0805
+    },
+    {
+      "sid": 2,
+      "key": "phys_s2_bumps_crates",
+      "compile_s": 0.027,
+      "nbody": 10,
+      "ngeom": 85,
+      "max_slope_deg": 8.93,
+      "min_bridge_clearance_m": null,
+      "enroll_ray_hit_m": null,
+      "enroll_ray_hit_geom": null,
+      "sightline_clear": true,
+      "rollout_x_delta_m": 0.238,
+      "rollout_z_m": 0.0725
+    },
+    {
+      "sid": 3,
+      "key": "phys_s3_ice_rough",
+      "compile_s": 0.028,
+      "nbody": 8,
+      "ngeom": 97,
+      "max_slope_deg": 10.18,
+      "min_bridge_clearance_m": null,
+      "enroll_ray_hit_m": null,
+      "enroll_ray_hit_geom": null,
+      "sightline_clear": true,
+      "rollout_x_delta_m": 0.23,
+      "rollout_z_m": 0.0733
+    },
+    {
+      "sid": 4,
+      "key": "phys_s4_narrow_maze",
+      "compile_s": 0.027,
+      "nbody": 9,
+      "ngeom": 81,
+      "max_slope_deg": 8.13,
+      "min_bridge_clearance_m": 0.11,
+      "enroll_ray_hit_m": null,
+      "enroll_ray_hit_geom": null,
+      "sightline_clear": true,
+      "rollout_x_delta_m": 0.251,
+      "rollout_z_m": 0.0725
+    },
+    {
+      "sid": 5,
+      "key": "phys_s5_all_terrain_boss",
+      "compile_s": 0.027,
+      "nbody": 9,
+      "ngeom": 95,
+      "max_slope_deg": 10.47,
+      "min_bridge_clearance_m": 0.09,
+      "enroll_ray_hit_m": null,
+      "enroll_ray_hit_geom": null,
+      "sightline_clear": true,
+      "rollout_x_delta_m": 0.232,
+      "rollout_z_m": 0.0733
+    },
+    {
+      "sid": 6,
+      "key": "phys_s6_extreme_gauntlet",
+      "compile_s": 0.029,
+      "nbody": 8,
+      "ngeom": 112,
+      "max_slope_deg": 9.83,
+      "min_bridge_clearance_m": 0.07,
+      "enroll_ray_hit_m": null,
+      "enroll_ray_hit_geom": null,
+      "sightline_clear": true,
+      "rollout_x_delta_m": 0.236,
+      "rollout_z_m": 0.0733
+    },
+    {
+      "sid": 7,
+      "key": "phys_s6v2_staggered_gauntlet",
+      "compile_s": 0.027,
+      "nbody": 8,
+      "ngeom": 119,
+      "max_slope_deg": 8.46,
+      "min_bridge_clearance_m": 0.06,
+      "enroll_ray_hit_m": 0.689,
+      "enroll_ray_hit_geom": "L0_bottom_2_pillars_2",
+      "sightline_clear": true,
+      "rollout_x_delta_m": 0.25,
+      "rollout_z_m": 0.0729
+    }
+  ],
+  "s6v2_20_lanes_compile": {
+    "nbody": 141,
+    "ngeom": 2361,
+    "nq": 260,
+    "nu": 120,
+    "compile_s": 0.774
+  }
+}

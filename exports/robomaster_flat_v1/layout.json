@@ -1,0 +1,149 @@
+{
+  "_schema": "robomaster_s1_velocity_contract/1",
+  "_source": "tools/robomaster/export_flat.py -- re-export whenever the env / robot / agent config or checkpoint changes",
+  "_checkpoint": {
+    "path": "logs\\robomaster_s1\\robomaster.flat\\2026-12-20_17-16-53\\model_399.pt",
+    "run": "logs\\robomaster_s1\\robomaster.flat\\2026-12-20_17-16-53",
+    "iteration": "model_399"
+  },
+  "created": "2026-12-20T09:20:33+00:00",
+  "task": "robomaster.flat",
+  "model": "robomaster_s1",
+  "robot": {
+    "model_xml": "assets\\robomaster\\robomaster_s1.xml",
+    "joints": [
+      "base_x",
+      "base_y",
+      "base_yaw",
+      "gimbal_yaw",
+      "gimbal_pitch"
+    ],
+    "actuated_chassis_joints": [
+      "base_x",
+      "base_y",
+      "base_yaw"
+    ],
+    "locked_joints": [
+      "gimbal_yaw",
+      "gimbal_pitch"
+    ],
+    "sdk_drive": "chassis.drive_speed(vx, vy, wz_deg, timeout=...)",
+    "sdk_yaw_unit": "deg/s (rad/s * 57.2957795)",
+    "sdk_timeout_hint_s": [
+      0.1,
+      0.2
+    ]
+  },
+  "control": {
+    "control_hz": 20.0,
+    "control_dt": 0.05,
+    "physics_dt": 0.005,
+    "decimation": 10
+  },
+  "observation": {
+    "dim": 9,
+    "normalization": "baked_into_onnx",
+    "assembly": "concatenate terms in order below -> float32[1, dim] -> actor.onnx",
+    "terms": [
+      {
+        "name": "base_ang_vel",
+        "dim": 3,
+        "offset": 0,
+        "hardware_source": "S1 IMU gyro angular velocity (rad/s), body frame; verify axis mapping and sign on hardware"
+      },
+      {
+        "name": "command",
+        "dim": 3,
+        "offset": 3,
+        "hardware_source": "PC operator command [vx m/s, vy m/s, wz rad/s], body frame"
+      },
+      {
+        "name": "actions",
+        "dim": 3,
+        "offset": 6,
+        "hardware_source": "previous raw policy output a_{t-1}; zeros at t=0"
+      }
+    ],
+    "initial_values": {
+      "actions": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "note": "actions term holds the previous raw policy output; feed the raw ONNX output back on the next step"
+    }
+  },
+  "action": {
+    "term": "chassis_vel",
+    "dim": 3,
+    "joint_order": [
+      "base_x",
+      "base_y",
+      "base_yaw"
+    ],
+    "names": [
+      "vx",
+      "vy",
+      "wz"
+    ],
+    "units": [
+      "m/s",
+      "m/s",
+      "rad/s"
+    ],
+    "frame": "chassis body frame (x forward, y left, yaw CCW positive); verify axes and signs on hardware before ground tests",
+    "scale": {
+      "vx": 0.5,
+      "vy": 0.5,
+      "wz": 1.5
+    },
+    "clip_after_scale": {
+      "vx": [
+        -0.5,
+        0.5
+      ],
+      "vy": [
+        -0.5,
+        0.5
+      ],
+      "wz": [
+        -1.5,
+        1.5
+      ]
+    },
+    "transform": "body_cmd[i] = clip(raw_action[i] * scale[i], clip_after_scale[i])",
+    "raw_action_clip": null
+  },
+  "command_ranges_trained": {
+    "vx": [
+      -0.3,
+      0.3
+    ],
+    "vy": [
+      -0.3,
+      0.3
+    ],
+    "wz": [
+      -1.0,
+      1.0
+    ]
+  },
+  "network": {
+    "actor_hidden_dims": [
+      128,
+      128,
+      64
+    ],
+    "activation": "elu",
+    "obs_normalization": true
+  },
+  "deploy_notes": [
+    "Feed RAW observations to actor.onnx: observation normalisation is baked in.",
+    "Observation order: [base_ang_vel(3), command(3), actions(3)].",
+    "Actions are raw policy outputs (float32[3]); map to body-frame velocity with action.scale and action.clip_after_scale, then call chassis.drive_speed(vx, vy, deg(wz), timeout).",
+    "wz is trained in rad/s; chassis.drive_speed takes deg/s.",
+    "Axis mapping and signs (forward +x, left +y, CCW +yaw) must be verified on the real robot in a cradle/airborne test before any ground test.",
+    "Gimbal joints are locked, not controlled by this policy.",
+    "This contract is for the S1 velocity-tracking task only; position-level navigation and visual tasks are separate future contracts."
+  ]
+}

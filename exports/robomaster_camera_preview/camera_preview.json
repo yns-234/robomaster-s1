@@ -1,0 +1,425 @@
+{
+  "schema": "robomaster_camera_preview/1",
+  "created": "2026-12-20T10:28:00+00:00",
+  "task": "robomaster.flat",
+  "checkpoint": "D:\\robomaster project\\jumper-main\\jumper-main\\logs\\robomaster_s1\\robomaster.flat\\2026-12-20_17-41-54\\model_599.pt",
+  "backend": "warp",
+  "device": "cuda:0",
+  "num_envs": 1,
+  "env_mode": {
+    "play": true,
+    "realism": "nominal (play=True)",
+    "camera": true,
+    "obstacles": true,
+    "control_hz": 20.0
+  },
+  "camera": {
+    "name": "front_camera",
+    "parent_body": "robot/gimbal_pitch_link",
+    "pos": [
+      0.05,
+      0.0,
+      0.01
+    ],
+    "quat_wxyz": [
+      0.541675,
+      0.454519,
+      -0.454519,
+      -0.541675
+    ],
+    "pitch_down_deg": 10.0,
+    "diag_fov_deg": 120.0,
+    "fovy_deg": 80.673,
+    "width": 640,
+    "height": 360,
+    "data_types": [
+      "rgb"
+    ],
+    "use_textures": true,
+    "use_shadows": false,
+    "note": "sim placeholder: DJI 120 deg diagonal FOV at 16:9 -> fovy; mount offset/pitch are assumptions to calibrate on the real S1"
+  },
+  "obstacles": {
+    "geom_group": 2,
+    "collidable": false,
+    "count": 7,
+    "items": [
+      {
+        "name": "box_orange",
+        "shape": "box",
+        "pos": [
+          1.8,
+          0.0,
+          0.3
+        ],
+        "size": [
+          0.2,
+          0.24,
+          0.3
+        ],
+        "rgba": [
+          0.95,
+          0.42,
+          0.1,
+          1.0
+        ]
+      },
+      {
+        "name": "cylinder_blue",
+        "shape": "cylinder",
+        "pos": [
+          1.5,
+          -0.75,
+          0.28
+        ],
+        "size": [
+          0.15,
+          0.28,
+          0.0
+        ],
+        "rgba": [
+          0.12,
+          0.42,
+          0.9,
+          1.0
+        ]
+      },
+      {
+        "name": "box_green",
+        "shape": "box",
+        "pos": [
+          1.25,
+          0.85,
+          0.22
+        ],
+        "size": [
+          0.16,
+          0.2,
+          0.22
+        ],
+        "rgba": [
+          0.12,
+          0.72,
+          0.3,
+          1.0
+        ]
+      },
+      {
+        "name": "cylinder_yellow",
+        "shape": "cylinder",
+        "pos": [
+          2.9,
+          0.75,
+          0.36
+        ],
+        "size": [
+          0.09,
+          0.36,
+          0.0
+        ],
+        "rgba": [
+          0.98,
+          0.82,
+          0.1,
+          1.0
+        ]
+      },
+      {
+        "name": "box_purple",
+        "shape": "box",
+        "pos": [
+          2.7,
+          -0.85,
+          0.18
+        ],
+        "size": [
+          0.2,
+          0.2,
+          0.18
+        ],
+        "rgba": [
+          0.55,
+          0.28,
+          0.8,
+          1.0
+        ]
+      },
+      {
+        "name": "cylinder_red",
+        "shape": "cylinder",
+        "pos": [
+          1.7,
+          -1.45,
+          0.22
+        ],
+        "size": [
+          0.12,
+          0.22,
+          0.0
+        ],
+        "rgba": [
+          0.88,
+          0.14,
+          0.14,
+          1.0
+        ]
+      },
+      {
+        "name": "box_cyan",
+        "shape": "box",
+        "pos": [
+          2.2,
+          1.55,
+          0.26
+        ],
+        "size": [
+          0.16,
+          0.16,
+          0.26
+        ],
+        "rgba": [
+          0.1,
+          0.78,
+          0.82,
+          1.0
+        ]
+      }
+    ],
+    "note": "visual-only geoms near the origin (environment 0, num_envs=1); no collisions, physics identical to the obstacle-free task"
+  },
+  "demo": {
+    "total_duration_s": 9.5,
+    "segments": [
+      {
+        "key": "stand",
+        "label_en": "stand",
+        "label_zh": "原地待命",
+        "duration_s": 1.0,
+        "command": {
+          "vx": 0.0,
+          "vy": 0.0,
+          "wz": 0.0
+        }
+      },
+      {
+        "key": "forward",
+        "label_en": "forward",
+        "label_zh": "前进",
+        "duration_s": 2.0,
+        "command": {
+          "vx": 0.2,
+          "vy": 0.0,
+          "wz": 0.0
+        }
+      },
+      {
+        "key": "strafe_left",
+        "label_en": "strafe left",
+        "label_zh": "左横移",
+        "duration_s": 2.0,
+        "command": {
+          "vx": 0.0,
+          "vy": 0.2,
+          "wz": 0.0
+        }
+      },
+      {
+        "key": "yaw_right",
+        "label_en": "yaw right",
+        "label_zh": "右转",
+        "duration_s": 1.5,
+        "command": {
+          "vx": 0.0,
+          "vy": 0.0,
+          "wz": -0.7
+        }
+      },
+      {
+        "key": "strafe_right",
+        "label_en": "strafe right",
+        "label_zh": "右横移",
+        "duration_s": 2.0,
+        "command": {
+          "vx": 0.0,
+          "vy": -0.2,
+          "wz": 0.0
+        }
+      },
+      {
+        "key": "stop",
+        "label_en": "stop",
+        "label_zh": "停车",
+        "duration_s": 1.0,
+        "command": {
+          "vx": 0.0,
+          "vy": 0.0,
+          "wz": 0.0
+        }
+      }
+    ]
+  },
+  "frames": [
+    {
+      "index": 1,
+      "key": "stand",
+      "label_en": "stand",
+      "label_zh": "原地待命",
+      "time_s": 1.0,
+      "command": {
+        "vx": 0.0,
+        "vy": 0.0,
+        "wz": 0.0
+      },
+      "file": "frames/frame_01_stand.png",
+      "robot_pose": {
+        "x": 0.0008,
+        "y": -0.0005,
+        "yaw_rad": -0.001,
+        "yaw_deg": -0.06
+      },
+      "stats": {
+        "mean": 47.979,
+        "std": 46.882,
+        "black_fraction": 0.3294
+      }
+    },
+    {
+      "index": 2,
+      "key": "forward",
+      "label_en": "forward",
+      "label_zh": "前进",
+      "time_s": 3.0,
+      "command": {
+        "vx": 0.2,
+        "vy": 0.0,
+        "wz": 0.0
+      },
+      "file": "frames/frame_02_forward.png",
+      "robot_pose": {
+        "x": 0.375,
+        "y": -0.0086,
+        "yaw_rad": -0.0145,
+        "yaw_deg": -0.83
+      },
+      "stats": {
+        "mean": 53.375,
+        "std": 50.924,
+        "black_fraction": 0.2654
+      }
+    },
+    {
+      "index": 3,
+      "key": "strafe_left",
+      "label_en": "strafe left",
+      "label_zh": "左横移",
+      "time_s": 5.0,
+      "command": {
+        "vx": 0.0,
+        "vy": 0.2,
+        "wz": 0.0
+      },
+      "file": "frames/frame_03_strafe_left.png",
+      "robot_pose": {
+        "x": 0.4054,
+        "y": 0.3682,
+        "yaw_rad": -0.008,
+        "yaw_deg": -0.46
+      },
+      "stats": {
+        "mean": 55.327,
+        "std": 51.6,
+        "black_fraction": 0.2487
+      }
+    },
+    {
+      "index": 4,
+      "key": "yaw_right",
+      "label_en": "yaw right",
+      "label_zh": "右转",
+      "time_s": 6.5,
+      "command": {
+        "vx": 0.0,
+        "vy": 0.0,
+        "wz": -0.7
+      },
+      "file": "frames/frame_04_yaw_right.png",
+      "robot_pose": {
+        "x": 0.4131,
+        "y": 0.3988,
+        "yaw_rad": -1.0536,
+        "yaw_deg": -60.37
+      },
+      "stats": {
+        "mean": 49.084,
+        "std": 45.537,
+        "black_fraction": 0.299
+      }
+    },
+    {
+      "index": 5,
+      "key": "strafe_right",
+      "label_en": "strafe right",
+      "label_zh": "右横移",
+      "time_s": 8.5,
+      "command": {
+        "vx": 0.0,
+        "vy": -0.2,
+        "wz": 0.0
+      },
+      "file": "frames/frame_05_strafe_right.png",
+      "robot_pose": {
+        "x": 0.0795,
+        "y": 0.2201,
+        "yaw_rad": -1.0732,
+        "yaw_deg": -61.49
+      },
+      "stats": {
+        "mean": 46.385,
+        "std": 44.15,
+        "black_fraction": 0.3416
+      }
+    },
+    {
+      "index": 6,
+      "key": "stop",
+      "label_en": "stop",
+      "label_zh": "停车",
+      "time_s": 9.5,
+      "command": {
+        "vx": 0.0,
+        "vy": 0.0,
+        "wz": 0.0
+      },
+      "file": "frames/frame_06_stop.png",
+      "robot_pose": {
+        "x": 0.057,
+        "y": 0.2065,
+        "yaw_rad": -1.0742,
+        "yaw_deg": -61.55
+      },
+      "stats": {
+        "mean": 46.345,
+        "std": 44.202,
+        "black_fraction": 0.3442
+      }
+    }
+  ],
+  "checks": {
+    "all_frames_non_black": true,
+    "scene_changes_with_motion": true,
+    "mean_abs_diff_first_vs_second": 24.336,
+    "mean_abs_diff_first_vs_last": 21.894,
+    "passed": true
+  },
+  "artifacts": {
+    "contact_sheet": "contact_sheet.png",
+    "frames_dir": "frames",
+    "video": {
+      "file": "camera_drive.mp4",
+      "fps": 20.0,
+      "frames": 190,
+      "duration_s": 9.5,
+      "size_bytes": 373869
+    }
+  }
+}
