@@ -1,0 +1,48 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.venv/
+.venv-sim/
+.venv-s1/
+venv/
+build/
+dist/
+
+# 运行期临时日志与输出（保留已归档的训练成果与精选模型）
+runs/
+outputs/
+out/
+wandb/
+MUJOCO_LOG.TXT
+logs/*
+!logs/robomaster_s1/
+!logs/robomaster_s1_v2/
+!logs/robomaster_s1_v4_cad/
+
+# 若未来重新导出大体积中间文件，默认忽略，但放行本仓库已包含的成品模型
+*.rknn
+*.rknn.json
+
+# Rust 构建产物
+target/
+.intentionally-empty-file.o
+deploy/fsm/vendor/rknpu2/include/
+deploy/fsm/vendor/rknpu2/lib/
+
+# Warp 缓存
+.warp/
+
+# 编辑器与系统文件
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# 本地配置与敏感信息
+.env
+.env.local
+.claude/launch.json
+deploy/robomaster/bridge/config.json

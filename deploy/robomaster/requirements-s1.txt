@@ -1,0 +1,11 @@
+# RoboMaster S1 路线 A 真机独立环境依赖（.venv-s1）
+# 注意：官方 robomaster SDK 仅提供 cp36-cp38 wheel，请务必使用 Python 3.8 创建独立环境！
+# 严禁安装进 .venv-sim 仿真环境（numpy 版本冲突）。
+
+robomaster==0.1.1.68
+numpy==1.23.5
+opencv-python==4.10.0.84
+onnxruntime==1.19.2
+onnx==1.16.2
+pyserial==3.5
+Pillow==10.4.0

@@ -1,0 +1,40 @@
+{
+  "_comment": "Route B (SBus + ESP32) default conservative envelope. Thresholds are bench-verify placeholders; S1 SBus has no telemetry return.",
+  "limits": {
+    "vx_max": 0.20,
+    "vy_max": 0.15,
+    "wz_max": 0.60,
+    "gimbal_rate_max": 1.0,
+    "stick_half": 852,
+    "speed_levels": [368, 1024, 1680],
+    "mode_chassis": 1024,
+    "mode_free": 368,
+    "enable_off": 0,
+    "enable_on": 1024,
+    "failsafe_timeout_ms": 150
+  },
+  "serial": {
+    "port": "COM3",
+    "baud": 115200,
+    "timeout_s": 0.2
+  },
+  "firmware": {
+    "sbus_baud": 100000,
+    "sbus_frame_period_ms": 14,
+    "sbus_tx_pin": 17,
+    "sbus_tx_invert": true
+  },
+  "channel_map": {
+    "ch1": "底盘左右(strafe)",
+    "ch2": "底盘前后(forward/back)",
+    "ch3": "云台上下(pitch rate)",
+    "ch4": "云台左右(yaw rate)",
+    "ch5": "速度档 0慢/1中/2快",
+    "ch6": "模式 false=云台+底盘/true=自由",
+    "ch7": "底盘使能"
+  },
+  "sources": [
+    "https://bbs.dji.com/pro/detail?tid=233744",
+    "https://bbs.dji.com/pro/detail?tid=233471"
+  ]
+}

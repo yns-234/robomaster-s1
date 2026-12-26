@@ -1,0 +1,120 @@
+{
+  "_comment": "S1 PC 外置大脑 v2 控制配置（离线上线准备；真车未接、SDK 未开通、无真机验证）。默认 dry-run 不打开串口/网络/SDK；真机需 allow_real_hardware=true + route_a.enabled=true + --real 且按 CALIBRATION.md 标定。",
+  "route": "A",
+  "_route_doc": "A=RoboMaster Lab root/adb 开明文 SDK + Wi-Fi 网络控制/取流（主路线，默认禁用，需真机阶段用户在场逐步确认）；B=SBus+ESP32 不改机（回退/备用，保留）；C=改 CAN/ROS2（暂不推荐）。",
+  "stage": "offline_preparation",
+  "allow_real_hardware": false,
+  "control_hz": 20.0,
+  "control_dt": 0.05,
+  "decimation": 10,
+  "action_delay_assumption_steps": 2,
+  "_delay_note": "DR 档动作延迟 0..3 步；桥接按 2 步（≈0.10s）作为保守延迟假设做看门狗/缓冲。",
+  "heartbeat_timeout_s": 0.25,
+  "estop_on_timeout": true,
+  "_heartbeat_note": "控制循环相邻两拍间隔 >250ms 触发 loop_stalled 急停锁存；失能/急停统一零速并停止云台；清急停后仍需重新 ARM。",
+  "limits_stage": "first",
+  "limits_first_upload": {
+    "_comment": "首次上机支架/低速包络（m/s, rad/s），宁可慢不可越限。",
+    "vx": 0.20,
+    "vy": 0.15,
+    "wz": 0.60
+  },
+  "limits_conservative": {
+    "_comment": "方向/符号/延迟标定通过后，逐步放到真机保守包络（对齐 sim2real robot_conservative）。",
+    "vx": 0.50,
+    "vy": 0.40,
+    "wz": 1.50
+  },
+  "gimbal": {
+    "_comment": "统一运行时云台安全包络（仿真约定：yaw 逆时针为正，pitch 正=向下；与真机方向差异由 route_a.gimbal_*_sdk_sign 标定）。",
+    "yaw_limit_deg": 250.0,
+    "pitch_min_deg": -20.0,
+    "pitch_max_deg": 30.0,
+    "max_step_dps": 540.0,
+    "max_rate_dps": 180.0,
+    "telemetry_timeout_s": 0.5
+  },
+  "log_dir": "logs/robomaster_s1/bridge",
+  "log_format": "jsonl",
+  "log_fields": ["ts", "loop_index", "state", "reason", "source", "vx", "vy", "wz", "gimbal_yaw_rad", "gimbal_pitch_rad", "armed", "estop_latched"],
+  "policy": {
+    "mode": "teleop",
+    "_mode_doc": "teleop=键盘遥操作；vision_onnx=4b 视觉避障 ONNX（RGB 相机，仅支持相机路线）；gimbal_onnx=Stage C 云台跟踪视觉学生（仅路线 A：需相机+编码器回传）；lowdim_onnx=4a 低维 ONNX（需外部观测文件，真机无特权量）。",
+    "lowdim": {
+      "onnx_path": "exports/robomaster_sim2real/avoid_onnx/actor.onnx",
+      "layout_path": "exports/robomaster_sim2real/avoid_onnx/layout.json",
+      "observation_file": "logs/robomaster_s1/lowdim_obs.json",
+      "max_age_s": 1.0
+    },
+    "vision": {
+      "onnx_path": "exports/robomaster_sim2real_v2/vision_onnx/actor_vision.onnx",
+      "layout_path": "exports/robomaster_sim2real_v2/vision_onnx/layout_vision.json"
+    },
+    "gimbal": {
+      "onnx_path": "exports/robomaster_sim2real_v3/gimbal_track_onnx_single/actor.onnx",
+      "layout_path": "exports/robomaster_sim2real_v3/gimbal_track_onnx_single/layout.json",
+      "_alt_stack2_doc": "双帧版本（64 集 5.302°）在 exports/robomaster_sim2real_v3/gimbal_track_onnx_stack2，可用 layout+onnx 替换；首上真机建议单帧版（5.341°）结构更简单。"
+    }
+  },
+  "route_a": {
+    "enabled": false,
+    "robot_ip": "192.168.2.1",
+    "hotspot_password": "12341234",
+    "conn_type": "sta",
+    "local_ip": "",
+    "sdk_port": 40923,
+    "enable_camera": true,
+    "camera_color_order": "bgr",
+    "telemetry_freq_hz": 20,
+    "telemetry_timeout_s": 0.5,
+    "telemetry_vel_alpha": 0.6,
+    "subscribe_position": false,
+    "cmd_timeout_s": 0.3,
+    "gimbal_command_mode": "position_closed_loop",
+    "_gimbal_command_mode_note": "position=官方SDK moveto单次绝对定位（Action队列，不适合高频连续跟踪）；position_closed_loop=sub_angle遥测+drive_speed 20Hz位置闭环（真机默认推荐）",
+    "gimbal_position_kp": 8.0,
+    "gimbal_position_deadband_deg": 0.5,
+    "gimbal_position_max_speed_dps": 180.0,
+    "camera_read_timeout_s": 0.10,
+    "camera_read_strategy": "newest",
+    "chassis_vx_sdk_sign": 1.0,
+    "chassis_vy_sdk_sign": 1.0,
+    "chassis_wz_sdk_sign": 1.0,
+    "gimbal_pitch_sdk_sign": 1.0,
+    "gimbal_yaw_sdk_sign": 1.0,
+    "_chassis_sign_note": "底盘轴向以支架悬空实测为准：若 W 后退/横移或转向与按键相反，把对应 chassis_*_sdk_sign 改为 -1.0（不要改 SafetyGuard 限速）。",
+    "_sign_note": "SDK 云台正方向必须按 CALIBRATION.md 实测：仿真约定 yaw 左正 / pitch 向下为正；若真机 SDK 相反，把对应 sign 改为 -1.0。未标定前禁止上地面。",
+    "sdk_pitch_min_deg": -25.0,
+    "sdk_pitch_max_deg": 30.0,
+    "gimbal_max_speed_dps": 540.0,
+    "_connection_note": "initialize 时：LOCAL_IP_STR=\"\"、ROBOT_IP_STR=\"192.168.2.1\"、initialize(conn_type=\"sta\")。40923 端口默认不通，破解后才可能监听。",
+    "steps": [
+      "官方 App 激活 / 固件升级 / 连接 S1 热点",
+      "RoboMaster Lab Python 内执行 root_me() 开 adb",
+      "推送 upload.sh 等脚本到机身",
+      "重启，机身响两声确认补丁生效",
+      "电脑端 STA 连接，验证摄像头流与控制接口"
+    ],
+    "camera_stream": {
+      "status": "hardware_to_verify",
+      "note": "内置 S1 相机流能否直传电脑为硬件待验证；备选外接 USB 摄像头或 ESP32 摄像头（见 REAL_ROBOT_PLAN.md）。"
+    }
+  },
+  "route_b": {
+    "enabled": true,
+    "transport": "null",
+    "_transport_doc": "dry-run 用 null（不打开任何链路）；真机备用方案为 serial（USB 接 ESP32）或 udp。",
+    "serial": {"port": "", "baud": 115200, "timeout_s": 0.05},
+    "udp": {"ip": "192.168.2.1", "port": 4210},
+    "usb_camera_index": -1,
+    "camera_color_order": "bgr",
+    "_camera_note": "路线 B 的 S1 内置相机无回传；如需视觉策略，配置外接 USB 摄像头 index（0 起）或改用路线 A。"
+  },
+  "safety": {
+    "default_disarmed": true,
+    "soft_estop_latched": true,
+    "no_fire_command": true,
+    "_fire_note": "SBus 通道不含开火；明文 SDK 路线也明确不发送任何发射指令。",
+    "stages": ["支架悬空", "架空离地", "低速小场地", "正式小场地"]
+  }
+}

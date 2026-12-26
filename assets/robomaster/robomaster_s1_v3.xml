@@ -1,0 +1,236 @@
+<mujoco model="robomaster_s1_v3">
+  <!--
+    RoboMaster S1 v3: refined visual model rebuilt from scratch using primitives,
+    referencing the public preview images / parts list of the CATIA model at
+    https://ysh3d.com/project/542976 (no CATIA mesh imported).
+    Interface (base_x/base_y/base_yaw/gimbal_yaw/gimbal_pitch + actuators) is
+    identical to robomaster_s1_v2.xml.  Visual geoms only (contype=0).
+  -->
+  <compiler angle="radian" autolimits="true"/>
+
+  <default>
+    <geom contype="0" conaffinity="0" condim="1"/>
+    <joint damping="1.0" armature="0.01"/>
+  </default>
+
+  <asset>
+    <material name="s1_chassis" rgba="0.10 0.11 0.13 1" specular="0.25" shininess="0.35"/>
+    <material name="s1_chassis_mid" rgba="0.16 0.17 0.20 1" specular="0.25" shininess="0.35"/>
+    <material name="s1_chassis_light" rgba="0.24 0.25 0.28 1" specular="0.25" shininess="0.35"/>
+    <material name="s1_trim_cyan" rgba="0.00 0.72 0.92 1" specular="0.55" shininess="0.7"/>
+    <material name="s1_wheel_hub" rgba="0.58 0.60 0.63 1" specular="0.25" shininess="0.35"/>
+    <material name="s1_wheel_rim" rgba="0.30 0.32 0.35 1" specular="0.25" shininess="0.35"/>
+    <material name="s1_roller" rgba="0.065 0.068 0.075 1" specular="0.1" shininess="0.15"/>
+    <material name="s1_roller_orange" rgba="0.95 0.45 0.06 1" specular="0.55" shininess="0.7"/>
+    <material name="s1_arm" rgba="0.46 0.48 0.52 1" specular="0.25" shininess="0.35"/>
+    <material name="s1_turret" rgba="0.63 0.65 0.68 1" specular="0.25" shininess="0.35"/>
+    <material name="s1_turret_dark" rgba="0.20 0.21 0.24 1" specular="0.25" shininess="0.35"/>
+    <material name="s1_barrel" rgba="0.14 0.15 0.17 1" specular="0.25" shininess="0.35"/>
+    <material name="s1_barrel_tip" rgba="1.00 0.56 0.04 1" specular="0.55" shininess="0.7"/>
+    <material name="s1_lens" rgba="0.02 0.05 0.12 1" specular="0.1" shininess="0.15"/>
+    <material name="s1_copper" rgba="0.78 0.43 0.12 1" specular="0.55" shininess="0.7"/>
+    <material name="s1_black" rgba="0.025 0.025 0.03 1" specular="0.1" shininess="0.15"/>
+  </asset>
+
+  <worldbody>
+    <body name="base_link" pos="0 0 0.09">
+      <joint name="base_x" type="slide" axis="1 0 0" limited="false" damping="2.0"/>
+      <joint name="base_y" type="slide" axis="0 1 0" limited="false" damping="2.0"/>
+      <joint name="base_yaw" type="hinge" axis="0 0 1" limited="false" damping="0.8"/>
+
+      <!-- ==== chassis: layered beveled hull ==== -->
+        <geom name="chassis_lower" type="box" pos="-0.0050 0.0000 -0.0250" size="0.1480 0.1080 0.0300" material="s1_chassis"/>
+        <geom name="chassis_mid" type="box" pos="0.0000 0.0000 0.0080" size="0.1520 0.1120 0.0240" material="s1_chassis_mid"/>
+        <geom name="chassis_top_deck" type="box" pos="-0.0180 0.0000 0.0400" size="0.1220 0.0920 0.0140" material="s1_chassis_light"/>
+        <geom name="chassis_front_slope" type="box" pos="0.1280 0.0000 0.0200" size="0.0340 0.1040 0.0120" euler="0.0000 0.3800 0.0000" material="s1_chassis_mid"/>
+        <geom name="chassis_front_bumper" type="box" pos="0.1510 0.0000 -0.0200" size="0.0100 0.0940 0.0150" material="s1_chassis"/>
+        <geom name="chassis_rear_slope" type="box" pos="-0.1370 0.0000 0.0220" size="0.0240 0.1000 0.0140" euler="0.0000 -0.3200 0.0000" material="s1_chassis_mid"/>
+        <geom name="chassis_rear_bumper" type="box" pos="-0.1540 0.0000 -0.0140" size="0.0090 0.0900 0.0160" material="s1_chassis"/>
+        <geom name="chassis_side_skirt_l" type="box" pos="-0.0020 0.1180 -0.0120" size="0.1300 0.0070 0.0270" material="s1_chassis_mid"/>
+        <geom name="chassis_fender_front_l" type="box" pos="0.1000 0.1120 0.0240" size="0.0280 0.0220 0.0090" material="s1_chassis"/>
+        <geom name="chassis_fender_rear_l" type="box" pos="-0.1050 0.1120 0.0240" size="0.0300 0.0220 0.0090" material="s1_chassis"/>
+        <geom name="armor_side_top_l" type="box" pos="-0.0100 0.1265 0.0160" size="0.0350 0.0020 0.0028" material="s1_trim_cyan"/>
+        <geom name="armor_side_bot_l" type="box" pos="-0.0100 0.1265 -0.0120" size="0.0350 0.0020 0.0028" material="s1_trim_cyan"/>
+        <geom name="armor_side_front_l" type="box" pos="0.0250 0.1265 0.0020" size="0.0028 0.0020 0.0140" material="s1_trim_cyan"/>
+        <geom name="armor_side_rear_l" type="box" pos="-0.0450 0.1265 0.0020" size="0.0028 0.0020 0.0140" material="s1_trim_cyan"/>
+        <geom name="chassis_side_skirt_r" type="box" pos="-0.0020 -0.1180 -0.0120" size="0.1300 0.0070 0.0270" material="s1_chassis_mid"/>
+        <geom name="chassis_fender_front_r" type="box" pos="0.1000 -0.1120 0.0240" size="0.0280 0.0220 0.0090" material="s1_chassis"/>
+        <geom name="chassis_fender_rear_r" type="box" pos="-0.1050 -0.1120 0.0240" size="0.0300 0.0220 0.0090" material="s1_chassis"/>
+        <geom name="armor_side_top_r" type="box" pos="-0.0100 -0.1265 0.0160" size="0.0350 0.0020 0.0028" material="s1_trim_cyan"/>
+        <geom name="armor_side_bot_r" type="box" pos="-0.0100 -0.1265 -0.0120" size="0.0350 0.0020 0.0028" material="s1_trim_cyan"/>
+        <geom name="armor_side_front_r" type="box" pos="0.0250 -0.1265 0.0020" size="0.0028 0.0020 0.0140" material="s1_trim_cyan"/>
+        <geom name="armor_side_rear_r" type="box" pos="-0.0450 -0.1265 0.0020" size="0.0028 0.0020 0.0140" material="s1_trim_cyan"/>
+        <geom name="armor_front_top" type="box" pos="0.1605 0.0000 0.0140" size="0.0020 0.0300 0.0026" material="s1_trim_cyan"/>
+        <geom name="armor_front_bot" type="box" pos="0.1605 0.0000 -0.0140" size="0.0020 0.0300 0.0026" material="s1_trim_cyan"/>
+        <geom name="armor_front_l" type="box" pos="0.1605 0.0300 0.0000" size="0.0020 0.0026 0.0140" material="s1_trim_cyan"/>
+        <geom name="armor_front_r" type="box" pos="0.1605 -0.0300 0.0000" size="0.0020 0.0026 0.0140" material="s1_trim_cyan"/>
+        <geom name="rear_copper_bay" type="box" pos="-0.0920 0.0000 0.0545" size="0.0420 0.0380 0.0040" material="s1_copper"/>
+        <geom name="rear_copper_bar_0" type="box" pos="-0.0980 -0.0240 0.0595" size="0.0300 0.0045 0.0035" material="s1_copper"/>
+        <geom name="rear_copper_bar_1" type="box" pos="-0.0980 -0.0080 0.0595" size="0.0300 0.0045 0.0035" material="s1_copper"/>
+        <geom name="rear_copper_bar_2" type="box" pos="-0.0980 0.0080 0.0595" size="0.0300 0.0045 0.0035" material="s1_copper"/>
+        <geom name="rear_copper_bar_3" type="box" pos="-0.0980 0.0240 0.0595" size="0.0300 0.0045 0.0035" material="s1_copper"/>
+        <geom name="deck_panel" type="box" pos="-0.0100 0.0000 0.0555" size="0.0350 0.0500 0.0025" material="s1_chassis_mid"/>
+        <geom name="gimbal_collar_base" type="cylinder" fromto="0.0200 0.0000 0.0540 0.0200 0.0000 0.0700" size="0.0520" material="s1_chassis_mid"/>
+        <geom name="gimbal_collar_ring" type="cylinder" fromto="0.0200 0.0000 0.0640 0.0200 0.0000 0.0730" size="0.0580" material="s1_turret_dark"/>
+
+      <!-- ==== four mecanum wheels: hub + 12 diagonal rollers each ==== -->
+        <geom name="wheel_fl_rim" type="cylinder" fromto="0.1120 0.1100 -0.0440 0.1120 0.1460 -0.0440" size="0.0500" material="s1_wheel_hub"/>
+        <geom name="wheel_fl_accent" type="cylinder" fromto="0.1120 0.1060 -0.0440 0.1120 0.1500 -0.0440" size="0.0410" material="s1_roller_orange"/>
+        <geom name="wheel_fl_inner" type="cylinder" fromto="0.1120 0.1020 -0.0440 0.1120 0.1540 -0.0440" size="0.0290" material="s1_wheel_rim"/>
+        <geom name="wheel_fl_cap" type="cylinder" fromto="0.1120 0.0980 -0.0440 0.1120 0.1580 -0.0440" size="0.0190" material="s1_wheel_hub"/>
+        <geom name="wheel_fl_axle" type="cylinder" fromto="0.1120 0.0940 -0.0440 0.1120 0.1620 -0.0440" size="0.0100" material="s1_black"/>
+        <geom name="roller_fl_00" type="capsule" fromto="0.1585 0.1082 -0.0638 0.1585 0.1478 -0.0242" size="0.0105" material="s1_roller"/>
+        <geom name="roller_fl_01" type="capsule" fromto="0.1622 0.1082 -0.0379 0.1424 0.1478 -0.0036" size="0.0105" material="s1_roller"/>
+        <geom name="roller_fl_02" type="capsule" fromto="0.1524 0.1082 -0.0136 0.1181 0.1478 0.0062" size="0.0105" material="s1_roller"/>
+        <geom name="roller_fl_03" type="capsule" fromto="0.1318 0.1082 0.0025 0.0922 0.1478 0.0025" size="0.0105" material="s1_roller"/>
+        <geom name="roller_fl_04" type="capsule" fromto="0.1059 0.1082 0.0062 0.0716 0.1478 -0.0136" size="0.0105" material="s1_roller"/>
+        <geom name="roller_fl_05" type="capsule" fromto="0.0816 0.1082 -0.0036 0.0618 0.1478 -0.0379" size="0.0105" material="s1_roller"/>
+        <geom name="roller_fl_06" type="capsule" fromto="0.0655 0.1082 -0.0242 0.0655 0.1478 -0.0638" size="0.0105" material="s1_roller"/>
+        <geom name="roller_fl_07" type="capsule" fromto="0.0618 0.1082 -0.0501 0.0816 0.1478 -0.0844" size="0.0105" material="s1_roller"/>
+        <geom name="roller_fl_08" type="capsule" fromto="0.0716 0.1082 -0.0744 0.1059 0.1478 -0.0942" size="0.0105" material="s1_roller"/>
+        <geom name="roller_fl_09" type="capsule" fromto="0.0922 0.1082 -0.0905 0.1318 0.1478 -0.0905" size="0.0105" material="s1_roller"/>
+        <geom name="roller_fl_10" type="capsule" fromto="0.1181 0.1082 -0.0942 0.1524 0.1478 -0.0744" size="0.0105" material="s1_roller"/>
+        <geom name="roller_fl_11" type="capsule" fromto="0.1424 0.1082 -0.0844 0.1622 0.1478 -0.0501" size="0.0105" material="s1_roller"/>
+        <geom name="wheel_fr_rim" type="cylinder" fromto="0.1120 -0.1460 -0.0440 0.1120 -0.1100 -0.0440" size="0.0500" material="s1_wheel_hub"/>
+        <geom name="wheel_fr_accent" type="cylinder" fromto="0.1120 -0.1500 -0.0440 0.1120 -0.1060 -0.0440" size="0.0410" material="s1_roller_orange"/>
+        <geom name="wheel_fr_inner" type="cylinder" fromto="0.1120 -0.1540 -0.0440 0.1120 -0.1020 -0.0440" size="0.0290" material="s1_wheel_rim"/>
+        <geom name="wheel_fr_cap" type="cylinder" fromto="0.1120 -0.1580 -0.0440 0.1120 -0.0980 -0.0440" size="0.0190" material="s1_wheel_hub"/>
+        <geom name="wheel_fr_axle" type="cylinder" fromto="0.1120 -0.1620 -0.0440 0.1120 -0.0940 -0.0440" size="0.0100" material="s1_black"/>
+        <geom name="roller_fr_00" type="capsule" fromto="0.1585 -0.1082 -0.0638 0.1585 -0.1478 -0.0242" size="0.0105" material="s1_roller"/>
+        <geom name="roller_fr_01" type="capsule" fromto="0.1622 -0.1082 -0.0379 0.1424 -0.1478 -0.0036" size="0.0105" material="s1_roller"/>
+        <geom name="roller_fr_02" type="capsule" fromto="0.1524 -0.1082 -0.0136 0.1181 -0.1478 0.0062" size="0.0105" material="s1_roller"/>
+        <geom name="roller_fr_03" type="capsule" fromto="0.1318 -0.1082 0.0025 0.0922 -0.1478 0.0025" size="0.0105" material="s1_roller"/>
+        <geom name="roller_fr_04" type="capsule" fromto="0.1059 -0.1082 0.0062 0.0716 -0.1478 -0.0136" size="0.0105" material="s1_roller"/>
+        <geom name="roller_fr_05" type="capsule" fromto="0.0816 -0.1082 -0.0036 0.0618 -0.1478 -0.0379" size="0.0105" material="s1_roller"/>
+        <geom name="roller_fr_06" type="capsule" fromto="0.0655 -0.1082 -0.0242 0.0655 -0.1478 -0.0638" size="0.0105" material="s1_roller"/>
+        <geom name="roller_fr_07" type="capsule" fromto="0.0618 -0.1082 -0.0501 0.0816 -0.1478 -0.0844" size="0.0105" material="s1_roller"/>
+        <geom name="roller_fr_08" type="capsule" fromto="0.0716 -0.1082 -0.0744 0.1059 -0.1478 -0.0942" size="0.0105" material="s1_roller"/>
+        <geom name="roller_fr_09" type="capsule" fromto="0.0922 -0.1082 -0.0905 0.1318 -0.1478 -0.0905" size="0.0105" material="s1_roller"/>
+        <geom name="roller_fr_10" type="capsule" fromto="0.1181 -0.1082 -0.0942 0.1524 -0.1478 -0.0744" size="0.0105" material="s1_roller"/>
+        <geom name="roller_fr_11" type="capsule" fromto="0.1424 -0.1082 -0.0844 0.1622 -0.1478 -0.0501" size="0.0105" material="s1_roller"/>
+        <geom name="wheel_rl_rim" type="cylinder" fromto="-0.1120 0.1100 -0.0440 -0.1120 0.1460 -0.0440" size="0.0500" material="s1_wheel_hub"/>
+        <geom name="wheel_rl_accent" type="cylinder" fromto="-0.1120 0.1060 -0.0440 -0.1120 0.1500 -0.0440" size="0.0410" material="s1_roller_orange"/>
+        <geom name="wheel_rl_inner" type="cylinder" fromto="-0.1120 0.1020 -0.0440 -0.1120 0.1540 -0.0440" size="0.0290" material="s1_wheel_rim"/>
+        <geom name="wheel_rl_cap" type="cylinder" fromto="-0.1120 0.0980 -0.0440 -0.1120 0.1580 -0.0440" size="0.0190" material="s1_wheel_hub"/>
+        <geom name="wheel_rl_axle" type="cylinder" fromto="-0.1120 0.0940 -0.0440 -0.1120 0.1620 -0.0440" size="0.0100" material="s1_black"/>
+        <geom name="roller_rl_00" type="capsule" fromto="-0.0655 0.1082 -0.0638 -0.0655 0.1478 -0.0242" size="0.0105" material="s1_roller"/>
+        <geom name="roller_rl_01" type="capsule" fromto="-0.0618 0.1082 -0.0379 -0.0816 0.1478 -0.0036" size="0.0105" material="s1_roller"/>
+        <geom name="roller_rl_02" type="capsule" fromto="-0.0716 0.1082 -0.0136 -0.1059 0.1478 0.0062" size="0.0105" material="s1_roller"/>
+        <geom name="roller_rl_03" type="capsule" fromto="-0.0922 0.1082 0.0025 -0.1318 0.1478 0.0025" size="0.0105" material="s1_roller"/>
+        <geom name="roller_rl_04" type="capsule" fromto="-0.1181 0.1082 0.0062 -0.1524 0.1478 -0.0136" size="0.0105" material="s1_roller"/>
+        <geom name="roller_rl_05" type="capsule" fromto="-0.1424 0.1082 -0.0036 -0.1622 0.1478 -0.0379" size="0.0105" material="s1_roller"/>
+        <geom name="roller_rl_06" type="capsule" fromto="-0.1585 0.1082 -0.0242 -0.1585 0.1478 -0.0638" size="0.0105" material="s1_roller"/>
+        <geom name="roller_rl_07" type="capsule" fromto="-0.1622 0.1082 -0.0501 -0.1424 0.1478 -0.0844" size="0.0105" material="s1_roller"/>
+        <geom name="roller_rl_08" type="capsule" fromto="-0.1524 0.1082 -0.0744 -0.1181 0.1478 -0.0942" size="0.0105" material="s1_roller"/>
+        <geom name="roller_rl_09" type="capsule" fromto="-0.1318 0.1082 -0.0905 -0.0922 0.1478 -0.0905" size="0.0105" material="s1_roller"/>
+        <geom name="roller_rl_10" type="capsule" fromto="-0.1059 0.1082 -0.0942 -0.0716 0.1478 -0.0744" size="0.0105" material="s1_roller"/>
+        <geom name="roller_rl_11" type="capsule" fromto="-0.0816 0.1082 -0.0844 -0.0618 0.1478 -0.0501" size="0.0105" material="s1_roller"/>
+        <geom name="wheel_rr_rim" type="cylinder" fromto="-0.1120 -0.1460 -0.0440 -0.1120 -0.1100 -0.0440" size="0.0500" material="s1_wheel_hub"/>
+        <geom name="wheel_rr_accent" type="cylinder" fromto="-0.1120 -0.1500 -0.0440 -0.1120 -0.1060 -0.0440" size="0.0410" material="s1_roller_orange"/>
+        <geom name="wheel_rr_inner" type="cylinder" fromto="-0.1120 -0.1540 -0.0440 -0.1120 -0.1020 -0.0440" size="0.0290" material="s1_wheel_rim"/>
+        <geom name="wheel_rr_cap" type="cylinder" fromto="-0.1120 -0.1580 -0.0440 -0.1120 -0.0980 -0.0440" size="0.0190" material="s1_wheel_hub"/>
+        <geom name="wheel_rr_axle" type="cylinder" fromto="-0.1120 -0.1620 -0.0440 -0.1120 -0.0940 -0.0440" size="0.0100" material="s1_black"/>
+        <geom name="roller_rr_00" type="capsule" fromto="-0.0655 -0.1082 -0.0638 -0.0655 -0.1478 -0.0242" size="0.0105" material="s1_roller"/>
+        <geom name="roller_rr_01" type="capsule" fromto="-0.0618 -0.1082 -0.0379 -0.0816 -0.1478 -0.0036" size="0.0105" material="s1_roller"/>
+        <geom name="roller_rr_02" type="capsule" fromto="-0.0716 -0.1082 -0.0136 -0.1059 -0.1478 0.0062" size="0.0105" material="s1_roller"/>
+        <geom name="roller_rr_03" type="capsule" fromto="-0.0922 -0.1082 0.0025 -0.1318 -0.1478 0.0025" size="0.0105" material="s1_roller"/>
+        <geom name="roller_rr_04" type="capsule" fromto="-0.1181 -0.1082 0.0062 -0.1524 -0.1478 -0.0136" size="0.0105" material="s1_roller"/>
+        <geom name="roller_rr_05" type="capsule" fromto="-0.1424 -0.1082 -0.0036 -0.1622 -0.1478 -0.0379" size="0.0105" material="s1_roller"/>
+        <geom name="roller_rr_06" type="capsule" fromto="-0.1585 -0.1082 -0.0242 -0.1585 -0.1478 -0.0638" size="0.0105" material="s1_roller"/>
+        <geom name="roller_rr_07" type="capsule" fromto="-0.1622 -0.1082 -0.0501 -0.1424 -0.1478 -0.0844" size="0.0105" material="s1_roller"/>
+        <geom name="roller_rr_08" type="capsule" fromto="-0.1524 -0.1082 -0.0744 -0.1181 -0.1478 -0.0942" size="0.0105" material="s1_roller"/>
+        <geom name="roller_rr_09" type="capsule" fromto="-0.1318 -0.1082 -0.0905 -0.0922 -0.1478 -0.0905" size="0.0105" material="s1_roller"/>
+        <geom name="roller_rr_10" type="capsule" fromto="-0.1059 -0.1082 -0.0942 -0.0716 -0.1478 -0.0744" size="0.0105" material="s1_roller"/>
+        <geom name="roller_rr_11" type="capsule" fromto="-0.0816 -0.1082 -0.0844 -0.0618 -0.1478 -0.0501" size="0.0105" material="s1_roller"/>
+
+      <!-- explicit inertial: keep v2 interface, mass adjusted to 3.30 kg total -->
+      <inertial pos="0.000 0.000 0.025" mass="2.72" diaginertia="0.0145 0.0245 0.0355" quat="1 0 0 0"/>
+
+      <!-- ==== two-axis gimbal: U arm + turret ==== -->
+      <body name="gimbal_yaw_link" pos="0.020 0 0.075">
+        <joint name="gimbal_yaw" type="hinge" axis="0 0 1" limited="true"
+               range="-4.712389 4.712389" damping="0.5"/>
+        <geom name="yaw_base_lower" type="cylinder" fromto="0.0000 0.0000 0.0000 0.0000 0.0000 0.0160" size="0.0500" material="s1_turret_dark"/>
+        <geom name="yaw_base_upper" type="cylinder" fromto="0.0000 0.0000 0.0140 0.0000 0.0000 0.0280" size="0.0430" material="s1_turret"/>
+        <geom name="yaw_base_ridge" type="cylinder" fromto="0.0000 0.0000 0.0240 0.0000 0.0000 0.0310" size="0.0470" material="s1_turret"/>
+        <geom name="u_arm_bottom" type="box" pos="-0.0040 0.0000 0.0260" size="0.0440 0.0560 0.0110" material="s1_arm"/>
+        <geom name="u_arm_vertical_l" type="box" pos="-0.0040 0.0540 0.0360" size="0.0180 0.0085 0.0280" material="s1_arm"/>
+        <geom name="u_arm_shoulder_l" type="box" pos="-0.0040 0.0540 0.0200" size="0.0300 0.0100 0.0140" material="s1_arm"/>
+        <geom name="pivot_base_l" type="cylinder" fromto="-0.0040 0.0600 0.0500 -0.0040 0.0750 0.0500" size="0.0260" material="s1_turret"/>
+        <geom name="pivot_cyan_l" type="cylinder" fromto="-0.0040 0.0740 0.0500 -0.0040 0.0780 0.0500" size="0.0245" material="s1_trim_cyan"/>
+        <geom name="pivot_cap_l" type="cylinder" fromto="-0.0040 0.0770 0.0500 -0.0040 0.0860 0.0500" size="0.0190" material="s1_turret_dark"/>
+        <geom name="pivot_pin_l" type="cylinder" fromto="-0.0040 0.0840 0.0500 -0.0040 0.0880 0.0500" size="0.0080" material="s1_black"/>
+        <geom name="u_arm_vertical_r" type="box" pos="-0.0040 -0.0540 0.0360" size="0.0180 0.0085 0.0280" material="s1_arm"/>
+        <geom name="u_arm_shoulder_r" type="box" pos="-0.0040 -0.0540 0.0200" size="0.0300 0.0100 0.0140" material="s1_arm"/>
+        <geom name="pivot_base_r" type="cylinder" fromto="-0.0040 -0.0600 0.0500 -0.0040 -0.0750 0.0500" size="0.0260" material="s1_turret"/>
+        <geom name="pivot_cyan_r" type="cylinder" fromto="-0.0040 -0.0740 0.0500 -0.0040 -0.0780 0.0500" size="0.0245" material="s1_trim_cyan"/>
+        <geom name="pivot_cap_r" type="cylinder" fromto="-0.0040 -0.0770 0.0500 -0.0040 -0.0860 0.0500" size="0.0190" material="s1_turret_dark"/>
+        <geom name="pivot_pin_r" type="cylinder" fromto="-0.0040 -0.0840 0.0500 -0.0040 -0.0880 0.0500" size="0.0080" material="s1_black"/>
+        <inertial pos="0.000 0.000 0.015" mass="0.33" diaginertia="0.00034 0.00034 0.00034" quat="1 0 0 0"/>
+
+        <body name="gimbal_pitch_link" pos="0 0 0.050">
+          <joint name="gimbal_pitch" type="hinge" axis="0 1 0" limited="true"
+                 range="-0.418879 0.715585" damping="0.4"/>
+        <geom name="turret_core" type="box" pos="0.0000 0.0000 0.0060" size="0.0540 0.0360 0.0280" material="s1_turret"/>
+        <geom name="turret_lower_chin" type="box" pos="0.0180 0.0000 -0.0240" size="0.0400 0.0290 0.0100" material="s1_turret_dark"/>
+        <geom name="turret_rear_block" type="box" pos="-0.0440 0.0000 0.0120" size="0.0160 0.0320 0.0240" material="s1_turret"/>
+        <geom name="turret_rear_vent" type="box" pos="-0.0610 0.0000 0.0120" size="0.0040 0.0240 0.0180" material="s1_turret_dark"/>
+        <geom name="turret_cheek_l" type="box" pos="0.0040 0.0390 0.0120" size="0.0460 0.0070 0.0240" material="s1_turret"/>
+        <geom name="turret_cheek_top_l" type="box" pos="-0.0060 0.0310 0.0380" size="0.0380 0.0120 0.0070" material="s1_turret"/>
+        <geom name="turret_cheek_trim_l" type="box" pos="0.0180 0.0465 0.0120" size="0.0240 0.0030 0.0090" material="s1_turret_dark"/>
+        <geom name="turret_cheek_r" type="box" pos="0.0040 -0.0390 0.0120" size="0.0460 0.0070 0.0240" material="s1_turret"/>
+        <geom name="turret_cheek_top_r" type="box" pos="-0.0060 -0.0310 0.0380" size="0.0380 0.0120 0.0070" material="s1_turret"/>
+        <geom name="turret_cheek_trim_r" type="box" pos="0.0180 -0.0465 0.0120" size="0.0240 0.0030 0.0090" material="s1_turret_dark"/>
+        <geom name="turret_canopy" type="box" pos="-0.0100 0.0000 0.0380" size="0.0450 0.0310 0.0080" material="s1_turret"/>
+        <geom name="turret_top_cover" type="box" pos="-0.0180 0.0000 0.0480" size="0.0360 0.0260 0.0060" material="s1_turret_dark"/>
+        <geom name="turret_top_cover_light" type="box" pos="-0.0180 0.0000 0.0540" size="0.0280 0.0200 0.0020" material="s1_turret_dark"/>
+        <geom name="turret_canopy_slat_0" type="box" pos="-0.0480 0.0000 0.0430" size="0.0020 0.0240 0.0060" material="s1_black"/>
+        <geom name="turret_canopy_slat_1" type="box" pos="-0.0410 0.0000 0.0430" size="0.0020 0.0240 0.0060" material="s1_black"/>
+        <geom name="turret_canopy_slat_2" type="box" pos="-0.0340 0.0000 0.0430" size="0.0020 0.0240 0.0060" material="s1_black"/>
+        <geom name="turret_canopy_slat_3" type="box" pos="-0.0270 0.0000 0.0430" size="0.0020 0.0240 0.0060" material="s1_black"/>
+        <geom name="turret_canopy_slat_4" type="box" pos="-0.0200 0.0000 0.0430" size="0.0020 0.0240 0.0060" material="s1_black"/>
+        <geom name="turret_canopy_slat_5" type="box" pos="-0.0130 0.0000 0.0430" size="0.0020 0.0240 0.0060" material="s1_black"/>
+        <geom name="turret_canopy_slat_6" type="box" pos="-0.0060 0.0000 0.0430" size="0.0020 0.0240 0.0060" material="s1_black"/>
+        <geom name="turret_canopy_slat_7" type="box" pos="0.0010 0.0000 0.0430" size="0.0020 0.0240 0.0060" material="s1_black"/>
+        <geom name="camera_housing" type="box" pos="0.0500 0.0200 0.0260" size="0.0120 0.0160 0.0140" material="s1_turret"/>
+        <geom name="camera_housing_lens_frame" type="box" pos="0.0620 0.0200 0.0260" size="0.0025 0.0120 0.0100" material="s1_turret_dark"/>
+        <geom name="camera_lens" type="cylinder" fromto="0.0620 0.0200 0.0260 0.0690 0.0200 0.0260" size="0.0072" material="s1_lens"/>
+        <geom name="camera_lens_glint" type="cylinder" fromto="0.0690 0.0200 0.0260 0.0700 0.0200 0.0260" size="0.0045" material="s1_trim_cyan"/>
+        <geom name="sensor_box" type="box" pos="0.0500 -0.0190 0.0260" size="0.0100 0.0130 0.0110" material="s1_turret_dark"/>
+        <geom name="sensor_eye" type="box" pos="0.0610 -0.0190 0.0260" size="0.0020 0.0050 0.0040" material="s1_lens"/>
+        <geom name="barrel_shroud" type="box" pos="0.0520 0.0000 -0.0010" size="0.0220 0.0230 0.0210" material="s1_turret"/>
+        <geom name="barrel_shroud_top" type="box" pos="0.0520 0.0000 0.0220" size="0.0160 0.0160 0.0040" material="s1_turret_dark"/>
+        <geom name="barrel_tube" type="cylinder" fromto="0.0600 0.0000 0.0000 0.1580 0.0000 0.0000" size="0.0135" material="s1_barrel"/>
+        <geom name="barrel_shroud_collar" type="cylinder" fromto="0.0600 0.0000 0.0000 0.0660 0.0000 0.0000" size="0.0220" material="s1_turret_dark"/>
+        <geom name="muzzle_orange" type="cylinder" fromto="0.1560 0.0000 0.0000 0.1800 0.0000 0.0000" size="0.0175" material="s1_barrel_tip"/>
+        <geom name="muzzle_face" type="cylinder" fromto="0.1800 0.0000 0.0000 0.1840 0.0000 0.0000" size="0.0150" material="s1_chassis_mid"/>
+        <geom name="muzzle_bore_top" type="cylinder" fromto="0.1840 0.0000 0.0065 0.1860 0.0000 0.0065" size="0.0040" material="s1_black"/>
+        <geom name="muzzle_bore_bottom" type="cylinder" fromto="0.1840 0.0000 -0.0065 0.1860 0.0000 -0.0065" size="0.0040" material="s1_black"/>
+        <geom name="antenna_base_l" type="cylinder" fromto="-0.0400 0.0300 0.0500 -0.0400 0.0300 0.0660" size="0.0072" material="s1_turret_dark"/>
+        <geom name="antenna_spring_l_0" type="cylinder" fromto="-0.0400 0.0300 0.0660 -0.0400 0.0300 0.0696" size="0.0085" material="s1_black"/>
+        <geom name="antenna_spring_l_1" type="cylinder" fromto="-0.0400 0.0300 0.0720 -0.0400 0.0300 0.0756" size="0.0085" material="s1_black"/>
+        <geom name="antenna_spring_l_2" type="cylinder" fromto="-0.0400 0.0300 0.0780 -0.0400 0.0300 0.0816" size="0.0085" material="s1_black"/>
+        <geom name="antenna_spring_l_3" type="cylinder" fromto="-0.0400 0.0300 0.0840 -0.0400 0.0300 0.0876" size="0.0085" material="s1_black"/>
+        <geom name="antenna_rod_l" type="capsule" fromto="-0.0400 0.0300 0.0900 -0.0540 0.0450 0.1880" size="0.0034" material="s1_black"/>
+        <geom name="antenna_tip_l" type="capsule" fromto="-0.0540 0.0450 0.1880 -0.0560 0.0460 0.1960" size="0.0038" material="s1_turret"/>
+        <geom name="antenna_base_r" type="cylinder" fromto="-0.0400 -0.0300 0.0500 -0.0400 -0.0300 0.0660" size="0.0072" material="s1_turret_dark"/>
+        <geom name="antenna_spring_r_0" type="cylinder" fromto="-0.0400 -0.0300 0.0660 -0.0400 -0.0300 0.0696" size="0.0085" material="s1_black"/>
+        <geom name="antenna_spring_r_1" type="cylinder" fromto="-0.0400 -0.0300 0.0720 -0.0400 -0.0300 0.0756" size="0.0085" material="s1_black"/>
+        <geom name="antenna_spring_r_2" type="cylinder" fromto="-0.0400 -0.0300 0.0780 -0.0400 -0.0300 0.0816" size="0.0085" material="s1_black"/>
+        <geom name="antenna_spring_r_3" type="cylinder" fromto="-0.0400 -0.0300 0.0840 -0.0400 -0.0300 0.0876" size="0.0085" material="s1_black"/>
+        <geom name="antenna_rod_r" type="capsule" fromto="-0.0400 -0.0300 0.0900 -0.0540 -0.0450 0.1880" size="0.0034" material="s1_black"/>
+        <geom name="antenna_tip_r" type="capsule" fromto="-0.0540 -0.0450 0.1880 -0.0560 -0.0460 0.1960" size="0.0038" material="s1_turret"/>
+          <inertial pos="0.010 0.000 0.000" mass="0.25" diaginertia="0.00006 0.00009 0.00009" quat="1 0 0 0"/>
+        </body>
+      </body>
+    </body>
+  </worldbody>
+
+  <actuator>
+    <velocity name="act_bx" joint="base_x" kv="40.0" ctrlrange="-0.36 0.5" forcerange="-30 30"/>
+    <velocity name="act_by" joint="base_y" kv="40.0" ctrlrange="-0.40 0.40" forcerange="-30 30"/>
+    <velocity name="act_byaw" joint="base_yaw" kv="15.0" ctrlrange="-1.5 1.5" forcerange="-10 10"/>
+    <position name="act_gyaw" joint="gimbal_yaw" kp="8.0" ctrlrange="-4.363323 4.363323" forcerange="-5 5"/>
+    <position name="act_gpitch" joint="gimbal_pitch" kp="8.0" ctrlrange="-0.349066 0.610865" forcerange="-5 5"/>
+  </actuator>
+</mujoco>

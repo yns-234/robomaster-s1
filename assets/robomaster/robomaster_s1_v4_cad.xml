@@ -1,0 +1,110 @@
+<mujoco model="robomaster_s1_v4_cad">
+  <!--
+    RoboMaster S1 v4 — CAD-accurate shell built from the public CATIA assembly on
+    ysh3d.com project 542976 (DJI RoboMaster S1.CATProduct, 22.17 MB) via its
+    embedded eDrawings Web Viewer.  Source geometry: 116 mesh bodies, 516,536 tris;
+    decimated in Blender to ~101220 tris across 12 STL buckets.
+
+    Link kinematics / interface: identical to v2 & v3
+      base_x, base_y (world slides), base_yaw (world yaw hinge +Z),
+      gimbal_yaw (U-arm, +Z), gimbal_pitch (turret + antennas, +Y).
+      Five actuators: act_bx, act_by, act_byaw, act_gyaw, act_gpitch.
+    CAD pivots measured from product matrices (m):
+      yaw pivot   = (0.000000, 0, 0.035)  [centre of U-arm bottom seat ring; fixed]
+      yaw mesh frame origin = (-0.027304, 0, 0.035)  [legacy CATIA placement origin,
+        compensated on uarm/ring geoms + pitch child so geometry world pose is unchanged]
+      pitch pivot = (-0.028102, 0, 0.119258), un-posed by 6.62 deg assembly pitch.
+    Camera lens bezel centre (pitch-link frame): (0.06100, 0.00000, 0.03750), lens front x = 0.06700.
+    constants.py CAMERA_POS_IN_HEAD = (0.068, 0.0, 0.050): 1 mm ahead of the lens front and
+    1 mm above the bezel top (z=0.049) so the CAD barrel stays at the bottom of the 10 deg FOV.
+    Total mass 3.30 kg (base 2.72 + yaw 0.33 + pitch 0.25); inertials are box/bounds estimates.
+  -->
+  <compiler angle="radian" autolimits="true" meshdir="meshes_v4"/>
+
+  <default>
+    <geom contype="0" conaffinity="0" condim="1"/>
+    <joint damping="1.0" armature="0.01"/>
+  </default>
+
+  <asset>
+    <material name="s1_body_dark" rgba="0.045 0.050 0.060 1" metallic="0.35" roughness="0.52"/>
+    <material name="s1_body_gray" rgba="0.115 0.125 0.145 1" metallic="0.30" roughness="0.50"/>
+    <material name="s1_wheel_rubber" rgba="0.060 0.062 0.068 1" metallic="0.0" roughness="0.88"/>
+    <material name="s1_wheel_metal" rgba="0.205 0.215 0.235 1" metallic="0.55" roughness="0.48"/>
+    <material name="s1_gimbal_gray" rgba="0.300 0.315 0.340 1" metallic="0.35" roughness="0.44"/>
+    <material name="s1_gimbal_dark" rgba="0.085 0.092 0.108 1" metallic="0.40" roughness="0.48"/>
+    <material name="s1_barrel" rgba="0.075 0.082 0.095 1" metallic="0.55" roughness="0.40"/>
+    <material name="s1_camera_bezel" rgba="0.165 0.175 0.190 1" metallic="0.40" roughness="0.40"/>
+    <material name="s1_lens" rgba="0.008 0.012 0.020 1" metallic="0.10" roughness="0.06"/>
+    <material name="s1_muzzle" rgba="0.980 0.400 0.035 1" metallic="0.10" roughness="0.38" emission="0.45"/>
+    <material name="s1_antenna" rgba="0.060 0.065 0.075 1" metallic="0.15" roughness="0.62"/>
+    <material name="s1_cyan" rgba="0.030 0.780 1.000 1" metallic="0.0" roughness="0.25" emission="0.95"/>
+    <material name="s1_armor_glass" rgba="0.030 0.085 0.125 1" metallic="0.25" roughness="0.22"/>
+    <mesh name="base_shell" file="base_shell.stl"/>
+    <mesh name="base_trim" file="base_trim.stl"/>
+    <mesh name="wheels_rubber" file="wheels_rubber.stl"/>
+    <mesh name="wheels_metal" file="wheels_metal.stl"/>
+    <mesh name="uarm" file="uarm.stl"/>
+    <mesh name="turret_shell" file="turret_shell.stl"/>
+    <mesh name="turret_barrel" file="turret_barrel.stl"/>
+    <mesh name="turret_dark" file="turret_dark.stl"/>
+    <mesh name="camera_bezel" file="camera_bezel.stl"/>
+    <mesh name="camera_lens" file="camera_lens.stl"/>
+    <mesh name="muzzle" file="muzzle.stl"/>
+    <mesh name="antenna" file="antenna.stl"/>
+    <mesh name="armor_ring" file="armor_ring.obj"/>
+    <mesh name="armor_plate" file="armor_plate.obj"/>
+    <mesh name="gimbal_ring" file="turret_ring.obj"/>
+  </asset>
+
+  <worldbody>
+    <body name="base_link" pos="0 0 0.073610">
+      <joint name="base_x" type="slide" axis="1 0 0" limited="false" damping="2.0"/>
+      <joint name="base_y" type="slide" axis="0 1 0" limited="false" damping="2.0"/>
+      <joint name="base_yaw" type="hinge" axis="0 0 1" limited="false" damping="0.8"/>
+      <inertial pos="0.000 0.000 -0.005" mass="2.72" diaginertia="0.0150 0.0290 0.0376" quat="1 0 0 0"/>
+      <geom name="base_shell" type="mesh" mesh="base_shell" material="s1_body_dark" mass="0"/>
+      <geom name="base_trim" type="mesh" mesh="base_trim" material="s1_body_gray" mass="0"/>
+      <geom name="wheels_rubber" type="mesh" mesh="wheels_rubber" material="s1_wheel_rubber" mass="0"/>
+      <geom name="wheels_metal" type="mesh" mesh="wheels_metal" material="s1_wheel_metal" mass="0"/>
+      <geom name="base_armor_front_glass" type="mesh" mesh="armor_plate" material="s1_armor_glass" pos="0.16007 0.00000 -0.00200" quat="0.500000 0.500000 0.500000 0.500000" mass="0"/>
+      <geom name="base_armor_front_led" type="mesh" mesh="armor_ring" material="s1_cyan" pos="0.16117 0.00000 -0.00200" quat="0.500000 0.500000 0.500000 0.500000" mass="0"/>
+      <geom name="base_armor_rear_glass" type="mesh" mesh="armor_plate" material="s1_armor_glass" pos="-0.16423 0.00000 -0.00200" quat="-0.500000 -0.500000 0.500000 0.500000" mass="0"/>
+      <geom name="base_armor_rear_led" type="mesh" mesh="armor_ring" material="s1_cyan" pos="-0.16533 0.00000 -0.00200" quat="-0.500000 -0.500000 0.500000 0.500000" mass="0"/>
+      <geom name="base_armor_side_l_glass" type="mesh" mesh="armor_plate" material="s1_armor_glass" pos="0.00000 0.08060 -0.00200" quat="0.000000 0.000000 0.707107 0.707107" mass="0"/>
+      <geom name="base_armor_side_l_led" type="mesh" mesh="armor_ring" material="s1_cyan" pos="0.00000 0.08170 -0.00200" quat="0.000000 0.000000 0.707107 0.707107" mass="0"/>
+      <geom name="base_armor_side_r_glass" type="mesh" mesh="armor_plate" material="s1_armor_glass" pos="0.00000 -0.08060 -0.00200" quat="0.707107 0.707107 0.000000 0.000000" mass="0"/>
+      <geom name="base_armor_side_r_led" type="mesh" mesh="armor_ring" material="s1_cyan" pos="0.00000 -0.08170 -0.00200" quat="0.707107 0.707107 0.000000 0.000000" mass="0"/>
+
+      <body name="gimbal_yaw_link" pos="0.000000000 0 0.035000000">
+        <joint name="gimbal_yaw" type="hinge" axis="0 0 1" limited="true"
+               range="-4.712389 4.712389" damping="0.5"/>
+        <inertial pos="-0.026303848 0.000 0.060" mass="0.33" diaginertia="0.0010 0.0012 0.0005" quat="1 0 0 0"/>
+        <geom name="uarm" type="mesh" mesh="uarm" material="s1_gimbal_gray" pos="-0.027303848 0 0" mass="0"/>
+        <geom name="uarm_ring_l" type="mesh" mesh="gimbal_ring" material="s1_cyan" pos="-0.022303848 0.08920 0.09500" quat="0.000000 0.000000 0.707107 0.707107" mass="0"/>
+        <geom name="uarm_ring_r" type="mesh" mesh="gimbal_ring" material="s1_cyan" pos="-0.022303848 -0.08920 0.09500" quat="0.707107 0.707107 0.000000 0.000000" mass="0"/>
+
+        <body name="gimbal_pitch_link" pos="-0.028101734 0 0.084258286">
+          <joint name="gimbal_pitch" type="hinge" axis="0 1 0" limited="true"
+                 range="-0.418879 0.715585" damping="0.4"/>
+          <inertial pos="0.015 0.000 0.012" mass="0.25" diaginertia="0.0007 0.0016 0.0012" quat="1 0 0 0"/>
+          <geom name="turret_shell" type="mesh" mesh="turret_shell" material="s1_gimbal_gray" mass="0"/>
+          <geom name="turret_barrel" type="mesh" mesh="turret_barrel" material="s1_barrel" mass="0"/>
+          <geom name="turret_dark" type="mesh" mesh="turret_dark" material="s1_gimbal_dark" mass="0"/>
+          <geom name="camera_bezel" type="mesh" mesh="camera_bezel" material="s1_camera_bezel" mass="0"/>
+          <geom name="camera_lens" type="mesh" mesh="camera_lens" material="s1_lens" mass="0"/>
+          <geom name="muzzle" type="mesh" mesh="muzzle" material="s1_muzzle" mass="0"/>
+          <geom name="antenna" type="mesh" mesh="antenna" material="s1_antenna" mass="0"/>
+        </body>
+      </body>
+    </body>
+  </worldbody>
+
+  <actuator>
+    <velocity name="act_bx" joint="base_x" kv="40.0" ctrlrange="-0.36 0.5" forcerange="-30 30"/>
+    <velocity name="act_by" joint="base_y" kv="40.0" ctrlrange="-0.40 0.40" forcerange="-30 30"/>
+    <velocity name="act_byaw" joint="base_yaw" kv="15.0" ctrlrange="-1.5 1.5" forcerange="-10 10"/>
+    <position name="act_gyaw" joint="gimbal_yaw" kp="8.0" ctrlrange="-4.363323 4.363323" forcerange="-5 5"/>
+    <position name="act_gpitch" joint="gimbal_pitch" kp="8.0" ctrlrange="-0.349066 0.610865" forcerange="-5 5"/>
+  </actuator>
+</mujoco>

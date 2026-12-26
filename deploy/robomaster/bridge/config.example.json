@@ -1,0 +1,35 @@
+{
+  "_comment": "S1 PC 桥接示例配置。复制为 config.json 后按真机串口/网络修改；真机上电前先核对限速表。",
+
+  "transport": "serial",
+  "serial": {
+    "port": "COM3",
+    "baud": 115200,
+    "timeout_s": 0.05
+  },
+  "udp": {
+    "ip": "192.168.2.1",
+    "port": 8888
+  },
+
+  "control_hz": 20.0,
+  "heartbeat_timeout_s": 0.25,
+  "estop_on_timeout": true,
+
+  "limits": {
+    "_comment": "真机保守演练包络（m/s, rad/s）；对应 sim2real robot_conservative 档。首次上机取更慢值。",
+    "vx": 0.35,
+    "vy": 0.28,
+    "wz": 1.0
+  },
+
+  "speed_channel": 0.5,
+  "mode_channel": 0,
+  "log_dir": "logs/robomaster_s1/bridge",
+
+  "policy": {
+    "_comment": "4b 视觉模型 ONNX 推理循环接口预留；当前为空=纯键盘遥操作。",
+    "onnx_path": "",
+    "layout_path": ""
+  }
+}

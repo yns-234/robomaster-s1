@@ -1,0 +1,16 @@
+# 统一运行时依赖（离线/路线 B 必需；路线 A 还需在独立 .venv-s1 安装官方 robomaster SDK）
+numpy
+onnx
+onnxruntime
+opencv-python-headless>=4.5
+pyserial>=3.5
+# 可选兜底：Pillow（cv2 缺失时保存 live-check 截图）
+Pillow
+# 路线 A 真机（.venv-s1 已建，CPython 3.8.20；官方 wheel 仅支持 cp36-cp38，勿与 .venv-sim 混装）：
+# robomaster==0.1.1.68
+# numpy==1.23.5
+# opencv-python==4.10.0.84
+# onnxruntime==1.19.2
+# onnx==1.16.2
+# pyserial==3.5
+# Pillow==10.4.0

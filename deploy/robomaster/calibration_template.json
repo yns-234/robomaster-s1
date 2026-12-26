@@ -1,0 +1,106 @@
+{
+  "_comment": "S1 真机标定记录模板。每次上机复制一份填写；数值单位见字段名。标定步骤见 CALIBRATION.md。",
+
+  "meta": {
+    "date": "",
+    "operator": "",
+    "robot_sn": "",
+    "firmware_version": "",
+    "route": "A（主）/ B（备）",
+    "sdk_enabled": null,
+    "sdk_conn_type_used": "sta",
+    "bridge_version": "",
+    "esp32_firmware": "",
+    "live_check_report": "",
+    "environment": {
+      "floor_type": "",
+      "floor_condition": "dry/clean",
+      "lighting": "",
+      "space_clearance_m": 0.0
+    }
+  },
+
+  "route_a_sdk": {
+    "_comment": "路线 A 真机标定（详见 CALIBRATION.md §1）。",
+    "robot_ip": "192.168.2.1",
+    "sdk_port_open": null,
+    "camera_stream_ok": null,
+    "camera_color_order": "bgr（若实拍/画面反色改 rgb）",
+    "camera_fps_measured": null,
+    "telemetry_valid_ratio": null,
+    "gimbal_pitch_sdk_sign": 1.0,
+    "gimbal_yaw_sdk_sign": 1.0,
+    "gimbal_zero_pose_deg": [null, null],
+    "sdk_pitch_range_deg": [null, null],
+    "notes": ""
+  },
+
+  "axis_sign_check": {
+    "_comment": "支架悬空逐项核对：下发正 vx 是否前进、正 vy 是否左移、正 wz 是否逆时针；云台 J/K 方向。",
+    "forward_positive": null,
+    "left_positive": null,
+    "yaw_ccw_positive": null,
+    "gimbal_yaw_left_positive": null,
+    "gimbal_pitch_down_positive": null,
+    "gimbal_pitch_direction_ok": null,
+    "notes": ""
+  },
+
+  "speed_mapping": {
+    "_comment": "前进/横移/转向：命令速度 vs 实测速度。achieved = distance / elapsed；ratio = achieved / cmd。",
+    "forward": [
+      {"cmd_mps": 0.10, "distance_m": null, "elapsed_s": null, "achieved_mps": null, "ratio": null, "notes": ""}
+    ],
+    "lateral": [
+      {"cmd_mps": 0.10, "distance_m": null, "elapsed_s": null, "achieved_mps": null, "ratio": null, "notes": ""}
+    ],
+    "yaw": [
+      {"cmd_rps": 0.5, "angle_deg": null, "elapsed_s": null, "achieved_rps": null, "ratio": null, "notes": ""}
+    ]
+  },
+
+  "latency": {
+    "_comment": "命令下发到机身开始动作的延迟（ms），多次测量取中位。",
+    "forward_latency_ms": null,
+    "lateral_latency_ms": null,
+    "yaw_latency_ms": null,
+    "notes": ""
+  },
+
+  "floor_friction": {
+    "_comment": "打滑/溜车观察：起步是否滑移、直线是否跑偏、横移是否发飘。",
+    "surface_grip": "",
+    "slip_observation": "",
+    "drift_observation": "",
+    "notes": ""
+  },
+
+  "estop": {
+    "_comment": "急停制动距离：给定速度下从急停触发到完全停住的距离（m）。",
+    "test_speed_mps": null,
+    "braking_distance_m": null,
+    "estop_response_ms": null,
+    "fail_safe_on_timeout_verified": null,
+    "notes": ""
+  },
+
+  "battery": {
+    "level_at_start_pct": null,
+    "level_at_end_pct": null,
+    "voltage_note": "",
+    "low_battery_behavior": "",
+    "notes": ""
+  },
+
+  "adopted_limits": {
+    "_comment": "标定后写入桥接 config.json 的限速包络；首次上机取更慢值。",
+    "vx_mps": 0.20,
+    "vy_mps": 0.15,
+    "wz_rps": 0.60,
+    "control_hz": 20.0,
+    "heartbeat_timeout_s": 0.25
+  },
+
+  "open_issues": [],
+  "operator_signoff": ""
+}

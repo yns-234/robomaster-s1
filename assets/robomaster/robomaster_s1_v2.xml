@@ -1,0 +1,111 @@
+<mujoco model="robomaster_s1_v2">
+  <!--
+    Stage-B refined model variant for DJI RoboMaster S1 (robomaster_s1_v2).
+
+    This file is an INDEPENDENT variant: the original robomaster_s1.xml used by
+    4a/4b is left untouched.  Selected by `--model <this xml path>`; no common
+    registry file is modified.
+
+    Official S1 reference (DJI, aligned 2026-12):
+      - chassis 320 x 240 x 270 mm, mass ~3.3 kg
+      - drive: forward 3.5 m/s, backward 2.5 m/s, lateral 2.8 m/s
+      - gimbal control: yaw +/-250 deg, pitch -20..+35 deg
+      - gimbal mechanical: yaw +/-270 deg, pitch -24..+41 deg
+      - gimbal max speed 540 deg/s
+      - camera: 120 deg diagonal FOV, 1/4" CMOS 5 MP, FHD 1920x1080 @30 fps,
+        photo 2560x1440
+
+    Kinematic interface (UNCHANGED, compatibility preserved):
+      - base_x, base_y : world-frame planar slides
+      - base_yaw       : world-frame yaw hinge (+Z up, CCW)
+      - gimbal_yaw     : turret yaw relative to chassis
+      - gimbal_pitch   : turret pitch relative to gimbal yaw link
+    No base_z / base_pitch / base_roll DOF is added: this planar abstraction has
+    no vertical or pitch DOF, so a real 3D climb is not simulated.  Ramp/terrain
+    effects are modelled as an equivalent longitudinal uphill drag in the hard
+    task action term (see tasks/robomaster/vision_avoid_hard/mdp.py) and are
+    documented honestly in exports/robomaster_vision_4c_hard/MODEL_FIDELITY.md.
+
+    What is refined here vs the original:
+      - chassis footprint to the official 320 x 240 mm, split mass between
+        chassis / turret / camera head / four wheels (~3.3 kg total)
+      - explicit body COM + diagonal inertials for chassis, turret, camera head
+      - wheel roller geometry (radius 55 mm, width 30 mm) at the four corners
+      - gimbal joint ranges split into mechanical (joint) and control (actuator)
+      - actuator kv / kp and armature placeholders retained for Stage-D ID
+
+    Placeholder, NOT measured on hardware: COM offsets beyond the box symmetry,
+    exact inertials beyond box estimates, wheel contact/friction, motor torque
+    curves, camera mount position and 10 deg down pitch.
+  -->
+  <compiler angle="radian" autolimits="true"/>
+
+  <default>
+    <geom contype="0" conaffinity="0" condim="1"/>
+    <joint damping="1.0" armature="0.01"/>
+  </default>
+
+  <asset>
+    <material name="s1_chassis" rgba="0.16 0.17 0.20 1"/>
+    <material name="s1_trim" rgba="0.90 0.36 0.10 1"/>
+    <material name="s1_wheel" rgba="0.08 0.08 0.09 1"/>
+    <material name="s1_turret" rgba="0.28 0.30 0.34 1"/>
+    <material name="s1_barrel" rgba="0.95 0.72 0.18 1"/>
+  </asset>
+
+  <worldbody>
+    <body name="base_link" pos="0 0 0.09">
+      <!-- Planar chassis DoFs (world frame; see BodyFrameVelocityAction) -->
+      <joint name="base_x" type="slide" axis="1 0 0" limited="false" damping="2.0"/>
+      <joint name="base_y" type="slide" axis="0 1 0" limited="false" damping="2.0"/>
+      <joint name="base_yaw" type="hinge" axis="0 0 1" limited="false" damping="0.8"/>
+
+      <!-- Chassis 320 x 240 mm (half extents 0.160 x 0.120), mass 2.55 kg. -->
+      <geom name="chassis_box" type="box" size="0.160 0.120 0.050" mass="2.55" material="s1_chassis"/>
+      <!-- Forward bumper (+X) so heading is unmistakable in the viewer. -->
+      <geom name="chassis_front" type="box" pos="0.165 0 0.010" size="0.012 0.090 0.030" mass="0.02" material="s1_trim"/>
+      <!-- Explicit COM + diagonal inertials (box estimates, Stage-D to ID). -->
+      <inertial pos="0.000 0.000 0.025" mass="2.55" diaginertia="0.0140 0.0235 0.0340" quat="1 0 0 0"/>
+
+      <!-- Four mecanum rollers (visual only; radius 55 mm, width 30 mm). -->
+      <geom name="wheel_fl" type="cylinder" pos="0.115 0.125 -0.040" euler="1.5708 0 0" size="0.055 0.015" mass="0.025" material="s1_wheel"/>
+      <geom name="wheel_fr" type="cylinder" pos="0.115 -0.125 -0.040" euler="1.5708 0 0" size="0.055 0.015" mass="0.025" material="s1_wheel"/>
+      <geom name="wheel_rl" type="cylinder" pos="-0.115 0.125 -0.040" euler="1.5708 0 0" size="0.055 0.015" mass="0.025" material="s1_wheel"/>
+      <geom name="wheel_rr" type="cylinder" pos="-0.115 -0.125 -0.040" euler="1.5708 0 0" size="0.055 0.015" mass="0.025" material="s1_wheel"/>
+
+      <!-- Two-axis gimbal.  Joint range = mechanical envelope; actuator
+           ctrlrange = control envelope (constants.py). -->
+      <body name="gimbal_yaw_link" pos="0.020 0 0.075">
+        <joint name="gimbal_yaw" type="hinge" axis="0 0 1" limited="true"
+               range="-4.712389 4.712389" damping="0.5"/>
+        <geom name="turret_base" type="cylinder" size="0.045 0.030" mass="0.30" material="s1_turret"/>
+        <inertial pos="0.000 0.000 0.015" mass="0.30" diaginertia="0.00030 0.00030 0.00030" quat="1 0 0 0"/>
+
+        <body name="gimbal_pitch_link" pos="0 0 0.050">
+          <joint name="gimbal_pitch" type="hinge" axis="0 1 0" limited="true"
+                 range="-0.418879 0.715585" damping="0.4"/>
+          <geom name="camera_head" type="box" size="0.045 0.040 0.030" mass="0.25" material="s1_turret"/>
+          <inertial pos="0.010 0.000 0.000" mass="0.25" diaginertia="0.00006 0.00009 0.00009" quat="1 0 0 0"/>
+          <!-- Barrel marker pointing along +X of the camera head. -->
+          <geom name="barrel" type="cylinder" pos="0.075 0 0" euler="0 1.5708 0" size="0.010 0.045" mass="0.005" material="s1_barrel"/>
+        </body>
+      </body>
+    </body>
+  </worldbody>
+
+  <actuator>
+    <!-- Chassis velocity actuators (kv / torque placeholders; Stage-D ID).
+         ctrlrange follows the S1 official asymmetric speed ratios scaled to the
+         current low-speed training envelope. -->
+    <velocity name="act_bx" joint="base_x" kv="40.0" ctrlrange="-0.36 0.5" forcerange="-30 30"/>
+    <velocity name="act_by" joint="base_y" kv="40.0" ctrlrange="-0.40 0.40" forcerange="-30 30"/>
+    <velocity name="act_byaw" joint="base_yaw" kv="15.0" ctrlrange="-1.5 1.5" forcerange="-10 10"/>
+
+    <!-- Gimbal position actuators.  ctrlrange = official control ranges
+         (yaw +/-250 deg, pitch -20..+35 deg); joint range keeps the wider
+         mechanical envelope.  540 deg/s max speed is enforced in the task
+         action term, not here. -->
+    <position name="act_gyaw" joint="gimbal_yaw" kp="8.0" ctrlrange="-4.363323 4.363323" forcerange="-5 5"/>
+    <position name="act_gpitch" joint="gimbal_pitch" kp="8.0" ctrlrange="-0.349066 0.610865" forcerange="-5 5"/>
+  </actuator>
+</mujoco>
