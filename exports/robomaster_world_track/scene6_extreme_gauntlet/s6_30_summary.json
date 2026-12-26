@@ -1,0 +1,4997 @@
+[
+  {
+    "run": 1,
+    "seed": 20261221,
+    "out": "D:\\robomaster project\\exports\\robomaster_world_track\\scene6_extreme_gauntlet\\runs\\run01_seed20261221",
+    "attempts": 1,
+    "ts": "2026-12-21 15:15:15",
+    "scene": {
+      "id": 6,
+      "key": "scene6_extreme_gauntlet",
+      "title": "S6 extreme gauntlet: longest track, 8 distractors (3 cross/2 sweep/2 lookalike/1 static), 40cm bridges, 22cm stairs, chaos motion",
+      "difficulty_note": "d6: L=2.9m loop, 40cm bridges x2, 22cm 4-step stairs + platform, 13-14cm ramps, 6.2-6.6cm rough, ice x2, 5/6-pillar mazes, 8 distractors (3 cross/2 sweep/2 nearby-hue lookalike/1 static), fastest/largest-swing target incl. chaos motion",
+      "track": {
+        "type": "stadium loop",
+        "L": 2.9,
+        "R": 0.82,
+        "lane_width": 0.7,
+        "perimeter_m": 10.952,
+        "laps_target": 6,
+        "v_nominal_mps": 0.52
+      },
+      "terrain_segments": {
+        "bottom": [
+          {
+            "kind": "ice",
+            "u0": 0.04,
+            "u1": 0.42
+          },
+          {
+            "kind": "narrow",
+            "u0": 0.45,
+            "u1": 0.89,
+            "width": 0.4
+          },
+          {
+            "kind": "pillars",
+            "u0": 0.93,
+            "u1": 1.51,
+            "pillars": [
+              [
+                0.988,
+                0.245,
+                0.045
+              ],
+              [
+                1.104,
+                -0.245,
+                0.045
+              ],
+              [
+                1.22,
+                0.245,
+                0.045
+              ],
+              [
+                1.336,
+                -0.245,
+                0.045
+              ],
+              [
+                1.452,
+                0.245,
+                0.045
+              ]
+            ]
+          },
+          {
+            "kind": "stairs_up",
+            "u0": 1.55,
+            "u1": 1.91,
+            "n": 4,
+            "H": 0.22
+          },
+          {
+            "kind": "platform",
+            "u0": 1.91,
+            "u1": 2.07,
+            "H": 0.22
+          },
+          {
+            "kind": "stairs_down",
+            "u0": 2.07,
+            "u1": 2.43,
+            "n": 4,
+            "H": 0.22
+          },
+          {
+            "kind": "ramp_up",
+            "u0": 2.46,
+            "u1": 2.68,
+            "H": 0.13
+          },
+          {
+            "kind": "ramp_down",
+            "u0": 2.68,
+            "u1": 2.9,
+            "H": 0.13
+          }
+        ],
+        "top": [
+          {
+            "kind": "rough",
+            "u0": 0.04,
+            "u1": 0.46,
+            "A": 0.062
+          },
+          {
+            "kind": "narrow",
+            "u0": 0.48,
+            "u1": 0.92,
+            "width": 0.4
+          },
+          {
+            "kind": "rough",
+            "u0": 0.94,
+            "u1": 1.34,
+            "A": 0.066
+          },
+          {
+            "kind": "ice",
+            "u0": 1.36,
+            "u1": 1.76
+          },
+          {
+            "kind": "pillars",
+            "u0": 1.8,
+            "u1": 2.38,
+            "pillars": [
+              [
+                1.8483,
+                0.245,
+                0.045
+              ],
+              [
+                1.945,
+                -0.245,
+                0.045
+              ],
+              [
+                2.0417,
+                0.245,
+                0.045
+              ],
+              [
+                2.1383,
+                -0.245,
+                0.045
+              ],
+              [
+                2.235,
+                0.245,
+                0.045
+              ],
+              [
+                2.3317,
+                -0.245,
+                0.045
+              ]
+            ]
+          },
+          {
+            "kind": "ramp_up",
+            "u0": 2.42,
+            "u1": 2.66,
+            "H": 0.14
+          },
+          {
+            "kind": "ramp_down",
+            "u0": 2.66,
+            "u1": 2.9,
+            "H": 0.14
+          }
+        ]
+      },
+      "n_envs": 20,
+      "n_distractors_per_lane": 8,
+      "distractor_modes": [
+        "cross",
+        "sweep",
+        "lookalike",
+        "cross",
+        "static",
+        "lookalike",
+        "sweep",
+        "cross"
+      ],
+      "grid": {
+        "cols": 4,
+        "rows": 5,
+        "spacing": [
+          6.09,
+          3.19
+        ]
+      },
+      "seed": 20261221
+    },
+    "n_envs": 20,
+    "comp_mean": 26.262,
+    "comp_median": 22.392,
+    "comp_p95": 60.551,
+    "comp_max": 118.702,
+    "worst_lane": 29.821,
+    "best_lane": 22.483,
+    "yaw_err_mean": 22.64,
+    "pitch_err_mean": 9.374,
+    "det": 0.8113,
+    "sel": 0.4343,
+    "own_cos": 0.6505,
+    "cls20_top1": 0.4147,
+    "cls20_queries": 24324,
+    "lock_rate": 0.0467,
+    "in_view": 0.9188,
+    "laps_min": 6.001,
+    "laps_mean": 6.076,
+    "mileage_mean": 61.94,
+    "mileage_total": 1238.87,
+    "wall_hits": 22,
+    "pillar_hits": 634,
+    "off_track": 0,
+    "wall_time": 330.7,
+    "sim_time": 170.55,
+    "realtime_factor": 0.516,
+    "control_steps": 3411,
+    "terrain_classes": [
+      "ice",
+      "narrow",
+      "pillars",
+      "platform",
+      "ramp",
+      "rough",
+      "stairs"
+    ],
+    "terrain_classes_count": 7,
+    "terrain_passes": {
+      "ice": 256,
+      "narrow": 252,
+      "pillars": 240,
+      "stairs": 240,
+      "platform": 120,
+      "ramp": 240,
+      "rough": 240
+    },
+    "terrain_steps": {
+      "flat": 26787,
+      "ice": 5325,
+      "narrow": 5741,
+      "pillars": 7469,
+      "stairs": 4722,
+      "platform": 840,
+      "ramp": 11515,
+      "rough": 5821
+    },
+    "motion_pattern_counts": {
+      "circle": 9,
+      "figure8": 4,
+      "snake": 3,
+      "stopgo": 1,
+      "zigzag": 2,
+      "chaos": 1
+    },
+    "per_lane_laps_min": 6.001,
+    "ok": true,
+    "fail_reason": ""
+  },
+  {
+    "run": 2,
+    "seed": 20262230,
+    "out": "D:\\robomaster project\\exports\\robomaster_world_track\\scene6_extreme_gauntlet\\runs\\run02_seed20262230",
+    "attempts": 1,
+    "ts": "2026-12-21 15:20:45",
+    "scene": {
+      "id": 6,
+      "key": "scene6_extreme_gauntlet",
+      "title": "S6 extreme gauntlet: longest track, 8 distractors (3 cross/2 sweep/2 lookalike/1 static), 40cm bridges, 22cm stairs, chaos motion",
+      "difficulty_note": "d6: L=2.9m loop, 40cm bridges x2, 22cm 4-step stairs + platform, 13-14cm ramps, 6.2-6.6cm rough, ice x2, 5/6-pillar mazes, 8 distractors (3 cross/2 sweep/2 nearby-hue lookalike/1 static), fastest/largest-swing target incl. chaos motion",
+      "track": {
+        "type": "stadium loop",
+        "L": 2.9,
+        "R": 0.82,
+        "lane_width": 0.7,
+        "perimeter_m": 10.952,
+        "laps_target": 6,
+        "v_nominal_mps": 0.52
+      },
+      "terrain_segments": {
+        "bottom": [
+          {
+            "kind": "ice",
+            "u0": 0.04,
+            "u1": 0.42
+          },
+          {
+            "kind": "narrow",
+            "u0": 0.45,
+            "u1": 0.89,
+            "width": 0.4
+          },
+          {
+            "kind": "pillars",
+            "u0": 0.93,
+            "u1": 1.51,
+            "pillars": [
+              [
+                0.988,
+                0.245,
+                0.045
+              ],
+              [
+                1.104,
+                -0.245,
+                0.045
+              ],
+              [
+                1.22,
+                0.245,
+                0.045
+              ],
+              [
+                1.336,
+                -0.245,
+                0.045
+              ],
+              [
+                1.452,
+                0.245,
+                0.045
+              ]
+            ]
+          },
+          {
+            "kind": "stairs_up",
+            "u0": 1.55,
+            "u1": 1.91,
+            "n": 4,
+            "H": 0.22
+          },
+          {
+            "kind": "platform",
+            "u0": 1.91,
+            "u1": 2.07,
+            "H": 0.22
+          },
+          {
+            "kind": "stairs_down",
+            "u0": 2.07,
+            "u1": 2.43,
+            "n": 4,
+            "H": 0.22
+          },
+          {
+            "kind": "ramp_up",
+            "u0": 2.46,
+            "u1": 2.68,
+            "H": 0.13
+          },
+          {
+            "kind": "ramp_down",
+            "u0": 2.68,
+            "u1": 2.9,
+            "H": 0.13
+          }
+        ],
+        "top": [
+          {
+            "kind": "rough",
+            "u0": 0.04,
+            "u1": 0.46,
+            "A": 0.062
+          },
+          {
+            "kind": "narrow",
+            "u0": 0.48,
+            "u1": 0.92,
+            "width": 0.4
+          },
+          {
+            "kind": "rough",
+            "u0": 0.94,
+            "u1": 1.34,
+            "A": 0.066
+          },
+          {
+            "kind": "ice",
+            "u0": 1.36,
+            "u1": 1.76
+          },
+          {
+            "kind": "pillars",
+            "u0": 1.8,
+            "u1": 2.38,
+            "pillars": [
+              [
+                1.8483,
+                0.245,
+                0.045
+              ],
+              [
+                1.945,
+                -0.245,
+                0.045
+              ],
+              [
+                2.0417,
+                0.245,
+                0.045
+              ],
+              [
+                2.1383,
+                -0.245,
+                0.045
+              ],
+              [
+                2.235,
+                0.245,
+                0.045
+              ],
+              [
+                2.3317,
+                -0.245,
+                0.045
+              ]
+            ]
+          },
+          {
+            "kind": "ramp_up",
+            "u0": 2.42,
+            "u1": 2.66,
+            "H": 0.14
+          },
+          {
+            "kind": "ramp_down",
+            "u0": 2.66,
+            "u1": 2.9,
+            "H": 0.14
+          }
+        ]
+      },
+      "n_envs": 20,
+      "n_distractors_per_lane": 8,
+      "distractor_modes": [
+        "cross",
+        "sweep",
+        "lookalike",
+        "cross",
+        "static",
+        "lookalike",
+        "sweep",
+        "cross"
+      ],
+      "grid": {
+        "cols": 4,
+        "rows": 5,
+        "spacing": [
+          6.09,
+          3.19
+        ]
+      },
+      "seed": 20262230
+    },
+    "n_envs": 20,
+    "comp_mean": 26.973,
+    "comp_median": 22.217,
+    "comp_p95": 65.08,
+    "comp_max": 135.598,
+    "worst_lane": 34.561,
+    "best_lane": 19.526,
+    "yaw_err_mean": 23.608,
+    "pitch_err_mean": 8.887,
+    "det": 0.7845,
+    "sel": 0.5228,
+    "own_cos": 0.7018,
+    "cls20_top1": 0.4839,
+    "cls20_queries": 23304,
+    "lock_rate": 0.0583,
+    "in_view": 0.8994,
+    "laps_min": 6.001,
+    "laps_mean": 6.074,
+    "mileage_mean": 61.93,
+    "mileage_total": 1238.53,
+    "wall_hits": 23,
+    "pillar_hits": 596,
+    "off_track": 0,
+    "wall_time": 325.0,
+    "sim_time": 170.45,
+    "realtime_factor": 0.524,
+    "control_steps": 3409,
+    "terrain_classes": [
+      "ice",
+      "narrow",
+      "pillars",
+      "platform",
+      "ramp",
+      "rough",
+      "stairs"
+    ],
+    "terrain_classes_count": 7,
+    "terrain_passes": {
+      "ice": 256,
+      "narrow": 252,
+      "pillars": 240,
+      "stairs": 240,
+      "platform": 120,
+      "ramp": 240,
+      "rough": 240
+    },
+    "terrain_steps": {
+      "flat": 26786,
+      "ice": 5332,
+      "narrow": 5744,
+      "pillars": 7428,
+      "stairs": 4707,
+      "platform": 840,
+      "ramp": 11521,
+      "rough": 5822
+    },
+    "motion_pattern_counts": {
+      "stopgo": 3,
+      "snake": 4,
+      "zigzag": 3,
+      "figure8": 2,
+      "chaos": 3,
+      "circle": 5
+    },
+    "per_lane_laps_min": 6.001,
+    "ok": true,
+    "fail_reason": ""
+  },
+  {
+    "run": 3,
+    "seed": 20263239,
+    "out": "D:\\robomaster project\\exports\\robomaster_world_track\\scene6_extreme_gauntlet\\runs\\run03_seed20263239",
+    "attempts": 1,
+    "ts": "2026-12-21 15:26:24",
+    "scene": {
+      "id": 6,
+      "key": "scene6_extreme_gauntlet",
+      "title": "S6 extreme gauntlet: longest track, 8 distractors (3 cross/2 sweep/2 lookalike/1 static), 40cm bridges, 22cm stairs, chaos motion",
+      "difficulty_note": "d6: L=2.9m loop, 40cm bridges x2, 22cm 4-step stairs + platform, 13-14cm ramps, 6.2-6.6cm rough, ice x2, 5/6-pillar mazes, 8 distractors (3 cross/2 sweep/2 nearby-hue lookalike/1 static), fastest/largest-swing target incl. chaos motion",
+      "track": {
+        "type": "stadium loop",
+        "L": 2.9,
+        "R": 0.82,
+        "lane_width": 0.7,
+        "perimeter_m": 10.952,
+        "laps_target": 6,
+        "v_nominal_mps": 0.52
+      },
+      "terrain_segments": {
+        "bottom": [
+          {
+            "kind": "ice",
+            "u0": 0.04,
+            "u1": 0.42
+          },
+          {
+            "kind": "narrow",
+            "u0": 0.45,
+            "u1": 0.89,
+            "width": 0.4
+          },
+          {
+            "kind": "pillars",
+            "u0": 0.93,
+            "u1": 1.51,
+            "pillars": [
+              [
+                0.988,
+                0.245,
+                0.045
+              ],
+              [
+                1.104,
+                -0.245,
+                0.045
+              ],
+              [
+                1.22,
+                0.245,
+                0.045
+              ],
+              [
+                1.336,
+                -0.245,
+                0.045
+              ],
+              [
+                1.452,
+                0.245,
+                0.045
+              ]
+            ]
+          },
+          {
+            "kind": "stairs_up",
+            "u0": 1.55,
+            "u1": 1.91,
+            "n": 4,
+            "H": 0.22
+          },
+          {
+            "kind": "platform",
+            "u0": 1.91,
+            "u1": 2.07,
+            "H": 0.22
+          },
+          {
+            "kind": "stairs_down",
+            "u0": 2.07,
+            "u1": 2.43,
+            "n": 4,
+            "H": 0.22
+          },
+          {
+            "kind": "ramp_up",
+            "u0": 2.46,
+            "u1": 2.68,
+            "H": 0.13
+          },
+          {
+            "kind": "ramp_down",
+            "u0": 2.68,
+            "u1": 2.9,
+            "H": 0.13
+          }
+        ],
+        "top": [
+          {
+            "kind": "rough",
+            "u0": 0.04,
+            "u1": 0.46,
+            "A": 0.062
+          },
+          {
+            "kind": "narrow",
+            "u0": 0.48,
+            "u1": 0.92,
+            "width": 0.4
+          },
+          {
+            "kind": "rough",
+            "u0": 0.94,
+            "u1": 1.34,
+            "A": 0.066
+          },
+          {
+            "kind": "ice",
+            "u0": 1.36,
+            "u1": 1.76
+          },
+          {
+            "kind": "pillars",
+            "u0": 1.8,
+            "u1": 2.38,
+            "pillars": [
+              [
+                1.8483,
+                0.245,
+                0.045
+              ],
+              [
+                1.945,
+                -0.245,
+                0.045
+              ],
+              [
+                2.0417,
+                0.245,
+                0.045
+              ],
+              [
+                2.1383,
+                -0.245,
+                0.045
+              ],
+              [
+                2.235,
+                0.245,
+                0.045
+              ],
+              [
+                2.3317,
+                -0.245,
+                0.045
+              ]
+            ]
+          },
+          {
+            "kind": "ramp_up",
+            "u0": 2.42,
+            "u1": 2.66,
+            "H": 0.14
+          },
+          {
+            "kind": "ramp_down",
+            "u0": 2.66,
+            "u1": 2.9,
+            "H": 0.14
+          }
+        ]
+      },
+      "n_envs": 20,
+      "n_distractors_per_lane": 8,
+      "distractor_modes": [
+        "cross",
+        "sweep",
+        "lookalike",
+        "cross",
+        "static",
+        "lookalike",
+        "sweep",
+        "cross"
+      ],
+      "grid": {
+        "cols": 4,
+        "rows": 5,
+        "spacing": [
+          6.09,
+          3.19
+        ]
+      },
+      "seed": 20263239
+    },
+    "n_envs": 20,
+    "comp_mean": 25.793,
+    "comp_median": 21.25,
+    "comp_p95": 62.583,
+    "comp_max": 152.775,
+    "worst_lane": 32.465,
+    "best_lane": 18.031,
+    "yaw_err_mean": 22.301,
+    "pitch_err_mean": 8.949,
+    "det": 0.82,
+    "sel": 0.4711,
+    "own_cos": 0.6648,
+    "cls20_top1": 0.4398,
+    "cls20_queries": 25080,
+    "lock_rate": 0.0603,
+    "in_view": 0.9125,
+    "laps_min": 6.002,
+    "laps_mean": 6.082,
+    "mileage_mean": 61.98,
+    "mileage_total": 1239.61,
+    "wall_hits": 26,
+    "pillar_hits": 623,
+    "off_track": 0,
+    "wall_time": 334.4,
+    "sim_time": 170.6,
+    "realtime_factor": 0.51,
+    "control_steps": 3412,
+    "terrain_classes": [
+      "ice",
+      "narrow",
+      "pillars",
+      "platform",
+      "ramp",
+      "rough",
+      "stairs"
+    ],
+    "terrain_classes_count": 7,
+    "terrain_passes": {
+      "ice": 257,
+      "narrow": 252,
+      "pillars": 240,
+      "stairs": 240,
+      "platform": 120,
+      "ramp": 240,
+      "rough": 240
+    },
+    "terrain_steps": {
+      "flat": 26793,
+      "ice": 5285,
+      "narrow": 5753,
+      "pillars": 7517,
+      "stairs": 4723,
+      "platform": 840,
+      "ramp": 11517,
+      "rough": 5812
+    },
+    "motion_pattern_counts": {
+      "circle": 5,
+      "stopgo": 4,
+      "chaos": 6,
+      "zigzag": 3,
+      "snake": 1,
+      "figure8": 1
+    },
+    "per_lane_laps_min": 6.002,
+    "ok": true,
+    "fail_reason": ""
+  },
+  {
+    "run": 4,
+    "seed": 20264248,
+    "out": "D:\\robomaster project\\exports\\robomaster_world_track\\scene6_extreme_gauntlet\\runs\\run04_seed20264248",
+    "attempts": 1,
+    "ts": "2026-12-21 15:31:56",
+    "scene": {
+      "id": 6,
+      "key": "scene6_extreme_gauntlet",
+      "title": "S6 extreme gauntlet: longest track, 8 distractors (3 cross/2 sweep/2 lookalike/1 static), 40cm bridges, 22cm stairs, chaos motion",
+      "difficulty_note": "d6: L=2.9m loop, 40cm bridges x2, 22cm 4-step stairs + platform, 13-14cm ramps, 6.2-6.6cm rough, ice x2, 5/6-pillar mazes, 8 distractors (3 cross/2 sweep/2 nearby-hue lookalike/1 static), fastest/largest-swing target incl. chaos motion",
+      "track": {
+        "type": "stadium loop",
+        "L": 2.9,
+        "R": 0.82,
+        "lane_width": 0.7,
+        "perimeter_m": 10.952,
+        "laps_target": 6,
+        "v_nominal_mps": 0.52
+      },
+      "terrain_segments": {
+        "bottom": [
+          {
+            "kind": "ice",
+            "u0": 0.04,
+            "u1": 0.42
+          },
+          {
+            "kind": "narrow",
+            "u0": 0.45,
+            "u1": 0.89,
+            "width": 0.4
+          },
+          {
+            "kind": "pillars",
+            "u0": 0.93,
+            "u1": 1.51,
+            "pillars": [
+              [
+                0.988,
+                0.245,
+                0.045
+              ],
+              [
+                1.104,
+                -0.245,
+                0.045
+              ],
+              [
+                1.22,
+                0.245,
+                0.045
+              ],
+              [
+                1.336,
+                -0.245,
+                0.045
+              ],
+              [
+                1.452,
+                0.245,
+                0.045
+              ]
+            ]
+          },
+          {
+            "kind": "stairs_up",
+            "u0": 1.55,
+            "u1": 1.91,
+            "n": 4,
+            "H": 0.22
+          },
+          {
+            "kind": "platform",
+            "u0": 1.91,
+            "u1": 2.07,
+            "H": 0.22
+          },
+          {
+            "kind": "stairs_down",
+            "u0": 2.07,
+            "u1": 2.43,
+            "n": 4,
+            "H": 0.22
+          },
+          {
+            "kind": "ramp_up",
+            "u0": 2.46,
+            "u1": 2.68,
+            "H": 0.13
+          },
+          {
+            "kind": "ramp_down",
+            "u0": 2.68,
+            "u1": 2.9,
+            "H": 0.13
+          }
+        ],
+        "top": [
+          {
+            "kind": "rough",
+            "u0": 0.04,
+            "u1": 0.46,
+            "A": 0.062
+          },
+          {
+            "kind": "narrow",
+            "u0": 0.48,
+            "u1": 0.92,
+            "width": 0.4
+          },
+          {
+            "kind": "rough",
+            "u0": 0.94,
+            "u1": 1.34,
+            "A": 0.066
+          },
+          {
+            "kind": "ice",
+            "u0": 1.36,
+            "u1": 1.76
+          },
+          {
+            "kind": "pillars",
+            "u0": 1.8,
+            "u1": 2.38,
+            "pillars": [
+              [
+                1.8483,
+                0.245,
+                0.045
+              ],
+              [
+                1.945,
+                -0.245,
+                0.045
+              ],
+              [
+                2.0417,
+                0.245,
+                0.045
+              ],
+              [
+                2.1383,
+                -0.245,
+                0.045
+              ],
+              [
+                2.235,
+                0.245,
+                0.045
+              ],
+              [
+                2.3317,
+                -0.245,
+                0.045
+              ]
+            ]
+          },
+          {
+            "kind": "ramp_up",
+            "u0": 2.42,
+            "u1": 2.66,
+            "H": 0.14
+          },
+          {
+            "kind": "ramp_down",
+            "u0": 2.66,
+            "u1": 2.9,
+            "H": 0.14
+          }
+        ]
+      },
+      "n_envs": 20,
+      "n_distractors_per_lane": 8,
+      "distractor_modes": [
+        "cross",
+        "sweep",
+        "lookalike",
+        "cross",
+        "static",
+        "lookalike",
+        "sweep",
+        "cross"
+      ],
+      "grid": {
+        "cols": 4,
+        "rows": 5,
+        "spacing": [
+          6.09,
+          3.19
+        ]
+      },
+      "seed": 20264248
+    },
+    "n_envs": 20,
+    "comp_mean": 24.835,
+    "comp_median": 20.752,
+    "comp_p95": 59.499,
+    "comp_max": 123.046,
+    "worst_lane": 30.295,
+    "best_lane": 20.144,
+    "yaw_err_mean": 21.381,
+    "pitch_err_mean": 8.674,
+    "det": 0.8323,
+    "sel": 0.5584,
+    "own_cos": 0.6617,
+    "cls20_top1": 0.5199,
+    "cls20_queries": 25337,
+    "lock_rate": 0.0658,
+    "in_view": 0.9235,
+    "laps_min": 6.001,
+    "laps_mean": 6.079,
+    "mileage_mean": 61.96,
+    "mileage_total": 1239.18,
+    "wall_hits": 23,
+    "pillar_hits": 658,
+    "off_track": 0,
+    "wall_time": 327.0,
+    "sim_time": 170.65,
+    "realtime_factor": 0.522,
+    "control_steps": 3413,
+    "terrain_classes": [
+      "ice",
+      "narrow",
+      "pillars",
+      "platform",
+      "ramp",
+      "rough",
+      "stairs"
+    ],
+    "terrain_classes_count": 7,
+    "terrain_passes": {
+      "ice": 255,
+      "narrow": 253,
+      "pillars": 240,
+      "stairs": 240,
+      "platform": 120,
+      "ramp": 240,
+      "rough": 240
+    },
+    "terrain_steps": {
+      "flat": 26788,
+      "ice": 5325,
+      "narrow": 5749,
+      "pillars": 7507,
+      "stairs": 4714,
+      "platform": 840,
+      "ramp": 11526,
+      "rough": 5811
+    },
+    "motion_pattern_counts": {
+      "chaos": 7,
+      "circle": 2,
+      "snake": 7,
+      "zigzag": 2,
+      "figure8": 1,
+      "stopgo": 1
+    },
+    "per_lane_laps_min": 6.001,
+    "ok": true,
+    "fail_reason": ""
+  },
+  {
+    "run": 5,
+    "seed": 20265257,
+    "out": "D:\\robomaster project\\exports\\robomaster_world_track\\scene6_extreme_gauntlet\\runs\\run05_seed20265257",
+    "attempts": 1,
+    "ts": "2026-12-21 15:37:34",
+    "scene": {
+      "id": 6,
+      "key": "scene6_extreme_gauntlet",
+      "title": "S6 extreme gauntlet: longest track, 8 distractors (3 cross/2 sweep/2 lookalike/1 static), 40cm bridges, 22cm stairs, chaos motion",
+      "difficulty_note": "d6: L=2.9m loop, 40cm bridges x2, 22cm 4-step stairs + platform, 13-14cm ramps, 6.2-6.6cm rough, ice x2, 5/6-pillar mazes, 8 distractors (3 cross/2 sweep/2 nearby-hue lookalike/1 static), fastest/largest-swing target incl. chaos motion",
+      "track": {
+        "type": "stadium loop",
+        "L": 2.9,
+        "R": 0.82,
+        "lane_width": 0.7,
+        "perimeter_m": 10.952,
+        "laps_target": 6,
+        "v_nominal_mps": 0.52
+      },
+      "terrain_segments": {
+        "bottom": [
+          {
+            "kind": "ice",
+            "u0": 0.04,
+            "u1": 0.42
+          },
+          {
+            "kind": "narrow",
+            "u0": 0.45,
+            "u1": 0.89,
+            "width": 0.4
+          },
+          {
+            "kind": "pillars",
+            "u0": 0.93,
+            "u1": 1.51,
+            "pillars": [
+              [
+                0.988,
+                0.245,
+                0.045
+              ],
+              [
+                1.104,
+                -0.245,
+                0.045
+              ],
+              [
+                1.22,
+                0.245,
+                0.045
+              ],
+              [
+                1.336,
+                -0.245,
+                0.045
+              ],
+              [
+                1.452,
+                0.245,
+                0.045
+              ]
+            ]
+          },
+          {
+            "kind": "stairs_up",
+            "u0": 1.55,
+            "u1": 1.91,
+            "n": 4,
+            "H": 0.22
+          },
+          {
+            "kind": "platform",
+            "u0": 1.91,
+            "u1": 2.07,
+            "H": 0.22
+          },
+          {
+            "kind": "stairs_down",
+            "u0": 2.07,
+            "u1": 2.43,
+            "n": 4,
+            "H": 0.22
+          },
+          {
+            "kind": "ramp_up",
+            "u0": 2.46,
+            "u1": 2.68,
+            "H": 0.13
+          },
+          {
+            "kind": "ramp_down",
+            "u0": 2.68,
+            "u1": 2.9,
+            "H": 0.13
+          }
+        ],
+        "top": [
+          {
+            "kind": "rough",
+            "u0": 0.04,
+            "u1": 0.46,
+            "A": 0.062
+          },
+          {
+            "kind": "narrow",
+            "u0": 0.48,
+            "u1": 0.92,
+            "width": 0.4
+          },
+          {
+            "kind": "rough",
+            "u0": 0.94,
+            "u1": 1.34,
+            "A": 0.066
+          },
+          {
+            "kind": "ice",
+            "u0": 1.36,
+            "u1": 1.76
+          },
+          {
+            "kind": "pillars",
+            "u0": 1.8,
+            "u1": 2.38,
+            "pillars": [
+              [
+                1.8483,
+                0.245,
+                0.045
+              ],
+              [
+                1.945,
+                -0.245,
+                0.045
+              ],
+              [
+                2.0417,
+                0.245,
+                0.045
+              ],
+              [
+                2.1383,
+                -0.245,
+                0.045
+              ],
+              [
+                2.235,
+                0.245,
+                0.045
+              ],
+              [
+                2.3317,
+                -0.245,
+                0.045
+              ]
+            ]
+          },
+          {
+            "kind": "ramp_up",
+            "u0": 2.42,
+            "u1": 2.66,
+            "H": 0.14
+          },
+          {
+            "kind": "ramp_down",
+            "u0": 2.66,
+            "u1": 2.9,
+            "H": 0.14
+          }
+        ]
+      },
+      "n_envs": 20,
+      "n_distractors_per_lane": 8,
+      "distractor_modes": [
+        "cross",
+        "sweep",
+        "lookalike",
+        "cross",
+        "static",
+        "lookalike",
+        "sweep",
+        "cross"
+      ],
+      "grid": {
+        "cols": 4,
+        "rows": 5,
+        "spacing": [
+          6.09,
+          3.19
+        ]
+      },
+      "seed": 20265257
+    },
+    "n_envs": 20,
+    "comp_mean": 26.892,
+    "comp_median": 22.268,
+    "comp_p95": 64.971,
+    "comp_max": 143.816,
+    "worst_lane": 32.748,
+    "best_lane": 19.21,
+    "yaw_err_mean": 23.482,
+    "pitch_err_mean": 9.009,
+    "det": 0.8074,
+    "sel": 0.524,
+    "own_cos": 0.6788,
+    "cls20_top1": 0.518,
+    "cls20_queries": 24156,
+    "lock_rate": 0.0559,
+    "in_view": 0.9002,
+    "laps_min": 6.002,
+    "laps_mean": 6.071,
+    "mileage_mean": 61.86,
+    "mileage_total": 1237.25,
+    "wall_hits": 22,
+    "pillar_hits": 564,
+    "off_track": 0,
+    "wall_time": 333.9,
+    "sim_time": 170.3,
+    "realtime_factor": 0.51,
+    "control_steps": 3406,
+    "terrain_classes": [
+      "ice",
+      "narrow",
+      "pillars",
+      "platform",
+      "ramp",
+      "rough",
+      "stairs"
+    ],
+    "terrain_classes_count": 7,
+    "terrain_passes": {
+      "ice": 257,
+      "narrow": 249,
+      "pillars": 240,
+      "stairs": 240,
+      "platform": 120,
+      "ramp": 240,
+      "rough": 240
+    },
+    "terrain_steps": {
+      "flat": 26808,
+      "ice": 5327,
+      "narrow": 5724,
+      "pillars": 7365,
+      "stairs": 4718,
+      "platform": 840,
+      "ramp": 11526,
+      "rough": 5812
+    },
+    "motion_pattern_counts": {
+      "chaos": 2,
+      "zigzag": 5,
+      "circle": 2,
+      "snake": 4,
+      "stopgo": 6,
+      "figure8": 1
+    },
+    "per_lane_laps_min": 6.002,
+    "ok": true,
+    "fail_reason": ""
+  },
+  {
+    "run": 6,
+    "seed": 20266266,
+    "out": "D:\\robomaster project\\exports\\robomaster_world_track\\scene6_extreme_gauntlet\\runs\\run06_seed20266266",
+    "attempts": 1,
+    "ts": "2026-12-21 15:43:04",
+    "scene": {
+      "id": 6,
+      "key": "scene6_extreme_gauntlet",
+      "title": "S6 extreme gauntlet: longest track, 8 distractors (3 cross/2 sweep/2 lookalike/1 static), 40cm bridges, 22cm stairs, chaos motion",
+      "difficulty_note": "d6: L=2.9m loop, 40cm bridges x2, 22cm 4-step stairs + platform, 13-14cm ramps, 6.2-6.6cm rough, ice x2, 5/6-pillar mazes, 8 distractors (3 cross/2 sweep/2 nearby-hue lookalike/1 static), fastest/largest-swing target incl. chaos motion",
+      "track": {
+        "type": "stadium loop",
+        "L": 2.9,
+        "R": 0.82,
+        "lane_width": 0.7,
+        "perimeter_m": 10.952,
+        "laps_target": 6,
+        "v_nominal_mps": 0.52
+      },
+      "terrain_segments": {
+        "bottom": [
+          {
+            "kind": "ice",
+            "u0": 0.04,
+            "u1": 0.42
+          },
+          {
+            "kind": "narrow",
+            "u0": 0.45,
+            "u1": 0.89,
+            "width": 0.4
+          },
+          {
+            "kind": "pillars",
+            "u0": 0.93,
+            "u1": 1.51,
+            "pillars": [
+              [
+                0.988,
+                0.245,
+                0.045
+              ],
+              [
+                1.104,
+                -0.245,
+                0.045
+              ],
+              [
+                1.22,
+                0.245,
+                0.045
+              ],
+              [
+                1.336,
+                -0.245,
+                0.045
+              ],
+              [
+                1.452,
+                0.245,
+                0.045
+              ]
+            ]
+          },
+          {
+            "kind": "stairs_up",
+            "u0": 1.55,
+            "u1": 1.91,
+            "n": 4,
+            "H": 0.22
+          },
+          {
+            "kind": "platform",
+            "u0": 1.91,
+            "u1": 2.07,
+            "H": 0.22
+          },
+          {
+            "kind": "stairs_down",
+            "u0": 2.07,
+            "u1": 2.43,
+            "n": 4,
+            "H": 0.22
+          },
+          {
+            "kind": "ramp_up",
+            "u0": 2.46,
+            "u1": 2.68,
+            "H": 0.13
+          },
+          {
+            "kind": "ramp_down",
+            "u0": 2.68,
+            "u1": 2.9,
+            "H": 0.13
+          }
+        ],
+        "top": [
+          {
+            "kind": "rough",
+            "u0": 0.04,
+            "u1": 0.46,
+            "A": 0.062
+          },
+          {
+            "kind": "narrow",
+            "u0": 0.48,
+            "u1": 0.92,
+            "width": 0.4
+          },
+          {
+            "kind": "rough",
+            "u0": 0.94,
+            "u1": 1.34,
+            "A": 0.066
+          },
+          {
+            "kind": "ice",
+            "u0": 1.36,
+            "u1": 1.76
+          },
+          {
+            "kind": "pillars",
+            "u0": 1.8,
+            "u1": 2.38,
+            "pillars": [
+              [
+                1.8483,
+                0.245,
+                0.045
+              ],
+              [
+                1.945,
+                -0.245,
+                0.045
+              ],
+              [
+                2.0417,
+                0.245,
+                0.045
+              ],
+              [
+                2.1383,
+                -0.245,
+                0.045
+              ],
+              [
+                2.235,
+                0.245,
+                0.045
+              ],
+              [
+                2.3317,
+                -0.245,
+                0.045
+              ]
+            ]
+          },
+          {
+            "kind": "ramp_up",
+            "u0": 2.42,
+            "u1": 2.66,
+            "H": 0.14
+          },
+          {
+            "kind": "ramp_down",
+            "u0": 2.66,
+            "u1": 2.9,
+            "H": 0.14
+          }
+        ]
+      },
+      "n_envs": 20,
+      "n_distractors_per_lane": 8,
+      "distractor_modes": [
+        "cross",
+        "sweep",
+        "lookalike",
+        "cross",
+        "static",
+        "lookalike",
+        "sweep",
+        "cross"
+      ],
+      "grid": {
+        "cols": 4,
+        "rows": 5,
+        "spacing": [
+          6.09,
+          3.19
+        ]
+      },
+      "seed": 20266266
+    },
+    "n_envs": 20,
+    "comp_mean": 24.761,
+    "comp_median": 20.636,
+    "comp_p95": 59.112,
+    "comp_max": 133.566,
+    "worst_lane": 30.399,
+    "best_lane": 19.335,
+    "yaw_err_mean": 21.211,
+    "pitch_err_mean": 8.885,
+    "det": 0.8398,
+    "sel": 0.5757,
+    "own_cos": 0.679,
+    "cls20_top1": 0.4982,
+    "cls20_queries": 25767,
+    "lock_rate": 0.0653,
+    "in_view": 0.9247,
+    "laps_min": 6.001,
+    "laps_mean": 6.066,
+    "mileage_mean": 61.83,
+    "mileage_total": 1236.64,
+    "wall_hits": 19,
+    "pillar_hits": 620,
+    "off_track": 0,
+    "wall_time": 324.8,
+    "sim_time": 170.35,
+    "realtime_factor": 0.524,
+    "control_steps": 3407,
+    "terrain_classes": [
+      "ice",
+      "narrow",
+      "pillars",
+      "platform",
+      "ramp",
+      "rough",
+      "stairs"
+    ],
+    "terrain_classes_count": 7,
+    "terrain_passes": {
+      "ice": 254,
+      "narrow": 251,
+      "pillars": 240,
+      "stairs": 240,
+      "platform": 120,
+      "ramp": 240,
+      "rough": 240
+    },
+    "terrain_steps": {
+      "flat": 26806,
+      "ice": 5312,
+      "narrow": 5710,
+      "pillars": 7415,
+      "stairs": 4714,
+      "platform": 840,
+      "ramp": 11526,
+      "rough": 5817
+    },
+    "motion_pattern_counts": {
+      "chaos": 5,
+      "snake": 6,
+      "circle": 5,
+      "zigzag": 2,
+      "figure8": 1,
+      "stopgo": 1
+    },
+    "per_lane_laps_min": 6.001,
+    "ok": true,
+    "fail_reason": ""
+  },
+  {
+    "run": 7,
+    "seed": 20267275,
+    "out": "D:\\robomaster project\\exports\\robomaster_world_track\\scene6_extreme_gauntlet\\runs\\run07_seed20267275",
+    "attempts": 1,
+    "ts": "2026-12-21 15:48:40",
+    "scene": {
+      "id": 6,
+      "key": "scene6_extreme_gauntlet",
+      "title": "S6 extreme gauntlet: longest track, 8 distractors (3 cross/2 sweep/2 lookalike/1 static), 40cm bridges, 22cm stairs, chaos motion",
+      "difficulty_note": "d6: L=2.9m loop, 40cm bridges x2, 22cm 4-step stairs + platform, 13-14cm ramps, 6.2-6.6cm rough, ice x2, 5/6-pillar mazes, 8 distractors (3 cross/2 sweep/2 nearby-hue lookalike/1 static), fastest/largest-swing target incl. chaos motion",
+      "track": {
+        "type": "stadium loop",
+        "L": 2.9,
+        "R": 0.82,
+        "lane_width": 0.7,
+        "perimeter_m": 10.952,
+        "laps_target": 6,
+        "v_nominal_mps": 0.52
+      },
+      "terrain_segments": {
+        "bottom": [
+          {
+            "kind": "ice",
+            "u0": 0.04,
+            "u1": 0.42
+          },
+          {
+            "kind": "narrow",
+            "u0": 0.45,
+            "u1": 0.89,
+            "width": 0.4
+          },
+          {
+            "kind": "pillars",
+            "u0": 0.93,
+            "u1": 1.51,
+            "pillars": [
+              [
+                0.988,
+                0.245,
+                0.045
+              ],
+              [
+                1.104,
+                -0.245,
+                0.045
+              ],
+              [
+                1.22,
+                0.245,
+                0.045
+              ],
+              [
+                1.336,
+                -0.245,
+                0.045
+              ],
+              [
+                1.452,
+                0.245,
+                0.045
+              ]
+            ]
+          },
+          {
+            "kind": "stairs_up",
+            "u0": 1.55,
+            "u1": 1.91,
+            "n": 4,
+            "H": 0.22
+          },
+          {
+            "kind": "platform",
+            "u0": 1.91,
+            "u1": 2.07,
+            "H": 0.22
+          },
+          {
+            "kind": "stairs_down",
+            "u0": 2.07,
+            "u1": 2.43,
+            "n": 4,
+            "H": 0.22
+          },
+          {
+            "kind": "ramp_up",
+            "u0": 2.46,
+            "u1": 2.68,
+            "H": 0.13
+          },
+          {
+            "kind": "ramp_down",
+            "u0": 2.68,
+            "u1": 2.9,
+            "H": 0.13
+          }
+        ],
+        "top": [
+          {
+            "kind": "rough",
+            "u0": 0.04,
+            "u1": 0.46,
+            "A": 0.062
+          },
+          {
+            "kind": "narrow",
+            "u0": 0.48,
+            "u1": 0.92,
+            "width": 0.4
+          },
+          {
+            "kind": "rough",
+            "u0": 0.94,
+            "u1": 1.34,
+            "A": 0.066
+          },
+          {
+            "kind": "ice",
+            "u0": 1.36,
+            "u1": 1.76
+          },
+          {
+            "kind": "pillars",
+            "u0": 1.8,
+            "u1": 2.38,
+            "pillars": [
+              [
+                1.8483,
+                0.245,
+                0.045
+              ],
+              [
+                1.945,
+                -0.245,
+                0.045
+              ],
+              [
+                2.0417,
+                0.245,
+                0.045
+              ],
+              [
+                2.1383,
+                -0.245,
+                0.045
+              ],
+              [
+                2.235,
+                0.245,
+                0.045
+              ],
+              [
+                2.3317,
+                -0.245,
+                0.045
+              ]
+            ]
+          },
+          {
+            "kind": "ramp_up",
+            "u0": 2.42,
+            "u1": 2.66,
+            "H": 0.14
+          },
+          {
+            "kind": "ramp_down",
+            "u0": 2.66,
+            "u1": 2.9,
+            "H": 0.14
+          }
+        ]
+      },
+      "n_envs": 20,
+      "n_distractors_per_lane": 8,
+      "distractor_modes": [
+        "cross",
+        "sweep",
+        "lookalike",
+        "cross",
+        "static",
+        "lookalike",
+        "sweep",
+        "cross"
+      ],
+      "grid": {
+        "cols": 4,
+        "rows": 5,
+        "spacing": [
+          6.09,
+          3.19
+        ]
+      },
+      "seed": 20267275
+    },
+    "n_envs": 20,
+    "comp_mean": 25.84,
+    "comp_median": 21.698,
+    "comp_p95": 61.385,
+    "comp_max": 130.899,
+    "worst_lane": 36.176,
+    "best_lane": 19.794,
+    "yaw_err_mean": 22.431,
+    "pitch_err_mean": 8.794,
+    "det": 0.8139,
+    "sel": 0.5195,
+    "own_cos": 0.7041,
+    "cls20_top1": 0.4809,
+    "cls20_queries": 24600,
+    "lock_rate": 0.056,
+    "in_view": 0.9169,
+    "laps_min": 6.001,
+    "laps_mean": 6.074,
+    "mileage_mean": 61.91,
+    "mileage_total": 1238.18,
+    "wall_hits": 23,
+    "pillar_hits": 614,
+    "off_track": 0,
+    "wall_time": 331.4,
+    "sim_time": 170.45,
+    "realtime_factor": 0.514,
+    "control_steps": 3409,
+    "terrain_classes": [
+      "ice",
+      "narrow",
+      "pillars",
+      "platform",
+      "ramp",
+      "rough",
+      "stairs"
+    ],
+    "terrain_classes_count": 7,
+    "terrain_passes": {
+      "ice": 255,
+      "narrow": 252,
+      "pillars": 240,
+      "stairs": 240,
+      "platform": 120,
+      "ramp": 240,
+      "rough": 240
+    },
+    "terrain_steps": {
+      "flat": 26774,
+      "ice": 5314,
+      "narrow": 5734,
+      "pillars": 7470,
+      "stairs": 4714,
+      "platform": 840,
+      "ramp": 11515,
+      "rough": 5819
+    },
+    "motion_pattern_counts": {
+      "circle": 4,
+      "figure8": 2,
+      "snake": 5,
+      "stopgo": 2,
+      "zigzag": 5,
+      "chaos": 2
+    },
+    "per_lane_laps_min": 6.001,
+    "ok": true,
+    "fail_reason": ""
+  },
+  {
+    "run": 8,
+    "seed": 20268284,
+    "out": "D:\\robomaster project\\exports\\robomaster_world_track\\scene6_extreme_gauntlet\\runs\\run08_seed20268284",
+    "attempts": 1,
+    "ts": "2026-12-21 15:54:18",
+    "scene": {
+      "id": 6,
+      "key": "scene6_extreme_gauntlet",
+      "title": "S6 extreme gauntlet: longest track, 8 distractors (3 cross/2 sweep/2 lookalike/1 static), 40cm bridges, 22cm stairs, chaos motion",
+      "difficulty_note": "d6: L=2.9m loop, 40cm bridges x2, 22cm 4-step stairs + platform, 13-14cm ramps, 6.2-6.6cm rough, ice x2, 5/6-pillar mazes, 8 distractors (3 cross/2 sweep/2 nearby-hue lookalike/1 static), fastest/largest-swing target incl. chaos motion",
+      "track": {
+        "type": "stadium loop",
+        "L": 2.9,
+        "R": 0.82,
+        "lane_width": 0.7,
+        "perimeter_m": 10.952,
+        "laps_target": 6,
+        "v_nominal_mps": 0.52
+      },
+      "terrain_segments": {
+        "bottom": [
+          {
+            "kind": "ice",
+            "u0": 0.04,
+            "u1": 0.42
+          },
+          {
+            "kind": "narrow",
+            "u0": 0.45,
+            "u1": 0.89,
+            "width": 0.4
+          },
+          {
+            "kind": "pillars",
+            "u0": 0.93,
+            "u1": 1.51,
+            "pillars": [
+              [
+                0.988,
+                0.245,
+                0.045
+              ],
+              [
+                1.104,
+                -0.245,
+                0.045
+              ],
+              [
+                1.22,
+                0.245,
+                0.045
+              ],
+              [
+                1.336,
+                -0.245,
+                0.045
+              ],
+              [
+                1.452,
+                0.245,
+                0.045
+              ]
+            ]
+          },
+          {
+            "kind": "stairs_up",
+            "u0": 1.55,
+            "u1": 1.91,
+            "n": 4,
+            "H": 0.22
+          },
+          {
+            "kind": "platform",
+            "u0": 1.91,
+            "u1": 2.07,
+            "H": 0.22
+          },
+          {
+            "kind": "stairs_down",
+            "u0": 2.07,
+            "u1": 2.43,
+            "n": 4,
+            "H": 0.22
+          },
+          {
+            "kind": "ramp_up",
+            "u0": 2.46,
+            "u1": 2.68,
+            "H": 0.13
+          },
+          {
+            "kind": "ramp_down",
+            "u0": 2.68,
+            "u1": 2.9,
+            "H": 0.13
+          }
+        ],
+        "top": [
+          {
+            "kind": "rough",
+            "u0": 0.04,
+            "u1": 0.46,
+            "A": 0.062
+          },
+          {
+            "kind": "narrow",
+            "u0": 0.48,
+            "u1": 0.92,
+            "width": 0.4
+          },
+          {
+            "kind": "rough",
+            "u0": 0.94,
+            "u1": 1.34,
+            "A": 0.066
+          },
+          {
+            "kind": "ice",
+            "u0": 1.36,
+            "u1": 1.76
+          },
+          {
+            "kind": "pillars",
+            "u0": 1.8,
+            "u1": 2.38,
+            "pillars": [
+              [
+                1.8483,
+                0.245,
+                0.045
+              ],
+              [
+                1.945,
+                -0.245,
+                0.045
+              ],
+              [
+                2.0417,
+                0.245,
+                0.045
+              ],
+              [
+                2.1383,
+                -0.245,
+                0.045
+              ],
+              [
+                2.235,
+                0.245,
+                0.045
+              ],
+              [
+                2.3317,
+                -0.245,
+                0.045
+              ]
+            ]
+          },
+          {
+            "kind": "ramp_up",
+            "u0": 2.42,
+            "u1": 2.66,
+            "H": 0.14
+          },
+          {
+            "kind": "ramp_down",
+            "u0": 2.66,
+            "u1": 2.9,
+            "H": 0.14
+          }
+        ]
+      },
+      "n_envs": 20,
+      "n_distractors_per_lane": 8,
+      "distractor_modes": [
+        "cross",
+        "sweep",
+        "lookalike",
+        "cross",
+        "static",
+        "lookalike",
+        "sweep",
+        "cross"
+      ],
+      "grid": {
+        "cols": 4,
+        "rows": 5,
+        "spacing": [
+          6.09,
+          3.19
+        ]
+      },
+      "seed": 20268284
+    },
+    "n_envs": 20,
+    "comp_mean": 25.667,
+    "comp_median": 21.268,
+    "comp_p95": 61.937,
+    "comp_max": 126.476,
+    "worst_lane": 33.729,
+    "best_lane": 17.413,
+    "yaw_err_mean": 22.099,
+    "pitch_err_mean": 8.971,
+    "det": 0.8147,
+    "sel": 0.5321,
+    "own_cos": 0.6676,
+    "cls20_top1": 0.4856,
+    "cls20_queries": 24676,
+    "lock_rate": 0.0603,
+    "in_view": 0.9124,
+    "laps_min": 6.001,
+    "laps_mean": 6.07,
+    "mileage_mean": 61.87,
+    "mileage_total": 1237.32,
+    "wall_hits": 22,
+    "pillar_hits": 626,
+    "off_track": 0,
+    "wall_time": 333.1,
+    "sim_time": 170.4,
+    "realtime_factor": 0.512,
+    "control_steps": 3408,
+    "terrain_classes": [
+      "ice",
+      "narrow",
+      "pillars",
+      "platform",
+      "ramp",
+      "rough",
+      "stairs"
+    ],
+    "terrain_classes_count": 7,
+    "terrain_passes": {
+      "ice": 255,
+      "narrow": 252,
+      "pillars": 240,
+      "stairs": 240,
+      "platform": 120,
+      "ramp": 240,
+      "rough": 240
+    },
+    "terrain_steps": {
+      "flat": 26785,
+      "ice": 5299,
+      "narrow": 5720,
+      "pillars": 7457,
+      "stairs": 4713,
+      "platform": 840,
+      "ramp": 11534,
+      "rough": 5812
+    },
+    "motion_pattern_counts": {
+      "stopgo": 3,
+      "circle": 3,
+      "snake": 4,
+      "zigzag": 5,
+      "figure8": 2,
+      "chaos": 3
+    },
+    "per_lane_laps_min": 6.001,
+    "ok": true,
+    "fail_reason": ""
+  },
+  {
+    "run": 9,
+    "seed": 20269293,
+    "out": "D:\\robomaster project\\exports\\robomaster_world_track\\scene6_extreme_gauntlet\\runs\\run09_seed20269293",
+    "attempts": 1,
+    "ts": "2026-12-21 15:59:57",
+    "scene": {
+      "id": 6,
+      "key": "scene6_extreme_gauntlet",
+      "title": "S6 extreme gauntlet: longest track, 8 distractors (3 cross/2 sweep/2 lookalike/1 static), 40cm bridges, 22cm stairs, chaos motion",
+      "difficulty_note": "d6: L=2.9m loop, 40cm bridges x2, 22cm 4-step stairs + platform, 13-14cm ramps, 6.2-6.6cm rough, ice x2, 5/6-pillar mazes, 8 distractors (3 cross/2 sweep/2 nearby-hue lookalike/1 static), fastest/largest-swing target incl. chaos motion",
+      "track": {
+        "type": "stadium loop",
+        "L": 2.9,
+        "R": 0.82,
+        "lane_width": 0.7,
+        "perimeter_m": 10.952,
+        "laps_target": 6,
+        "v_nominal_mps": 0.52
+      },
+      "terrain_segments": {
+        "bottom": [
+          {
+            "kind": "ice",
+            "u0": 0.04,
+            "u1": 0.42
+          },
+          {
+            "kind": "narrow",
+            "u0": 0.45,
+            "u1": 0.89,
+            "width": 0.4
+          },
+          {
+            "kind": "pillars",
+            "u0": 0.93,
+            "u1": 1.51,
+            "pillars": [
+              [
+                0.988,
+                0.245,
+                0.045
+              ],
+              [
+                1.104,
+                -0.245,
+                0.045
+              ],
+              [
+                1.22,
+                0.245,
+                0.045
+              ],
+              [
+                1.336,
+                -0.245,
+                0.045
+              ],
+              [
+                1.452,
+                0.245,
+                0.045
+              ]
+            ]
+          },
+          {
+            "kind": "stairs_up",
+            "u0": 1.55,
+            "u1": 1.91,
+            "n": 4,
+            "H": 0.22
+          },
+          {
+            "kind": "platform",
+            "u0": 1.91,
+            "u1": 2.07,
+            "H": 0.22
+          },
+          {
+            "kind": "stairs_down",
+            "u0": 2.07,
+            "u1": 2.43,
+            "n": 4,
+            "H": 0.22
+          },
+          {
+            "kind": "ramp_up",
+            "u0": 2.46,
+            "u1": 2.68,
+            "H": 0.13
+          },
+          {
+            "kind": "ramp_down",
+            "u0": 2.68,
+            "u1": 2.9,
+            "H": 0.13
+          }
+        ],
+        "top": [
+          {
+            "kind": "rough",
+            "u0": 0.04,
+            "u1": 0.46,
+            "A": 0.062
+          },
+          {
+            "kind": "narrow",
+            "u0": 0.48,
+            "u1": 0.92,
+            "width": 0.4
+          },
+          {
+            "kind": "rough",
+            "u0": 0.94,
+            "u1": 1.34,
+            "A": 0.066
+          },
+          {
+            "kind": "ice",
+            "u0": 1.36,
+            "u1": 1.76
+          },
+          {
+            "kind": "pillars",
+            "u0": 1.8,
+            "u1": 2.38,
+            "pillars": [
+              [
+                1.8483,
+                0.245,
+                0.045
+              ],
+              [
+                1.945,
+                -0.245,
+                0.045
+              ],
+              [
+                2.0417,
+                0.245,
+                0.045
+              ],
+              [
+                2.1383,
+                -0.245,
+                0.045
+              ],
+              [
+                2.235,
+                0.245,
+                0.045
+              ],
+              [
+                2.3317,
+                -0.245,
+                0.045
+              ]
+            ]
+          },
+          {
+            "kind": "ramp_up",
+            "u0": 2.42,
+            "u1": 2.66,
+            "H": 0.14
+          },
+          {
+            "kind": "ramp_down",
+            "u0": 2.66,
+            "u1": 2.9,
+            "H": 0.14
+          }
+        ]
+      },
+      "n_envs": 20,
+      "n_distractors_per_lane": 8,
+      "distractor_modes": [
+        "cross",
+        "sweep",
+        "lookalike",
+        "cross",
+        "static",
+        "lookalike",
+        "sweep",
+        "cross"
+      ],
+      "grid": {
+        "cols": 4,
+        "rows": 5,
+        "spacing": [
+          6.09,
+          3.19
+        ]
+      },
+      "seed": 20269293
+    },
+    "n_envs": 20,
+    "comp_mean": 27.195,
+    "comp_median": 22.669,
+    "comp_p95": 64.612,
+    "comp_max": 127.664,
+    "worst_lane": 31.58,
+    "best_lane": 22.295,
+    "yaw_err_mean": 23.825,
+    "pitch_err_mean": 9.026,
+    "det": 0.7955,
+    "sel": 0.4591,
+    "own_cos": 0.6899,
+    "cls20_top1": 0.48,
+    "cls20_queries": 23719,
+    "lock_rate": 0.0523,
+    "in_view": 0.9037,
+    "laps_min": 6.001,
+    "laps_mean": 6.08,
+    "mileage_mean": 61.97,
+    "mileage_total": 1239.39,
+    "wall_hits": 23,
+    "pillar_hits": 542,
+    "off_track": 0,
+    "wall_time": 334.4,
+    "sim_time": 170.45,
+    "realtime_factor": 0.51,
+    "control_steps": 3409,
+    "terrain_classes": [
+      "ice",
+      "narrow",
+      "pillars",
+      "platform",
+      "ramp",
+      "rough",
+      "stairs"
+    ],
+    "terrain_classes_count": 7,
+    "terrain_passes": {
+      "ice": 257,
+      "narrow": 253,
+      "pillars": 240,
+      "stairs": 240,
+      "platform": 120,
+      "ramp": 240,
+      "rough": 240
+    },
+    "terrain_steps": {
+      "flat": 26779,
+      "ice": 5315,
+      "narrow": 5735,
+      "pillars": 7453,
+      "stairs": 4713,
+      "platform": 840,
+      "ramp": 11536,
+      "rough": 5809
+    },
+    "motion_pattern_counts": {
+      "stopgo": 5,
+      "figure8": 5,
+      "circle": 3,
+      "chaos": 2,
+      "snake": 3,
+      "zigzag": 2
+    },
+    "per_lane_laps_min": 6.001,
+    "ok": true,
+    "fail_reason": ""
+  },
+  {
+    "run": 10,
+    "seed": 20270302,
+    "out": "D:\\robomaster project\\exports\\robomaster_world_track\\scene6_extreme_gauntlet\\runs\\run10_seed20270302",
+    "attempts": 1,
+    "ts": "2026-12-21 16:05:27",
+    "scene": {
+      "id": 6,
+      "key": "scene6_extreme_gauntlet",
+      "title": "S6 extreme gauntlet: longest track, 8 distractors (3 cross/2 sweep/2 lookalike/1 static), 40cm bridges, 22cm stairs, chaos motion",
+      "difficulty_note": "d6: L=2.9m loop, 40cm bridges x2, 22cm 4-step stairs + platform, 13-14cm ramps, 6.2-6.6cm rough, ice x2, 5/6-pillar mazes, 8 distractors (3 cross/2 sweep/2 nearby-hue lookalike/1 static), fastest/largest-swing target incl. chaos motion",
+      "track": {
+        "type": "stadium loop",
+        "L": 2.9,
+        "R": 0.82,
+        "lane_width": 0.7,
+        "perimeter_m": 10.952,
+        "laps_target": 6,
+        "v_nominal_mps": 0.52
+      },
+      "terrain_segments": {
+        "bottom": [
+          {
+            "kind": "ice",
+            "u0": 0.04,
+            "u1": 0.42
+          },
+          {
+            "kind": "narrow",
+            "u0": 0.45,
+            "u1": 0.89,
+            "width": 0.4
+          },
+          {
+            "kind": "pillars",
+            "u0": 0.93,
+            "u1": 1.51,
+            "pillars": [
+              [
+                0.988,
+                0.245,
+                0.045
+              ],
+              [
+                1.104,
+                -0.245,
+                0.045
+              ],
+              [
+                1.22,
+                0.245,
+                0.045
+              ],
+              [
+                1.336,
+                -0.245,
+                0.045
+              ],
+              [
+                1.452,
+                0.245,
+                0.045
+              ]
+            ]
+          },
+          {
+            "kind": "stairs_up",
+            "u0": 1.55,
+            "u1": 1.91,
+            "n": 4,
+            "H": 0.22
+          },
+          {
+            "kind": "platform",
+            "u0": 1.91,
+            "u1": 2.07,
+            "H": 0.22
+          },
+          {
+            "kind": "stairs_down",
+            "u0": 2.07,
+            "u1": 2.43,
+            "n": 4,
+            "H": 0.22
+          },
+          {
+            "kind": "ramp_up",
+            "u0": 2.46,
+            "u1": 2.68,
+            "H": 0.13
+          },
+          {
+            "kind": "ramp_down",
+            "u0": 2.68,
+            "u1": 2.9,
+            "H": 0.13
+          }
+        ],
+        "top": [
+          {
+            "kind": "rough",
+            "u0": 0.04,
+            "u1": 0.46,
+            "A": 0.062
+          },
+          {
+            "kind": "narrow",
+            "u0": 0.48,
+            "u1": 0.92,
+            "width": 0.4
+          },
+          {
+            "kind": "rough",
+            "u0": 0.94,
+            "u1": 1.34,
+            "A": 0.066
+          },
+          {
+            "kind": "ice",
+            "u0": 1.36,
+            "u1": 1.76
+          },
+          {
+            "kind": "pillars",
+            "u0": 1.8,
+            "u1": 2.38,
+            "pillars": [
+              [
+                1.8483,
+                0.245,
+                0.045
+              ],
+              [
+                1.945,
+                -0.245,
+                0.045
+              ],
+              [
+                2.0417,
+                0.245,
+                0.045
+              ],
+              [
+                2.1383,
+                -0.245,
+                0.045
+              ],
+              [
+                2.235,
+                0.245,
+                0.045
+              ],
+              [
+                2.3317,
+                -0.245,
+                0.045
+              ]
+            ]
+          },
+          {
+            "kind": "ramp_up",
+            "u0": 2.42,
+            "u1": 2.66,
+            "H": 0.14
+          },
+          {
+            "kind": "ramp_down",
+            "u0": 2.66,
+            "u1": 2.9,
+            "H": 0.14
+          }
+        ]
+      },
+      "n_envs": 20,
+      "n_distractors_per_lane": 8,
+      "distractor_modes": [
+        "cross",
+        "sweep",
+        "lookalike",
+        "cross",
+        "static",
+        "lookalike",
+        "sweep",
+        "cross"
+      ],
+      "grid": {
+        "cols": 4,
+        "rows": 5,
+        "spacing": [
+          6.09,
+          3.19
+        ]
+      },
+      "seed": 20270302
+    },
+    "n_envs": 20,
+    "comp_mean": 26.01,
+    "comp_median": 21.796,
+    "comp_p95": 61.792,
+    "comp_max": 142.936,
+    "worst_lane": 31.624,
+    "best_lane": 19.374,
+    "yaw_err_mean": 22.607,
+    "pitch_err_mean": 8.879,
+    "det": 0.8061,
+    "sel": 0.524,
+    "own_cos": 0.6817,
+    "cls20_top1": 0.4933,
+    "cls20_queries": 23872,
+    "lock_rate": 0.056,
+    "in_view": 0.9147,
+    "laps_min": 6.002,
+    "laps_mean": 6.062,
+    "mileage_mean": 61.76,
+    "mileage_total": 1235.12,
+    "wall_hits": 26,
+    "pillar_hits": 512,
+    "off_track": 0,
+    "wall_time": 325.6,
+    "sim_time": 169.95,
+    "realtime_factor": 0.522,
+    "control_steps": 3399,
+    "terrain_classes": [
+      "ice",
+      "narrow",
+      "pillars",
+      "platform",
+      "ramp",
+      "rough",
+      "stairs"
+    ],
+    "terrain_classes_count": 7,
+    "terrain_passes": {
+      "ice": 254,
+      "narrow": 247,
+      "pillars": 240,
+      "stairs": 240,
+      "platform": 120,
+      "ramp": 240,
+      "rough": 240
+    },
+    "terrain_steps": {
+      "flat": 26752,
+      "ice": 5281,
+      "narrow": 5706,
+      "pillars": 7334,
+      "stairs": 4718,
+      "platform": 840,
+      "ramp": 11535,
+      "rough": 5814
+    },
+    "motion_pattern_counts": {
+      "zigzag": 6,
+      "circle": 2,
+      "figure8": 2,
+      "snake": 4,
+      "chaos": 1,
+      "stopgo": 5
+    },
+    "per_lane_laps_min": 6.002,
+    "ok": true,
+    "fail_reason": ""
+  },
+  {
+    "run": 11,
+    "seed": 20271311,
+    "out": "D:\\robomaster project\\exports\\robomaster_world_track\\scene6_extreme_gauntlet\\runs\\run11_seed20271311",
+    "attempts": 1,
+    "ts": "2026-12-21 16:10:59",
+    "scene": {
+      "id": 6,
+      "key": "scene6_extreme_gauntlet",
+      "title": "S6 extreme gauntlet: longest track, 8 distractors (3 cross/2 sweep/2 lookalike/1 static), 40cm bridges, 22cm stairs, chaos motion",
+      "difficulty_note": "d6: L=2.9m loop, 40cm bridges x2, 22cm 4-step stairs + platform, 13-14cm ramps, 6.2-6.6cm rough, ice x2, 5/6-pillar mazes, 8 distractors (3 cross/2 sweep/2 nearby-hue lookalike/1 static), fastest/largest-swing target incl. chaos motion",
+      "track": {
+        "type": "stadium loop",
+        "L": 2.9,
+        "R": 0.82,
+        "lane_width": 0.7,
+        "perimeter_m": 10.952,
+        "laps_target": 6,
+        "v_nominal_mps": 0.52
+      },
+      "terrain_segments": {
+        "bottom": [
+          {
+            "kind": "ice",
+            "u0": 0.04,
+            "u1": 0.42
+          },
+          {
+            "kind": "narrow",
+            "u0": 0.45,
+            "u1": 0.89,
+            "width": 0.4
+          },
+          {
+            "kind": "pillars",
+            "u0": 0.93,
+            "u1": 1.51,
+            "pillars": [
+              [
+                0.988,
+                0.245,
+                0.045
+              ],
+              [
+                1.104,
+                -0.245,
+                0.045
+              ],
+              [
+                1.22,
+                0.245,
+                0.045
+              ],
+              [
+                1.336,
+                -0.245,
+                0.045
+              ],
+              [
+                1.452,
+                0.245,
+                0.045
+              ]
+            ]
+          },
+          {
+            "kind": "stairs_up",
+            "u0": 1.55,
+            "u1": 1.91,
+            "n": 4,
+            "H": 0.22
+          },
+          {
+            "kind": "platform",
+            "u0": 1.91,
+            "u1": 2.07,
+            "H": 0.22
+          },
+          {
+            "kind": "stairs_down",
+            "u0": 2.07,
+            "u1": 2.43,
+            "n": 4,
+            "H": 0.22
+          },
+          {
+            "kind": "ramp_up",
+            "u0": 2.46,
+            "u1": 2.68,
+            "H": 0.13
+          },
+          {
+            "kind": "ramp_down",
+            "u0": 2.68,
+            "u1": 2.9,
+            "H": 0.13
+          }
+        ],
+        "top": [
+          {
+            "kind": "rough",
+            "u0": 0.04,
+            "u1": 0.46,
+            "A": 0.062
+          },
+          {
+            "kind": "narrow",
+            "u0": 0.48,
+            "u1": 0.92,
+            "width": 0.4
+          },
+          {
+            "kind": "rough",
+            "u0": 0.94,
+            "u1": 1.34,
+            "A": 0.066
+          },
+          {
+            "kind": "ice",
+            "u0": 1.36,
+            "u1": 1.76
+          },
+          {
+            "kind": "pillars",
+            "u0": 1.8,
+            "u1": 2.38,
+            "pillars": [
+              [
+                1.8483,
+                0.245,
+                0.045
+              ],
+              [
+                1.945,
+                -0.245,
+                0.045
+              ],
+              [
+                2.0417,
+                0.245,
+                0.045
+              ],
+              [
+                2.1383,
+                -0.245,
+                0.045
+              ],
+              [
+                2.235,
+                0.245,
+                0.045
+              ],
+              [
+                2.3317,
+                -0.245,
+                0.045
+              ]
+            ]
+          },
+          {
+            "kind": "ramp_up",
+            "u0": 2.42,
+            "u1": 2.66,
+            "H": 0.14
+          },
+          {
+            "kind": "ramp_down",
+            "u0": 2.66,
+            "u1": 2.9,
+            "H": 0.14
+          }
+        ]
+      },
+      "n_envs": 20,
+      "n_distractors_per_lane": 8,
+      "distractor_modes": [
+        "cross",
+        "sweep",
+        "lookalike",
+        "cross",
+        "static",
+        "lookalike",
+        "sweep",
+        "cross"
+      ],
+      "grid": {
+        "cols": 4,
+        "rows": 5,
+        "spacing": [
+          6.09,
+          3.19
+        ]
+      },
+      "seed": 20271311
+    },
+    "n_envs": 20,
+    "comp_mean": 25.661,
+    "comp_median": 21.481,
+    "comp_p95": 61.274,
+    "comp_max": 113.339,
+    "worst_lane": 30.411,
+    "best_lane": 19.639,
+    "yaw_err_mean": 22.162,
+    "pitch_err_mean": 8.903,
+    "det": 0.7997,
+    "sel": 0.516,
+    "own_cos": 0.6746,
+    "cls20_top1": 0.469,
+    "cls20_queries": 23814,
+    "lock_rate": 0.0583,
+    "in_view": 0.9163,
+    "laps_min": 6.001,
+    "laps_mean": 6.072,
+    "mileage_mean": 61.9,
+    "mileage_total": 1237.92,
+    "wall_hits": 18,
+    "pillar_hits": 529,
+    "off_track": 0,
+    "wall_time": 326.7,
+    "sim_time": 170.3,
+    "realtime_factor": 0.521,
+    "control_steps": 3406,
+    "terrain_classes": [
+      "ice",
+      "narrow",
+      "pillars",
+      "platform",
+      "ramp",
+      "rough",
+      "stairs"
+    ],
+    "terrain_classes_count": 7,
+    "terrain_passes": {
+      "ice": 257,
+      "narrow": 252,
+      "pillars": 240,
+      "stairs": 240,
+      "platform": 120,
+      "ramp": 240,
+      "rough": 240
+    },
+    "terrain_steps": {
+      "flat": 26806,
+      "ice": 5347,
+      "narrow": 5714,
+      "pillars": 7358,
+      "stairs": 4716,
+      "platform": 840,
+      "ramp": 11519,
+      "rough": 5820
+    },
+    "motion_pattern_counts": {
+      "circle": 4,
+      "chaos": 4,
+      "zigzag": 4,
+      "stopgo": 1,
+      "figure8": 5,
+      "snake": 2
+    },
+    "per_lane_laps_min": 6.001,
+    "ok": true,
+    "fail_reason": ""
+  },
+  {
+    "run": 12,
+    "seed": 20272320,
+    "out": "D:\\robomaster project\\exports\\robomaster_world_track\\scene6_extreme_gauntlet\\runs\\run12_seed20272320",
+    "attempts": 1,
+    "ts": "2026-12-21 16:16:32",
+    "scene": {
+      "id": 6,
+      "key": "scene6_extreme_gauntlet",
+      "title": "S6 extreme gauntlet: longest track, 8 distractors (3 cross/2 sweep/2 lookalike/1 static), 40cm bridges, 22cm stairs, chaos motion",
+      "difficulty_note": "d6: L=2.9m loop, 40cm bridges x2, 22cm 4-step stairs + platform, 13-14cm ramps, 6.2-6.6cm rough, ice x2, 5/6-pillar mazes, 8 distractors (3 cross/2 sweep/2 nearby-hue lookalike/1 static), fastest/largest-swing target incl. chaos motion",
+      "track": {
+        "type": "stadium loop",
+        "L": 2.9,
+        "R": 0.82,
+        "lane_width": 0.7,
+        "perimeter_m": 10.952,
+        "laps_target": 6,
+        "v_nominal_mps": 0.52
+      },
+      "terrain_segments": {
+        "bottom": [
+          {
+            "kind": "ice",
+            "u0": 0.04,
+            "u1": 0.42
+          },
+          {
+            "kind": "narrow",
+            "u0": 0.45,
+            "u1": 0.89,
+            "width": 0.4
+          },
+          {
+            "kind": "pillars",
+            "u0": 0.93,
+            "u1": 1.51,
+            "pillars": [
+              [
+                0.988,
+                0.245,
+                0.045
+              ],
+              [
+                1.104,
+                -0.245,
+                0.045
+              ],
+              [
+                1.22,
+                0.245,
+                0.045
+              ],
+              [
+                1.336,
+                -0.245,
+                0.045
+              ],
+              [
+                1.452,
+                0.245,
+                0.045
+              ]
+            ]
+          },
+          {
+            "kind": "stairs_up",
+            "u0": 1.55,
+            "u1": 1.91,
+            "n": 4,
+            "H": 0.22
+          },
+          {
+            "kind": "platform",
+            "u0": 1.91,
+            "u1": 2.07,
+            "H": 0.22
+          },
+          {
+            "kind": "stairs_down",
+            "u0": 2.07,
+            "u1": 2.43,
+            "n": 4,
+            "H": 0.22
+          },
+          {
+            "kind": "ramp_up",
+            "u0": 2.46,
+            "u1": 2.68,
+            "H": 0.13
+          },
+          {
+            "kind": "ramp_down",
+            "u0": 2.68,
+            "u1": 2.9,
+            "H": 0.13
+          }
+        ],
+        "top": [
+          {
+            "kind": "rough",
+            "u0": 0.04,
+            "u1": 0.46,
+            "A": 0.062
+          },
+          {
+            "kind": "narrow",
+            "u0": 0.48,
+            "u1": 0.92,
+            "width": 0.4
+          },
+          {
+            "kind": "rough",
+            "u0": 0.94,
+            "u1": 1.34,
+            "A": 0.066
+          },
+          {
+            "kind": "ice",
+            "u0": 1.36,
+            "u1": 1.76
+          },
+          {
+            "kind": "pillars",
+            "u0": 1.8,
+            "u1": 2.38,
+            "pillars": [
+              [
+                1.8483,
+                0.245,
+                0.045
+              ],
+              [
+                1.945,
+                -0.245,
+                0.045
+              ],
+              [
+                2.0417,
+                0.245,
+                0.045
+              ],
+              [
+                2.1383,
+                -0.245,
+                0.045
+              ],
+              [
+                2.235,
+                0.245,
+                0.045
+              ],
+              [
+                2.3317,
+                -0.245,
+                0.045
+              ]
+            ]
+          },
+          {
+            "kind": "ramp_up",
+            "u0": 2.42,
+            "u1": 2.66,
+            "H": 0.14
+          },
+          {
+            "kind": "ramp_down",
+            "u0": 2.66,
+            "u1": 2.9,
+            "H": 0.14
+          }
+        ]
+      },
+      "n_envs": 20,
+      "n_distractors_per_lane": 8,
+      "distractor_modes": [
+        "cross",
+        "sweep",
+        "lookalike",
+        "cross",
+        "static",
+        "lookalike",
+        "sweep",
+        "cross"
+      ],
+      "grid": {
+        "cols": 4,
+        "rows": 5,
+        "spacing": [
+          6.09,
+          3.19
+        ]
+      },
+      "seed": 20272320
+    },
+    "n_envs": 20,
+    "comp_mean": 26.776,
+    "comp_median": 22.19,
+    "comp_p95": 65.056,
+    "comp_max": 130.479,
+    "worst_lane": 33.547,
+    "best_lane": 18.277,
+    "yaw_err_mean": 23.244,
+    "pitch_err_mean": 9.188,
+    "det": 0.8047,
+    "sel": 0.455,
+    "own_cos": 0.6149,
+    "cls20_top1": 0.4647,
+    "cls20_queries": 24323,
+    "lock_rate": 0.0548,
+    "in_view": 0.9025,
+    "laps_min": 6.001,
+    "laps_mean": 6.088,
+    "mileage_mean": 62.08,
+    "mileage_total": 1241.58,
+    "wall_hits": 18,
+    "pillar_hits": 605,
+    "off_track": 0,
+    "wall_time": 328.4,
+    "sim_time": 170.85,
+    "realtime_factor": 0.52,
+    "control_steps": 3417,
+    "terrain_classes": [
+      "ice",
+      "narrow",
+      "pillars",
+      "platform",
+      "ramp",
+      "rough",
+      "stairs"
+    ],
+    "terrain_classes_count": 7,
+    "terrain_passes": {
+      "ice": 258,
+      "narrow": 253,
+      "pillars": 240,
+      "stairs": 240,
+      "platform": 120,
+      "ramp": 240,
+      "rough": 240
+    },
+    "terrain_steps": {
+      "flat": 26791,
+      "ice": 5361,
+      "narrow": 5741,
+      "pillars": 7543,
+      "stairs": 4718,
+      "platform": 840,
+      "ramp": 11527,
+      "rough": 5819
+    },
+    "motion_pattern_counts": {
+      "zigzag": 2,
+      "chaos": 4,
+      "stopgo": 5,
+      "snake": 5,
+      "circle": 3,
+      "figure8": 1
+    },
+    "per_lane_laps_min": 6.001,
+    "ok": true,
+    "fail_reason": ""
+  },
+  {
+    "run": 13,
+    "seed": 20273329,
+    "out": "D:\\robomaster project\\exports\\robomaster_world_track\\scene6_extreme_gauntlet\\runs\\run13_seed20273329",
+    "attempts": 1,
+    "ts": "2026-12-21 16:22:00",
+    "scene": {
+      "id": 6,
+      "key": "scene6_extreme_gauntlet",
+      "title": "S6 extreme gauntlet: longest track, 8 distractors (3 cross/2 sweep/2 lookalike/1 static), 40cm bridges, 22cm stairs, chaos motion",
+      "difficulty_note": "d6: L=2.9m loop, 40cm bridges x2, 22cm 4-step stairs + platform, 13-14cm ramps, 6.2-6.6cm rough, ice x2, 5/6-pillar mazes, 8 distractors (3 cross/2 sweep/2 nearby-hue lookalike/1 static), fastest/largest-swing target incl. chaos motion",
+      "track": {
+        "type": "stadium loop",
+        "L": 2.9,
+        "R": 0.82,
+        "lane_width": 0.7,
+        "perimeter_m": 10.952,
+        "laps_target": 6,
+        "v_nominal_mps": 0.52
+      },
+      "terrain_segments": {
+        "bottom": [
+          {
+            "kind": "ice",
+            "u0": 0.04,
+            "u1": 0.42
+          },
+          {
+            "kind": "narrow",
+            "u0": 0.45,
+            "u1": 0.89,
+            "width": 0.4
+          },
+          {
+            "kind": "pillars",
+            "u0": 0.93,
+            "u1": 1.51,
+            "pillars": [
+              [
+                0.988,
+                0.245,
+                0.045
+              ],
+              [
+                1.104,
+                -0.245,
+                0.045
+              ],
+              [
+                1.22,
+                0.245,
+                0.045
+              ],
+              [
+                1.336,
+                -0.245,
+                0.045
+              ],
+              [
+                1.452,
+                0.245,
+                0.045
+              ]
+            ]
+          },
+          {
+            "kind": "stairs_up",
+            "u0": 1.55,
+            "u1": 1.91,
+            "n": 4,
+            "H": 0.22
+          },
+          {
+            "kind": "platform",
+            "u0": 1.91,
+            "u1": 2.07,
+            "H": 0.22
+          },
+          {
+            "kind": "stairs_down",
+            "u0": 2.07,
+            "u1": 2.43,
+            "n": 4,
+            "H": 0.22
+          },
+          {
+            "kind": "ramp_up",
+            "u0": 2.46,
+            "u1": 2.68,
+            "H": 0.13
+          },
+          {
+            "kind": "ramp_down",
+            "u0": 2.68,
+            "u1": 2.9,
+            "H": 0.13
+          }
+        ],
+        "top": [
+          {
+            "kind": "rough",
+            "u0": 0.04,
+            "u1": 0.46,
+            "A": 0.062
+          },
+          {
+            "kind": "narrow",
+            "u0": 0.48,
+            "u1": 0.92,
+            "width": 0.4
+          },
+          {
+            "kind": "rough",
+            "u0": 0.94,
+            "u1": 1.34,
+            "A": 0.066
+          },
+          {
+            "kind": "ice",
+            "u0": 1.36,
+            "u1": 1.76
+          },
+          {
+            "kind": "pillars",
+            "u0": 1.8,
+            "u1": 2.38,
+            "pillars": [
+              [
+                1.8483,
+                0.245,
+                0.045
+              ],
+              [
+                1.945,
+                -0.245,
+                0.045
+              ],
+              [
+                2.0417,
+                0.245,
+                0.045
+              ],
+              [
+                2.1383,
+                -0.245,
+                0.045
+              ],
+              [
+                2.235,
+                0.245,
+                0.045
+              ],
+              [
+                2.3317,
+                -0.245,
+                0.045
+              ]
+            ]
+          },
+          {
+            "kind": "ramp_up",
+            "u0": 2.42,
+            "u1": 2.66,
+            "H": 0.14
+          },
+          {
+            "kind": "ramp_down",
+            "u0": 2.66,
+            "u1": 2.9,
+            "H": 0.14
+          }
+        ]
+      },
+      "n_envs": 20,
+      "n_distractors_per_lane": 8,
+      "distractor_modes": [
+        "cross",
+        "sweep",
+        "lookalike",
+        "cross",
+        "static",
+        "lookalike",
+        "sweep",
+        "cross"
+      ],
+      "grid": {
+        "cols": 4,
+        "rows": 5,
+        "spacing": [
+          6.09,
+          3.19
+        ]
+      },
+      "seed": 20273329
+    },
+    "n_envs": 20,
+    "comp_mean": 25.032,
+    "comp_median": 20.81,
+    "comp_p95": 60.589,
+    "comp_max": 124.31,
+    "worst_lane": 30.01,
+    "best_lane": 19.974,
+    "yaw_err_mean": 21.491,
+    "pitch_err_mean": 8.913,
+    "det": 0.8276,
+    "sel": 0.5283,
+    "own_cos": 0.6752,
+    "cls20_top1": 0.5106,
+    "cls20_queries": 25056,
+    "lock_rate": 0.0622,
+    "in_view": 0.9191,
+    "laps_min": 6.001,
+    "laps_mean": 6.087,
+    "mileage_mean": 62.04,
+    "mileage_total": 1240.86,
+    "wall_hits": 23,
+    "pillar_hits": 616,
+    "off_track": 0,
+    "wall_time": 324.2,
+    "sim_time": 170.75,
+    "realtime_factor": 0.527,
+    "control_steps": 3415,
+    "terrain_classes": [
+      "ice",
+      "narrow",
+      "pillars",
+      "platform",
+      "ramp",
+      "rough",
+      "stairs"
+    ],
+    "terrain_classes_count": 7,
+    "terrain_passes": {
+      "ice": 258,
+      "narrow": 253,
+      "pillars": 240,
+      "stairs": 240,
+      "platform": 120,
+      "ramp": 240,
+      "rough": 240
+    },
+    "terrain_steps": {
+      "flat": 26822,
+      "ice": 5309,
+      "narrow": 5738,
+      "pillars": 7529,
+      "stairs": 4712,
+      "platform": 840,
+      "ramp": 11539,
+      "rough": 5811
+    },
+    "motion_pattern_counts": {
+      "chaos": 5,
+      "stopgo": 3,
+      "snake": 2,
+      "figure8": 4,
+      "zigzag": 5,
+      "circle": 1
+    },
+    "per_lane_laps_min": 6.001,
+    "ok": true,
+    "fail_reason": ""
+  },
+  {
+    "run": 14,
+    "seed": 20274338,
+    "out": "D:\\robomaster project\\exports\\robomaster_world_track\\scene6_extreme_gauntlet\\runs\\run14_seed20274338",
+    "attempts": 1,
+    "ts": "2026-12-21 16:27:35",
+    "scene": {
+      "id": 6,
+      "key": "scene6_extreme_gauntlet",
+      "title": "S6 extreme gauntlet: longest track, 8 distractors (3 cross/2 sweep/2 lookalike/1 static), 40cm bridges, 22cm stairs, chaos motion",
+      "difficulty_note": "d6: L=2.9m loop, 40cm bridges x2, 22cm 4-step stairs + platform, 13-14cm ramps, 6.2-6.6cm rough, ice x2, 5/6-pillar mazes, 8 distractors (3 cross/2 sweep/2 nearby-hue lookalike/1 static), fastest/largest-swing target incl. chaos motion",
+      "track": {
+        "type": "stadium loop",
+        "L": 2.9,
+        "R": 0.82,
+        "lane_width": 0.7,
+        "perimeter_m": 10.952,
+        "laps_target": 6,
+        "v_nominal_mps": 0.52
+      },
+      "terrain_segments": {
+        "bottom": [
+          {
+            "kind": "ice",
+            "u0": 0.04,
+            "u1": 0.42
+          },
+          {
+            "kind": "narrow",
+            "u0": 0.45,
+            "u1": 0.89,
+            "width": 0.4
+          },
+          {
+            "kind": "pillars",
+            "u0": 0.93,
+            "u1": 1.51,
+            "pillars": [
+              [
+                0.988,
+                0.245,
+                0.045
+              ],
+              [
+                1.104,
+                -0.245,
+                0.045
+              ],
+              [
+                1.22,
+                0.245,
+                0.045
+              ],
+              [
+                1.336,
+                -0.245,
+                0.045
+              ],
+              [
+                1.452,
+                0.245,
+                0.045
+              ]
+            ]
+          },
+          {
+            "kind": "stairs_up",
+            "u0": 1.55,
+            "u1": 1.91,
+            "n": 4,
+            "H": 0.22
+          },
+          {
+            "kind": "platform",
+            "u0": 1.91,
+            "u1": 2.07,
+            "H": 0.22
+          },
+          {
+            "kind": "stairs_down",
+            "u0": 2.07,
+            "u1": 2.43,
+            "n": 4,
+            "H": 0.22
+          },
+          {
+            "kind": "ramp_up",
+            "u0": 2.46,
+            "u1": 2.68,
+            "H": 0.13
+          },
+          {
+            "kind": "ramp_down",
+            "u0": 2.68,
+            "u1": 2.9,
+            "H": 0.13
+          }
+        ],
+        "top": [
+          {
+            "kind": "rough",
+            "u0": 0.04,
+            "u1": 0.46,
+            "A": 0.062
+          },
+          {
+            "kind": "narrow",
+            "u0": 0.48,
+            "u1": 0.92,
+            "width": 0.4
+          },
+          {
+            "kind": "rough",
+            "u0": 0.94,
+            "u1": 1.34,
+            "A": 0.066
+          },
+          {
+            "kind": "ice",
+            "u0": 1.36,
+            "u1": 1.76
+          },
+          {
+            "kind": "pillars",
+            "u0": 1.8,
+            "u1": 2.38,
+            "pillars": [
+              [
+                1.8483,
+                0.245,
+                0.045
+              ],
+              [
+                1.945,
+                -0.245,
+                0.045
+              ],
+              [
+                2.0417,
+                0.245,
+                0.045
+              ],
+              [
+                2.1383,
+                -0.245,
+                0.045
+              ],
+              [
+                2.235,
+                0.245,
+                0.045
+              ],
+              [
+                2.3317,
+                -0.245,
+                0.045
+              ]
+            ]
+          },
+          {
+            "kind": "ramp_up",
+            "u0": 2.42,
+            "u1": 2.66,
+            "H": 0.14
+          },
+          {
+            "kind": "ramp_down",
+            "u0": 2.66,
+            "u1": 2.9,
+            "H": 0.14
+          }
+        ]
+      },
+      "n_envs": 20,
+      "n_distractors_per_lane": 8,
+      "distractor_modes": [
+        "cross",
+        "sweep",
+        "lookalike",
+        "cross",
+        "static",
+        "lookalike",
+        "sweep",
+        "cross"
+      ],
+      "grid": {
+        "cols": 4,
+        "rows": 5,
+        "spacing": [
+          6.09,
+          3.19
+        ]
+      },
+      "seed": 20274338
+    },
+    "n_envs": 20,
+    "comp_mean": 25.359,
+    "comp_median": 21.046,
+    "comp_p95": 61.252,
+    "comp_max": 131.949,
+    "worst_lane": 29.253,
+    "best_lane": 19.268,
+    "yaw_err_mean": 21.613,
+    "pitch_err_mean": 9.29,
+    "det": 0.8206,
+    "sel": 0.5172,
+    "own_cos": 0.6722,
+    "cls20_top1": 0.4664,
+    "cls20_queries": 24844,
+    "lock_rate": 0.0591,
+    "in_view": 0.9144,
+    "laps_min": 6.001,
+    "laps_mean": 6.067,
+    "mileage_mean": 61.82,
+    "mileage_total": 1236.32,
+    "wall_hits": 27,
+    "pillar_hits": 688,
+    "off_track": 0,
+    "wall_time": 329.9,
+    "sim_time": 170.4,
+    "realtime_factor": 0.517,
+    "control_steps": 3408,
+    "terrain_classes": [
+      "ice",
+      "narrow",
+      "pillars",
+      "platform",
+      "ramp",
+      "rough",
+      "stairs"
+    ],
+    "terrain_classes_count": 7,
+    "terrain_passes": {
+      "ice": 255,
+      "narrow": 250,
+      "pillars": 240,
+      "stairs": 240,
+      "platform": 120,
+      "ramp": 240,
+      "rough": 240
+    },
+    "terrain_steps": {
+      "flat": 26799,
+      "ice": 5260,
+      "narrow": 5712,
+      "pillars": 7488,
+      "stairs": 4719,
+      "platform": 840,
+      "ramp": 11527,
+      "rough": 5815
+    },
+    "motion_pattern_counts": {
+      "zigzag": 6,
+      "figure8": 4,
+      "stopgo": 2,
+      "circle": 2,
+      "snake": 2,
+      "chaos": 4
+    },
+    "per_lane_laps_min": 6.001,
+    "ok": true,
+    "fail_reason": ""
+  },
+  {
+    "run": 15,
+    "seed": 20275347,
+    "out": "D:\\robomaster project\\exports\\robomaster_world_track\\scene6_extreme_gauntlet\\runs\\run15_seed20275347",
+    "attempts": 1,
+    "ts": "2026-12-21 16:33:00",
+    "scene": {
+      "id": 6,
+      "key": "scene6_extreme_gauntlet",
+      "title": "S6 extreme gauntlet: longest track, 8 distractors (3 cross/2 sweep/2 lookalike/1 static), 40cm bridges, 22cm stairs, chaos motion",
+      "difficulty_note": "d6: L=2.9m loop, 40cm bridges x2, 22cm 4-step stairs + platform, 13-14cm ramps, 6.2-6.6cm rough, ice x2, 5/6-pillar mazes, 8 distractors (3 cross/2 sweep/2 nearby-hue lookalike/1 static), fastest/largest-swing target incl. chaos motion",
+      "track": {
+        "type": "stadium loop",
+        "L": 2.9,
+        "R": 0.82,
+        "lane_width": 0.7,
+        "perimeter_m": 10.952,
+        "laps_target": 6,
+        "v_nominal_mps": 0.52
+      },
+      "terrain_segments": {
+        "bottom": [
+          {
+            "kind": "ice",
+            "u0": 0.04,
+            "u1": 0.42
+          },
+          {
+            "kind": "narrow",
+            "u0": 0.45,
+            "u1": 0.89,
+            "width": 0.4
+          },
+          {
+            "kind": "pillars",
+            "u0": 0.93,
+            "u1": 1.51,
+            "pillars": [
+              [
+                0.988,
+                0.245,
+                0.045
+              ],
+              [
+                1.104,
+                -0.245,
+                0.045
+              ],
+              [
+                1.22,
+                0.245,
+                0.045
+              ],
+              [
+                1.336,
+                -0.245,
+                0.045
+              ],
+              [
+                1.452,
+                0.245,
+                0.045
+              ]
+            ]
+          },
+          {
+            "kind": "stairs_up",
+            "u0": 1.55,
+            "u1": 1.91,
+            "n": 4,
+            "H": 0.22
+          },
+          {
+            "kind": "platform",
+            "u0": 1.91,
+            "u1": 2.07,
+            "H": 0.22
+          },
+          {
+            "kind": "stairs_down",
+            "u0": 2.07,
+            "u1": 2.43,
+            "n": 4,
+            "H": 0.22
+          },
+          {
+            "kind": "ramp_up",
+            "u0": 2.46,
+            "u1": 2.68,
+            "H": 0.13
+          },
+          {
+            "kind": "ramp_down",
+            "u0": 2.68,
+            "u1": 2.9,
+            "H": 0.13
+          }
+        ],
+        "top": [
+          {
+            "kind": "rough",
+            "u0": 0.04,
+            "u1": 0.46,
+            "A": 0.062
+          },
+          {
+            "kind": "narrow",
+            "u0": 0.48,
+            "u1": 0.92,
+            "width": 0.4
+          },
+          {
+            "kind": "rough",
+            "u0": 0.94,
+            "u1": 1.34,
+            "A": 0.066
+          },
+          {
+            "kind": "ice",
+            "u0": 1.36,
+            "u1": 1.76
+          },
+          {
+            "kind": "pillars",
+            "u0": 1.8,
+            "u1": 2.38,
+            "pillars": [
+              [
+                1.8483,
+                0.245,
+                0.045
+              ],
+              [
+                1.945,
+                -0.245,
+                0.045
+              ],
+              [
+                2.0417,
+                0.245,
+                0.045
+              ],
+              [
+                2.1383,
+                -0.245,
+                0.045
+              ],
+              [
+                2.235,
+                0.245,
+                0.045
+              ],
+              [
+                2.3317,
+                -0.245,
+                0.045
+              ]
+            ]
+          },
+          {
+            "kind": "ramp_up",
+            "u0": 2.42,
+            "u1": 2.66,
+            "H": 0.14
+          },
+          {
+            "kind": "ramp_down",
+            "u0": 2.66,
+            "u1": 2.9,
+            "H": 0.14
+          }
+        ]
+      },
+      "n_envs": 20,
+      "n_distractors_per_lane": 8,
+      "distractor_modes": [
+        "cross",
+        "sweep",
+        "lookalike",
+        "cross",
+        "static",
+        "lookalike",
+        "sweep",
+        "cross"
+      ],
+      "grid": {
+        "cols": 4,
+        "rows": 5,
+        "spacing": [
+          6.09,
+          3.19
+        ]
+      },
+      "seed": 20275347
+    },
+    "n_envs": 20,
+    "comp_mean": 26.33,
+    "comp_median": 21.779,
+    "comp_p95": 63.617,
+    "comp_max": 135.697,
+    "worst_lane": 34.146,
+    "best_lane": 19.87,
+    "yaw_err_mean": 23.012,
+    "pitch_err_mean": 8.675,
+    "det": 0.7925,
+    "sel": 0.5087,
+    "own_cos": 0.6753,
+    "cls20_top1": 0.4902,
+    "cls20_queries": 23759,
+    "lock_rate": 0.0595,
+    "in_view": 0.9072,
+    "laps_min": 6.001,
+    "laps_mean": 6.093,
+    "mileage_mean": 62.14,
+    "mileage_total": 1242.81,
+    "wall_hits": 18,
+    "pillar_hits": 506,
+    "off_track": 0,
+    "wall_time": 320.9,
+    "sim_time": 170.8,
+    "realtime_factor": 0.532,
+    "control_steps": 3416,
+    "terrain_classes": [
+      "ice",
+      "narrow",
+      "pillars",
+      "platform",
+      "ramp",
+      "rough",
+      "stairs"
+    ],
+    "terrain_classes_count": 7,
+    "terrain_passes": {
+      "ice": 258,
+      "narrow": 254,
+      "pillars": 240,
+      "stairs": 240,
+      "platform": 120,
+      "ramp": 240,
+      "rough": 240
+    },
+    "terrain_steps": {
+      "flat": 26792,
+      "ice": 5373,
+      "narrow": 5778,
+      "pillars": 7483,
+      "stairs": 4704,
+      "platform": 840,
+      "ramp": 11543,
+      "rough": 5807
+    },
+    "motion_pattern_counts": {
+      "chaos": 4,
+      "zigzag": 5,
+      "figure8": 4,
+      "circle": 5,
+      "stopgo": 2
+    },
+    "per_lane_laps_min": 6.001,
+    "ok": true,
+    "fail_reason": ""
+  },
+  {
+    "run": 16,
+    "seed": 20276356,
+    "out": "D:\\robomaster project\\exports\\robomaster_world_track\\scene6_extreme_gauntlet\\runs\\run16_seed20276356",
+    "attempts": 1,
+    "ts": "2026-12-21 16:38:22",
+    "scene": {
+      "id": 6,
+      "key": "scene6_extreme_gauntlet",
+      "title": "S6 extreme gauntlet: longest track, 8 distractors (3 cross/2 sweep/2 lookalike/1 static), 40cm bridges, 22cm stairs, chaos motion",
+      "difficulty_note": "d6: L=2.9m loop, 40cm bridges x2, 22cm 4-step stairs + platform, 13-14cm ramps, 6.2-6.6cm rough, ice x2, 5/6-pillar mazes, 8 distractors (3 cross/2 sweep/2 nearby-hue lookalike/1 static), fastest/largest-swing target incl. chaos motion",
+      "track": {
+        "type": "stadium loop",
+        "L": 2.9,
+        "R": 0.82,
+        "lane_width": 0.7,
+        "perimeter_m": 10.952,
+        "laps_target": 6,
+        "v_nominal_mps": 0.52
+      },
+      "terrain_segments": {
+        "bottom": [
+          {
+            "kind": "ice",
+            "u0": 0.04,
+            "u1": 0.42
+          },
+          {
+            "kind": "narrow",
+            "u0": 0.45,
+            "u1": 0.89,
+            "width": 0.4
+          },
+          {
+            "kind": "pillars",
+            "u0": 0.93,
+            "u1": 1.51,
+            "pillars": [
+              [
+                0.988,
+                0.245,
+                0.045
+              ],
+              [
+                1.104,
+                -0.245,
+                0.045
+              ],
+              [
+                1.22,
+                0.245,
+                0.045
+              ],
+              [
+                1.336,
+                -0.245,
+                0.045
+              ],
+              [
+                1.452,
+                0.245,
+                0.045
+              ]
+            ]
+          },
+          {
+            "kind": "stairs_up",
+            "u0": 1.55,
+            "u1": 1.91,
+            "n": 4,
+            "H": 0.22
+          },
+          {
+            "kind": "platform",
+            "u0": 1.91,
+            "u1": 2.07,
+            "H": 0.22
+          },
+          {
+            "kind": "stairs_down",
+            "u0": 2.07,
+            "u1": 2.43,
+            "n": 4,
+            "H": 0.22
+          },
+          {
+            "kind": "ramp_up",
+            "u0": 2.46,
+            "u1": 2.68,
+            "H": 0.13
+          },
+          {
+            "kind": "ramp_down",
+            "u0": 2.68,
+            "u1": 2.9,
+            "H": 0.13
+          }
+        ],
+        "top": [
+          {
+            "kind": "rough",
+            "u0": 0.04,
+            "u1": 0.46,
+            "A": 0.062
+          },
+          {
+            "kind": "narrow",
+            "u0": 0.48,
+            "u1": 0.92,
+            "width": 0.4
+          },
+          {
+            "kind": "rough",
+            "u0": 0.94,
+            "u1": 1.34,
+            "A": 0.066
+          },
+          {
+            "kind": "ice",
+            "u0": 1.36,
+            "u1": 1.76
+          },
+          {
+            "kind": "pillars",
+            "u0": 1.8,
+            "u1": 2.38,
+            "pillars": [
+              [
+                1.8483,
+                0.245,
+                0.045
+              ],
+              [
+                1.945,
+                -0.245,
+                0.045
+              ],
+              [
+                2.0417,
+                0.245,
+                0.045
+              ],
+              [
+                2.1383,
+                -0.245,
+                0.045
+              ],
+              [
+                2.235,
+                0.245,
+                0.045
+              ],
+              [
+                2.3317,
+                -0.245,
+                0.045
+              ]
+            ]
+          },
+          {
+            "kind": "ramp_up",
+            "u0": 2.42,
+            "u1": 2.66,
+            "H": 0.14
+          },
+          {
+            "kind": "ramp_down",
+            "u0": 2.66,
+            "u1": 2.9,
+            "H": 0.14
+          }
+        ]
+      },
+      "n_envs": 20,
+      "n_distractors_per_lane": 8,
+      "distractor_modes": [
+        "cross",
+        "sweep",
+        "lookalike",
+        "cross",
+        "static",
+        "lookalike",
+        "sweep",
+        "cross"
+      ],
+      "grid": {
+        "cols": 4,
+        "rows": 5,
+        "spacing": [
+          6.09,
+          3.19
+        ]
+      },
+      "seed": 20276356
+    },
+    "n_envs": 20,
+    "comp_mean": 25.71,
+    "comp_median": 21.217,
+    "comp_p95": 62.118,
+    "comp_max": 138.916,
+    "worst_lane": 31.005,
+    "best_lane": 19.151,
+    "yaw_err_mean": 22.313,
+    "pitch_err_mean": 8.751,
+    "det": 0.8316,
+    "sel": 0.5516,
+    "own_cos": 0.6958,
+    "cls20_top1": 0.55,
+    "cls20_queries": 25456,
+    "lock_rate": 0.0633,
+    "in_view": 0.911,
+    "laps_min": 6.0,
+    "laps_mean": 6.073,
+    "mileage_mean": 61.91,
+    "mileage_total": 1238.17,
+    "wall_hits": 20,
+    "pillar_hits": 591,
+    "off_track": 0,
+    "wall_time": 317.3,
+    "sim_time": 170.4,
+    "realtime_factor": 0.537,
+    "control_steps": 3408,
+    "terrain_classes": [
+      "ice",
+      "narrow",
+      "pillars",
+      "platform",
+      "ramp",
+      "rough",
+      "stairs"
+    ],
+    "terrain_classes_count": 7,
+    "terrain_passes": {
+      "ice": 256,
+      "narrow": 252,
+      "pillars": 240,
+      "stairs": 240,
+      "platform": 120,
+      "ramp": 240,
+      "rough": 240
+    },
+    "terrain_steps": {
+      "flat": 26786,
+      "ice": 5343,
+      "narrow": 5729,
+      "pillars": 7418,
+      "stairs": 4705,
+      "platform": 840,
+      "ramp": 11522,
+      "rough": 5817
+    },
+    "motion_pattern_counts": {
+      "chaos": 4,
+      "stopgo": 2,
+      "figure8": 4,
+      "circle": 5,
+      "zigzag": 2,
+      "snake": 3
+    },
+    "per_lane_laps_min": 6.0,
+    "ok": true,
+    "fail_reason": ""
+  },
+  {
+    "run": 17,
+    "seed": 20277365,
+    "out": "D:\\robomaster project\\exports\\robomaster_world_track\\scene6_extreme_gauntlet\\runs\\run17_seed20277365",
+    "attempts": 1,
+    "ts": "2026-12-21 16:43:54",
+    "scene": {
+      "id": 6,
+      "key": "scene6_extreme_gauntlet",
+      "title": "S6 extreme gauntlet: longest track, 8 distractors (3 cross/2 sweep/2 lookalike/1 static), 40cm bridges, 22cm stairs, chaos motion",
+      "difficulty_note": "d6: L=2.9m loop, 40cm bridges x2, 22cm 4-step stairs + platform, 13-14cm ramps, 6.2-6.6cm rough, ice x2, 5/6-pillar mazes, 8 distractors (3 cross/2 sweep/2 nearby-hue lookalike/1 static), fastest/largest-swing target incl. chaos motion",
+      "track": {
+        "type": "stadium loop",
+        "L": 2.9,
+        "R": 0.82,
+        "lane_width": 0.7,
+        "perimeter_m": 10.952,
+        "laps_target": 6,
+        "v_nominal_mps": 0.52
+      },
+      "terrain_segments": {
+        "bottom": [
+          {
+            "kind": "ice",
+            "u0": 0.04,
+            "u1": 0.42
+          },
+          {
+            "kind": "narrow",
+            "u0": 0.45,
+            "u1": 0.89,
+            "width": 0.4
+          },
+          {
+            "kind": "pillars",
+            "u0": 0.93,
+            "u1": 1.51,
+            "pillars": [
+              [
+                0.988,
+                0.245,
+                0.045
+              ],
+              [
+                1.104,
+                -0.245,
+                0.045
+              ],
+              [
+                1.22,
+                0.245,
+                0.045
+              ],
+              [
+                1.336,
+                -0.245,
+                0.045
+              ],
+              [
+                1.452,
+                0.245,
+                0.045
+              ]
+            ]
+          },
+          {
+            "kind": "stairs_up",
+            "u0": 1.55,
+            "u1": 1.91,
+            "n": 4,
+            "H": 0.22
+          },
+          {
+            "kind": "platform",
+            "u0": 1.91,
+            "u1": 2.07,
+            "H": 0.22
+          },
+          {
+            "kind": "stairs_down",
+            "u0": 2.07,
+            "u1": 2.43,
+            "n": 4,
+            "H": 0.22
+          },
+          {
+            "kind": "ramp_up",
+            "u0": 2.46,
+            "u1": 2.68,
+            "H": 0.13
+          },
+          {
+            "kind": "ramp_down",
+            "u0": 2.68,
+            "u1": 2.9,
+            "H": 0.13
+          }
+        ],
+        "top": [
+          {
+            "kind": "rough",
+            "u0": 0.04,
+            "u1": 0.46,
+            "A": 0.062
+          },
+          {
+            "kind": "narrow",
+            "u0": 0.48,
+            "u1": 0.92,
+            "width": 0.4
+          },
+          {
+            "kind": "rough",
+            "u0": 0.94,
+            "u1": 1.34,
+            "A": 0.066
+          },
+          {
+            "kind": "ice",
+            "u0": 1.36,
+            "u1": 1.76
+          },
+          {
+            "kind": "pillars",
+            "u0": 1.8,
+            "u1": 2.38,
+            "pillars": [
+              [
+                1.8483,
+                0.245,
+                0.045
+              ],
+              [
+                1.945,
+                -0.245,
+                0.045
+              ],
+              [
+                2.0417,
+                0.245,
+                0.045
+              ],
+              [
+                2.1383,
+                -0.245,
+                0.045
+              ],
+              [
+                2.235,
+                0.245,
+                0.045
+              ],
+              [
+                2.3317,
+                -0.245,
+                0.045
+              ]
+            ]
+          },
+          {
+            "kind": "ramp_up",
+            "u0": 2.42,
+            "u1": 2.66,
+            "H": 0.14
+          },
+          {
+            "kind": "ramp_down",
+            "u0": 2.66,
+            "u1": 2.9,
+            "H": 0.14
+          }
+        ]
+      },
+      "n_envs": 20,
+      "n_distractors_per_lane": 8,
+      "distractor_modes": [
+        "cross",
+        "sweep",
+        "lookalike",
+        "cross",
+        "static",
+        "lookalike",
+        "sweep",
+        "cross"
+      ],
+      "grid": {
+        "cols": 4,
+        "rows": 5,
+        "spacing": [
+          6.09,
+          3.19
+        ]
+      },
+      "seed": 20277365
+    },
+    "n_envs": 20,
+    "comp_mean": 26.09,
+    "comp_median": 21.591,
+    "comp_p95": 62.844,
+    "comp_max": 119.704,
+    "worst_lane": 29.844,
+    "best_lane": 19.309,
+    "yaw_err_mean": 22.62,
+    "pitch_err_mean": 8.941,
+    "det": 0.8211,
+    "sel": 0.4892,
+    "own_cos": 0.6635,
+    "cls20_top1": 0.4914,
+    "cls20_queries": 24908,
+    "lock_rate": 0.0559,
+    "in_view": 0.9107,
+    "laps_min": 6.001,
+    "laps_mean": 6.073,
+    "mileage_mean": 61.9,
+    "mileage_total": 1237.91,
+    "wall_hits": 22,
+    "pillar_hits": 601,
+    "off_track": 0,
+    "wall_time": 327.3,
+    "sim_time": 170.4,
+    "realtime_factor": 0.521,
+    "control_steps": 3408,
+    "terrain_classes": [
+      "ice",
+      "narrow",
+      "pillars",
+      "platform",
+      "ramp",
+      "rough",
+      "stairs"
+    ],
+    "terrain_classes_count": 7,
+    "terrain_passes": {
+      "ice": 255,
+      "narrow": 253,
+      "pillars": 240,
+      "stairs": 240,
+      "platform": 120,
+      "ramp": 240,
+      "rough": 240
+    },
+    "terrain_steps": {
+      "flat": 26807,
+      "ice": 5288,
+      "narrow": 5718,
+      "pillars": 7453,
+      "stairs": 4707,
+      "platform": 840,
+      "ramp": 11537,
+      "rough": 5810
+    },
+    "motion_pattern_counts": {
+      "zigzag": 6,
+      "figure8": 3,
+      "circle": 6,
+      "stopgo": 3,
+      "chaos": 1,
+      "snake": 1
+    },
+    "per_lane_laps_min": 6.001,
+    "ok": true,
+    "fail_reason": ""
+  },
+  {
+    "run": 18,
+    "seed": 20278374,
+    "out": "D:\\robomaster project\\exports\\robomaster_world_track\\scene6_extreme_gauntlet\\runs\\run18_seed20278374",
+    "attempts": 1,
+    "ts": "2026-12-21 16:49:20",
+    "scene": {
+      "id": 6,
+      "key": "scene6_extreme_gauntlet",
+      "title": "S6 extreme gauntlet: longest track, 8 distractors (3 cross/2 sweep/2 lookalike/1 static), 40cm bridges, 22cm stairs, chaos motion",
+      "difficulty_note": "d6: L=2.9m loop, 40cm bridges x2, 22cm 4-step stairs + platform, 13-14cm ramps, 6.2-6.6cm rough, ice x2, 5/6-pillar mazes, 8 distractors (3 cross/2 sweep/2 nearby-hue lookalike/1 static), fastest/largest-swing target incl. chaos motion",
+      "track": {
+        "type": "stadium loop",
+        "L": 2.9,
+        "R": 0.82,
+        "lane_width": 0.7,
+        "perimeter_m": 10.952,
+        "laps_target": 6,
+        "v_nominal_mps": 0.52
+      },
+      "terrain_segments": {
+        "bottom": [
+          {
+            "kind": "ice",
+            "u0": 0.04,
+            "u1": 0.42
+          },
+          {
+            "kind": "narrow",
+            "u0": 0.45,
+            "u1": 0.89,
+            "width": 0.4
+          },
+          {
+            "kind": "pillars",
+            "u0": 0.93,
+            "u1": 1.51,
+            "pillars": [
+              [
+                0.988,
+                0.245,
+                0.045
+              ],
+              [
+                1.104,
+                -0.245,
+                0.045
+              ],
+              [
+                1.22,
+                0.245,
+                0.045
+              ],
+              [
+                1.336,
+                -0.245,
+                0.045
+              ],
+              [
+                1.452,
+                0.245,
+                0.045
+              ]
+            ]
+          },
+          {
+            "kind": "stairs_up",
+            "u0": 1.55,
+            "u1": 1.91,
+            "n": 4,
+            "H": 0.22
+          },
+          {
+            "kind": "platform",
+            "u0": 1.91,
+            "u1": 2.07,
+            "H": 0.22
+          },
+          {
+            "kind": "stairs_down",
+            "u0": 2.07,
+            "u1": 2.43,
+            "n": 4,
+            "H": 0.22
+          },
+          {
+            "kind": "ramp_up",
+            "u0": 2.46,
+            "u1": 2.68,
+            "H": 0.13
+          },
+          {
+            "kind": "ramp_down",
+            "u0": 2.68,
+            "u1": 2.9,
+            "H": 0.13
+          }
+        ],
+        "top": [
+          {
+            "kind": "rough",
+            "u0": 0.04,
+            "u1": 0.46,
+            "A": 0.062
+          },
+          {
+            "kind": "narrow",
+            "u0": 0.48,
+            "u1": 0.92,
+            "width": 0.4
+          },
+          {
+            "kind": "rough",
+            "u0": 0.94,
+            "u1": 1.34,
+            "A": 0.066
+          },
+          {
+            "kind": "ice",
+            "u0": 1.36,
+            "u1": 1.76
+          },
+          {
+            "kind": "pillars",
+            "u0": 1.8,
+            "u1": 2.38,
+            "pillars": [
+              [
+                1.8483,
+                0.245,
+                0.045
+              ],
+              [
+                1.945,
+                -0.245,
+                0.045
+              ],
+              [
+                2.0417,
+                0.245,
+                0.045
+              ],
+              [
+                2.1383,
+                -0.245,
+                0.045
+              ],
+              [
+                2.235,
+                0.245,
+                0.045
+              ],
+              [
+                2.3317,
+                -0.245,
+                0.045
+              ]
+            ]
+          },
+          {
+            "kind": "ramp_up",
+            "u0": 2.42,
+            "u1": 2.66,
+            "H": 0.14
+          },
+          {
+            "kind": "ramp_down",
+            "u0": 2.66,
+            "u1": 2.9,
+            "H": 0.14
+          }
+        ]
+      },
+      "n_envs": 20,
+      "n_distractors_per_lane": 8,
+      "distractor_modes": [
+        "cross",
+        "sweep",
+        "lookalike",
+        "cross",
+        "static",
+        "lookalike",
+        "sweep",
+        "cross"
+      ],
+      "grid": {
+        "cols": 4,
+        "rows": 5,
+        "spacing": [
+          6.09,
+          3.19
+        ]
+      },
+      "seed": 20278374
+    },
+    "n_envs": 20,
+    "comp_mean": 27.476,
+    "comp_median": 23.042,
+    "comp_p95": 64.938,
+    "comp_max": 125.986,
+    "worst_lane": 30.71,
+    "best_lane": 21.212,
+    "yaw_err_mean": 24.227,
+    "pitch_err_mean": 8.956,
+    "det": 0.8043,
+    "sel": 0.4601,
+    "own_cos": 0.6743,
+    "cls20_top1": 0.4593,
+    "cls20_queries": 24126,
+    "lock_rate": 0.0467,
+    "in_view": 0.9036,
+    "laps_min": 6.001,
+    "laps_mean": 6.07,
+    "mileage_mean": 61.87,
+    "mileage_total": 1237.42,
+    "wall_hits": 23,
+    "pillar_hits": 602,
+    "off_track": 0,
+    "wall_time": 321.3,
+    "sim_time": 170.35,
+    "realtime_factor": 0.53,
+    "control_steps": 3407,
+    "terrain_classes": [
+      "ice",
+      "narrow",
+      "pillars",
+      "platform",
+      "ramp",
+      "rough",
+      "stairs"
+    ],
+    "terrain_classes_count": 7,
+    "terrain_passes": {
+      "ice": 255,
+      "narrow": 252,
+      "pillars": 240,
+      "stairs": 240,
+      "platform": 120,
+      "ramp": 240,
+      "rough": 240
+    },
+    "terrain_steps": {
+      "flat": 26791,
+      "ice": 5302,
+      "narrow": 5727,
+      "pillars": 7422,
+      "stairs": 4715,
+      "platform": 840,
+      "ramp": 11529,
+      "rough": 5814
+    },
+    "motion_pattern_counts": {
+      "snake": 3,
+      "figure8": 8,
+      "circle": 3,
+      "stopgo": 4,
+      "zigzag": 2
+    },
+    "per_lane_laps_min": 6.001,
+    "ok": true,
+    "fail_reason": ""
+  },
+  {
+    "run": 19,
+    "seed": 20279383,
+    "out": "D:\\robomaster project\\exports\\robomaster_world_track\\scene6_extreme_gauntlet\\runs\\run19_seed20279383",
+    "attempts": 1,
+    "ts": "2026-12-21 16:54:48",
+    "scene": {
+      "id": 6,
+      "key": "scene6_extreme_gauntlet",
+      "title": "S6 extreme gauntlet: longest track, 8 distractors (3 cross/2 sweep/2 lookalike/1 static), 40cm bridges, 22cm stairs, chaos motion",
+      "difficulty_note": "d6: L=2.9m loop, 40cm bridges x2, 22cm 4-step stairs + platform, 13-14cm ramps, 6.2-6.6cm rough, ice x2, 5/6-pillar mazes, 8 distractors (3 cross/2 sweep/2 nearby-hue lookalike/1 static), fastest/largest-swing target incl. chaos motion",
+      "track": {
+        "type": "stadium loop",
+        "L": 2.9,
+        "R": 0.82,
+        "lane_width": 0.7,
+        "perimeter_m": 10.952,
+        "laps_target": 6,
+        "v_nominal_mps": 0.52
+      },
+      "terrain_segments": {
+        "bottom": [
+          {
+            "kind": "ice",
+            "u0": 0.04,
+            "u1": 0.42
+          },
+          {
+            "kind": "narrow",
+            "u0": 0.45,
+            "u1": 0.89,
+            "width": 0.4
+          },
+          {
+            "kind": "pillars",
+            "u0": 0.93,
+            "u1": 1.51,
+            "pillars": [
+              [
+                0.988,
+                0.245,
+                0.045
+              ],
+              [
+                1.104,
+                -0.245,
+                0.045
+              ],
+              [
+                1.22,
+                0.245,
+                0.045
+              ],
+              [
+                1.336,
+                -0.245,
+                0.045
+              ],
+              [
+                1.452,
+                0.245,
+                0.045
+              ]
+            ]
+          },
+          {
+            "kind": "stairs_up",
+            "u0": 1.55,
+            "u1": 1.91,
+            "n": 4,
+            "H": 0.22
+          },
+          {
+            "kind": "platform",
+            "u0": 1.91,
+            "u1": 2.07,
+            "H": 0.22
+          },
+          {
+            "kind": "stairs_down",
+            "u0": 2.07,
+            "u1": 2.43,
+            "n": 4,
+            "H": 0.22
+          },
+          {
+            "kind": "ramp_up",
+            "u0": 2.46,
+            "u1": 2.68,
+            "H": 0.13
+          },
+          {
+            "kind": "ramp_down",
+            "u0": 2.68,
+            "u1": 2.9,
+            "H": 0.13
+          }
+        ],
+        "top": [
+          {
+            "kind": "rough",
+            "u0": 0.04,
+            "u1": 0.46,
+            "A": 0.062
+          },
+          {
+            "kind": "narrow",
+            "u0": 0.48,
+            "u1": 0.92,
+            "width": 0.4
+          },
+          {
+            "kind": "rough",
+            "u0": 0.94,
+            "u1": 1.34,
+            "A": 0.066
+          },
+          {
+            "kind": "ice",
+            "u0": 1.36,
+            "u1": 1.76
+          },
+          {
+            "kind": "pillars",
+            "u0": 1.8,
+            "u1": 2.38,
+            "pillars": [
+              [
+                1.8483,
+                0.245,
+                0.045
+              ],
+              [
+                1.945,
+                -0.245,
+                0.045
+              ],
+              [
+                2.0417,
+                0.245,
+                0.045
+              ],
+              [
+                2.1383,
+                -0.245,
+                0.045
+              ],
+              [
+                2.235,
+                0.245,
+                0.045
+              ],
+              [
+                2.3317,
+                -0.245,
+                0.045
+              ]
+            ]
+          },
+          {
+            "kind": "ramp_up",
+            "u0": 2.42,
+            "u1": 2.66,
+            "H": 0.14
+          },
+          {
+            "kind": "ramp_down",
+            "u0": 2.66,
+            "u1": 2.9,
+            "H": 0.14
+          }
+        ]
+      },
+      "n_envs": 20,
+      "n_distractors_per_lane": 8,
+      "distractor_modes": [
+        "cross",
+        "sweep",
+        "lookalike",
+        "cross",
+        "static",
+        "lookalike",
+        "sweep",
+        "cross"
+      ],
+      "grid": {
+        "cols": 4,
+        "rows": 5,
+        "spacing": [
+          6.09,
+          3.19
+        ]
+      },
+      "seed": 20279383
+    },
+    "n_envs": 20,
+    "comp_mean": 24.676,
+    "comp_median": 20.568,
+    "comp_p95": 59.257,
+    "comp_max": 132.388,
+    "worst_lane": 28.514,
+    "best_lane": 18.82,
+    "yaw_err_mean": 21.082,
+    "pitch_err_mean": 8.994,
+    "det": 0.8416,
+    "sel": 0.4729,
+    "own_cos": 0.6908,
+    "cls20_top1": 0.4191,
+    "cls20_queries": 25918,
+    "lock_rate": 0.0612,
+    "in_view": 0.9252,
+    "laps_min": 6.002,
+    "laps_mean": 6.085,
+    "mileage_mean": 62.04,
+    "mileage_total": 1240.8,
+    "wall_hits": 21,
+    "pillar_hits": 543,
+    "off_track": 0,
+    "wall_time": 322.8,
+    "sim_time": 170.6,
+    "realtime_factor": 0.528,
+    "control_steps": 3412,
+    "terrain_classes": [
+      "ice",
+      "narrow",
+      "pillars",
+      "platform",
+      "ramp",
+      "rough",
+      "stairs"
+    ],
+    "terrain_classes_count": 7,
+    "terrain_passes": {
+      "ice": 256,
+      "narrow": 254,
+      "pillars": 240,
+      "stairs": 240,
+      "platform": 120,
+      "ramp": 240,
+      "rough": 240
+    },
+    "terrain_steps": {
+      "flat": 26804,
+      "ice": 5335,
+      "narrow": 5758,
+      "pillars": 7447,
+      "stairs": 4711,
+      "platform": 840,
+      "ramp": 11530,
+      "rough": 5815
+    },
+    "motion_pattern_counts": {
+      "snake": 7,
+      "circle": 1,
+      "chaos": 5,
+      "stopgo": 2,
+      "zigzag": 3,
+      "figure8": 2
+    },
+    "per_lane_laps_min": 6.002,
+    "ok": true,
+    "fail_reason": ""
+  }
+]

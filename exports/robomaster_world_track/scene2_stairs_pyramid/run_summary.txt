@@ -1,0 +1,35 @@
+[14:29:12] === world_track scene 2 (scene2_stairs_pyramid) :: S2 stairs pyramid + platform + rough + ramp + ice + distractors
+[14:29:12] perimeter=8.798 m, target laps=6 -> 52.79 m nominal per robot; lane width=0.76
+[14:29:12] targets: L0:cone/solid/r=0.154/zigzag, L1:cylinder/gradient/r=0.151/zigzag, L2:composite/gradient/r=0.145/zigzag, L3:octahedron/gradient/r=0.101/stopgo, L4:composite/checker/r=0.085/stopgo, L5:cone/solid/r=0.155/snake, L6:composite/solid/r=0.161/snake, L7:sphere/stripe/r=0.157/stopgo, L8:octahedron/solid/r=0.087/snake, L9:octahedron/gradient/r=0.131/zigzag, L10:ring/stripe/r=0.090/stopgo, L11:octahedron/gradient/r=0.105/zigzag, L12:sphere/gradient/r=0.114/zigzag, L13:cone/stripe/r=0.126/snake, L14:cube/stripe/r=0.163/snake, L15:composite/gradient/r=0.106/stopgo, L16:ring/gradient/r=0.145/zigzag, L17:sphere/stripe/r=0.144/stopgo, L18:octahedron/checker/r=0.154/zigzag, L19:sphere/stripe/r=0.087/stopgo
+[14:29:13] world compiled: nbody=161 ngeom=939 njoint=160 nu=100 nmocap=60 ncam=20 xml=0.22MB compile=0.20s
+[14:29:13] encoder loaded: D:\robomaster project\exports\robomaster_world_track\appearance_encoder\encoder.pt (emb_dim=32, held-out val top1=0.6323529411764706)
+[14:29:13] REAL MuJoCo window opened (passive viewer, UI hidden), wide cam dist=21.6 az=90 elev=-64; grid 4x5 slots sx=5.26 sy=3.06
+[14:29:14] SHOT stage0_enroll_observe.png: PrintWindow ok=True size=1732x1137 -> D:\robomaster project\exports\robomaster_world_track\scene2_stairs_pyramid\stage0_enroll_observe.png at 14:29:14
+[14:29:15] LEARN phase: 12 onboard-camera frames per lane rendered (cam 192x108); prototype_stats={'emb_dim': 32, 'bank_shape': [20, 12, 32], 'color_dim': 48, 'mean_inter_proto_cosine': 0.1863, 'max_inter_proto_cosine': 0.9187, 'min_inter_proto_cosine': -0.5924, 'bank_own_best_mean': 1.0, 'bank_own_best_p05': 1.0, 'bank_own_best_min': 1.0, 'bank_other_best_mean': 0.7912, 'bank_other_best_max': 0.9794, 'bank_margin_mean': 0.2088}; time=2.2s
+[14:29:15] TRACK phase: target 6 laps (52.8 m nominal) per robot, est_steps=2999, max_steps=4898, rate=2.5x realtime, perception every 2 steps (0.10s)
+[14:29:16] step 0/4898 t=0.0s laps(min)=0.00/6 comp_err(last100)=16.21deg vis: det=20/20 sel_acc=0.000 cls20_acc=0.000 (0q) wall=0.2s
+[14:29:17] SHOT stage1_start.png: PrintWindow ok=True size=1732x1137 -> D:\robomaster project\exports\robomaster_world_track\scene2_stairs_pyramid\stage1_start.png at 14:29:17
+[14:29:32] step 200/4898 t=10.0s laps(min)=0.43/6 comp_err(last100)=15.16deg vis: det=1963/2020 sel_acc=0.966 cls20_acc=0.653 (1914q) wall=17.1s
+[14:29:49] step 400/4898 t=20.0s laps(min)=0.83/6 comp_err(last100)=13.23deg vis: det=3918/4020 sel_acc=0.972 cls20_acc=0.660 (3844q) wall=33.5s
+[14:30:05] step 600/4898 t=30.0s laps(min)=1.26/6 comp_err(last100)=13.96deg vis: det=5875/6020 sel_acc=0.970 cls20_acc=0.651 (5773q) wall=49.9s
+[14:30:22] step 800/4898 t=40.0s laps(min)=1.69/6 comp_err(last100)=10.54deg vis: det=7825/8020 sel_acc=0.974 cls20_acc=0.652 (7698q) wall=66.4s
+[14:30:38] step 1000/4898 t=50.0s laps(min)=2.14/6 comp_err(last100)=11.96deg vis: det=9785/10020 sel_acc=0.974 cls20_acc=0.657 (9629q) wall=82.9s
+[14:30:55] step 1200/4898 t=60.0s laps(min)=2.57/6 comp_err(last100)=9.33deg vis: det=11727/12020 sel_acc=0.975 cls20_acc=0.655 (11549q) wall=99.4s
+[14:31:11] step 1400/4898 t=70.0s laps(min)=3.02/6 comp_err(last100)=13.80deg vis: det=13680/14020 sel_acc=0.974 cls20_acc=0.653 (13477q) wall=115.9s
+[14:31:20] SHOT stage2_mid.png: PrintWindow ok=True size=1732x1137 -> D:\robomaster project\exports\robomaster_world_track\scene2_stairs_pyramid\stage2_mid.png at 14:31:20
+[14:31:20] SHOT stage2_mid_desktop.png: saved D:\robomaster project\exports\robomaster_world_track\scene2_stairs_pyramid\stage2_mid_desktop.png 1280x800 at 14:31:20
+[14:31:21] SHOT stage2_mid_closeup_lane0.png: PrintWindow ok=True size=1732x1137 -> D:\robomaster project\exports\robomaster_world_track\scene2_stairs_pyramid\stage2_mid_closeup_lane0.png at 14:31:21
+[14:31:29] step 1600/4898 t=80.0s laps(min)=3.46/6 comp_err(last100)=15.10deg vis: det=15616/16020 sel_acc=0.974 cls20_acc=0.649 (15384q) wall=133.6s
+[14:31:45] step 1800/4898 t=90.0s laps(min)=3.87/6 comp_err(last100)=14.90deg vis: det=17568/18020 sel_acc=0.975 cls20_acc=0.651 (17307q) wall=149.8s
+[14:32:01] step 2000/4898 t=100.0s laps(min)=4.29/6 comp_err(last100)=16.01deg vis: det=19509/20020 sel_acc=0.975 cls20_acc=0.650 (19220q) wall=165.6s
+[14:32:17] step 2200/4898 t=110.0s laps(min)=4.72/6 comp_err(last100)=10.55deg vis: det=21464/22020 sel_acc=0.976 cls20_acc=0.651 (21156q) wall=181.4s
+[14:32:33] step 2400/4898 t=120.0s laps(min)=5.17/6 comp_err(last100)=12.02deg vis: det=23417/24020 sel_acc=0.976 cls20_acc=0.651 (23080q) wall=197.4s
+[14:32:49] step 2600/4898 t=130.0s laps(min)=5.60/6 comp_err(last100)=10.26deg vis: det=25370/26020 sel_acc=0.976 cls20_acc=0.652 (25012q) wall=213.2s
+[14:33:03] SHOT stage3_end.png: PrintWindow ok=True size=1732x1137 -> D:\robomaster project\exports\robomaster_world_track\scene2_stairs_pyramid\stage3_end.png at 14:33:03
+[14:33:04] SHOT stage3_end_closeup_lane0.png: PrintWindow ok=True size=1732x1137 -> D:\robomaster project\exports\robomaster_world_track\scene2_stairs_pyramid\stage3_end_closeup_lane0.png at 14:33:04
+[14:33:04] STOP at step 2775: min_laps=6.001 (laps reached)
+[14:33:04] AGG mileage mean=48.11m min=47.92m total=962.14m laps(min/mean)=6.001/6.015
+[14:33:04] AGG track err: comp mean=12.94 p95=32.695 max=95.678 |yaw|mean=11.22 |pitch|mean=4.123 lock_rate=0.2 in_view=0.9953 worst_lane_mean=21.045
+[14:33:04] AGG terrain classes=['ice', 'platform', 'ramp', 'rough', 'stairs'] passes={'stairs': 240, 'platform': 120, 'rough': 120, 'ramp': 120, 'ice': 120} wall_hits=0 pillar_hits=0 off_track=0
+[14:33:04] AGG appearance: det_rate=0.9744 selection_acc=0.9758 own_cos_mean=0.5531 | 20-way cls top1=0.6522 on 26662 queries | per-shape={"cone": {"queries": 4150, "correct": 1035, "acc": 0.2494}, "cylinder": {"queries": 1379, "correct": 1377, "acc": 0.9985}, "composite": {"queries": 4871, "correct": 3270, "acc": 0.6713}, "octahedron": {"queries": 6834, "correct": 4308, "acc": 0.6304}, "sphere": {"queries": 5452, "correct": 4798, "acc": 0.88}, "ring": {"queries": 2721, "correct": 1506, "acc": 0.5535}, "cube": {"queries": 1255, "correct": 1094, "acc": 0.8717}}
+[14:33:04] DONE scene 2 wall=231.6s sim=138.8s -> D:\robomaster project\exports\robomaster_world_track\scene2_stairs_pyramid

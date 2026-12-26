@@ -1,0 +1,3353 @@
+{
+ "instances": 168,
+ "views_per_instance": 8,
+ "crops": 1344,
+ "epochs": 360,
+ "emb_dim": 32,
+ "loss_first": 2.9239274859428406,
+ "loss_last": 0.0033269176880518594,
+ "heldout_n_way": 24,
+ "heldout_top1_acc": 0.9583333333333334,
+ "heldout_queries": 96,
+ "train_subset_top1_acc": 1.0,
+ "chance": 0.041666666666666664,
+ "specs": [
+  {
+   "shape": "sphere",
+   "r_m": 0.1048,
+   "diameter_m": 0.2096,
+   "texture": "checker",
+   "color1": [
+    0.931,
+    0.7,
+    0.141
+   ],
+   "color2": [
+    0.196,
+    0.984,
+    0.856
+   ],
+   "params": {},
+   "instance": 0
+  },
+  {
+   "shape": "composite",
+   "r_m": 0.1414,
+   "diameter_m": 0.2828,
+   "texture": "stripe",
+   "color1": [
+    0.349,
+    0.035,
+    0.702
+   ],
+   "color2": [
+    0.12,
+    0.201,
+    0.94
+   ],
+   "params": {
+    "variant": "stack"
+   },
+   "instance": 1
+  },
+  {
+   "shape": "ring",
+   "r_m": 0.1404,
+   "diameter_m": 0.2809,
+   "texture": "solid",
+   "color1": [
+    0.175,
+    0.356,
+    0.659
+   ],
+   "color2": [
+    0.012,
+    0.702,
+    0.093
+   ],
+   "params": {
+    "tilt_deg": 9.192
+   },
+   "instance": 2
+  },
+  {
+   "shape": "octahedron",
+   "r_m": 0.0846,
+   "diameter_m": 0.1692,
+   "texture": "solid",
+   "color1": [
+    0.311,
+    0.741,
+    0.029
+   ],
+   "color2": [
+    0.299,
+    0.578,
+    0.874
+   ],
+   "params": {
+    "sz": 0.9574
+   },
+   "instance": 3
+  },
+  {
+   "shape": "octahedron",
+   "r_m": 0.15,
+   "diameter_m": 0.3001,
+   "texture": "gradient",
+   "color1": [
+    0.334,
+    0.908,
+    0.643
+   ],
+   "color2": [
+    0.495,
+    0.182,
+    0.636
+   ],
+   "params": {
+    "sz": 0.9137
+   },
+   "instance": 4
+  },
+  {
+   "shape": "cylinder",
+   "r_m": 0.0864,
+   "diameter_m": 0.1729,
+   "texture": "stripe",
+   "color1": [
+    0.266,
+    0.747,
+    0.649
+   ],
+   "color2": [
+    0.019,
+    0.588,
+    0.976
+   ],
+   "params": {
+    "h": 0.0779
+   },
+   "instance": 5
+  },
+  {
+   "shape": "ring",
+   "r_m": 0.1561,
+   "diameter_m": 0.3121,
+   "texture": "solid",
+   "color1": [
+    0.728,
+    0.733,
+    0.062
+   ],
+   "color2": [
+    0.372,
+    0.119,
+    0.943
+   ],
+   "params": {
+    "tilt_deg": 6.887
+   },
+   "instance": 6
+  },
+  {
+   "shape": "octahedron",
+   "r_m": 0.1347,
+   "diameter_m": 0.2694,
+   "texture": "stripe",
+   "color1": [
+    0.584,
+    0.361,
+    0.872
+   ],
+   "color2": [
+    0.349,
+    0.829,
+    0.313
+   ],
+   "params": {
+    "sz": 1.1078
+   },
+   "instance": 7
+  },
+  {
+   "shape": "cube",
+   "r_m": 0.1298,
+   "diameter_m": 0.2596,
+   "texture": "stripe",
+   "color1": [
+    0.217,
+    0.328,
+    0.964
+   ],
+   "color2": [
+    0.721,
+    0.755,
+    0.242
+   ],
+   "params": {
+    "sy": 1.0004,
+    "sz": 0.8088
+   },
+   "instance": 8
+  },
+  {
+   "shape": "cone",
+   "r_m": 0.1457,
+   "diameter_m": 0.2914,
+   "texture": "stripe",
+   "color1": [
+    0.434,
+    0.067,
+    0.65
+   ],
+   "color2": [
+    0.706,
+    0.954,
+    0.045
+   ],
+   "params": {
+    "h": 0.1667
+   },
+   "instance": 9
+  },
+  {
+   "shape": "cone",
+   "r_m": 0.1274,
+   "diameter_m": 0.2548,
+   "texture": "checker",
+   "color1": [
+    0.361,
+    0.628,
+    0.165
+   ],
+   "color2": [
+    0.52,
+    0.969,
+    0.318
+   ],
+   "params": {
+    "h": 0.1432
+   },
+   "instance": 10
+  },
+  {
+   "shape": "cylinder",
+   "r_m": 0.1156,
+   "diameter_m": 0.2312,
+   "texture": "gradient",
+   "color1": [
+    0.134,
+    0.822,
+    0.793
+   ],
+   "color2": [
+    0.957,
+    0.193,
+    0.303
+   ],
+   "params": {
+    "h": 0.0995
+   },
+   "instance": 11
+  },
+  {
+   "shape": "cone",
+   "r_m": 0.0943,
+   "diameter_m": 0.1886,
+   "texture": "gradient",
+   "color1": [
+    0.805,
+    0.156,
+    0.683
+   ],
+   "color2": [
+    0.278,
+    0.878,
+    0.406
+   ],
+   "params": {
+    "h": 0.123
+   },
+   "instance": 12
+  },
+  {
+   "shape": "composite",
+   "r_m": 0.1488,
+   "diameter_m": 0.2976,
+   "texture": "checker",
+   "color1": [
+    0.804,
+    0.002,
+    0.261
+   ],
+   "color2": [
+    0.808,
+    0.73,
+    0.355
+   ],
+   "params": {
+    "variant": "dumbbell"
+   },
+   "instance": 13
+  },
+  {
+   "shape": "composite",
+   "r_m": 0.0862,
+   "diameter_m": 0.1724,
+   "texture": "solid",
+   "color1": [
+    0.404,
+    0.682,
+    0.002
+   ],
+   "color2": [
+    0.587,
+    0.283,
+    0.975
+   ],
+   "params": {
+    "variant": "stack"
+   },
+   "instance": 14
+  },
+  {
+   "shape": "ring",
+   "r_m": 0.1281,
+   "diameter_m": 0.2561,
+   "texture": "stripe",
+   "color1": [
+    0.787,
+    0.175,
+    0.223
+   ],
+   "color2": [
+    0.528,
+    0.111,
+    0.696
+   ],
+   "params": {
+    "tilt_deg": 12.8735
+   },
+   "instance": 15
+  },
+  {
+   "shape": "ring",
+   "r_m": 0.0766,
+   "diameter_m": 0.1531,
+   "texture": "gradient",
+   "color1": [
+    0.638,
+    0.131,
+    0.509
+   ],
+   "color2": [
+    0.115,
+    0.624,
+    0.414
+   ],
+   "params": {
+    "tilt_deg": 8.275
+   },
+   "instance": 16
+  },
+  {
+   "shape": "cone",
+   "r_m": 0.1141,
+   "diameter_m": 0.2281,
+   "texture": "solid",
+   "color1": [
+    0.471,
+    0.248,
+    0.664
+   ],
+   "color2": [
+    0.216,
+    0.048,
+    0.954
+   ],
+   "params": {
+    "h": 0.1733
+   },
+   "instance": 17
+  },
+  {
+   "shape": "cone",
+   "r_m": 0.1684,
+   "diameter_m": 0.3369,
+   "texture": "solid",
+   "color1": [
+    0.079,
+    0.686,
+    0.779
+   ],
+   "color2": [
+    0.031,
+    0.784,
+    0.121
+   ],
+   "params": {
+    "h": 0.227
+   },
+   "instance": 18
+  },
+  {
+   "shape": "cylinder",
+   "r_m": 0.0857,
+   "diameter_m": 0.1713,
+   "texture": "gradient",
+   "color1": [
+    0.889,
+    0.723,
+    0.196
+   ],
+   "color2": [
+    0.385,
+    0.186,
+    0.624
+   ],
+   "params": {
+    "h": 0.1048
+   },
+   "instance": 19
+  },
+  {
+   "shape": "cylinder",
+   "r_m": 0.093,
+   "diameter_m": 0.186,
+   "texture": "stripe",
+   "color1": [
+    0.199,
+    0.769,
+    0.15
+   ],
+   "color2": [
+    0.295,
+    0.69,
+    0.592
+   ],
+   "params": {
+    "h": 0.1124
+   },
+   "instance": 20
+  },
+  {
+   "shape": "composite",
+   "r_m": 0.1591,
+   "diameter_m": 0.3182,
+   "texture": "stripe",
+   "color1": [
+    0.772,
+    0.28,
+    0.701
+   ],
+   "color2": [
+    0.265,
+    0.593,
+    0.652
+   ],
+   "params": {
+    "variant": "stack"
+   },
+   "instance": 21
+  },
+  {
+   "shape": "sphere",
+   "r_m": 0.1535,
+   "diameter_m": 0.3071,
+   "texture": "stripe",
+   "color1": [
+    0.108,
+    0.817,
+    0.32
+   ],
+   "color2": [
+    0.516,
+    0.247,
+    0.8
+   ],
+   "params": {},
+   "instance": 22
+  },
+  {
+   "shape": "cylinder",
+   "r_m": 0.1598,
+   "diameter_m": 0.3197,
+   "texture": "stripe",
+   "color1": [
+    0.889,
+    0.297,
+    0.955
+   ],
+   "color2": [
+    0.127,
+    0.89,
+    0.427
+   ],
+   "params": {
+    "h": 0.2284
+   },
+   "instance": 23
+  },
+  {
+   "shape": "cube",
+   "r_m": 0.1192,
+   "diameter_m": 0.2384,
+   "texture": "checker",
+   "color1": [
+    0.962,
+    0.027,
+    0.248
+   ],
+   "color2": [
+    0.866,
+    0.333,
+    0.626
+   ],
+   "params": {
+    "sy": 1.0387,
+    "sz": 0.9474
+   },
+   "instance": 24
+  },
+  {
+   "shape": "sphere",
+   "r_m": 0.1253,
+   "diameter_m": 0.2506,
+   "texture": "gradient",
+   "color1": [
+    0.798,
+    0.918,
+    0.347
+   ],
+   "color2": [
+    0.649,
+    0.591,
+    0.079
+   ],
+   "params": {},
+   "instance": 25
+  },
+  {
+   "shape": "octahedron",
+   "r_m": 0.0773,
+   "diameter_m": 0.1546,
+   "texture": "checker",
+   "color1": [
+    0.254,
+    0.274,
+    0.798
+   ],
+   "color2": [
+    0.381,
+    0.87,
+    0.19
+   ],
+   "params": {
+    "sz": 0.9751
+   },
+   "instance": 26
+  },
+  {
+   "shape": "cone",
+   "r_m": 0.1488,
+   "diameter_m": 0.2976,
+   "texture": "checker",
+   "color1": [
+    0.538,
+    0.02,
+    0.765
+   ],
+   "color2": [
+    0.998,
+    0.407,
+    0.857
+   ],
+   "params": {
+    "h": 0.1878
+   },
+   "instance": 27
+  },
+  {
+   "shape": "octahedron",
+   "r_m": 0.0839,
+   "diameter_m": 0.1678,
+   "texture": "solid",
+   "color1": [
+    0.986,
+    0.228,
+    0.977
+   ],
+   "color2": [
+    0.757,
+    0.661,
+    0.037
+   ],
+   "params": {
+    "sz": 1.0063
+   },
+   "instance": 28
+  },
+  {
+   "shape": "cone",
+   "r_m": 0.1374,
+   "diameter_m": 0.2749,
+   "texture": "gradient",
+   "color1": [
+    0.8,
+    0.285,
+    0.171
+   ],
+   "color2": [
+    0.444,
+    0.847,
+    0.027
+   ],
+   "params": {
+    "h": 0.2103
+   },
+   "instance": 29
+  },
+  {
+   "shape": "ring",
+   "r_m": 0.1101,
+   "diameter_m": 0.2202,
+   "texture": "solid",
+   "color1": [
+    0.241,
+    0.494,
+    0.863
+   ],
+   "color2": [
+    0.392,
+    0.633,
+    0.172
+   ],
+   "params": {
+    "tilt_deg": 1.3683
+   },
+   "instance": 30
+  },
+  {
+   "shape": "composite",
+   "r_m": 0.138,
+   "diameter_m": 0.2759,
+   "texture": "solid",
+   "color1": [
+    0.139,
+    0.648,
+    0.082
+   ],
+   "color2": [
+    0.607,
+    0.336,
+    0.95
+   ],
+   "params": {
+    "variant": "orbital"
+   },
+   "instance": 31
+  },
+  {
+   "shape": "composite",
+   "r_m": 0.1405,
+   "diameter_m": 0.281,
+   "texture": "checker",
+   "color1": [
+    0.399,
+    0.909,
+    0.585
+   ],
+   "color2": [
+    0.853,
+    0.234,
+    0.211
+   ],
+   "params": {
+    "variant": "orbital"
+   },
+   "instance": 32
+  },
+  {
+   "shape": "composite",
+   "r_m": 0.1026,
+   "diameter_m": 0.2052,
+   "texture": "gradient",
+   "color1": [
+    0.466,
+    0.642,
+    0.193
+   ],
+   "color2": [
+    0.849,
+    0.046,
+    0.376
+   ],
+   "params": {
+    "variant": "dumbbell"
+   },
+   "instance": 33
+  },
+  {
+   "shape": "cylinder",
+   "r_m": 0.0829,
+   "diameter_m": 0.1659,
+   "texture": "gradient",
+   "color1": [
+    0.675,
+    0.266,
+    0.433
+   ],
+   "color2": [
+    0.108,
+    0.799,
+    0.426
+   ],
+   "params": {
+    "h": 0.0993
+   },
+   "instance": 34
+  },
+  {
+   "shape": "sphere",
+   "r_m": 0.1026,
+   "diameter_m": 0.2052,
+   "texture": "stripe",
+   "color1": [
+    0.599,
+    0.703,
+    0.078
+   ],
+   "color2": [
+    0.177,
+    0.457,
+    0.986
+   ],
+   "params": {},
+   "instance": 35
+  },
+  {
+   "shape": "composite",
+   "r_m": 0.0835,
+   "diameter_m": 0.167,
+   "texture": "checker",
+   "color1": [
+    0.591,
+    0.746,
+    0.114
+   ],
+   "color2": [
+    0.753,
+    0.94,
+    0.383
+   ],
+   "params": {
+    "variant": "stack"
+   },
+   "instance": 36
+  },
+  {
+   "shape": "octahedron",
+   "r_m": 0.1633,
+   "diameter_m": 0.3266,
+   "texture": "stripe",
+   "color1": [
+    0.232,
+    0.626,
+    0.671
+   ],
+   "color2": [
+    0.624,
+    0.744,
+    0.041
+   ],
+   "params": {
+    "sz": 1.2724
+   },
+   "instance": 37
+  },
+  {
+   "shape": "cylinder",
+   "r_m": 0.1591,
+   "diameter_m": 0.3181,
+   "texture": "stripe",
+   "color1": [
+    0.345,
+    0.708,
+    0.051
+   ],
+   "color2": [
+    0.625,
+    0.289,
+    0.012
+   ],
+   "params": {
+    "h": 0.1905
+   },
+   "instance": 38
+  },
+  {
+   "shape": "cube",
+   "r_m": 0.1546,
+   "diameter_m": 0.3092,
+   "texture": "solid",
+   "color1": [
+    0.822,
+    0.684,
+    0.149
+   ],
+   "color2": [
+    0.567,
+    0.127,
+    0.934
+   ],
+   "params": {
+    "sy": 0.9706,
+    "sz": 0.8705
+   },
+   "instance": 39
+  },
+  {
+   "shape": "cylinder",
+   "r_m": 0.0852,
+   "diameter_m": 0.1704,
+   "texture": "stripe",
+   "color1": [
+    0.721,
+    0.71,
+    0.042
+   ],
+   "color2": [
+    0.642,
+    0.2,
+    0.481
+   ],
+   "params": {
+    "h": 0.0897
+   },
+   "instance": 40
+  },
+  {
+   "shape": "ring",
+   "r_m": 0.1115,
+   "diameter_m": 0.2231,
+   "texture": "checker",
+   "color1": [
+    0.923,
+    0.664,
+    0.237
+   ],
+   "color2": [
+    0.228,
+    1.0,
+    0.6
+   ],
+   "params": {
+    "tilt_deg": 13.5979
+   },
+   "instance": 41
+  },
+  {
+   "shape": "ring",
+   "r_m": 0.1688,
+   "diameter_m": 0.3377,
+   "texture": "solid",
+   "color1": [
+    0.152,
+    0.828,
+    0.81
+   ],
+   "color2": [
+    0.967,
+    0.707,
+    0.123
+   ],
+   "params": {
+    "tilt_deg": 23.1644
+   },
+   "instance": 42
+  },
+  {
+   "shape": "cone",
+   "r_m": 0.1307,
+   "diameter_m": 0.2615,
+   "texture": "solid",
+   "color1": [
+    0.143,
+    0.979,
+    0.239
+   ],
+   "color2": [
+    0.976,
+    0.315,
+    0.401
+   ],
+   "params": {
+    "h": 0.2105
+   },
+   "instance": 43
+  },
+  {
+   "shape": "ring",
+   "r_m": 0.0909,
+   "diameter_m": 0.1818,
+   "texture": "gradient",
+   "color1": [
+    0.683,
+    0.076,
+    0.162
+   ],
+   "color2": [
+    0.358,
+    0.766,
+    0.895
+   ],
+   "params": {
+    "tilt_deg": 14.8795
+   },
+   "instance": 44
+  },
+  {
+   "shape": "composite",
+   "r_m": 0.1299,
+   "diameter_m": 0.2599,
+   "texture": "solid",
+   "color1": [
+    0.655,
+    0.068,
+    0.606
+   ],
+   "color2": [
+    0.209,
+    0.946,
+    0.27
+   ],
+   "params": {
+    "variant": "orbital"
+   },
+   "instance": 45
+  },
+  {
+   "shape": "sphere",
+   "r_m": 0.0847,
+   "diameter_m": 0.1694,
+   "texture": "stripe",
+   "color1": [
+    0.06,
+    0.849,
+    0.575
+   ],
+   "color2": [
+    0.705,
+    0.128,
+    0.629
+   ],
+   "params": {},
+   "instance": 46
+  },
+  {
+   "shape": "octahedron",
+   "r_m": 0.1239,
+   "diameter_m": 0.2479,
+   "texture": "gradient",
+   "color1": [
+    0.709,
+    0.206,
+    0.526
+   ],
+   "color2": [
+    0.135,
+    0.254,
+    0.728
+   ],
+   "params": {
+    "sz": 1.0039
+   },
+   "instance": 47
+  },
+  {
+   "shape": "cube",
+   "r_m": 0.1255,
+   "diameter_m": 0.251,
+   "texture": "solid",
+   "color1": [
+    0.889,
+    0.53,
+    0.333
+   ],
+   "color2": [
+    0.327,
+    0.298,
+    0.682
+   ],
+   "params": {
+    "sy": 0.8953,
+    "sz": 0.9733
+   },
+   "instance": 48
+  },
+  {
+   "shape": "ring",
+   "r_m": 0.0872,
+   "diameter_m": 0.1745,
+   "texture": "gradient",
+   "color1": [
+    0.762,
+    0.254,
+    0.673
+   ],
+   "color2": [
+    0.182,
+    0.993,
+    0.746
+   ],
+   "params": {
+    "tilt_deg": 5.2357
+   },
+   "instance": 49
+  },
+  {
+   "shape": "sphere",
+   "r_m": 0.0904,
+   "diameter_m": 0.1809,
+   "texture": "solid",
+   "color1": [
+    0.765,
+    0.677,
+    0.078
+   ],
+   "color2": [
+    0.822,
+    0.345,
+    0.554
+   ],
+   "params": {},
+   "instance": 50
+  },
+  {
+   "shape": "cylinder",
+   "r_m": 0.1232,
+   "diameter_m": 0.2463,
+   "texture": "stripe",
+   "color1": [
+    0.069,
+    0.813,
+    0.396
+   ],
+   "color2": [
+    0.847,
+    0.29,
+    0.603
+   ],
+   "params": {
+    "h": 0.1594
+   },
+   "instance": 51
+  },
+  {
+   "shape": "ring",
+   "r_m": 0.1612,
+   "diameter_m": 0.3224,
+   "texture": "gradient",
+   "color1": [
+    0.88,
+    0.526,
+    0.077
+   ],
+   "color2": [
+    0.792,
+    0.139,
+    0.686
+   ],
+   "params": {
+    "tilt_deg": 7.1046
+   },
+   "instance": 52
+  },
+  {
+   "shape": "cube",
+   "r_m": 0.0803,
+   "diameter_m": 0.1605,
+   "texture": "stripe",
+   "color1": [
+    0.507,
+    0.079,
+    0.935
+   ],
+   "color2": [
+    0.107,
+    0.891,
+    0.645
+   ],
+   "params": {
+    "sy": 0.8441,
+    "sz": 1.0492
+   },
+   "instance": 53
+  },
+  {
+   "shape": "cube",
+   "r_m": 0.1666,
+   "diameter_m": 0.3332,
+   "texture": "checker",
+   "color1": [
+    0.275,
+    0.842,
+    0.339
+   ],
+   "color2": [
+    0.989,
+    0.174,
+    0.771
+   ],
+   "params": {
+    "sy": 1.0256,
+    "sz": 1.024
+   },
+   "instance": 54
+  },
+  {
+   "shape": "sphere",
+   "r_m": 0.0919,
+   "diameter_m": 0.1838,
+   "texture": "stripe",
+   "color1": [
+    0.066,
+    0.772,
+    0.099
+   ],
+   "color2": [
+    0.555,
+    0.705,
+    0.297
+   ],
+   "params": {},
+   "instance": 55
+  },
+  {
+   "shape": "cylinder",
+   "r_m": 0.1298,
+   "diameter_m": 0.2597,
+   "texture": "checker",
+   "color1": [
+    0.92,
+    0.252,
+    0.556
+   ],
+   "color2": [
+    0.972,
+    0.769,
+    0.078
+   ],
+   "params": {
+    "h": 0.1517
+   },
+   "instance": 56
+  },
+  {
+   "shape": "composite",
+   "r_m": 0.1613,
+   "diameter_m": 0.3225,
+   "texture": "gradient",
+   "color1": [
+    0.626,
+    0.969,
+    0.035
+   ],
+   "color2": [
+    0.82,
+    0.04,
+    0.239
+   ],
+   "params": {
+    "variant": "stack"
+   },
+   "instance": 57
+  },
+  {
+   "shape": "ring",
+   "r_m": 0.1256,
+   "diameter_m": 0.2513,
+   "texture": "gradient",
+   "color1": [
+    0.121,
+    0.629,
+    0.003
+   ],
+   "color2": [
+    0.498,
+    0.982,
+    0.032
+   ],
+   "params": {
+    "tilt_deg": 6.9704
+   },
+   "instance": 58
+  },
+  {
+   "shape": "sphere",
+   "r_m": 0.17,
+   "diameter_m": 0.34,
+   "texture": "gradient",
+   "color1": [
+    0.744,
+    0.084,
+    0.837
+   ],
+   "color2": [
+    0.338,
+    0.759,
+    0.492
+   ],
+   "params": {},
+   "instance": 59
+  },
+  {
+   "shape": "cube",
+   "r_m": 0.0827,
+   "diameter_m": 0.1655,
+   "texture": "checker",
+   "color1": [
+    0.808,
+    0.542,
+    0.268
+   ],
+   "color2": [
+    0.587,
+    0.153,
+    0.826
+   ],
+   "params": {
+    "sy": 1.0625,
+    "sz": 1.0846
+   },
+   "instance": 60
+  },
+  {
+   "shape": "cone",
+   "r_m": 0.1168,
+   "diameter_m": 0.2336,
+   "texture": "gradient",
+   "color1": [
+    0.023,
+    0.247,
+    0.65
+   ],
+   "color2": [
+    0.488,
+    0.066,
+    0.91
+   ],
+   "params": {
+    "h": 0.176
+   },
+   "instance": 61
+  },
+  {
+   "shape": "ring",
+   "r_m": 0.1424,
+   "diameter_m": 0.2848,
+   "texture": "gradient",
+   "color1": [
+    0.432,
+    0.981,
+    0.597
+   ],
+   "color2": [
+    0.155,
+    0.817,
+    0.418
+   ],
+   "params": {
+    "tilt_deg": 9.5549
+   },
+   "instance": 62
+  },
+  {
+   "shape": "cube",
+   "r_m": 0.0824,
+   "diameter_m": 0.1648,
+   "texture": "gradient",
+   "color1": [
+    0.97,
+    0.429,
+    0.492
+   ],
+   "color2": [
+    0.087,
+    0.098,
+    0.657
+   ],
+   "params": {
+    "sy": 0.9994,
+    "sz": 1.125
+   },
+   "instance": 63
+  },
+  {
+   "shape": "ring",
+   "r_m": 0.1695,
+   "diameter_m": 0.3391,
+   "texture": "stripe",
+   "color1": [
+    0.561,
+    0.086,
+    0.985
+   ],
+   "color2": [
+    0.139,
+    0.759,
+    0.857
+   ],
+   "params": {
+    "tilt_deg": 0.0354
+   },
+   "instance": 64
+  },
+  {
+   "shape": "cylinder",
+   "r_m": 0.0892,
+   "diameter_m": 0.1784,
+   "texture": "checker",
+   "color1": [
+    0.281,
+    0.876,
+    0.579
+   ],
+   "color2": [
+    0.928,
+    0.307,
+    0.341
+   ],
+   "params": {
+    "h": 0.121
+   },
+   "instance": 65
+  },
+  {
+   "shape": "octahedron",
+   "r_m": 0.0834,
+   "diameter_m": 0.1669,
+   "texture": "checker",
+   "color1": [
+    0.202,
+    0.39,
+    0.935
+   ],
+   "color2": [
+    0.948,
+    0.733,
+    0.204
+   ],
+   "params": {
+    "sz": 1.2126
+   },
+   "instance": 66
+  },
+  {
+   "shape": "composite",
+   "r_m": 0.0903,
+   "diameter_m": 0.1805,
+   "texture": "solid",
+   "color1": [
+    0.648,
+    0.224,
+    0.597
+   ],
+   "color2": [
+    0.939,
+    0.523,
+    0.091
+   ],
+   "params": {
+    "variant": "orbital"
+   },
+   "instance": 67
+  },
+  {
+   "shape": "octahedron",
+   "r_m": 0.1467,
+   "diameter_m": 0.2933,
+   "texture": "solid",
+   "color1": [
+    0.824,
+    0.027,
+    0.534
+   ],
+   "color2": [
+    0.017,
+    0.182,
+    0.815
+   ],
+   "params": {
+    "sz": 1.3224
+   },
+   "instance": 68
+  },
+  {
+   "shape": "composite",
+   "r_m": 0.0798,
+   "diameter_m": 0.1596,
+   "texture": "solid",
+   "color1": [
+    0.029,
+    0.466,
+    0.903
+   ],
+   "color2": [
+    0.521,
+    0.013,
+    0.863
+   ],
+   "params": {
+    "variant": "orbital"
+   },
+   "instance": 69
+  },
+  {
+   "shape": "sphere",
+   "r_m": 0.1557,
+   "diameter_m": 0.3114,
+   "texture": "gradient",
+   "color1": [
+    0.295,
+    0.722,
+    0.922
+   ],
+   "color2": [
+    0.596,
+    0.006,
+    0.628
+   ],
+   "params": {},
+   "instance": 70
+  },
+  {
+   "shape": "cube",
+   "r_m": 0.1232,
+   "diameter_m": 0.2463,
+   "texture": "solid",
+   "color1": [
+    0.801,
+    0.409,
+    0.182
+   ],
+   "color2": [
+    0.615,
+    0.902,
+    0.0
+   ],
+   "params": {
+    "sy": 1.0618,
+    "sz": 0.8261
+   },
+   "instance": 71
+  },
+  {
+   "shape": "octahedron",
+   "r_m": 0.102,
+   "diameter_m": 0.2041,
+   "texture": "checker",
+   "color1": [
+    0.648,
+    0.126,
+    0.918
+   ],
+   "color2": [
+    0.288,
+    0.785,
+    0.455
+   ],
+   "params": {
+    "sz": 1.2333
+   },
+   "instance": 72
+  },
+  {
+   "shape": "cone",
+   "r_m": 0.1554,
+   "diameter_m": 0.3108,
+   "texture": "gradient",
+   "color1": [
+    0.739,
+    0.002,
+    0.435
+   ],
+   "color2": [
+    0.916,
+    0.37,
+    0.353
+   ],
+   "params": {
+    "h": 0.1837
+   },
+   "instance": 73
+  },
+  {
+   "shape": "sphere",
+   "r_m": 0.1643,
+   "diameter_m": 0.3286,
+   "texture": "stripe",
+   "color1": [
+    0.436,
+    0.69,
+    0.084
+   ],
+   "color2": [
+    0.623,
+    0.361,
+    0.844
+   ],
+   "params": {},
+   "instance": 74
+  },
+  {
+   "shape": "cube",
+   "r_m": 0.1082,
+   "diameter_m": 0.2163,
+   "texture": "stripe",
+   "color1": [
+    0.038,
+    0.07,
+    0.742
+   ],
+   "color2": [
+    0.772,
+    0.19,
+    0.361
+   ],
+   "params": {
+    "sy": 0.7439,
+    "sz": 0.7463
+   },
+   "instance": 75
+  },
+  {
+   "shape": "composite",
+   "r_m": 0.1558,
+   "diameter_m": 0.3115,
+   "texture": "solid",
+   "color1": [
+    0.852,
+    0.166,
+    0.135
+   ],
+   "color2": [
+    0.157,
+    0.389,
+    0.644
+   ],
+   "params": {
+    "variant": "orbital"
+   },
+   "instance": 76
+  },
+  {
+   "shape": "composite",
+   "r_m": 0.141,
+   "diameter_m": 0.282,
+   "texture": "solid",
+   "color1": [
+    0.768,
+    0.179,
+    0.564
+   ],
+   "color2": [
+    0.183,
+    0.955,
+    0.364
+   ],
+   "params": {
+    "variant": "dumbbell"
+   },
+   "instance": 77
+  },
+  {
+   "shape": "cube",
+   "r_m": 0.1075,
+   "diameter_m": 0.2151,
+   "texture": "gradient",
+   "color1": [
+    0.141,
+    0.859,
+    0.353
+   ],
+   "color2": [
+    0.904,
+    0.672,
+    0.172
+   ],
+   "params": {
+    "sy": 0.7747,
+    "sz": 1.0536
+   },
+   "instance": 78
+  },
+  {
+   "shape": "sphere",
+   "r_m": 0.0891,
+   "diameter_m": 0.1782,
+   "texture": "solid",
+   "color1": [
+    0.917,
+    0.564,
+    0.183
+   ],
+   "color2": [
+    0.116,
+    0.279,
+    0.655
+   ],
+   "params": {},
+   "instance": 79
+  },
+  {
+   "shape": "cube",
+   "r_m": 0.1239,
+   "diameter_m": 0.2478,
+   "texture": "gradient",
+   "color1": [
+    0.703,
+    0.128,
+    0.074
+   ],
+   "color2": [
+    0.215,
+    0.879,
+    0.733
+   ],
+   "params": {
+    "sy": 1.0907,
+    "sz": 1.0554
+   },
+   "instance": 80
+  },
+  {
+   "shape": "ring",
+   "r_m": 0.0951,
+   "diameter_m": 0.1903,
+   "texture": "checker",
+   "color1": [
+    0.549,
+    0.759,
+    0.195
+   ],
+   "color2": [
+    0.358,
+    0.161,
+    0.791
+   ],
+   "params": {
+    "tilt_deg": 9.5244
+   },
+   "instance": 81
+  },
+  {
+   "shape": "ring",
+   "r_m": 0.1565,
+   "diameter_m": 0.313,
+   "texture": "gradient",
+   "color1": [
+    0.531,
+    0.091,
+    0.997
+   ],
+   "color2": [
+    0.016,
+    0.17,
+    0.775
+   ],
+   "params": {
+    "tilt_deg": 9.2319
+   },
+   "instance": 82
+  },
+  {
+   "shape": "ring",
+   "r_m": 0.0831,
+   "diameter_m": 0.1663,
+   "texture": "gradient",
+   "color1": [
+    0.966,
+    0.399,
+    0.593
+   ],
+   "color2": [
+    0.003,
+    0.67,
+    0.088
+   ],
+   "params": {
+    "tilt_deg": 19.7638
+   },
+   "instance": 83
+  },
+  {
+   "shape": "sphere",
+   "r_m": 0.112,
+   "diameter_m": 0.2239,
+   "texture": "solid",
+   "color1": [
+    0.244,
+    0.679,
+    0.525
+   ],
+   "color2": [
+    0.919,
+    0.169,
+    0.805
+   ],
+   "params": {},
+   "instance": 84
+  },
+  {
+   "shape": "sphere",
+   "r_m": 0.1098,
+   "diameter_m": 0.2197,
+   "texture": "gradient",
+   "color1": [
+    0.037,
+    0.964,
+    0.89
+   ],
+   "color2": [
+    0.093,
+    0.33,
+    0.648
+   ],
+   "params": {},
+   "instance": 85
+  },
+  {
+   "shape": "cylinder",
+   "r_m": 0.1289,
+   "diameter_m": 0.2578,
+   "texture": "checker",
+   "color1": [
+    0.276,
+    0.887,
+    0.674
+   ],
+   "color2": [
+    0.421,
+    0.699,
+    0.028
+   ],
+   "params": {
+    "h": 0.1743
+   },
+   "instance": 86
+  },
+  {
+   "shape": "cylinder",
+   "r_m": 0.122,
+   "diameter_m": 0.2439,
+   "texture": "solid",
+   "color1": [
+    0.422,
+    0.202,
+    0.754
+   ],
+   "color2": [
+    0.015,
+    0.131,
+    0.882
+   ],
+   "params": {
+    "h": 0.1063
+   },
+   "instance": 87
+  },
+  {
+   "shape": "cone",
+   "r_m": 0.0953,
+   "diameter_m": 0.1905,
+   "texture": "solid",
+   "color1": [
+    0.372,
+    0.982,
+    0.445
+   ],
+   "color2": [
+    0.988,
+    0.579,
+    0.112
+   ],
+   "params": {
+    "h": 0.111
+   },
+   "instance": 88
+  },
+  {
+   "shape": "octahedron",
+   "r_m": 0.096,
+   "diameter_m": 0.1921,
+   "texture": "stripe",
+   "color1": [
+    0.411,
+    0.156,
+    0.635
+   ],
+   "color2": [
+    0.895,
+    0.264,
+    0.007
+   ],
+   "params": {
+    "sz": 0.9712
+   },
+   "instance": 89
+  },
+  {
+   "shape": "cylinder",
+   "r_m": 0.1615,
+   "diameter_m": 0.323,
+   "texture": "gradient",
+   "color1": [
+    0.278,
+    0.92,
+    0.439
+   ],
+   "color2": [
+    0.787,
+    0.366,
+    0.829
+   ],
+   "params": {
+    "h": 0.1769
+   },
+   "instance": 90
+  },
+  {
+   "shape": "ring",
+   "r_m": 0.1672,
+   "diameter_m": 0.3344,
+   "texture": "stripe",
+   "color1": [
+    0.341,
+    0.87,
+    0.274
+   ],
+   "color2": [
+    0.833,
+    0.134,
+    0.538
+   ],
+   "params": {
+    "tilt_deg": 6.4271
+   },
+   "instance": 91
+  },
+  {
+   "shape": "octahedron",
+   "r_m": 0.1509,
+   "diameter_m": 0.3018,
+   "texture": "solid",
+   "color1": [
+    0.98,
+    0.805,
+    0.026
+   ],
+   "color2": [
+    0.305,
+    0.415,
+    0.971
+   ],
+   "params": {
+    "sz": 1.2589
+   },
+   "instance": 92
+  },
+  {
+   "shape": "composite",
+   "r_m": 0.145,
+   "diameter_m": 0.29,
+   "texture": "solid",
+   "color1": [
+    0.931,
+    0.815,
+    0.163
+   ],
+   "color2": [
+    0.793,
+    0.361,
+    0.887
+   ],
+   "params": {
+    "variant": "stack"
+   },
+   "instance": 93
+  },
+  {
+   "shape": "octahedron",
+   "r_m": 0.1424,
+   "diameter_m": 0.2848,
+   "texture": "checker",
+   "color1": [
+    0.679,
+    0.629,
+    0.011
+   ],
+   "color2": [
+    0.867,
+    0.398,
+    0.893
+   ],
+   "params": {
+    "sz": 1.0703
+   },
+   "instance": 94
+  },
+  {
+   "shape": "octahedron",
+   "r_m": 0.1586,
+   "diameter_m": 0.3171,
+   "texture": "checker",
+   "color1": [
+    0.179,
+    0.854,
+    0.423
+   ],
+   "color2": [
+    0.981,
+    0.195,
+    0.136
+   ],
+   "params": {
+    "sz": 1.0808
+   },
+   "instance": 95
+  },
+  {
+   "shape": "cube",
+   "r_m": 0.155,
+   "diameter_m": 0.3101,
+   "texture": "gradient",
+   "color1": [
+    0.5,
+    0.713,
+    0.146
+   ],
+   "color2": [
+    0.722,
+    0.097,
+    0.135
+   ],
+   "params": {
+    "sy": 0.7436,
+    "sz": 1.0059
+   },
+   "instance": 96
+  },
+  {
+   "shape": "cylinder",
+   "r_m": 0.1551,
+   "diameter_m": 0.3102,
+   "texture": "gradient",
+   "color1": [
+    0.613,
+    0.265,
+    0.676
+   ],
+   "color2": [
+    0.313,
+    0.347,
+    0.973
+   ],
+   "params": {
+    "h": 0.1938
+   },
+   "instance": 97
+  },
+  {
+   "shape": "sphere",
+   "r_m": 0.1285,
+   "diameter_m": 0.257,
+   "texture": "solid",
+   "color1": [
+    0.462,
+    0.042,
+    0.796
+   ],
+   "color2": [
+    0.403,
+    0.76,
+    0.971
+   ],
+   "params": {},
+   "instance": 98
+  },
+  {
+   "shape": "cube",
+   "r_m": 0.0802,
+   "diameter_m": 0.1604,
+   "texture": "stripe",
+   "color1": [
+    0.041,
+    0.843,
+    0.128
+   ],
+   "color2": [
+    0.369,
+    0.303,
+    0.79
+   ],
+   "params": {
+    "sy": 1.0789,
+    "sz": 1.0785
+   },
+   "instance": 99
+  },
+  {
+   "shape": "ring",
+   "r_m": 0.1414,
+   "diameter_m": 0.2828,
+   "texture": "gradient",
+   "color1": [
+    0.817,
+    0.132,
+    0.938
+   ],
+   "color2": [
+    0.274,
+    0.656,
+    0.325
+   ],
+   "params": {
+    "tilt_deg": 0.3134
+   },
+   "instance": 100
+  },
+  {
+   "shape": "sphere",
+   "r_m": 0.1549,
+   "diameter_m": 0.3098,
+   "texture": "gradient",
+   "color1": [
+    0.659,
+    0.755,
+    0.062
+   ],
+   "color2": [
+    0.866,
+    0.991,
+    0.381
+   ],
+   "params": {},
+   "instance": 101
+  },
+  {
+   "shape": "cone",
+   "r_m": 0.1162,
+   "diameter_m": 0.2323,
+   "texture": "checker",
+   "color1": [
+    0.273,
+    0.534,
+    0.642
+   ],
+   "color2": [
+    0.978,
+    0.96,
+    0.106
+   ],
+   "params": {
+    "h": 0.1467
+   },
+   "instance": 102
+  },
+  {
+   "shape": "cube",
+   "r_m": 0.1028,
+   "diameter_m": 0.2055,
+   "texture": "checker",
+   "color1": [
+    0.9,
+    0.932,
+    0.288
+   ],
+   "color2": [
+    0.641,
+    0.347,
+    0.052
+   ],
+   "params": {
+    "sy": 0.9512,
+    "sz": 1.0496
+   },
+   "instance": 103
+  },
+  {
+   "shape": "cone",
+   "r_m": 0.1072,
+   "diameter_m": 0.2145,
+   "texture": "gradient",
+   "color1": [
+    0.864,
+    0.092,
+    0.665
+   ],
+   "color2": [
+    0.329,
+    0.846,
+    0.411
+   ],
+   "params": {
+    "h": 0.1732
+   },
+   "instance": 104
+  },
+  {
+   "shape": "cylinder",
+   "r_m": 0.1585,
+   "diameter_m": 0.317,
+   "texture": "solid",
+   "color1": [
+    0.125,
+    0.896,
+    0.873
+   ],
+   "color2": [
+    0.298,
+    0.783,
+    0.327
+   ],
+   "params": {
+    "h": 0.1906
+   },
+   "instance": 105
+  },
+  {
+   "shape": "sphere",
+   "r_m": 0.1409,
+   "diameter_m": 0.2817,
+   "texture": "checker",
+   "color1": [
+    0.471,
+    0.412,
+    0.97
+   ],
+   "color2": [
+    0.555,
+    0.654,
+    0.225
+   ],
+   "params": {},
+   "instance": 106
+  },
+  {
+   "shape": "cone",
+   "r_m": 0.1628,
+   "diameter_m": 0.3256,
+   "texture": "checker",
+   "color1": [
+    0.217,
+    0.234,
+    0.947
+   ],
+   "color2": [
+    0.921,
+    0.182,
+    0.406
+   ],
+   "params": {
+    "h": 0.2748
+   },
+   "instance": 107
+  },
+  {
+   "shape": "cube",
+   "r_m": 0.0778,
+   "diameter_m": 0.1556,
+   "texture": "checker",
+   "color1": [
+    0.116,
+    0.464,
+    0.827
+   ],
+   "color2": [
+    0.43,
+    0.956,
+    0.315
+   ],
+   "params": {
+    "sy": 0.7792,
+    "sz": 1.0401
+   },
+   "instance": 108
+  },
+  {
+   "shape": "octahedron",
+   "r_m": 0.1414,
+   "diameter_m": 0.2828,
+   "texture": "stripe",
+   "color1": [
+    0.201,
+    0.743,
+    0.619
+   ],
+   "color2": [
+    0.417,
+    0.216,
+    0.878
+   ],
+   "params": {
+    "sz": 1.2145
+   },
+   "instance": 109
+  },
+  {
+   "shape": "cone",
+   "r_m": 0.1682,
+   "diameter_m": 0.3364,
+   "texture": "solid",
+   "color1": [
+    0.334,
+    0.292,
+    0.704
+   ],
+   "color2": [
+    0.301,
+    0.637,
+    0.235
+   ],
+   "params": {
+    "h": 0.1882
+   },
+   "instance": 110
+  },
+  {
+   "shape": "sphere",
+   "r_m": 0.1642,
+   "diameter_m": 0.3283,
+   "texture": "solid",
+   "color1": [
+    0.041,
+    0.657,
+    0.019
+   ],
+   "color2": [
+    0.183,
+    0.438,
+    0.861
+   ],
+   "params": {},
+   "instance": 111
+  },
+  {
+   "shape": "ring",
+   "r_m": 0.1555,
+   "diameter_m": 0.311,
+   "texture": "gradient",
+   "color1": [
+    0.105,
+    0.7,
+    0.307
+   ],
+   "color2": [
+    0.504,
+    0.136,
+    0.651
+   ],
+   "params": {
+    "tilt_deg": 3.3705
+   },
+   "instance": 112
+  },
+  {
+   "shape": "cube",
+   "r_m": 0.1458,
+   "diameter_m": 0.2916,
+   "texture": "checker",
+   "color1": [
+    0.183,
+    0.852,
+    0.466
+   ],
+   "color2": [
+    0.29,
+    0.342,
+    0.761
+   ],
+   "params": {
+    "sy": 0.883,
+    "sz": 1.0226
+   },
+   "instance": 113
+  },
+  {
+   "shape": "cone",
+   "r_m": 0.0827,
+   "diameter_m": 0.1655,
+   "texture": "stripe",
+   "color1": [
+    0.765,
+    0.654,
+    0.071
+   ],
+   "color2": [
+    0.342,
+    0.652,
+    0.263
+   ],
+   "params": {
+    "h": 0.1094
+   },
+   "instance": 114
+  },
+  {
+   "shape": "composite",
+   "r_m": 0.1671,
+   "diameter_m": 0.3343,
+   "texture": "checker",
+   "color1": [
+    0.308,
+    0.316,
+    0.88
+   ],
+   "color2": [
+    0.739,
+    0.135,
+    0.085
+   ],
+   "params": {
+    "variant": "orbital"
+   },
+   "instance": 115
+  },
+  {
+   "shape": "octahedron",
+   "r_m": 0.1658,
+   "diameter_m": 0.3315,
+   "texture": "gradient",
+   "color1": [
+    0.647,
+    0.129,
+    0.163
+   ],
+   "color2": [
+    0.229,
+    0.737,
+    0.038
+   ],
+   "params": {
+    "sz": 1.0482
+   },
+   "instance": 116
+  },
+  {
+   "shape": "cone",
+   "r_m": 0.1539,
+   "diameter_m": 0.3079,
+   "texture": "checker",
+   "color1": [
+    0.566,
+    0.247,
+    0.811
+   ],
+   "color2": [
+    0.084,
+    0.459,
+    0.671
+   ],
+   "params": {
+    "h": 0.1644
+   },
+   "instance": 117
+  },
+  {
+   "shape": "octahedron",
+   "r_m": 0.1308,
+   "diameter_m": 0.2616,
+   "texture": "stripe",
+   "color1": [
+    0.914,
+    0.341,
+    0.529
+   ],
+   "color2": [
+    0.281,
+    0.815,
+    0.467
+   ],
+   "params": {
+    "sz": 0.9857
+   },
+   "instance": 118
+  },
+  {
+   "shape": "cylinder",
+   "r_m": 0.1173,
+   "diameter_m": 0.2346,
+   "texture": "stripe",
+   "color1": [
+    0.096,
+    0.5,
+    0.929
+   ],
+   "color2": [
+    0.968,
+    0.224,
+    0.722
+   ],
+   "params": {
+    "h": 0.1398
+   },
+   "instance": 119
+  },
+  {
+   "shape": "sphere",
+   "r_m": 0.0854,
+   "diameter_m": 0.1708,
+   "texture": "stripe",
+   "color1": [
+    0.095,
+    0.833,
+    0.234
+   ],
+   "color2": [
+    0.765,
+    0.865,
+    0.054
+   ],
+   "params": {},
+   "instance": 120
+  },
+  {
+   "shape": "ring",
+   "r_m": 0.0872,
+   "diameter_m": 0.1744,
+   "texture": "gradient",
+   "color1": [
+    0.709,
+    0.165,
+    0.756
+   ],
+   "color2": [
+    0.205,
+    0.88,
+    0.992
+   ],
+   "params": {
+    "tilt_deg": 6.8417
+   },
+   "instance": 121
+  },
+  {
+   "shape": "cube",
+   "r_m": 0.1146,
+   "diameter_m": 0.2292,
+   "texture": "gradient",
+   "color1": [
+    0.927,
+    0.711,
+    0.269
+   ],
+   "color2": [
+    0.063,
+    0.74,
+    0.351
+   ],
+   "params": {
+    "sy": 0.9879,
+    "sz": 0.7516
+   },
+   "instance": 122
+  },
+  {
+   "shape": "octahedron",
+   "r_m": 0.0877,
+   "diameter_m": 0.1754,
+   "texture": "solid",
+   "color1": [
+    0.033,
+    0.891,
+    0.422
+   ],
+   "color2": [
+    0.497,
+    0.637,
+    0.201
+   ],
+   "params": {
+    "sz": 1.3263
+   },
+   "instance": 123
+  },
+  {
+   "shape": "cylinder",
+   "r_m": 0.136,
+   "diameter_m": 0.272,
+   "texture": "gradient",
+   "color1": [
+    0.608,
+    0.256,
+    0.916
+   ],
+   "color2": [
+    0.094,
+    0.718,
+    0.68
+   ],
+   "params": {
+    "h": 0.1827
+   },
+   "instance": 124
+  },
+  {
+   "shape": "cylinder",
+   "r_m": 0.0972,
+   "diameter_m": 0.1944,
+   "texture": "stripe",
+   "color1": [
+    0.253,
+    0.786,
+    0.261
+   ],
+   "color2": [
+    0.98,
+    0.059,
+    0.29
+   ],
+   "params": {
+    "h": 0.1443
+   },
+   "instance": 125
+  },
+  {
+   "shape": "cone",
+   "r_m": 0.1685,
+   "diameter_m": 0.3369,
+   "texture": "stripe",
+   "color1": [
+    0.67,
+    0.194,
+    0.322
+   ],
+   "color2": [
+    0.949,
+    0.293,
+    0.568
+   ],
+   "params": {
+    "h": 0.2858
+   },
+   "instance": 126
+  },
+  {
+   "shape": "cube",
+   "r_m": 0.134,
+   "diameter_m": 0.268,
+   "texture": "stripe",
+   "color1": [
+    0.367,
+    0.941,
+    0.142
+   ],
+   "color2": [
+    0.875,
+    0.893,
+    0.049
+   ],
+   "params": {
+    "sy": 0.8687,
+    "sz": 1.1115
+   },
+   "instance": 127
+  },
+  {
+   "shape": "cube",
+   "r_m": 0.0925,
+   "diameter_m": 0.185,
+   "texture": "stripe",
+   "color1": [
+    0.313,
+    0.026,
+    0.83
+   ],
+   "color2": [
+    0.843,
+    0.763,
+    0.015
+   ],
+   "params": {
+    "sy": 0.8384,
+    "sz": 1.1154
+   },
+   "instance": 128
+  },
+  {
+   "shape": "ring",
+   "r_m": 0.1535,
+   "diameter_m": 0.307,
+   "texture": "checker",
+   "color1": [
+    0.703,
+    0.112,
+    0.33
+   ],
+   "color2": [
+    0.18,
+    0.44,
+    0.813
+   ],
+   "params": {
+    "tilt_deg": 6.4321
+   },
+   "instance": 129
+  },
+  {
+   "shape": "cylinder",
+   "r_m": 0.1006,
+   "diameter_m": 0.2012,
+   "texture": "solid",
+   "color1": [
+    0.791,
+    0.522,
+    0.221
+   ],
+   "color2": [
+    0.243,
+    0.171,
+    0.792
+   ],
+   "params": {
+    "h": 0.0958
+   },
+   "instance": 130
+  },
+  {
+   "shape": "sphere",
+   "r_m": 0.0974,
+   "diameter_m": 0.1948,
+   "texture": "checker",
+   "color1": [
+    0.31,
+    0.718,
+    0.275
+   ],
+   "color2": [
+    0.603,
+    0.219,
+    0.765
+   ],
+   "params": {},
+   "instance": 131
+  },
+  {
+   "shape": "cube",
+   "r_m": 0.148,
+   "diameter_m": 0.296,
+   "texture": "stripe",
+   "color1": [
+    0.277,
+    0.121,
+    0.644
+   ],
+   "color2": [
+    0.977,
+    0.164,
+    0.847
+   ],
+   "params": {
+    "sy": 0.7979,
+    "sz": 0.7703
+   },
+   "instance": 132
+  },
+  {
+   "shape": "sphere",
+   "r_m": 0.1607,
+   "diameter_m": 0.3214,
+   "texture": "checker",
+   "color1": [
+    0.113,
+    0.907,
+    0.016
+   ],
+   "color2": [
+    0.532,
+    0.75,
+    0.126
+   ],
+   "params": {},
+   "instance": 133
+  },
+  {
+   "shape": "composite",
+   "r_m": 0.1361,
+   "diameter_m": 0.2722,
+   "texture": "stripe",
+   "color1": [
+    0.362,
+    0.202,
+    0.628
+   ],
+   "color2": [
+    0.123,
+    0.967,
+    0.527
+   ],
+   "params": {
+    "variant": "stack"
+   },
+   "instance": 134
+  },
+  {
+   "shape": "octahedron",
+   "r_m": 0.1186,
+   "diameter_m": 0.2372,
+   "texture": "checker",
+   "color1": [
+    0.879,
+    0.296,
+    0.71
+   ],
+   "color2": [
+    0.664,
+    0.11,
+    0.498
+   ],
+   "params": {
+    "sz": 1.1935
+   },
+   "instance": 135
+  },
+  {
+   "shape": "octahedron",
+   "r_m": 0.079,
+   "diameter_m": 0.1579,
+   "texture": "gradient",
+   "color1": [
+    0.308,
+    0.891,
+    0.046
+   ],
+   "color2": [
+    0.818,
+    0.138,
+    0.934
+   ],
+   "params": {
+    "sz": 0.9372
+   },
+   "instance": 136
+  },
+  {
+   "shape": "cone",
+   "r_m": 0.12,
+   "diameter_m": 0.24,
+   "texture": "gradient",
+   "color1": [
+    0.727,
+    0.415,
+    0.234
+   ],
+   "color2": [
+    0.214,
+    0.708,
+    0.614
+   ],
+   "params": {
+    "h": 0.1923
+   },
+   "instance": 137
+  },
+  {
+   "shape": "cone",
+   "r_m": 0.0802,
+   "diameter_m": 0.1603,
+   "texture": "stripe",
+   "color1": [
+    0.111,
+    0.692,
+    0.563
+   ],
+   "color2": [
+    0.281,
+    0.948,
+    0.777
+   ],
+   "params": {
+    "h": 0.0836
+   },
+   "instance": 138
+  },
+  {
+   "shape": "cylinder",
+   "r_m": 0.1197,
+   "diameter_m": 0.2394,
+   "texture": "solid",
+   "color1": [
+    0.236,
+    0.046,
+    0.813
+   ],
+   "color2": [
+    0.982,
+    0.145,
+    0.322
+   ],
+   "params": {
+    "h": 0.1734
+   },
+   "instance": 139
+  },
+  {
+   "shape": "composite",
+   "r_m": 0.1601,
+   "diameter_m": 0.3201,
+   "texture": "checker",
+   "color1": [
+    0.87,
+    0.198,
+    0.047
+   ],
+   "color2": [
+    0.665,
+    0.609,
+    0.274
+   ],
+   "params": {
+    "variant": "stack"
+   },
+   "instance": 140
+  },
+  {
+   "shape": "octahedron",
+   "r_m": 0.0814,
+   "diameter_m": 0.1629,
+   "texture": "solid",
+   "color1": [
+    0.24,
+    0.637,
+    0.439
+   ],
+   "color2": [
+    0.962,
+    0.766,
+    0.395
+   ],
+   "params": {
+    "sz": 1.1874
+   },
+   "instance": 141
+  },
+  {
+   "shape": "composite",
+   "r_m": 0.1681,
+   "diameter_m": 0.3362,
+   "texture": "gradient",
+   "color1": [
+    0.026,
+    0.572,
+    0.868
+   ],
+   "color2": [
+    0.885,
+    0.971,
+    0.413
+   ],
+   "params": {
+    "variant": "stack"
+   },
+   "instance": 142
+  },
+  {
+   "shape": "cylinder",
+   "r_m": 0.1546,
+   "diameter_m": 0.3092,
+   "texture": "checker",
+   "color1": [
+    0.349,
+    0.831,
+    0.64
+   ],
+   "color2": [
+    0.769,
+    0.453,
+    0.095
+   ],
+   "params": {
+    "h": 0.2179
+   },
+   "instance": 143
+  },
+  {
+   "shape": "composite",
+   "r_m": 0.0848,
+   "diameter_m": 0.1697,
+   "texture": "stripe",
+   "color1": [
+    0.978,
+    0.48,
+    0.386
+   ],
+   "color2": [
+    0.363,
+    0.768,
+    0.142
+   ],
+   "params": {
+    "variant": "dumbbell"
+   },
+   "instance": 144
+  },
+  {
+   "shape": "sphere",
+   "r_m": 0.0901,
+   "diameter_m": 0.1802,
+   "texture": "solid",
+   "color1": [
+    0.237,
+    0.564,
+    0.985
+   ],
+   "color2": [
+    0.631,
+    0.052,
+    0.645
+   ],
+   "params": {},
+   "instance": 145
+  },
+  {
+   "shape": "cone",
+   "r_m": 0.0753,
+   "diameter_m": 0.1506,
+   "texture": "checker",
+   "color1": [
+    0.783,
+    0.262,
+    0.735
+   ],
+   "color2": [
+    0.742,
+    0.984,
+    0.404
+   ],
+   "params": {
+    "h": 0.1052
+   },
+   "instance": 146
+  },
+  {
+   "shape": "composite",
+   "r_m": 0.1187,
+   "diameter_m": 0.2373,
+   "texture": "solid",
+   "color1": [
+    0.693,
+    0.216,
+    0.942
+   ],
+   "color2": [
+    0.761,
+    0.33,
+    0.21
+   ],
+   "params": {
+    "variant": "orbital"
+   },
+   "instance": 147
+  },
+  {
+   "shape": "cone",
+   "r_m": 0.0968,
+   "diameter_m": 0.1936,
+   "texture": "gradient",
+   "color1": [
+    0.224,
+    0.56,
+    0.934
+   ],
+   "color2": [
+    0.856,
+    0.388,
+    0.923
+   ],
+   "params": {
+    "h": 0.1414
+   },
+   "instance": 148
+  },
+  {
+   "shape": "composite",
+   "r_m": 0.0813,
+   "diameter_m": 0.1626,
+   "texture": "solid",
+   "color1": [
+    0.947,
+    0.471,
+    0.027
+   ],
+   "color2": [
+    0.251,
+    0.705,
+    0.586
+   ],
+   "params": {
+    "variant": "dumbbell"
+   },
+   "instance": 149
+  },
+  {
+   "shape": "cube",
+   "r_m": 0.1084,
+   "diameter_m": 0.2167,
+   "texture": "checker",
+   "color1": [
+    0.639,
+    0.377,
+    0.194
+   ],
+   "color2": [
+    0.468,
+    0.106,
+    0.74
+   ],
+   "params": {
+    "sy": 1.0062,
+    "sz": 1.0987
+   },
+   "instance": 150
+  },
+  {
+   "shape": "octahedron",
+   "r_m": 0.163,
+   "diameter_m": 0.3261,
+   "texture": "gradient",
+   "color1": [
+    0.048,
+    0.903,
+    0.446
+   ],
+   "color2": [
+    0.56,
+    0.727,
+    0.143
+   ],
+   "params": {
+    "sz": 1.1239
+   },
+   "instance": 151
+  },
+  {
+   "shape": "composite",
+   "r_m": 0.1346,
+   "diameter_m": 0.2692,
+   "texture": "solid",
+   "color1": [
+    0.767,
+    0.32,
+    0.238
+   ],
+   "color2": [
+    0.479,
+    0.706,
+    0.09
+   ],
+   "params": {
+    "variant": "stack"
+   },
+   "instance": 152
+  },
+  {
+   "shape": "sphere",
+   "r_m": 0.1537,
+   "diameter_m": 0.3073,
+   "texture": "gradient",
+   "color1": [
+    0.706,
+    0.262,
+    0.455
+   ],
+   "color2": [
+    0.403,
+    0.727,
+    0.215
+   ],
+   "params": {},
+   "instance": 153
+  },
+  {
+   "shape": "cone",
+   "r_m": 0.1418,
+   "diameter_m": 0.2837,
+   "texture": "stripe",
+   "color1": [
+    0.298,
+    0.697,
+    0.629
+   ],
+   "color2": [
+    0.371,
+    0.67,
+    0.069
+   ],
+   "params": {
+    "h": 0.2049
+   },
+   "instance": 154
+  },
+  {
+   "shape": "cube",
+   "r_m": 0.0831,
+   "diameter_m": 0.1662,
+   "texture": "solid",
+   "color1": [
+    0.435,
+    0.318,
+    0.86
+   ],
+   "color2": [
+    0.368,
+    0.885,
+    0.414
+   ],
+   "params": {
+    "sy": 0.7214,
+    "sz": 1.0439
+   },
+   "instance": 155
+  },
+  {
+   "shape": "sphere",
+   "r_m": 0.1608,
+   "diameter_m": 0.3217,
+   "texture": "checker",
+   "color1": [
+    0.716,
+    0.893,
+    0.208
+   ],
+   "color2": [
+    0.215,
+    0.631,
+    0.114
+   ],
+   "params": {},
+   "instance": 156
+  },
+  {
+   "shape": "composite",
+   "r_m": 0.1029,
+   "diameter_m": 0.2058,
+   "texture": "checker",
+   "color1": [
+    0.164,
+    0.148,
+    0.88
+   ],
+   "color2": [
+    0.66,
+    0.019,
+    0.488
+   ],
+   "params": {
+    "variant": "orbital"
+   },
+   "instance": 157
+  },
+  {
+   "shape": "cylinder",
+   "r_m": 0.1073,
+   "diameter_m": 0.2146,
+   "texture": "gradient",
+   "color1": [
+    0.135,
+    0.821,
+    0.064
+   ],
+   "color2": [
+    0.328,
+    0.901,
+    0.706
+   ],
+   "params": {
+    "h": 0.1564
+   },
+   "instance": 158
+  },
+  {
+   "shape": "cylinder",
+   "r_m": 0.1384,
+   "diameter_m": 0.2767,
+   "texture": "checker",
+   "color1": [
+    0.442,
+    0.297,
+    0.74
+   ],
+   "color2": [
+    0.065,
+    0.657,
+    0.547
+   ],
+   "params": {
+    "h": 0.2098
+   },
+   "instance": 159
+  },
+  {
+   "shape": "sphere",
+   "r_m": 0.0886,
+   "diameter_m": 0.1772,
+   "texture": "solid",
+   "color1": [
+    0.529,
+    0.253,
+    0.953
+   ],
+   "color2": [
+    0.981,
+    0.472,
+    0.116
+   ],
+   "params": {},
+   "instance": 160
+  },
+  {
+   "shape": "cube",
+   "r_m": 0.1416,
+   "diameter_m": 0.2832,
+   "texture": "checker",
+   "color1": [
+    0.014,
+    0.925,
+    0.18
+   ],
+   "color2": [
+    0.342,
+    0.299,
+    0.906
+   ],
+   "params": {
+    "sy": 0.9946,
+    "sz": 0.8849
+   },
+   "instance": 161
+  },
+  {
+   "shape": "ring",
+   "r_m": 0.1681,
+   "diameter_m": 0.3362,
+   "texture": "stripe",
+   "color1": [
+    0.986,
+    0.542,
+    0.301
+   ],
+   "color2": [
+    0.338,
+    0.479,
+    0.833
+   ],
+   "params": {
+    "tilt_deg": 24.9563
+   },
+   "instance": 162
+  },
+  {
+   "shape": "ring",
+   "r_m": 0.1633,
+   "diameter_m": 0.3266,
+   "texture": "gradient",
+   "color1": [
+    0.314,
+    0.722,
+    0.244
+   ],
+   "color2": [
+    0.546,
+    0.15,
+    0.705
+   ],
+   "params": {
+    "tilt_deg": 10.8944
+   },
+   "instance": 163
+  },
+  {
+   "shape": "octahedron",
+   "r_m": 0.0896,
+   "diameter_m": 0.1792,
+   "texture": "stripe",
+   "color1": [
+    0.268,
+    0.353,
+    0.628
+   ],
+   "color2": [
+    0.669,
+    0.266,
+    0.856
+   ],
+   "params": {
+    "sz": 1.1005
+   },
+   "instance": 164
+  },
+  {
+   "shape": "cone",
+   "r_m": 0.1694,
+   "diameter_m": 0.3388,
+   "texture": "solid",
+   "color1": [
+    0.884,
+    0.469,
+    0.006
+   ],
+   "color2": [
+    0.732,
+    0.268,
+    0.276
+   ],
+   "params": {
+    "h": 0.2868
+   },
+   "instance": 165
+  },
+  {
+   "shape": "ring",
+   "r_m": 0.1028,
+   "diameter_m": 0.2055,
+   "texture": "solid",
+   "color1": [
+    0.585,
+    0.956,
+    0.196
+   ],
+   "color2": [
+    0.329,
+    0.631,
+    0.744
+   ],
+   "params": {
+    "tilt_deg": 15.7768
+   },
+   "instance": 166
+  },
+  {
+   "shape": "octahedron",
+   "r_m": 0.1203,
+   "diameter_m": 0.2407,
+   "texture": "checker",
+   "color1": [
+    0.627,
+    0.783,
+    0.229
+   ],
+   "color2": [
+    0.943,
+    0.212,
+    0.16
+   ],
+   "params": {
+    "sz": 1.2569
+   },
+   "instance": 167
+  }
+ ],
+ "time_s": 40.6
+}

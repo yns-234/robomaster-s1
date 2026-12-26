@@ -1,0 +1,36 @@
+[14:42:03] === world_track scene 5 (scene5_all_terrain_boss) :: S5 boss: ice + narrow + pillar maze + ramp + stairs + rough + 5 distractors, fastest target
+[14:42:03] perimeter=9.712 m, target laps=6 -> 58.27 m nominal per robot; lane width=0.74
+[14:42:03] targets: L0:composite/solid/r=0.135/circle, L1:cube/gradient/r=0.152/zigzag, L2:sphere/checker/r=0.148/stopgo, L3:ring/checker/r=0.078/stopgo, L4:ring/gradient/r=0.158/zigzag, L5:cone/gradient/r=0.089/stopgo, L6:ring/solid/r=0.086/stopgo, L7:octahedron/checker/r=0.097/figure8, L8:cone/checker/r=0.098/snake, L9:cone/solid/r=0.102/snake, L10:cube/checker/r=0.082/snake, L11:cube/checker/r=0.108/stopgo, L12:cylinder/checker/r=0.088/figure8, L13:cylinder/checker/r=0.155/circle, L14:composite/checker/r=0.129/snake, L15:composite/solid/r=0.148/zigzag, L16:sphere/stripe/r=0.143/snake, L17:composite/gradient/r=0.139/circle, L18:cone/checker/r=0.160/zigzag, L19:cylinder/stripe/r=0.148/snake
+[14:42:03] world compiled: nbody=221 ngeom=1117 njoint=160 nu=100 nmocap=120 ncam=20 xml=0.35MB compile=0.25s
+[14:42:03] encoder loaded: D:\robomaster project\exports\robomaster_world_track\appearance_encoder\encoder.pt (emb_dim=32, held-out val top1=0.6323529411764706)
+[14:42:04] REAL MuJoCo window opened (passive viewer, UI hidden), wide cam dist=22.1 az=90 elev=-64; grid 4x5 slots sx=5.64 sy=3.14
+[14:42:05] SHOT stage0_enroll_observe.png: PrintWindow ok=True size=1732x1137 -> D:\robomaster project\exports\robomaster_world_track\scene5_all_terrain_boss\stage0_enroll_observe.png at 14:42:05
+[14:42:06] LEARN phase: 12 onboard-camera frames per lane rendered (cam 192x108); prototype_stats={'emb_dim': 32, 'bank_shape': [20, 12, 32], 'color_dim': 48, 'mean_inter_proto_cosine': 0.1489, 'max_inter_proto_cosine': 0.8979, 'min_inter_proto_cosine': -0.6752, 'bank_own_best_mean': 1.0, 'bank_own_best_p05': 1.0, 'bank_own_best_min': 1.0, 'bank_other_best_mean': 0.7785, 'bank_other_best_max': 0.9636, 'bank_margin_mean': 0.2215}; time=2.2s
+[14:42:06] TRACK phase: target 6 laps (58.3 m nominal) per robot, est_steps=3035, max_steps=4956, rate=2.5x realtime, perception every 2 steps (0.10s)
+[14:42:07] step 0/4956 t=0.0s laps(min)=0.00/6 comp_err(last100)=17.10deg vis: det=19/20 sel_acc=0.000 cls20_acc=0.000 (0q) wall=0.2s
+[14:42:08] SHOT stage1_start.png: PrintWindow ok=True size=1732x1137 -> D:\robomaster project\exports\robomaster_world_track\scene5_all_terrain_boss\stage1_start.png at 14:42:08
+[14:42:25] step 200/4956 t=10.0s laps(min)=0.40/6 comp_err(last100)=25.88deg vis: det=1676/2020 sel_acc=0.684 cls20_acc=0.650 (1453q) wall=19.2s
+[14:42:44] step 400/4956 t=20.0s laps(min)=0.78/6 comp_err(last100)=23.17deg vis: det=3383/4020 sel_acc=0.688 cls20_acc=0.635 (3030q) wall=37.7s
+[14:43:03] step 600/4956 t=30.0s laps(min)=1.22/6 comp_err(last100)=19.74deg vis: det=5140/6020 sel_acc=0.670 cls20_acc=0.616 (4645q) wall=57.1s
+[14:43:22] step 800/4956 t=40.0s laps(min)=1.63/6 comp_err(last100)=21.23deg vis: det=6824/8020 sel_acc=0.664 cls20_acc=0.617 (6162q) wall=76.1s
+[14:43:42] step 1000/4956 t=50.0s laps(min)=2.06/6 comp_err(last100)=19.29deg vis: det=8575/10020 sel_acc=0.665 cls20_acc=0.610 (7758q) wall=95.2s
+[14:44:00] step 1200/4956 t=60.0s laps(min)=2.48/6 comp_err(last100)=22.83deg vis: det=10238/12020 sel_acc=0.672 cls20_acc=0.613 (9225q) wall=113.3s
+[14:44:18] step 1400/4956 t=70.0s laps(min)=2.86/6 comp_err(last100)=23.97deg vis: det=11918/14020 sel_acc=0.676 cls20_acc=0.615 (10705q) wall=131.7s
+[14:44:30] SHOT stage2_mid.png: PrintWindow ok=True size=1732x1137 -> D:\robomaster project\exports\robomaster_world_track\scene5_all_terrain_boss\stage2_mid.png at 14:44:30
+[14:44:31] SHOT stage2_mid_desktop.png: saved D:\robomaster project\exports\robomaster_world_track\scene5_all_terrain_boss\stage2_mid_desktop.png 1280x800 at 14:44:31
+[14:44:31] SHOT stage2_mid_closeup_lane0.png: PrintWindow ok=True size=1732x1137 -> D:\robomaster project\exports\robomaster_world_track\scene5_all_terrain_boss\stage2_mid_closeup_lane0.png at 14:44:31
+[14:44:38] step 1600/4956 t=80.0s laps(min)=3.26/6 comp_err(last100)=21.83deg vis: det=13624/16020 sel_acc=0.677 cls20_acc=0.614 (12258q) wall=152.0s
+[14:44:57] step 1800/4956 t=90.0s laps(min)=3.68/6 comp_err(last100)=22.36deg vis: det=15372/18020 sel_acc=0.677 cls20_acc=0.616 (13858q) wall=170.4s
+[14:45:15] step 2000/4956 t=100.0s laps(min)=4.13/6 comp_err(last100)=17.11deg vis: det=17113/20020 sel_acc=0.676 cls20_acc=0.614 (15443q) wall=189.2s
+[14:45:33] step 2200/4956 t=110.0s laps(min)=4.53/6 comp_err(last100)=21.26deg vis: det=18779/22020 sel_acc=0.674 cls20_acc=0.616 (16928q) wall=206.7s
+[14:45:51] step 2400/4956 t=120.0s laps(min)=4.94/6 comp_err(last100)=23.08deg vis: det=20446/24020 sel_acc=0.677 cls20_acc=0.618 (18417q) wall=224.6s
+[14:46:09] step 2600/4956 t=130.0s laps(min)=5.34/6 comp_err(last100)=25.73deg vis: det=22107/26020 sel_acc=0.676 cls20_acc=0.617 (19897q) wall=242.3s
+[14:46:27] step 2800/4956 t=140.0s laps(min)=5.74/6 comp_err(last100)=22.23deg vis: det=23886/28020 sel_acc=0.675 cls20_acc=0.615 (21549q) wall=260.5s
+[14:46:38] SHOT stage3_end.png: PrintWindow ok=True size=1732x1137 -> D:\robomaster project\exports\robomaster_world_track\scene5_all_terrain_boss\stage3_end.png at 14:46:38
+[14:46:39] SHOT stage3_end_closeup_lane0.png: PrintWindow ok=True size=1732x1137 -> D:\robomaster project\exports\robomaster_world_track\scene5_all_terrain_boss\stage3_end_closeup_lane0.png at 14:46:39
+[14:46:39] STOP at step 2909: min_laps=6.002 (laps reached)
+[14:46:39] AGG mileage mean=54.0m min=53.89m total=1079.93m laps(min/mean)=6.002/6.017
+[14:46:39] AGG track err: comp mean=21.778 p95=52.715 max=110.261 |yaw|mean=19.376 |pitch|mean=6.281 lock_rate=0.0836 in_view=0.9562 worst_lane_mean=26.167
+[14:46:39] AGG terrain classes=['ice', 'narrow', 'pillars', 'platform', 'ramp', 'rough', 'stairs'] passes={'ice': 240, 'narrow': 240, 'pillars': 120, 'ramp': 120, 'stairs': 240, 'platform': 120, 'rough': 120} wall_hits=4 pillar_hits=0 off_track=0
+[14:46:39] AGG appearance: det_rate=0.8532 selection_acc=0.6718 own_cos_mean=0.6721 | 20-way cls top1=0.6128 on 22420 queries | per-shape={"composite": {"queries": 4103, "correct": 2683, "acc": 0.6539}, "cube": {"queries": 3523, "correct": 2535, "acc": 0.7196}, "sphere": {"queries": 2183, "correct": 1728, "acc": 0.7916}, "ring": {"queries": 3375, "correct": 1471, "acc": 0.4359}, "cone": {"queries": 4828, "correct": 2315, "acc": 0.4795}, "octahedron": {"queries": 1111, "correct": 490, "acc": 0.441}, "cylinder": {"queries": 3297, "correct": 2517, "acc": 0.7634}}
+[14:46:39] DONE scene 5 wall=275.7s sim=145.5s -> D:\robomaster project\exports\robomaster_world_track\scene5_all_terrain_boss

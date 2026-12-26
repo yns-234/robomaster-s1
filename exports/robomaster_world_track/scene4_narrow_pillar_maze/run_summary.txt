@@ -1,0 +1,35 @@
+[14:37:38] === world_track scene 4 (scene4_narrow_pillar_maze) :: S4 two narrow bridges + pillar maze + ramp/platform + rough + 4 distractors
+[14:37:38] perimeter=9.324 m, target laps=6 -> 55.94 m nominal per robot; lane width=0.74
+[14:37:38] targets: L0:sphere/checker/r=0.120/snake, L1:cube/gradient/r=0.152/snake, L2:ring/solid/r=0.084/zigzag, L3:sphere/checker/r=0.111/figure8, L4:cube/checker/r=0.125/stopgo, L5:sphere/checker/r=0.138/circle, L6:cylinder/stripe/r=0.083/zigzag, L7:cone/gradient/r=0.118/snake, L8:cone/checker/r=0.142/snake, L9:cylinder/checker/r=0.100/circle, L10:octahedron/checker/r=0.095/figure8, L11:cone/gradient/r=0.135/zigzag, L12:cone/stripe/r=0.148/circle, L13:octahedron/gradient/r=0.123/zigzag, L14:composite/solid/r=0.084/snake, L15:cone/checker/r=0.117/figure8, L16:cone/stripe/r=0.145/snake, L17:cube/checker/r=0.145/zigzag, L18:ring/solid/r=0.078/stopgo, L19:sphere/gradient/r=0.104/figure8
+[14:37:38] world compiled: nbody=201 ngeom=954 njoint=160 nu=100 nmocap=100 ncam=20 xml=0.31MB compile=0.22s
+[14:37:38] encoder loaded: D:\robomaster project\exports\robomaster_world_track\appearance_encoder\encoder.pt (emb_dim=32, held-out val top1=0.6323529411764706)
+[14:37:39] REAL MuJoCo window opened (passive viewer, UI hidden), wide cam dist=21.7 az=90 elev=-64; grid 4x5 slots sx=5.48 sy=3.08
+[14:37:39] SHOT stage0_enroll_observe.png: PrintWindow ok=True size=1732x1137 -> D:\robomaster project\exports\robomaster_world_track\scene4_narrow_pillar_maze\stage0_enroll_observe.png at 14:37:39
+[14:37:41] LEARN phase: 12 onboard-camera frames per lane rendered (cam 192x108); prototype_stats={'emb_dim': 32, 'bank_shape': [20, 12, 32], 'color_dim': 48, 'mean_inter_proto_cosine': 0.1885, 'max_inter_proto_cosine': 0.8716, 'min_inter_proto_cosine': -0.5566, 'bank_own_best_mean': 1.0, 'bank_own_best_p05': 1.0, 'bank_own_best_min': 1.0, 'bank_other_best_mean': 0.797, 'bank_other_best_max': 0.9784, 'bank_margin_mean': 0.203}; time=2.2s
+[14:37:41] TRACK phase: target 6 laps (55.9 m nominal) per robot, est_steps=3040, max_steps=4964, rate=2.5x realtime, perception every 2 steps (0.10s)
+[14:37:41] step 0/4964 t=0.0s laps(min)=0.00/6 comp_err(last100)=15.60deg vis: det=17/20 sel_acc=0.000 cls20_acc=0.000 (0q) wall=0.2s
+[14:37:43] SHOT stage1_start.png: PrintWindow ok=True size=1732x1137 -> D:\robomaster project\exports\robomaster_world_track\scene4_narrow_pillar_maze\stage1_start.png at 14:37:43
+[14:38:01] step 200/4964 t=10.0s laps(min)=0.48/6 comp_err(last100)=19.81deg vis: det=1870/2020 sel_acc=0.765 cls20_acc=0.657 (1748q) wall=19.7s
+[14:38:18] step 400/4964 t=20.0s laps(min)=0.83/6 comp_err(last100)=21.65deg vis: det=3724/4020 sel_acc=0.785 cls20_acc=0.677 (3513q) wall=37.4s
+[14:38:37] step 600/4964 t=30.0s laps(min)=1.31/6 comp_err(last100)=17.76deg vis: det=5604/6020 sel_acc=0.768 cls20_acc=0.660 (5299q) wall=56.2s
+[14:38:55] step 800/4964 t=40.0s laps(min)=1.70/6 comp_err(last100)=18.85deg vis: det=7515/8020 sel_acc=0.769 cls20_acc=0.663 (7143q) wall=74.4s
+[14:39:15] step 1000/4964 t=50.0s laps(min)=2.17/6 comp_err(last100)=14.74deg vis: det=9340/10020 sel_acc=0.758 cls20_acc=0.650 (8879q) wall=93.6s
+[14:39:33] step 1200/4964 t=60.0s laps(min)=2.59/6 comp_err(last100)=16.38deg vis: det=11226/12020 sel_acc=0.765 cls20_acc=0.659 (10697q) wall=111.9s
+[14:39:51] step 1400/4964 t=70.0s laps(min)=3.03/6 comp_err(last100)=18.71deg vis: det=13048/14020 sel_acc=0.763 cls20_acc=0.656 (12423q) wall=130.5s
+[14:40:02] SHOT stage2_mid.png: PrintWindow ok=True size=1732x1137 -> D:\robomaster project\exports\robomaster_world_track\scene4_narrow_pillar_maze\stage2_mid.png at 14:40:02
+[14:40:03] SHOT stage2_mid_desktop.png: saved D:\robomaster project\exports\robomaster_world_track\scene4_narrow_pillar_maze\stage2_mid_desktop.png 1280x800 at 14:40:03
+[14:40:03] SHOT stage2_mid_closeup_lane0.png: PrintWindow ok=True size=1732x1137 -> D:\robomaster project\exports\robomaster_world_track\scene4_narrow_pillar_maze\stage2_mid_closeup_lane0.png at 14:40:03
+[14:40:11] step 1600/4964 t=80.0s laps(min)=3.51/6 comp_err(last100)=17.68deg vis: det=14919/16020 sel_acc=0.766 cls20_acc=0.656 (14196q) wall=150.0s
+[14:40:29] step 1800/4964 t=90.0s laps(min)=3.87/6 comp_err(last100)=21.92deg vis: det=16782/18020 sel_acc=0.766 cls20_acc=0.657 (15960q) wall=168.0s
+[14:40:48] step 2000/4964 t=100.0s laps(min)=4.35/6 comp_err(last100)=19.86deg vis: det=18646/20020 sel_acc=0.763 cls20_acc=0.653 (17730q) wall=186.6s
+[14:41:05] step 2200/4964 t=110.0s laps(min)=4.73/6 comp_err(last100)=19.68deg vis: det=20574/22020 sel_acc=0.764 cls20_acc=0.656 (19596q) wall=204.4s
+[14:41:24] step 2400/4964 t=120.0s laps(min)=5.21/6 comp_err(last100)=15.36deg vis: det=22436/24020 sel_acc=0.761 cls20_acc=0.650 (21371q) wall=222.9s
+[14:41:42] step 2600/4964 t=130.0s laps(min)=5.62/6 comp_err(last100)=16.63deg vis: det=24300/26020 sel_acc=0.763 cls20_acc=0.653 (23159q) wall=240.6s
+[14:41:58] SHOT stage3_end.png: PrintWindow ok=True size=1732x1137 -> D:\robomaster project\exports\robomaster_world_track\scene4_narrow_pillar_maze\stage3_end.png at 14:41:58
+[14:41:58] SHOT stage3_end_closeup_lane0.png: PrintWindow ok=True size=1732x1137 -> D:\robomaster project\exports\robomaster_world_track\scene4_narrow_pillar_maze\stage3_end_closeup_lane0.png at 14:41:58
+[14:41:58] STOP at step 2770: min_laps=6.009 (laps reached)
+[14:41:59] AGG mileage mean=50.48m min=50.44m total=1009.56m laps(min/mean)=6.009/6.011
+[14:41:59] AGG track err: comp mean=18.347 p95=41.924 max=122.309 |yaw|mean=16.35 |pitch|mean=5.356 lock_rate=0.0977 in_view=0.9857 worst_lane_mean=23.341
+[14:41:59] AGG terrain classes=['narrow', 'pillars', 'platform', 'ramp', 'rough'] passes={'narrow': 240, 'pillars': 120, 'ramp': 240, 'platform': 120, 'rough': 120} wall_hits=120 pillar_hits=0 off_track=0
+[14:41:59] AGG appearance: det_rate=0.9338 selection_acc=0.7618 own_cos_mean=0.6888 | 20-way cls top1=0.6511 on 24664 queries | per-shape={"sphere": {"queries": 4883, "correct": 3292, "acc": 0.6742}, "cube": {"queries": 3683, "correct": 2347, "acc": 0.6373}, "ring": {"queries": 2409, "correct": 1652, "acc": 0.6858}, "cylinder": {"queries": 2677, "correct": 2037, "acc": 0.7609}, "cone": {"queries": 7323, "correct": 3988, "acc": 0.5446}, "octahedron": {"queries": 2518, "correct": 1826, "acc": 0.7252}, "composite": {"queries": 1171, "correct": 917, "acc": 0.7831}}
+[14:41:59] DONE scene 4 wall=260.9s sim=138.6s -> D:\robomaster project\exports\robomaster_world_track\scene4_narrow_pillar_maze

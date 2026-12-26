@@ -1,0 +1,15 @@
+[data] 14/96 instances, 140 crops, 1.5s
+[data] 28/96 instances, 280 crops, 2.7s
+[data] 42/96 instances, 420 crops, 3.9s
+[data] 56/96 instances, 560 crops, 5.1s
+[data] 70/96 instances, 700 crops, 6.4s
+[data] 84/96 instances, 840 crops, 7.6s
+[data] crops=(960, 64, 64, 3) labels=(960,) time=8.7s
+[train] epoch 30/200 loss=3.1659
+[train] epoch 60/200 loss=2.5152
+[train] epoch 90/200 loss=1.9719
+[train] epoch 120/200 loss=1.7427
+[train] epoch 150/200 loss=0.7704
+[train] epoch 180/200 loss=0.3244
+[val] held-out 13-way top1 acc = 0.6538 on 52 queries | train-subset 0.9643
+[done] saved D:\robomaster project\exports\robomaster_world_track\appearance_encoder\encoder.pt (23.4s total)

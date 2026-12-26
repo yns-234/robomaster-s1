@@ -1,0 +1,15 @@
+[data] 14/56 instances, 112 crops, 1.5s
+[data] 28/56 instances, 224 crops, 2.6s
+[data] 42/56 instances, 336 crops, 3.8s
+[data] 56/56 instances, 448 crops, 5.0s
+[data] crops=(448, 64, 64, 3) labels=(448,) time=5.0s
+D:\robomaster project\jumper-main\jumper-main\tools\robomaster\world_track\train_appearance_encoder.py:156: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\pytorch\torch\csrc\autograd\generated\python_variable_methods.cpp:837.)
+  ep_loss += float(loss)
+[train] epoch 30/150 loss=2.3234
+[train] epoch 60/150 loss=1.3594
+[train] epoch 90/150 loss=0.5755
+[train] epoch 120/150 loss=0.1106
+[train] epoch 150/150 loss=0.0352
+[val] held-out 8-way top1 acc = 0.5625 on 32 queries | train-subset 1.0000
+[done] saved D:\robomaster project\exports\robomaster_world_track\appearance_encoder\encoder.pt (18.1s total)

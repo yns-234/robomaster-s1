@@ -1,0 +1,159 @@
+[15:09:40] === S6 30-run launcher start: runs 1..30, deadline=17:00 (no new run after 16:50) pid=35856
+[15:09:40] source SHA256: run=ADABBCF90AA5BCD8 frozen_s6=ADABBCF90AA5BCD8
+[15:09:40] START run01 seed=20261221 attempt=1 out=D:\robomaster project\exports\robomaster_world_track\scene6_extreme_gauntlet\runs\run01_seed20261221
+[15:15:15] END   run01 seed=20261221 attempt=1 exit=0 wall=335s
+[15:15:15]   | [15:15:15] AGG mileage mean=61.94m min=61.23m total=1238.87m laps(min/mean)=6.001/6.076
+[15:15:15]   | [15:15:15] AGG track err: comp mean=26.262 p95=60.551 max=118.702 |yaw|mean=22.64 |pitch|mean=9.374 lock_rate=0.0467 in_view=0.9188 worst_lane_mean=29.821
+[15:15:15]   | [15:15:15] AGG terrain classes=['ice', 'narrow', 'pillars', 'platform', 'ramp', 'rough', 'stairs'] passes={'ice': 256, 'narrow': 252, 'pillars': 240, 'stairs': 240, 'platform': 120, 'ramp': 240, 'rough': 240} wall_hits=22 pillar_hits=634 off_track=0
+[15:15:15]   | [15:15:15] AGG appearance: det_rate=0.8113 selection_acc=0.4343 own_cos_mean=0.6505 | 20-way cls top1=0.4147 on 24324 queries | per-shape={"cone": {"queries": 5839, "correct": 2585, "acc": 0.4427}, "octahedron": {"queries": 5032, "correct": 1289, "acc": 0.2562}, "ring": {"queries": 2463, "correct": 392, "acc": 0.1592}, "sphere": {"queries": 3854, "correct": 1995, "acc": 0.5176}, "cylinder": {"queries": 2378, "correct": 1315, "acc": 0.553}, "composite": {"queries": 2559, "correct": 951, "acc": 0.3716}, "cube": {"queries": 2199, "correct": 1560, "acc": 0.7094}}
+[15:15:15]   | [15:15:15] DONE scene 6 wall=330.7s sim=170.6s -> D:\robomaster project\exports\robomaster_world_track\scene6_extreme_gauntlet\runs\run01_seed20261221
+[15:15:15] CHECK OK run01 seed=20261221 comp_mean=26.262 p95=60.551 det=0.8113 sel=0.4343 20way=0.4147 laps_min=6.001 wall=330.7s hits=22/634/0
+[15:15:15] START run02 seed=20262230 attempt=1 out=D:\robomaster project\exports\robomaster_world_track\scene6_extreme_gauntlet\runs\run02_seed20262230
+[15:20:45] END   run02 seed=20262230 attempt=1 exit=0 wall=329s
+[15:20:45]   | [15:20:44] AGG mileage mean=61.93m min=61.28m total=1238.53m laps(min/mean)=6.001/6.074
+[15:20:45]   | [15:20:44] AGG track err: comp mean=26.973 p95=65.08 max=135.598 |yaw|mean=23.608 |pitch|mean=8.887 lock_rate=0.0583 in_view=0.8994 worst_lane_mean=34.561
+[15:20:45]   | [15:20:44] AGG terrain classes=['ice', 'narrow', 'pillars', 'platform', 'ramp', 'rough', 'stairs'] passes={'ice': 256, 'narrow': 252, 'pillars': 240, 'stairs': 240, 'platform': 120, 'ramp': 240, 'rough': 240} wall_hits=23 pillar_hits=596 off_track=0
+[15:20:45]   | [15:20:44] AGG appearance: det_rate=0.7845 selection_acc=0.5228 own_cos_mean=0.7018 | 20-way cls top1=0.4839 on 23304 queries | per-shape={"cube": {"queries": 3210, "correct": 2230, "acc": 0.6947}, "composite": {"queries": 3574, "correct": 1115, "acc": 0.312}, "cylinder": {"queries": 4440, "correct": 3578, "acc": 0.8059}, "sphere": {"queries": 4846, "correct": 2417, "acc": 0.4988}, "ring": {"queries": 2409, "correct": 413, "acc": 0.1714}, "cone": {"queries": 2230, "correct": 700, "acc": 0.3139}, "octahedron": {"queries": 2595, "correct": 824, "acc": 0.3175}}
+[15:20:45]   | [15:20:44] DONE scene 6 wall=325.0s sim=170.5s -> D:\robomaster project\exports\robomaster_world_track\scene6_extreme_gauntlet\runs\run02_seed20262230
+[15:20:45] CHECK OK run02 seed=20262230 comp_mean=26.973 p95=65.080 det=0.7845 sel=0.5228 20way=0.4839 laps_min=6.001 wall=325.0s hits=23/596/0
+[15:20:45] START run03 seed=20263239 attempt=1 out=D:\robomaster project\exports\robomaster_world_track\scene6_extreme_gauntlet\runs\run03_seed20263239
+[15:26:24] END   run03 seed=20263239 attempt=1 exit=0 wall=339s
+[15:26:24]   | [15:26:23] AGG mileage mean=61.98m min=60.89m total=1239.61m laps(min/mean)=6.002/6.082
+[15:26:24]   | [15:26:23] AGG track err: comp mean=25.793 p95=62.583 max=152.775 |yaw|mean=22.301 |pitch|mean=8.949 lock_rate=0.0603 in_view=0.9125 worst_lane_mean=32.465
+[15:26:24]   | [15:26:23] AGG terrain classes=['ice', 'narrow', 'pillars', 'platform', 'ramp', 'rough', 'stairs'] passes={'ice': 257, 'narrow': 252, 'pillars': 240, 'stairs': 240, 'platform': 120, 'ramp': 240, 'rough': 240} wall_hits=26 pillar_hits=623 off_track=0
+[15:26:24]   | [15:26:23] AGG appearance: det_rate=0.82 selection_acc=0.4711 own_cos_mean=0.6648 | 20-way cls top1=0.4398 on 25080 queries | per-shape={"cube": {"queries": 1238, "correct": 234, "acc": 0.189}, "octahedron": {"queries": 4862, "correct": 1816, "acc": 0.3735}, "sphere": {"queries": 4982, "correct": 2863, "acc": 0.5747}, "composite": {"queries": 1430, "correct": 642, "acc": 0.449}, "ring": {"queries": 7242, "correct": 2301, "acc": 0.3177}, "cylinder": {"queries": 2804, "correct": 2418, "acc": 0.8623}, "cone": {"queries": 2522, "correct": 756, "acc": 0.2998}}
+[15:26:24]   | [15:26:23] DONE scene 6 wall=334.4s sim=170.6s -> D:\robomaster project\exports\robomaster_world_track\scene6_extreme_gauntlet\runs\run03_seed20263239
+[15:26:24] CHECK OK run03 seed=20263239 comp_mean=25.793 p95=62.583 det=0.8200 sel=0.4711 20way=0.4398 laps_min=6.002 wall=334.4s hits=26/623/0
+[15:26:24] START run04 seed=20264248 attempt=1 out=D:\robomaster project\exports\robomaster_world_track\scene6_extreme_gauntlet\runs\run04_seed20264248
+[15:31:56] END   run04 seed=20264248 attempt=1 exit=0 wall=331s
+[15:31:56]   | [15:31:55] AGG mileage mean=61.96m min=61.26m total=1239.18m laps(min/mean)=6.001/6.079
+[15:31:56]   | [15:31:55] AGG track err: comp mean=24.835 p95=59.499 max=123.046 |yaw|mean=21.381 |pitch|mean=8.674 lock_rate=0.0658 in_view=0.9235 worst_lane_mean=30.295
+[15:31:56]   | [15:31:55] AGG terrain classes=['ice', 'narrow', 'pillars', 'platform', 'ramp', 'rough', 'stairs'] passes={'ice': 255, 'narrow': 253, 'pillars': 240, 'stairs': 240, 'platform': 120, 'ramp': 240, 'rough': 240} wall_hits=23 pillar_hits=658 off_track=0
+[15:31:56]   | [15:31:55] AGG appearance: det_rate=0.8323 selection_acc=0.5584 own_cos_mean=0.6617 | 20-way cls top1=0.5199 on 25337 queries | per-shape={"sphere": {"queries": 2479, "correct": 887, "acc": 0.3578}, "cone": {"queries": 1103, "correct": 575, "acc": 0.5213}, "ring": {"queries": 3894, "correct": 1588, "acc": 0.4078}, "cube": {"queries": 3451, "correct": 2644, "acc": 0.7662}, "octahedron": {"queries": 6662, "correct": 2774, "acc": 0.4164}, "composite": {"queries": 5077, "correct": 2824, "acc": 0.5562}, "cylinder": {"queries": 2671, "correct": 1880, "acc": 0.7039}}
+[15:31:56]   | [15:31:55] DONE scene 6 wall=327.0s sim=170.7s -> D:\robomaster project\exports\robomaster_world_track\scene6_extreme_gauntlet\runs\run04_seed20264248
+[15:31:56] CHECK OK run04 seed=20264248 comp_mean=24.835 p95=59.499 det=0.8323 sel=0.5584 20way=0.5199 laps_min=6.001 wall=327.0s hits=23/658/0
+[15:31:56] START run05 seed=20265257 attempt=1 out=D:\robomaster project\exports\robomaster_world_track\scene6_extreme_gauntlet\runs\run05_seed20265257
+[15:37:34] END   run05 seed=20265257 attempt=1 exit=0 wall=338s
+[15:37:34]   | [15:37:34] AGG mileage mean=61.86m min=61.26m total=1237.25m laps(min/mean)=6.002/6.071
+[15:37:34]   | [15:37:34] AGG track err: comp mean=26.892 p95=64.971 max=143.816 |yaw|mean=23.482 |pitch|mean=9.009 lock_rate=0.0559 in_view=0.9002 worst_lane_mean=32.748
+[15:37:34]   | [15:37:34] AGG terrain classes=['ice', 'narrow', 'pillars', 'platform', 'ramp', 'rough', 'stairs'] passes={'ice': 257, 'narrow': 249, 'pillars': 240, 'stairs': 240, 'platform': 120, 'ramp': 240, 'rough': 240} wall_hits=22 pillar_hits=564 off_track=0
+[15:37:34]   | [15:37:34] AGG appearance: det_rate=0.8074 selection_acc=0.524 own_cos_mean=0.6788 | 20-way cls top1=0.518 on 24156 queries | per-shape={"ring": {"queries": 5499, "correct": 1733, "acc": 0.3151}, "composite": {"queries": 6023, "correct": 2694, "acc": 0.4473}, "cube": {"queries": 4918, "correct": 3780, "acc": 0.7686}, "cylinder": {"queries": 1998, "correct": 1190, "acc": 0.5956}, "sphere": {"queries": 1001, "correct": 621, "acc": 0.6204}, "cone": {"queries": 2186, "correct": 934, "acc": 0.4273}, "octahedron": {"queries": 2531, "correct": 1561, "acc": 0.6168}}
+[15:37:34]   | [15:37:34] DONE scene 6 wall=333.9s sim=170.3s -> D:\robomaster project\exports\robomaster_world_track\scene6_extreme_gauntlet\runs\run05_seed20265257
+[15:37:34] CHECK OK run05 seed=20265257 comp_mean=26.892 p95=64.971 det=0.8074 sel=0.5240 20way=0.5180 laps_min=6.002 wall=333.9s hits=22/564/0
+[15:37:34] MILESTONE runs_done=5 comp_mean avg=26.15 min=24.84 max=26.97
+[15:37:34] START run06 seed=20266266 attempt=1 out=D:\robomaster project\exports\robomaster_world_track\scene6_extreme_gauntlet\runs\run06_seed20266266
+[15:43:04] END   run06 seed=20266266 attempt=1 exit=0 wall=329s
+[15:43:04]   | [15:43:03] AGG mileage mean=61.83m min=61.22m total=1236.64m laps(min/mean)=6.001/6.066
+[15:43:04]   | [15:43:03] AGG track err: comp mean=24.761 p95=59.112 max=133.566 |yaw|mean=21.211 |pitch|mean=8.885 lock_rate=0.0653 in_view=0.9247 worst_lane_mean=30.399
+[15:43:04]   | [15:43:03] AGG terrain classes=['ice', 'narrow', 'pillars', 'platform', 'ramp', 'rough', 'stairs'] passes={'ice': 254, 'narrow': 251, 'pillars': 240, 'stairs': 240, 'platform': 120, 'ramp': 240, 'rough': 240} wall_hits=19 pillar_hits=620 off_track=0
+[15:43:04]   | [15:43:03] AGG appearance: det_rate=0.8398 selection_acc=0.5757 own_cos_mean=0.679 | 20-way cls top1=0.4982 on 25767 queries | per-shape={"cylinder": {"queries": 4195, "correct": 3690, "acc": 0.8796}, "cube": {"queries": 4008, "correct": 2860, "acc": 0.7136}, "sphere": {"queries": 4896, "correct": 1660, "acc": 0.3391}, "ring": {"queries": 5082, "correct": 1598, "acc": 0.3144}, "composite": {"queries": 3814, "correct": 1528, "acc": 0.4006}, "cone": {"queries": 2506, "correct": 1157, "acc": 0.4617}, "octahedron": {"queries": 1266, "correct": 345, "acc": 0.2725}}
+[15:43:04]   | [15:43:03] DONE scene 6 wall=324.8s sim=170.4s -> D:\robomaster project\exports\robomaster_world_track\scene6_extreme_gauntlet\runs\run06_seed20266266
+[15:43:04] CHECK OK run06 seed=20266266 comp_mean=24.761 p95=59.112 det=0.8398 sel=0.5757 20way=0.4982 laps_min=6.001 wall=324.8s hits=19/620/0
+[15:43:04] START run07 seed=20267275 attempt=1 out=D:\robomaster project\exports\robomaster_world_track\scene6_extreme_gauntlet\runs\run07_seed20267275
+[15:48:40] END   run07 seed=20267275 attempt=1 exit=0 wall=336s
+[15:48:40]   | [15:48:39] AGG mileage mean=61.91m min=60.96m total=1238.18m laps(min/mean)=6.001/6.074
+[15:48:40]   | [15:48:39] AGG track err: comp mean=25.84 p95=61.385 max=130.899 |yaw|mean=22.431 |pitch|mean=8.794 lock_rate=0.056 in_view=0.9169 worst_lane_mean=36.176
+[15:48:40]   | [15:48:39] AGG terrain classes=['ice', 'narrow', 'pillars', 'platform', 'ramp', 'rough', 'stairs'] passes={'ice': 255, 'narrow': 252, 'pillars': 240, 'stairs': 240, 'platform': 120, 'ramp': 240, 'rough': 240} wall_hits=23 pillar_hits=614 off_track=0
+[15:48:40]   | [15:48:39] AGG appearance: det_rate=0.8139 selection_acc=0.5195 own_cos_mean=0.7041 | 20-way cls top1=0.4809 on 24600 queries | per-shape={"sphere": {"queries": 3654, "correct": 1728, "acc": 0.4729}, "composite": {"queries": 3882, "correct": 2709, "acc": 0.6978}, "cylinder": {"queries": 4542, "correct": 3359, "acc": 0.7395}, "cone": {"queries": 2670, "correct": 1197, "acc": 0.4483}, "octahedron": {"queries": 2393, "correct": 467, "acc": 0.1952}, "cube": {"queries": 4645, "correct": 1944, "acc": 0.4185}, "ring": {"queries": 2814, "correct": 426, "acc": 0.1514}}
+[15:48:40]   | [15:48:39] DONE scene 6 wall=331.4s sim=170.5s -> D:\robomaster project\exports\robomaster_world_track\scene6_extreme_gauntlet\runs\run07_seed20267275
+[15:48:40] CHECK OK run07 seed=20267275 comp_mean=25.840 p95=61.385 det=0.8139 sel=0.5195 20way=0.4809 laps_min=6.001 wall=331.4s hits=23/614/0
+[15:48:40] START run08 seed=20268284 attempt=1 out=D:\robomaster project\exports\robomaster_world_track\scene6_extreme_gauntlet\runs\run08_seed20268284
+[15:54:18] END   run08 seed=20268284 attempt=1 exit=0 wall=338s
+[15:54:18]   | [15:54:17] AGG mileage mean=61.87m min=61.16m total=1237.32m laps(min/mean)=6.001/6.07
+[15:54:18]   | [15:54:17] AGG track err: comp mean=25.667 p95=61.937 max=126.476 |yaw|mean=22.099 |pitch|mean=8.971 lock_rate=0.0603 in_view=0.9124 worst_lane_mean=33.729
+[15:54:18]   | [15:54:17] AGG terrain classes=['ice', 'narrow', 'pillars', 'platform', 'ramp', 'rough', 'stairs'] passes={'ice': 255, 'narrow': 252, 'pillars': 240, 'stairs': 240, 'platform': 120, 'ramp': 240, 'rough': 240} wall_hits=22 pillar_hits=626 off_track=0
+[15:54:18]   | [15:54:17] AGG appearance: det_rate=0.8147 selection_acc=0.5321 own_cos_mean=0.6676 | 20-way cls top1=0.4856 on 24676 queries | per-shape={"cylinder": {"queries": 3049, "correct": 1830, "acc": 0.6002}, "composite": {"queries": 5585, "correct": 2520, "acc": 0.4512}, "cube": {"queries": 4831, "correct": 3076, "acc": 0.6367}, "cone": {"queries": 3984, "correct": 1392, "acc": 0.3494}, "ring": {"queries": 2625, "correct": 1005, "acc": 0.3829}, "octahedron": {"queries": 2447, "correct": 1127, "acc": 0.4606}, "sphere": {"queries": 2155, "correct": 1032, "acc": 0.4789}}
+[15:54:18]   | [15:54:17] DONE scene 6 wall=333.1s sim=170.4s -> D:\robomaster project\exports\robomaster_world_track\scene6_extreme_gauntlet\runs\run08_seed20268284
+[15:54:18] CHECK OK run08 seed=20268284 comp_mean=25.667 p95=61.937 det=0.8147 sel=0.5321 20way=0.4856 laps_min=6.001 wall=333.1s hits=22/626/0
+[15:54:18] START run09 seed=20269293 attempt=1 out=D:\robomaster project\exports\robomaster_world_track\scene6_extreme_gauntlet\runs\run09_seed20269293
+[15:59:57] END   run09 seed=20269293 attempt=1 exit=0 wall=339s
+[15:59:57]   | [15:59:56] AGG mileage mean=61.97m min=61.3m total=1239.39m laps(min/mean)=6.001/6.08
+[15:59:57]   | [15:59:56] AGG track err: comp mean=27.195 p95=64.612 max=127.664 |yaw|mean=23.825 |pitch|mean=9.026 lock_rate=0.0523 in_view=0.9037 worst_lane_mean=31.58
+[15:59:57]   | [15:59:56] AGG terrain classes=['ice', 'narrow', 'pillars', 'platform', 'ramp', 'rough', 'stairs'] passes={'ice': 257, 'narrow': 253, 'pillars': 240, 'stairs': 240, 'platform': 120, 'ramp': 240, 'rough': 240} wall_hits=23 pillar_hits=542 off_track=0
+[15:59:57]   | [15:59:56] AGG appearance: det_rate=0.7955 selection_acc=0.4591 own_cos_mean=0.6899 | 20-way cls top1=0.48 on 23719 queries | per-shape={"composite": {"queries": 2088, "correct": 997, "acc": 0.4775}, "cylinder": {"queries": 4834, "correct": 2766, "acc": 0.5722}, "octahedron": {"queries": 4699, "correct": 1246, "acc": 0.2652}, "cube": {"queries": 4631, "correct": 3218, "acc": 0.6949}, "ring": {"queries": 5132, "correct": 1360, "acc": 0.265}, "cone": {"queries": 1153, "correct": 708, "acc": 0.6141}, "sphere": {"queries": 1182, "correct": 1091, "acc": 0.923}}
+[15:59:57]   | [15:59:56] DONE scene 6 wall=334.4s sim=170.5s -> D:\robomaster project\exports\robomaster_world_track\scene6_extreme_gauntlet\runs\run09_seed20269293
+[15:59:57] CHECK OK run09 seed=20269293 comp_mean=27.195 p95=64.612 det=0.7955 sel=0.4591 20way=0.4800 laps_min=6.001 wall=334.4s hits=23/542/0
+[15:59:57] START run10 seed=20270302 attempt=1 out=D:\robomaster project\exports\robomaster_world_track\scene6_extreme_gauntlet\runs\run10_seed20270302
+[16:05:27] END   run10 seed=20270302 attempt=1 exit=0 wall=330s
+[16:05:27]   | [16:05:26] AGG mileage mean=61.76m min=61.07m total=1235.12m laps(min/mean)=6.002/6.062
+[16:05:27]   | [16:05:26] AGG track err: comp mean=26.01 p95=61.792 max=142.936 |yaw|mean=22.607 |pitch|mean=8.879 lock_rate=0.056 in_view=0.9147 worst_lane_mean=31.624
+[16:05:27]   | [16:05:26] AGG terrain classes=['ice', 'narrow', 'pillars', 'platform', 'ramp', 'rough', 'stairs'] passes={'ice': 254, 'narrow': 247, 'pillars': 240, 'stairs': 240, 'platform': 120, 'ramp': 240, 'rough': 240} wall_hits=26 pillar_hits=512 off_track=0
+[16:05:27]   | [16:05:26] AGG appearance: det_rate=0.8061 selection_acc=0.524 own_cos_mean=0.6817 | 20-way cls top1=0.4933 on 23872 queries | per-shape={"cube": {"queries": 3630, "correct": 2364, "acc": 0.6512}, "cylinder": {"queries": 4194, "correct": 3032, "acc": 0.7229}, "ring": {"queries": 4690, "correct": 1300, "acc": 0.2772}, "composite": {"queries": 2664, "correct": 1386, "acc": 0.5203}, "cone": {"queries": 3564, "correct": 948, "acc": 0.266}, "sphere": {"queries": 3921, "correct": 2365, "acc": 0.6032}, "octahedron": {"queries": 1209, "correct": 382, "acc": 0.316}}
+[16:05:27]   | [16:05:26] DONE scene 6 wall=325.6s sim=170.0s -> D:\robomaster project\exports\robomaster_world_track\scene6_extreme_gauntlet\runs\run10_seed20270302
+[16:05:27] CHECK OK run10 seed=20270302 comp_mean=26.010 p95=61.792 det=0.8061 sel=0.5240 20way=0.4933 laps_min=6.002 wall=325.6s hits=26/512/0
+[16:05:27] MILESTONE runs_done=10 comp_mean avg=26.02 min=24.76 max=27.20
+[16:05:27] START run11 seed=20271311 attempt=1 out=D:\robomaster project\exports\robomaster_world_track\scene6_extreme_gauntlet\runs\run11_seed20271311
+[16:10:58] END   run11 seed=20271311 attempt=1 exit=0 wall=331s
+[16:10:58]   | [16:10:58] AGG mileage mean=61.9m min=61.18m total=1237.92m laps(min/mean)=6.001/6.072
+[16:10:58]   | [16:10:58] AGG track err: comp mean=25.661 p95=61.274 max=113.339 |yaw|mean=22.162 |pitch|mean=8.903 lock_rate=0.0583 in_view=0.9163 worst_lane_mean=30.411
+[16:10:58]   | [16:10:58] AGG terrain classes=['ice', 'narrow', 'pillars', 'platform', 'ramp', 'rough', 'stairs'] passes={'ice': 257, 'narrow': 252, 'pillars': 240, 'stairs': 240, 'platform': 120, 'ramp': 240, 'rough': 240} wall_hits=18 pillar_hits=529 off_track=0
+[16:10:58]   | [16:10:58] AGG appearance: det_rate=0.7997 selection_acc=0.516 own_cos_mean=0.6746 | 20-way cls top1=0.469 on 23814 queries | per-shape={"cylinder": {"queries": 4923, "correct": 3917, "acc": 0.7957}, "composite": {"queries": 2723, "correct": 573, "acc": 0.2104}, "sphere": {"queries": 4710, "correct": 2330, "acc": 0.4947}, "cube": {"queries": 2544, "correct": 1943, "acc": 0.7638}, "ring": {"queries": 2487, "correct": 646, "acc": 0.2598}, "octahedron": {"queries": 2647, "correct": 941, "acc": 0.3555}, "cone": {"queries": 3780, "correct": 819, "acc": 0.2167}}
+[16:10:58]   | [16:10:58] DONE scene 6 wall=326.7s sim=170.3s -> D:\robomaster project\exports\robomaster_world_track\scene6_extreme_gauntlet\runs\run11_seed20271311
+[16:10:59] CHECK OK run11 seed=20271311 comp_mean=25.661 p95=61.274 det=0.7997 sel=0.5160 20way=0.4690 laps_min=6.001 wall=326.7s hits=18/529/0
+[16:10:59] START run12 seed=20272320 attempt=1 out=D:\robomaster project\exports\robomaster_world_track\scene6_extreme_gauntlet\runs\run12_seed20272320
+[16:16:32] END   run12 seed=20272320 attempt=1 exit=0 wall=333s
+[16:16:32]   | [16:16:31] AGG mileage mean=62.08m min=61.26m total=1241.58m laps(min/mean)=6.001/6.088
+[16:16:32]   | [16:16:31] AGG track err: comp mean=26.776 p95=65.056 max=130.479 |yaw|mean=23.244 |pitch|mean=9.188 lock_rate=0.0548 in_view=0.9025 worst_lane_mean=33.547
+[16:16:32]   | [16:16:31] AGG terrain classes=['ice', 'narrow', 'pillars', 'platform', 'ramp', 'rough', 'stairs'] passes={'ice': 258, 'narrow': 253, 'pillars': 240, 'stairs': 240, 'platform': 120, 'ramp': 240, 'rough': 240} wall_hits=18 pillar_hits=605 off_track=0
+[16:16:32]   | [16:16:31] AGG appearance: det_rate=0.8047 selection_acc=0.455 own_cos_mean=0.6149 | 20-way cls top1=0.4647 on 24323 queries | per-shape={"sphere": {"queries": 2333, "correct": 1181, "acc": 0.5062}, "octahedron": {"queries": 3915, "correct": 1602, "acc": 0.4092}, "composite": {"queries": 6056, "correct": 2142, "acc": 0.3537}, "cube": {"queries": 4891, "correct": 2696, "acc": 0.5512}, "ring": {"queries": 3600, "correct": 1107, "acc": 0.3075}, "cone": {"queries": 1170, "correct": 890, "acc": 0.7607}, "cylinder": {"queries": 2358, "correct": 1685, "acc": 0.7146}}
+[16:16:32]   | [16:16:31] DONE scene 6 wall=328.4s sim=170.9s -> D:\robomaster project\exports\robomaster_world_track\scene6_extreme_gauntlet\runs\run12_seed20272320
+[16:16:32] CHECK OK run12 seed=20272320 comp_mean=26.776 p95=65.056 det=0.8047 sel=0.4550 20way=0.4647 laps_min=6.001 wall=328.4s hits=18/605/0
+[16:16:32] START run13 seed=20273329 attempt=1 out=D:\robomaster project\exports\robomaster_world_track\scene6_extreme_gauntlet\runs\run13_seed20273329
+[16:22:00] END   run13 seed=20273329 attempt=1 exit=0 wall=329s
+[16:22:00]   | [16:22:00] AGG mileage mean=62.04m min=61.05m total=1240.86m laps(min/mean)=6.001/6.087
+[16:22:00]   | [16:22:00] AGG track err: comp mean=25.032 p95=60.589 max=124.31 |yaw|mean=21.491 |pitch|mean=8.913 lock_rate=0.0622 in_view=0.9191 worst_lane_mean=30.01
+[16:22:00]   | [16:22:00] AGG terrain classes=['ice', 'narrow', 'pillars', 'platform', 'ramp', 'rough', 'stairs'] passes={'ice': 258, 'narrow': 253, 'pillars': 240, 'stairs': 240, 'platform': 120, 'ramp': 240, 'rough': 240} wall_hits=23 pillar_hits=616 off_track=0
+[16:22:00]   | [16:22:00] AGG appearance: det_rate=0.8276 selection_acc=0.5283 own_cos_mean=0.6752 | 20-way cls top1=0.5106 on 25056 queries | per-shape={"cylinder": {"queries": 2138, "correct": 1274, "acc": 0.5959}, "octahedron": {"queries": 2408, "correct": 492, "acc": 0.2043}, "cube": {"queries": 3608, "correct": 3268, "acc": 0.9058}, "composite": {"queries": 3737, "correct": 1977, "acc": 0.529}, "ring": {"queries": 6357, "correct": 1995, "acc": 0.3138}, "sphere": {"queries": 4056, "correct": 2062, "acc": 0.5084}, "cone": {"queries": 2752, "correct": 1725, "acc": 0.6268}}
+[16:22:00]   | [16:22:00] DONE scene 6 wall=324.2s sim=170.8s -> D:\robomaster project\exports\robomaster_world_track\scene6_extreme_gauntlet\runs\run13_seed20273329
+[16:22:00] CHECK OK run13 seed=20273329 comp_mean=25.032 p95=60.589 det=0.8276 sel=0.5283 20way=0.5106 laps_min=6.001 wall=324.2s hits=23/616/0
+[16:22:00] START run14 seed=20274338 attempt=1 out=D:\robomaster project\exports\robomaster_world_track\scene6_extreme_gauntlet\runs\run14_seed20274338
+[16:27:35] END   run14 seed=20274338 attempt=1 exit=0 wall=334s
+[16:27:35]   | [16:27:34] AGG mileage mean=61.82m min=61.13m total=1236.32m laps(min/mean)=6.001/6.067
+[16:27:35]   | [16:27:34] AGG track err: comp mean=25.359 p95=61.252 max=131.949 |yaw|mean=21.613 |pitch|mean=9.29 lock_rate=0.0591 in_view=0.9144 worst_lane_mean=29.253
+[16:27:35]   | [16:27:34] AGG terrain classes=['ice', 'narrow', 'pillars', 'platform', 'ramp', 'rough', 'stairs'] passes={'ice': 255, 'narrow': 250, 'pillars': 240, 'stairs': 240, 'platform': 120, 'ramp': 240, 'rough': 240} wall_hits=27 pillar_hits=688 off_track=0
+[16:27:35]   | [16:27:34] AGG appearance: det_rate=0.8206 selection_acc=0.5172 own_cos_mean=0.6722 | 20-way cls top1=0.4664 on 24844 queries | per-shape={"ring": {"queries": 3839, "correct": 1387, "acc": 0.3613}, "sphere": {"queries": 4663, "correct": 1745, "acc": 0.3742}, "cone": {"queries": 4847, "correct": 2096, "acc": 0.4324}, "composite": {"queries": 2492, "correct": 1088, "acc": 0.4366}, "octahedron": {"queries": 2407, "correct": 749, "acc": 0.3112}, "cylinder": {"queries": 5261, "correct": 3385, "acc": 0.6434}, "cube": {"queries": 1335, "correct": 1138, "acc": 0.8524}}
+[16:27:35]   | [16:27:34] DONE scene 6 wall=329.9s sim=170.4s -> D:\robomaster project\exports\robomaster_world_track\scene6_extreme_gauntlet\runs\run14_seed20274338
+[16:27:35] CHECK OK run14 seed=20274338 comp_mean=25.359 p95=61.252 det=0.8206 sel=0.5172 20way=0.4664 laps_min=6.001 wall=329.9s hits=27/688/0
+[16:27:35] START run15 seed=20275347 attempt=1 out=D:\robomaster project\exports\robomaster_world_track\scene6_extreme_gauntlet\runs\run15_seed20275347
+[16:33:00] END   run15 seed=20275347 attempt=1 exit=0 wall=325s
+[16:33:00]   | [16:33:00] AGG mileage mean=62.14m min=61.33m total=1242.81m laps(min/mean)=6.001/6.093
+[16:33:00]   | [16:33:00] AGG track err: comp mean=26.33 p95=63.617 max=135.697 |yaw|mean=23.012 |pitch|mean=8.675 lock_rate=0.0595 in_view=0.9072 worst_lane_mean=34.146
+[16:33:00]   | [16:33:00] AGG terrain classes=['ice', 'narrow', 'pillars', 'platform', 'ramp', 'rough', 'stairs'] passes={'ice': 258, 'narrow': 254, 'pillars': 240, 'stairs': 240, 'platform': 120, 'ramp': 240, 'rough': 240} wall_hits=18 pillar_hits=506 off_track=0
+[16:33:00]   | [16:33:00] AGG appearance: det_rate=0.7925 selection_acc=0.5087 own_cos_mean=0.6753 | 20-way cls top1=0.4902 on 23759 queries | per-shape={"ring": {"queries": 4876, "correct": 2110, "acc": 0.4327}, "cone": {"queries": 2731, "correct": 1482, "acc": 0.5427}, "sphere": {"queries": 3898, "correct": 2053, "acc": 0.5267}, "octahedron": {"queries": 2656, "correct": 469, "acc": 0.1766}, "cylinder": {"queries": 3432, "correct": 1759, "acc": 0.5125}, "composite": {"queries": 2469, "correct": 755, "acc": 0.3058}, "cube": {"queries": 3697, "correct": 3019, "acc": 0.8166}}
+[16:33:00]   | [16:33:00] DONE scene 6 wall=320.9s sim=170.8s -> D:\robomaster project\exports\robomaster_world_track\scene6_extreme_gauntlet\runs\run15_seed20275347
+[16:33:00] CHECK OK run15 seed=20275347 comp_mean=26.330 p95=63.617 det=0.7925 sel=0.5087 20way=0.4902 laps_min=6.001 wall=320.9s hits=18/506/0
+[16:33:00] MILESTONE runs_done=15 comp_mean avg=25.96 min=24.76 max=27.20
+[16:33:00] START run16 seed=20276356 attempt=1 out=D:\robomaster project\exports\robomaster_world_track\scene6_extreme_gauntlet\runs\run16_seed20276356
+[16:38:22] END   run16 seed=20276356 attempt=1 exit=0 wall=322s
+[16:38:22]   | [16:38:22] AGG mileage mean=61.91m min=61.29m total=1238.17m laps(min/mean)=6.0/6.073
+[16:38:22]   | [16:38:22] AGG track err: comp mean=25.71 p95=62.118 max=138.916 |yaw|mean=22.313 |pitch|mean=8.751 lock_rate=0.0633 in_view=0.911 worst_lane_mean=31.005
+[16:38:22]   | [16:38:22] AGG terrain classes=['ice', 'narrow', 'pillars', 'platform', 'ramp', 'rough', 'stairs'] passes={'ice': 256, 'narrow': 252, 'pillars': 240, 'stairs': 240, 'platform': 120, 'ramp': 240, 'rough': 240} wall_hits=20 pillar_hits=591 off_track=0
+[16:38:22]   | [16:38:22] AGG appearance: det_rate=0.8316 selection_acc=0.5516 own_cos_mean=0.6958 | 20-way cls top1=0.55 on 25456 queries | per-shape={"composite": {"queries": 5301, "correct": 2020, "acc": 0.3811}, "cube": {"queries": 2372, "correct": 1707, "acc": 0.7196}, "cylinder": {"queries": 3618, "correct": 2405, "acc": 0.6647}, "ring": {"queries": 3763, "correct": 1245, "acc": 0.3309}, "octahedron": {"queries": 2631, "correct": 890, "acc": 0.3383}, "cone": {"queries": 2650, "correct": 1917, "acc": 0.7234}, "sphere": {"queries": 5121, "correct": 3817, "acc": 0.7454}}
+[16:38:22]   | [16:38:22] DONE scene 6 wall=317.3s sim=170.4s -> D:\robomaster project\exports\robomaster_world_track\scene6_extreme_gauntlet\runs\run16_seed20276356
+[16:38:22] CHECK OK run16 seed=20276356 comp_mean=25.710 p95=62.118 det=0.8316 sel=0.5516 20way=0.5500 laps_min=6.000 wall=317.3s hits=20/591/0
+[16:38:22] START run17 seed=20277365 attempt=1 out=D:\robomaster project\exports\robomaster_world_track\scene6_extreme_gauntlet\runs\run17_seed20277365
+[16:43:54] END   run17 seed=20277365 attempt=1 exit=0 wall=332s
+[16:43:54]   | [16:43:53] AGG mileage mean=61.9m min=60.89m total=1237.91m laps(min/mean)=6.001/6.073
+[16:43:54]   | [16:43:53] AGG track err: comp mean=26.09 p95=62.844 max=119.704 |yaw|mean=22.62 |pitch|mean=8.941 lock_rate=0.0559 in_view=0.9107 worst_lane_mean=29.844
+[16:43:54]   | [16:43:53] AGG terrain classes=['ice', 'narrow', 'pillars', 'platform', 'ramp', 'rough', 'stairs'] passes={'ice': 255, 'narrow': 253, 'pillars': 240, 'stairs': 240, 'platform': 120, 'ramp': 240, 'rough': 240} wall_hits=22 pillar_hits=601 off_track=0
+[16:43:54]   | [16:43:53] AGG appearance: det_rate=0.8211 selection_acc=0.4892 own_cos_mean=0.6635 | 20-way cls top1=0.4914 on 24908 queries | per-shape={"cone": {"queries": 3577, "correct": 1405, "acc": 0.3928}, "sphere": {"queries": 4939, "correct": 2703, "acc": 0.5473}, "composite": {"queries": 2216, "correct": 1198, "acc": 0.5406}, "cylinder": {"queries": 4219, "correct": 2843, "acc": 0.6739}, "ring": {"queries": 6061, "correct": 2508, "acc": 0.4138}, "octahedron": {"queries": 2652, "correct": 837, "acc": 0.3156}, "cube": {"queries": 1244, "correct": 746, "acc": 0.5997}}
+[16:43:54]   | [16:43:53] DONE scene 6 wall=327.3s sim=170.4s -> D:\robomaster project\exports\robomaster_world_track\scene6_extreme_gauntlet\runs\run17_seed20277365
+[16:43:54] CHECK OK run17 seed=20277365 comp_mean=26.090 p95=62.844 det=0.8211 sel=0.4892 20way=0.4914 laps_min=6.001 wall=327.3s hits=22/601/0
+[16:43:54] START run18 seed=20278374 attempt=1 out=D:\robomaster project\exports\robomaster_world_track\scene6_extreme_gauntlet\runs\run18_seed20278374
+[16:49:20] END   run18 seed=20278374 attempt=1 exit=0 wall=326s
+[16:49:20]   | [16:49:19] AGG mileage mean=61.87m min=61.3m total=1237.42m laps(min/mean)=6.001/6.07
+[16:49:20]   | [16:49:19] AGG track err: comp mean=27.476 p95=64.938 max=125.986 |yaw|mean=24.227 |pitch|mean=8.956 lock_rate=0.0467 in_view=0.9036 worst_lane_mean=30.71
+[16:49:20]   | [16:49:19] AGG terrain classes=['ice', 'narrow', 'pillars', 'platform', 'ramp', 'rough', 'stairs'] passes={'ice': 255, 'narrow': 252, 'pillars': 240, 'stairs': 240, 'platform': 120, 'ramp': 240, 'rough': 240} wall_hits=23 pillar_hits=602 off_track=0
+[16:49:20]   | [16:49:19] AGG appearance: det_rate=0.8043 selection_acc=0.4601 own_cos_mean=0.6743 | 20-way cls top1=0.4593 on 24126 queries | per-shape={"ring": {"queries": 7275, "correct": 2102, "acc": 0.2889}, "cone": {"queries": 1012, "correct": 302, "acc": 0.2984}, "octahedron": {"queries": 3741, "correct": 1316, "acc": 0.3518}, "sphere": {"queries": 3214, "correct": 1801, "acc": 0.5604}, "composite": {"queries": 2563, "correct": 1365, "acc": 0.5326}, "cube": {"queries": 2433, "correct": 1814, "acc": 0.7456}, "cylinder": {"queries": 3888, "correct": 2380, "acc": 0.6121}}
+[16:49:20]   | [16:49:19] DONE scene 6 wall=321.3s sim=170.4s -> D:\robomaster project\exports\robomaster_world_track\scene6_extreme_gauntlet\runs\run18_seed20278374
+[16:49:20] CHECK OK run18 seed=20278374 comp_mean=27.476 p95=64.938 det=0.8043 sel=0.4601 20way=0.4593 laps_min=6.001 wall=321.3s hits=23/602/0
+[16:49:20] START run19 seed=20279383 attempt=1 out=D:\robomaster project\exports\robomaster_world_track\scene6_extreme_gauntlet\runs\run19_seed20279383
+[16:54:48] END   run19 seed=20279383 attempt=1 exit=0 wall=327s
+[16:54:48]   | [16:54:47] AGG mileage mean=62.04m min=61.28m total=1240.8m laps(min/mean)=6.002/6.085
+[16:54:48]   | [16:54:47] AGG track err: comp mean=24.676 p95=59.257 max=132.388 |yaw|mean=21.082 |pitch|mean=8.994 lock_rate=0.0612 in_view=0.9252 worst_lane_mean=28.514
+[16:54:48]   | [16:54:47] AGG terrain classes=['ice', 'narrow', 'pillars', 'platform', 'ramp', 'rough', 'stairs'] passes={'ice': 256, 'narrow': 254, 'pillars': 240, 'stairs': 240, 'platform': 120, 'ramp': 240, 'rough': 240} wall_hits=21 pillar_hits=543 off_track=0
+[16:54:48]   | [16:54:47] AGG appearance: det_rate=0.8416 selection_acc=0.4729 own_cos_mean=0.6908 | 20-way cls top1=0.4191 on 25918 queries | per-shape={"cone": {"queries": 2561, "correct": 1095, "acc": 0.4276}, "composite": {"queries": 1453, "correct": 439, "acc": 0.3021}, "ring": {"queries": 4140, "correct": 684, "acc": 0.1652}, "sphere": {"queries": 3999, "correct": 1747, "acc": 0.4369}, "octahedron": {"queries": 6061, "correct": 1769, "acc": 0.2919}, "cube": {"queries": 3878, "correct": 2556, "acc": 0.6591}, "cylinder": {"queries": 3826, "correct": 2571, "acc": 0.672}}
+[16:54:48]   | [16:54:47] DONE scene 6 wall=322.8s sim=170.6s -> D:\robomaster project\exports\robomaster_world_track\scene6_extreme_gauntlet\runs\run19_seed20279383
+[16:54:48] CHECK OK run19 seed=20279383 comp_mean=24.676 p95=59.257 det=0.8416 sel=0.4729 20way=0.4191 laps_min=6.002 wall=322.8s hits=21/543/0
+[16:54:48] STOP_DEADLINE now=16:54:48 cutoff=16:50 : no new run started; completed runs stay in s6_30_summary.json
+[16:54:48] === S6 launcher finished at 16:54:48
