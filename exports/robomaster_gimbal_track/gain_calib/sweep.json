@@ -1,0 +1,139 @@
+{
+  "base_checkpoint": "D:\\robomaster project\\exports\\robomaster_gimbal_track\\distill_v4_ss_round2\\student_best.pt",
+  "device": "cuda:0",
+  "config": {
+    "image_width": 224,
+    "image_height": 126,
+    "action_dim": 2,
+    "latent_dim": 256,
+    "proprio_dim": 2,
+    "residual_proprio": true,
+    "spatial_softmax": true,
+    "model_class": "VisionActor"
+  },
+  "coarse": [
+    {
+      "g": 1.0,
+      "episodes": 8,
+      "mean_composite_deg": 6.9805,
+      "tail_mean_composite_deg": 6.9884,
+      "p95_composite_deg": 11.9422,
+      "in_view_ratio": 1.0,
+      "gate_3deg_ratio": 0.1809,
+      "over_limit_rate": 0.0,
+      "mean_yaw_deg": 6.8342,
+      "mean_pitch_deg": 0.8571
+    },
+    {
+      "g": 1.1,
+      "episodes": 8,
+      "mean_composite_deg": 6.6285,
+      "tail_mean_composite_deg": 6.6426,
+      "p95_composite_deg": 11.2771,
+      "in_view_ratio": 1.0,
+      "gate_3deg_ratio": 0.1922,
+      "over_limit_rate": 0.0,
+      "mean_yaw_deg": 6.485,
+      "mean_pitch_deg": 0.8261
+    },
+    {
+      "g": 1.25,
+      "episodes": 8,
+      "mean_composite_deg": 6.3028,
+      "tail_mean_composite_deg": 6.3249,
+      "p95_composite_deg": 10.7395,
+      "in_view_ratio": 1.0,
+      "gate_3deg_ratio": 0.2056,
+      "over_limit_rate": 0.0,
+      "mean_yaw_deg": 6.1623,
+      "mean_pitch_deg": 0.795
+    },
+    {
+      "g": 1.4,
+      "episodes": 8,
+      "mean_composite_deg": 6.0826,
+      "tail_mean_composite_deg": 6.0991,
+      "p95_composite_deg": 10.4866,
+      "in_view_ratio": 1.0,
+      "gate_3deg_ratio": 0.2184,
+      "over_limit_rate": 0.0,
+      "mean_yaw_deg": 5.9454,
+      "mean_pitch_deg": 0.7721
+    },
+    {
+      "g": 1.55,
+      "episodes": 8,
+      "mean_composite_deg": 5.9199,
+      "tail_mean_composite_deg": 5.9299,
+      "p95_composite_deg": 10.3213,
+      "in_view_ratio": 1.0,
+      "gate_3deg_ratio": 0.2278,
+      "over_limit_rate": 0.0,
+      "mean_yaw_deg": 5.7855,
+      "mean_pitch_deg": 0.7579
+    },
+    {
+      "g": 1.7,
+      "episodes": 8,
+      "mean_composite_deg": 5.7893,
+      "tail_mean_composite_deg": 5.7905,
+      "p95_composite_deg": 10.1911,
+      "in_view_ratio": 1.0,
+      "gate_3deg_ratio": 0.2334,
+      "over_limit_rate": 0.0,
+      "mean_yaw_deg": 5.6565,
+      "mean_pitch_deg": 0.7475
+    },
+    {
+      "g": 1.85,
+      "episodes": 8,
+      "mean_composite_deg": 5.6815,
+      "tail_mean_composite_deg": 5.6777,
+      "p95_composite_deg": 10.0874,
+      "in_view_ratio": 1.0,
+      "gate_3deg_ratio": 0.2387,
+      "over_limit_rate": 0.0,
+      "mean_yaw_deg": 5.5497,
+      "mean_pitch_deg": 0.7403
+    }
+  ],
+  "fine": [
+    {
+      "g": 1.0,
+      "episodes": 16,
+      "mean_composite_deg": 7.1866,
+      "tail_mean_composite_deg": 7.2268,
+      "p95_composite_deg": 12.5754,
+      "in_view_ratio": 1.0,
+      "gate_3deg_ratio": 0.177,
+      "over_limit_rate": 0.0,
+      "mean_yaw_deg": 7.044,
+      "mean_pitch_deg": 0.861
+    },
+    {
+      "g": 1.85,
+      "episodes": 16,
+      "mean_composite_deg": 5.7713,
+      "tail_mean_composite_deg": 5.791,
+      "p95_composite_deg": 10.2308,
+      "in_view_ratio": 1.0,
+      "gate_3deg_ratio": 0.2338,
+      "over_limit_rate": 0.0,
+      "mean_yaw_deg": 5.6426,
+      "mean_pitch_deg": 0.7464
+    }
+  ],
+  "best": {
+    "g": 1.85,
+    "episodes": 16,
+    "mean_composite_deg": 5.7713,
+    "tail_mean_composite_deg": 5.791,
+    "p95_composite_deg": 10.2308,
+    "in_view_ratio": 1.0,
+    "gate_3deg_ratio": 0.2338,
+    "over_limit_rate": 0.0,
+    "mean_yaw_deg": 5.6426,
+    "mean_pitch_deg": 0.7464
+  },
+  "saved_checkpoints": []
+}

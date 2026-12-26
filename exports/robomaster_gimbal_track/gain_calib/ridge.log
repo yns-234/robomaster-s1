@@ -1,0 +1,998 @@
+[ridge] collecting teacher/student samples ...
+Warp 1.20.1 initialized:
+   CUDA Toolkit 13.4, Driver 13.5
+   Devices:
+     "cpu"      : "Intel64 Family 6 Model 183 Stepping 1, GenuineIntel"
+     "cuda:0"   : "NVIDIA GeForce RTX 4060 Laptop GPU" (8 GiB, sm_89, mempool enabled)
+   Kernel cache:
+     \\?\C:\Users\MECHREVO\AppData\Local\NVIDIA\warp\Cache\1.20.1
+Module mujoco_warp._src.smooth dc1b382 load on device 'cuda:0' took 11.79 ms  (cached)
+Module _primitive_narrowphase__locals__primitive_narrowphase_61e260a7 61e260a load on device 'cuda:0' took 5.51 ms  (cached)
+Module mujoco_warp._src.constraint 2b38585 load on device 'cuda:0' took 5.29 ms  (cached)
+Module _friction_dof__locals__kernel_e2a010cc e2a010c load on device 'cuda:0' took 9.93 ms  (cached)
+Module _limit_slide_hinge__locals__kernel_cc85b6cf cc85b6c load on device 'cuda:0' took 11.22 ms  (cached)
+Module _efc_contact_init__locals__kernel_5800d399 5800d39 load on device 'cuda:0' took 6.32 ms  (cached)
+Module _efc_contact_jac_dense__locals__kernel_ebdd7c0d 3d6ca59 load on device 'cuda:0' took 9.04 ms  (cached)
+Module _efc_contact_update__locals__kernel_ff214906 ff21490 load on device 'cuda:0' took 3.09 ms  (cached)
+Module mujoco_warp._src.forward 2fee11a load on device 'cuda:0' took 14.95 ms  (cached)
+Module mujoco_warp._src.passive 25eeb32 load on device 'cuda:0' took 7.85 ms  (cached)
+Module mujoco_warp._src.forward 9a3393a load on device 'cuda:0' took 5.92 ms  (cached)
+Module _qfrc_smooth__locals__kernel_40533145 4053314 load on device 'cuda:0' took 3.43 ms  (cached)
+Module mujoco_warp._src.support 8bc0e8f load on device 'cuda:0' took 5.63 ms  (cached)
+Module _small_cholesky_factorize_solve_block__locals__kernel_960a3a83 10cdeda load on device 'cuda:0' took 5.42 ms  (cached)
+Module _small_cholesky_factorize_solve_block__locals__kernel_562cca99 8a6b29b load on device 'cuda:0' took 5.42 ms  (cached)
+Module _solve_init_dof__locals__kernel_e3523f1a e3523f1 load on device 'cuda:0' took 5.17 ms  (cached)
+Module mujoco_warp._src.solver f142b2a load on device 'cuda:0' took 8.08 ms  (cached)
+Module _solve_init_jaref_kernel__locals__kernel_8aae88ad 8aae88a load on device 'cuda:0' took 5.50 ms  (cached)
+Module mul_m_kernel__locals___mul_m_69bcea90 69bcea9 load on device 'cuda:0' took 5.39 ms  (cached)
+Module _update_constraint_efc__locals__kernel_cdedd167 cdedd16 load on device 'cuda:0' took 5.48 ms  (cached)
+Module _update_constraint_init_qfrc_constraint_dense__locals__kernel_35484f5a 35484f5 load on device 'cuda:0' took 5.75 ms  (cached)
+Module _update_gradient_zero_grad_dot__locals__kernel_0f3c911a 0f3c911 load on device 'cuda:0' took 5.20 ms  (cached)
+Module _update_gradient_grad__locals__kernel_3acc6950 3acc695 load on device 'cuda:0' took 4.87 ms  (cached)
+Module _update_gradient_JTDAJ_dense_tiled__locals__kernel_f5ef95c2 bdebbb9 load on device 'cuda:0' took 5.96 ms  (cached)
+Module _update_gradient_cholesky__locals__kernel_8cf0147a 0a4d2bb load on device 'cuda:0' took 7.93 ms  (cached)
+Module _linesearch_iterative_kernel__locals__kernel_3dcfd65a 8dc3141 load on device 'cuda:0' took 6.37 ms  (cached)
+Module _update_constraint_efc__locals__kernel_084fc452 084fc45 load on device 'cuda:0' took 6.52 ms  (cached)
+Module _update_constraint_init_qfrc_constraint_dense__locals__kernel_e17d09a8 e17d09a load on device 'cuda:0' took 5.55 ms  (cached)
+Module _update_gradient_zero_grad_dot__locals__kernel_65198cf9 65198cf load on device 'cuda:0' took 5.40 ms  (cached)
+Module _update_gradient_grad__locals__kernel_42e0450c 42e0450 load on device 'cuda:0' took 3.31 ms  (cached)
+Module _update_gradient_cholesky__locals__kernel_388f6056 1688ceb load on device 'cuda:0' took 5.29 ms  (cached)
+Module mujoco_warp._src.sensor 641949e load on device 'cuda:0' took 9.55 ms  (cached)
+Module mujoco_warp._src.derivative 5fb07bb load on device 'cuda:0' took 7.66 ms  (cached)
+Module _next_time_builder__locals___next_time_6d2a2654 6d2a265 load on device 'cuda:0' took 5.53 ms  (cached)
+Module reset_data__locals__reset_xfrc_applied_a6ffec33 a6ffec3 load on device 'cuda:0' took 5.49 ms  (cached)
+Module reset_data__locals__reset_M_976c4b5e 976c4b5 load on device 'cuda:0' took 4.81 ms  (cached)
+Module reset_data__locals__reset_mocap_cfa5b7b4 cfa5b7b load on device 'cuda:0' took 6.60 ms  (cached)
+Module reset_data__locals__reset_contact_f166f9e1 f166f9e load on device 'cuda:0' took 5.60 ms  (cached)
+Module reset_data__locals__reset_sleep_08997d5f 08997d5 load on device 'cuda:0' took 5.31 ms  (cached)
+Module reset_data__locals__reset_nworld_9aa3e2d4 9aa3e2d load on device 'cuda:0' took 5.02 ms  (cached)
+Module mujoco_warp._src.render_util 2f7b90b load on device 'cuda:0' took 5.65 ms  (cached)
+Module mujoco_warp._src.io 50d04a6 load on device 'cuda:0' took 7.10 ms  (cached)
+Module mujoco_warp._src.bvh ffa3999 load on device 'cuda:0' took 6.29 ms  (cached)
+Module render__locals___render_megakernel_05ee1df2 727c1ff load on device 'cuda:0' took 6.96 ms  (cached)
+Module mjlab.sensor.sensor_context 0846a4e load on device 'cuda:0' took 3.18 ms  (cached)
+
++---------------------------------+
+|         Base Environment        |
++------------------------+--------+
+| Property               | Value  |
++------------------------+--------+
+| Number of environments | 8      |
+| Environment device     | cuda:0 |
+| Environment seed       | None   |
+| Physics step-size      | 0.005  |
+| Environment step-size  | 0.05   |
++------------------------+--------+
+
+[INFO] <EventManager> contains 2 active terms.
++-------------------------------------+
+| Active Event Terms in Mode: 'reset' |
++----------+--------------------------+
+|  Index   | Name                     |
++----------+--------------------------+
+|    0     | reset_targets            |
+|    1     | reset_gimbal             |
++----------+--------------------------+
++------------------------------------+
+| Active Event Terms in Mode: 'step' |
++-----------+------------------------+
+|   Index   | Name                   |
++-----------+------------------------+
+|     0     | step_targets           |
++-----------+------------------------+
+
+[INFO] <NullCommandManager> (inactive)
+[INFO] <ActionManager> contains 1 active terms.
++--------------------------------+
+| Active Action Terms (shape: 2) |
++-------+------------+-----------+
+| Index | Name       | Dimension |
++-------+------------+-----------+
+|   0   | gimbal_pos |         2 |
++-------+------------+-----------+
+
+[INFO] <ObservationManager> contains 4 groups.
++-------------------------------------------------------------------+
+| Active Observation Terms in Group: 'actor' (shape: (3, 126, 224)) |
++----------+-----------------------------+--------------------------+
+|  Index   | Name                        |          Shape           |
++----------+-----------------------------+--------------------------+
+|    0     | front_camera_rgb            |      (3, 126, 224)       |
++----------+-----------------------------+--------------------------+
++-------------------------------------------------------------+
+| Active Observation Terms in Group: 'teacher' (shape: (10,)) |
++-------------+-------------------------------+---------------+
+|    Index    | Name                          |     Shape     |
++-------------+-------------------------------+---------------+
+|      0      | joint_pos                     |      (2,)     |
+|      1      | joint_vel                     |      (2,)     |
+|      2      | target_angles                 |      (2,)     |
+|      3      | target_error                  |      (2,)     |
+|      4      | actions                       |      (2,)     |
++-------------+-------------------------------+---------------+
++------------------------------------------------------------+
+| Active Observation Terms in Group: 'critic' (shape: (10,)) |
++-------------+-------------------------------+--------------+
+|    Index    | Name                          |    Shape     |
++-------------+-------------------------------+--------------+
+|      0      | joint_pos                     |     (2,)     |
+|      1      | joint_vel                     |     (2,)     |
+|      2      | target_angles                 |     (2,)     |
+|      3      | target_error                  |     (2,)     |
+|      4      | actions                       |     (2,)     |
++-------------+-------------------------------+--------------+
++------------------------------------------------------------+
+| Active Observation Terms in Group: 'proprio' (shape: (2,)) |
++------------+----------------------------------+------------+
+|   Index    | Name                             |   Shape    |
++------------+----------------------------------+------------+
+|     0      | gimbal_joint_pos                 |    (2,)    |
++------------+----------------------------------+------------+
+
+[INFO] <TerminationManager> contains 1 active terms.
++-----------------------------+
+|   Active Termination Terms  |
++-------+----------+----------+
+| Index | Name     | Time Out |
++-------+----------+----------+
+|   0   | time_out |   True   |
++-------+----------+----------+
+
+[INFO] <RewardManager> contains 6 active terms.
++------------------------------------+
+|        Active Reward Terms         |
++-------+-------------------+--------+
+| Index | Name              | Weight |
++-------+-------------------+--------+
+|   0   | align             |    5.0 |
+|   1   | center_bonus      |    3.0 |
+|   2   | precision_penalty |  -16.0 |
+|   3   | action_rate_l2    |  -0.05 |
+|   4   | limit_penalty     |   -0.5 |
+|   5   | time_penalty      |  -0.01 |
++-------+-------------------+--------+
+
+[INFO] <NullCurriculumManager> (inactive)
+[INFO] <NullMetricsManager> (inactive)
+[INFO] <NullRecorderManager> (inactive)
+
++---------------------------------+
+|         Base Environment        |
++------------------------+--------+
+| Property               | Value  |
++------------------------+--------+
+| Number of environments | 8      |
+| Environment device     | cuda:0 |
+| Environment seed       | None   |
+| Physics step-size      | 0.005  |
+| Environment step-size  | 0.05   |
++------------------------+--------+
+
+[INFO] <EventManager> contains 2 active terms.
++-------------------------------------+
+| Active Event Terms in Mode: 'reset' |
++----------+--------------------------+
+|  Index   | Name                     |
++----------+--------------------------+
+|    0     | reset_targets            |
+|    1     | reset_gimbal             |
++----------+--------------------------+
++------------------------------------+
+| Active Event Terms in Mode: 'step' |
++-----------+------------------------+
+|   Index   | Name                   |
++-----------+------------------------+
+|     0     | step_targets           |
++-----------+------------------------+
+
+[INFO] <NullCommandManager> (inactive)
+[INFO] <ActionManager> contains 1 active terms.
++--------------------------------+
+| Active Action Terms (shape: 2) |
++-------+------------+-----------+
+| Index | Name       | Dimension |
++-------+------------+-----------+
+|   0   | gimbal_pos |         2 |
++-------+------------+-----------+
+
+[INFO] <ObservationManager> contains 4 groups.
++-------------------------------------------------------------------+
+| Active Observation Terms in Group: 'actor' (shape: (3, 126, 224)) |
++----------+-----------------------------+--------------------------+
+|  Index   | Name                        |          Shape           |
++----------+-----------------------------+--------------------------+
+|    0     | front_camera_rgb            |      (3, 126, 224)       |
++----------+-----------------------------+--------------------------+
++-------------------------------------------------------------+
+| Active Observation Terms in Group: 'teacher' (shape: (10,)) |
++-------------+-------------------------------+---------------+
+|    Index    | Name                          |     Shape     |
++-------------+-------------------------------+---------------+
+|      0      | joint_pos                     |      (2,)     |
+|      1      | joint_vel                     |      (2,)     |
+|      2      | target_angles                 |      (2,)     |
+|      3      | target_error                  |      (2,)     |
+|      4      | actions                       |      (2,)     |
++-------------+-------------------------------+---------------+
++------------------------------------------------------------+
+| Active Observation Terms in Group: 'critic' (shape: (10,)) |
++-------------+-------------------------------+--------------+
+|    Index    | Name                          |    Shape     |
++-------------+-------------------------------+--------------+
+|      0      | joint_pos                     |     (2,)     |
+|      1      | joint_vel                     |     (2,)     |
+|      2      | target_angles                 |     (2,)     |
+|      3      | target_error                  |     (2,)     |
+|      4      | actions                       |     (2,)     |
++-------------+-------------------------------+--------------+
++------------------------------------------------------------+
+| Active Observation Terms in Group: 'proprio' (shape: (2,)) |
++------------+----------------------------------+------------+
+|   Index    | Name                             |   Shape    |
++------------+----------------------------------+------------+
+|     0      | gimbal_joint_pos                 |    (2,)    |
++------------+----------------------------------+------------+
+
+[INFO] <TerminationManager> contains 1 active terms.
++-----------------------------+
+|   Active Termination Terms  |
++-------+----------+----------+
+| Index | Name     | Time Out |
++-------+----------+----------+
+|   0   | time_out |   True   |
++-------+----------+----------+
+
+[INFO] <RewardManager> contains 6 active terms.
++------------------------------------+
+|        Active Reward Terms         |
++-------+-------------------+--------+
+| Index | Name              | Weight |
++-------+-------------------+--------+
+|   0   | align             |    5.0 |
+|   1   | center_bonus      |    3.0 |
+|   2   | precision_penalty |  -16.0 |
+|   3   | action_rate_l2    |  -0.05 |
+|   4   | limit_penalty     |   -0.5 |
+|   5   | time_penalty      |  -0.01 |
++-------+-------------------+--------+
+
+[INFO] <NullCurriculumManager> (inactive)
+[INFO] <NullMetricsManager> (inactive)
+[INFO] <NullRecorderManager> (inactive)
+
++---------------------------------+
+|         Base Environment        |
++------------------------+--------+
+| Property               | Value  |
++------------------------+--------+
+| Number of environments | 8      |
+| Environment device     | cuda:0 |
+| Environment seed       | None   |
+| Physics step-size      | 0.005  |
+| Environment step-size  | 0.05   |
++------------------------+--------+
+
+[INFO] <EventManager> contains 2 active terms.
++-------------------------------------+
+| Active Event Terms in Mode: 'reset' |
++----------+--------------------------+
+|  Index   | Name                     |
++----------+--------------------------+
+|    0     | reset_targets            |
+|    1     | reset_gimbal             |
++----------+--------------------------+
++------------------------------------+
+| Active Event Terms in Mode: 'step' |
++-----------+------------------------+
+|   Index   | Name                   |
++-----------+------------------------+
+|     0     | step_targets           |
++-----------+------------------------+
+
+[INFO] <NullCommandManager> (inactive)
+[INFO] <ActionManager> contains 1 active terms.
++--------------------------------+
+| Active Action Terms (shape: 2) |
++-------+------------+-----------+
+| Index | Name       | Dimension |
++-------+------------+-----------+
+|   0   | gimbal_pos |         2 |
++-------+------------+-----------+
+
+[INFO] <ObservationManager> contains 4 groups.
++-------------------------------------------------------------------+
+| Active Observation Terms in Group: 'actor' (shape: (3, 126, 224)) |
++----------+-----------------------------+--------------------------+
+|  Index   | Name                        |          Shape           |
++----------+-----------------------------+--------------------------+
+|    0     | front_camera_rgb            |      (3, 126, 224)       |
++----------+-----------------------------+--------------------------+
++-------------------------------------------------------------+
+| Active Observation Terms in Group: 'teacher' (shape: (10,)) |
++-------------+-------------------------------+---------------+
+|    Index    | Name                          |     Shape     |
++-------------+-------------------------------+---------------+
+|      0      | joint_pos                     |      (2,)     |
+|      1      | joint_vel                     |      (2,)     |
+|      2      | target_angles                 |      (2,)     |
+|      3      | target_error                  |      (2,)     |
+|      4      | actions                       |      (2,)     |
++-------------+-------------------------------+---------------+
++------------------------------------------------------------+
+| Active Observation Terms in Group: 'critic' (shape: (10,)) |
++-------------+-------------------------------+--------------+
+|    Index    | Name                          |    Shape     |
++-------------+-------------------------------+--------------+
+|      0      | joint_pos                     |     (2,)     |
+|      1      | joint_vel                     |     (2,)     |
+|      2      | target_angles                 |     (2,)     |
+|      3      | target_error                  |     (2,)     |
+|      4      | actions                       |     (2,)     |
++-------------+-------------------------------+--------------+
++------------------------------------------------------------+
+| Active Observation Terms in Group: 'proprio' (shape: (2,)) |
++------------+----------------------------------+------------+
+|   Index    | Name                             |   Shape    |
++------------+----------------------------------+------------+
+|     0      | gimbal_joint_pos                 |    (2,)    |
++------------+----------------------------------+------------+
+
+[INFO] <TerminationManager> contains 1 active terms.
++-----------------------------+
+|   Active Termination Terms  |
++-------+----------+----------+
+| Index | Name     | Time Out |
++-------+----------+----------+
+|   0   | time_out |   True   |
++-------+----------+----------+
+
+[INFO] <RewardManager> contains 6 active terms.
++------------------------------------+
+|        Active Reward Terms         |
++-------+-------------------+--------+
+| Index | Name              | Weight |
++-------+-------------------+--------+
+|   0   | align             |    5.0 |
+|   1   | center_bonus      |    3.0 |
+|   2   | precision_penalty |  -16.0 |
+|   3   | action_rate_l2    |  -0.05 |
+|   4   | limit_penalty     |   -0.5 |
+|   5   | time_penalty      |  -0.01 |
++-------+-------------------+--------+
+
+[INFO] <NullCurriculumManager> (inactive)
+[INFO] <NullMetricsManager> (inactive)
+[INFO] <NullRecorderManager> (inactive)
+[ridge] dataset X=(4224, 4) Y=(4224, 2) Y std yaw=0.0974 pitch=0.1402 (14s)
+
++---------------------------------+
+|         Base Environment        |
++------------------------+--------+
+| Property               | Value  |
++------------------------+--------+
+| Number of environments | 16     |
+| Environment device     | cuda:0 |
+| Environment seed       | None   |
+| Physics step-size      | 0.005  |
+| Environment step-size  | 0.05   |
++------------------------+--------+
+
+[INFO] <EventManager> contains 2 active terms.
++-------------------------------------+
+| Active Event Terms in Mode: 'reset' |
++----------+--------------------------+
+|  Index   | Name                     |
++----------+--------------------------+
+|    0     | reset_targets            |
+|    1     | reset_gimbal             |
++----------+--------------------------+
++------------------------------------+
+| Active Event Terms in Mode: 'step' |
++-----------+------------------------+
+|   Index   | Name                   |
++-----------+------------------------+
+|     0     | step_targets           |
++-----------+------------------------+
+
+[INFO] <NullCommandManager> (inactive)
+[INFO] <ActionManager> contains 1 active terms.
++--------------------------------+
+| Active Action Terms (shape: 2) |
++-------+------------+-----------+
+| Index | Name       | Dimension |
++-------+------------+-----------+
+|   0   | gimbal_pos |         2 |
++-------+------------+-----------+
+
+[INFO] <ObservationManager> contains 4 groups.
++-------------------------------------------------------------------+
+| Active Observation Terms in Group: 'actor' (shape: (3, 126, 224)) |
++----------+-----------------------------+--------------------------+
+|  Index   | Name                        |          Shape           |
++----------+-----------------------------+--------------------------+
+|    0     | front_camera_rgb            |      (3, 126, 224)       |
++----------+-----------------------------+--------------------------+
++-------------------------------------------------------------+
+| Active Observation Terms in Group: 'teacher' (shape: (10,)) |
++-------------+-------------------------------+---------------+
+|    Index    | Name                          |     Shape     |
++-------------+-------------------------------+---------------+
+|      0      | joint_pos                     |      (2,)     |
+|      1      | joint_vel                     |      (2,)     |
+|      2      | target_angles                 |      (2,)     |
+|      3      | target_error                  |      (2,)     |
+|      4      | actions                       |      (2,)     |
++-------------+-------------------------------+---------------+
++------------------------------------------------------------+
+| Active Observation Terms in Group: 'critic' (shape: (10,)) |
++-------------+-------------------------------+--------------+
+|    Index    | Name                          |    Shape     |
++-------------+-------------------------------+--------------+
+|      0      | joint_pos                     |     (2,)     |
+|      1      | joint_vel                     |     (2,)     |
+|      2      | target_angles                 |     (2,)     |
+|      3      | target_error                  |     (2,)     |
+|      4      | actions                       |     (2,)     |
++-------------+-------------------------------+--------------+
++------------------------------------------------------------+
+| Active Observation Terms in Group: 'proprio' (shape: (2,)) |
++------------+----------------------------------+------------+
+|   Index    | Name                             |   Shape    |
++------------+----------------------------------+------------+
+|     0      | gimbal_joint_pos                 |    (2,)    |
++------------+----------------------------------+------------+
+
+[INFO] <TerminationManager> contains 1 active terms.
++-----------------------------+
+|   Active Termination Terms  |
++-------+----------+----------+
+| Index | Name     | Time Out |
++-------+----------+----------+
+|   0   | time_out |   True   |
++-------+----------+----------+
+
+[INFO] <RewardManager> contains 6 active terms.
++------------------------------------+
+|        Active Reward Terms         |
++-------+-------------------+--------+
+| Index | Name              | Weight |
++-------+-------------------+--------+
+|   0   | align             |    5.0 |
+|   1   | center_bonus      |    3.0 |
+|   2   | precision_penalty |  -16.0 |
+|   3   | action_rate_l2    |  -0.05 |
+|   4   | limit_penalty     |   -0.5 |
+|   5   | time_penalty      |  -0.01 |
++-------+-------------------+--------+
+
+[INFO] <NullCurriculumManager> (inactive)
+[INFO] <NullMetricsManager> (inactive)
+[INFO] <NullRecorderManager> (inactive)
+[ridge] lam=0.0    cl comp=8.6104 yaw=8.4067 pitch=1.176 in_view=1.0 off_yaw_corr=0.8092
+
++---------------------------------+
+|         Base Environment        |
++------------------------+--------+
+| Property               | Value  |
++------------------------+--------+
+| Number of environments | 16     |
+| Environment device     | cuda:0 |
+| Environment seed       | None   |
+| Physics step-size      | 0.005  |
+| Environment step-size  | 0.05   |
++------------------------+--------+
+
+[INFO] <EventManager> contains 2 active terms.
++-------------------------------------+
+| Active Event Terms in Mode: 'reset' |
++----------+--------------------------+
+|  Index   | Name                     |
++----------+--------------------------+
+|    0     | reset_targets            |
+|    1     | reset_gimbal             |
++----------+--------------------------+
++------------------------------------+
+| Active Event Terms in Mode: 'step' |
++-----------+------------------------+
+|   Index   | Name                   |
++-----------+------------------------+
+|     0     | step_targets           |
++-----------+------------------------+
+
+[INFO] <NullCommandManager> (inactive)
+[INFO] <ActionManager> contains 1 active terms.
++--------------------------------+
+| Active Action Terms (shape: 2) |
++-------+------------+-----------+
+| Index | Name       | Dimension |
++-------+------------+-----------+
+|   0   | gimbal_pos |         2 |
++-------+------------+-----------+
+
+[INFO] <ObservationManager> contains 4 groups.
++-------------------------------------------------------------------+
+| Active Observation Terms in Group: 'actor' (shape: (3, 126, 224)) |
++----------+-----------------------------+--------------------------+
+|  Index   | Name                        |          Shape           |
++----------+-----------------------------+--------------------------+
+|    0     | front_camera_rgb            |      (3, 126, 224)       |
++----------+-----------------------------+--------------------------+
++-------------------------------------------------------------+
+| Active Observation Terms in Group: 'teacher' (shape: (10,)) |
++-------------+-------------------------------+---------------+
+|    Index    | Name                          |     Shape     |
++-------------+-------------------------------+---------------+
+|      0      | joint_pos                     |      (2,)     |
+|      1      | joint_vel                     |      (2,)     |
+|      2      | target_angles                 |      (2,)     |
+|      3      | target_error                  |      (2,)     |
+|      4      | actions                       |      (2,)     |
++-------------+-------------------------------+---------------+
++------------------------------------------------------------+
+| Active Observation Terms in Group: 'critic' (shape: (10,)) |
++-------------+-------------------------------+--------------+
+|    Index    | Name                          |    Shape     |
++-------------+-------------------------------+--------------+
+|      0      | joint_pos                     |     (2,)     |
+|      1      | joint_vel                     |     (2,)     |
+|      2      | target_angles                 |     (2,)     |
+|      3      | target_error                  |     (2,)     |
+|      4      | actions                       |     (2,)     |
++-------------+-------------------------------+--------------+
++------------------------------------------------------------+
+| Active Observation Terms in Group: 'proprio' (shape: (2,)) |
++------------+----------------------------------+------------+
+|   Index    | Name                             |   Shape    |
++------------+----------------------------------+------------+
+|     0      | gimbal_joint_pos                 |    (2,)    |
++------------+----------------------------------+------------+
+
+[INFO] <TerminationManager> contains 1 active terms.
++-----------------------------+
+|   Active Termination Terms  |
++-------+----------+----------+
+| Index | Name     | Time Out |
++-------+----------+----------+
+|   0   | time_out |   True   |
++-------+----------+----------+
+
+[INFO] <RewardManager> contains 6 active terms.
++------------------------------------+
+|        Active Reward Terms         |
++-------+-------------------+--------+
+| Index | Name              | Weight |
++-------+-------------------+--------+
+|   0   | align             |    5.0 |
+|   1   | center_bonus      |    3.0 |
+|   2   | precision_penalty |  -16.0 |
+|   3   | action_rate_l2    |  -0.05 |
+|   4   | limit_penalty     |   -0.5 |
+|   5   | time_penalty      |  -0.01 |
++-------+-------------------+--------+
+
+[INFO] <NullCurriculumManager> (inactive)
+[INFO] <NullMetricsManager> (inactive)
+[INFO] <NullRecorderManager> (inactive)
+[ridge] lam=0.001  cl comp=8.6101 yaw=8.4063 pitch=1.1764 in_view=1.0 off_yaw_corr=0.8092
+
++---------------------------------+
+|         Base Environment        |
++------------------------+--------+
+| Property               | Value  |
++------------------------+--------+
+| Number of environments | 16     |
+| Environment device     | cuda:0 |
+| Environment seed       | None   |
+| Physics step-size      | 0.005  |
+| Environment step-size  | 0.05   |
++------------------------+--------+
+
+[INFO] <EventManager> contains 2 active terms.
++-------------------------------------+
+| Active Event Terms in Mode: 'reset' |
++----------+--------------------------+
+|  Index   | Name                     |
++----------+--------------------------+
+|    0     | reset_targets            |
+|    1     | reset_gimbal             |
++----------+--------------------------+
++------------------------------------+
+| Active Event Terms in Mode: 'step' |
++-----------+------------------------+
+|   Index   | Name                   |
++-----------+------------------------+
+|     0     | step_targets           |
++-----------+------------------------+
+
+[INFO] <NullCommandManager> (inactive)
+[INFO] <ActionManager> contains 1 active terms.
++--------------------------------+
+| Active Action Terms (shape: 2) |
++-------+------------+-----------+
+| Index | Name       | Dimension |
++-------+------------+-----------+
+|   0   | gimbal_pos |         2 |
++-------+------------+-----------+
+
+[INFO] <ObservationManager> contains 4 groups.
++-------------------------------------------------------------------+
+| Active Observation Terms in Group: 'actor' (shape: (3, 126, 224)) |
++----------+-----------------------------+--------------------------+
+|  Index   | Name                        |          Shape           |
++----------+-----------------------------+--------------------------+
+|    0     | front_camera_rgb            |      (3, 126, 224)       |
++----------+-----------------------------+--------------------------+
++-------------------------------------------------------------+
+| Active Observation Terms in Group: 'teacher' (shape: (10,)) |
++-------------+-------------------------------+---------------+
+|    Index    | Name                          |     Shape     |
++-------------+-------------------------------+---------------+
+|      0      | joint_pos                     |      (2,)     |
+|      1      | joint_vel                     |      (2,)     |
+|      2      | target_angles                 |      (2,)     |
+|      3      | target_error                  |      (2,)     |
+|      4      | actions                       |      (2,)     |
++-------------+-------------------------------+---------------+
++------------------------------------------------------------+
+| Active Observation Terms in Group: 'critic' (shape: (10,)) |
++-------------+-------------------------------+--------------+
+|    Index    | Name                          |    Shape     |
++-------------+-------------------------------+--------------+
+|      0      | joint_pos                     |     (2,)     |
+|      1      | joint_vel                     |     (2,)     |
+|      2      | target_angles                 |     (2,)     |
+|      3      | target_error                  |     (2,)     |
+|      4      | actions                       |     (2,)     |
++-------------+-------------------------------+--------------+
++------------------------------------------------------------+
+| Active Observation Terms in Group: 'proprio' (shape: (2,)) |
++------------+----------------------------------+------------+
+|   Index    | Name                             |   Shape    |
++------------+----------------------------------+------------+
+|     0      | gimbal_joint_pos                 |    (2,)    |
++------------+----------------------------------+------------+
+
+[INFO] <TerminationManager> contains 1 active terms.
++-----------------------------+
+|   Active Termination Terms  |
++-------+----------+----------+
+| Index | Name     | Time Out |
++-------+----------+----------+
+|   0   | time_out |   True   |
++-------+----------+----------+
+
+[INFO] <RewardManager> contains 6 active terms.
++------------------------------------+
+|        Active Reward Terms         |
++-------+-------------------+--------+
+| Index | Name              | Weight |
++-------+-------------------+--------+
+|   0   | align             |    5.0 |
+|   1   | center_bonus      |    3.0 |
+|   2   | precision_penalty |  -16.0 |
+|   3   | action_rate_l2    |  -0.05 |
+|   4   | limit_penalty     |   -0.5 |
+|   5   | time_penalty      |  -0.01 |
++-------+-------------------+--------+
+
+[INFO] <NullCurriculumManager> (inactive)
+[INFO] <NullMetricsManager> (inactive)
+[INFO] <NullRecorderManager> (inactive)
+[ridge] lam=0.01   cl comp=8.61 yaw=8.4062 pitch=1.1762 in_view=1.0 off_yaw_corr=0.8092
+
++---------------------------------+
+|         Base Environment        |
++------------------------+--------+
+| Property               | Value  |
++------------------------+--------+
+| Number of environments | 16     |
+| Environment device     | cuda:0 |
+| Environment seed       | None   |
+| Physics step-size      | 0.005  |
+| Environment step-size  | 0.05   |
++------------------------+--------+
+
+[INFO] <EventManager> contains 2 active terms.
++-------------------------------------+
+| Active Event Terms in Mode: 'reset' |
++----------+--------------------------+
+|  Index   | Name                     |
++----------+--------------------------+
+|    0     | reset_targets            |
+|    1     | reset_gimbal             |
++----------+--------------------------+
++------------------------------------+
+| Active Event Terms in Mode: 'step' |
++-----------+------------------------+
+|   Index   | Name                   |
++-----------+------------------------+
+|     0     | step_targets           |
++-----------+------------------------+
+
+[INFO] <NullCommandManager> (inactive)
+[INFO] <ActionManager> contains 1 active terms.
++--------------------------------+
+| Active Action Terms (shape: 2) |
++-------+------------+-----------+
+| Index | Name       | Dimension |
++-------+------------+-----------+
+|   0   | gimbal_pos |         2 |
++-------+------------+-----------+
+
+[INFO] <ObservationManager> contains 4 groups.
++-------------------------------------------------------------------+
+| Active Observation Terms in Group: 'actor' (shape: (3, 126, 224)) |
++----------+-----------------------------+--------------------------+
+|  Index   | Name                        |          Shape           |
++----------+-----------------------------+--------------------------+
+|    0     | front_camera_rgb            |      (3, 126, 224)       |
++----------+-----------------------------+--------------------------+
++-------------------------------------------------------------+
+| Active Observation Terms in Group: 'teacher' (shape: (10,)) |
++-------------+-------------------------------+---------------+
+|    Index    | Name                          |     Shape     |
++-------------+-------------------------------+---------------+
+|      0      | joint_pos                     |      (2,)     |
+|      1      | joint_vel                     |      (2,)     |
+|      2      | target_angles                 |      (2,)     |
+|      3      | target_error                  |      (2,)     |
+|      4      | actions                       |      (2,)     |
++-------------+-------------------------------+---------------+
++------------------------------------------------------------+
+| Active Observation Terms in Group: 'critic' (shape: (10,)) |
++-------------+-------------------------------+--------------+
+|    Index    | Name                          |    Shape     |
++-------------+-------------------------------+--------------+
+|      0      | joint_pos                     |     (2,)     |
+|      1      | joint_vel                     |     (2,)     |
+|      2      | target_angles                 |     (2,)     |
+|      3      | target_error                  |     (2,)     |
+|      4      | actions                       |     (2,)     |
++-------------+-------------------------------+--------------+
++------------------------------------------------------------+
+| Active Observation Terms in Group: 'proprio' (shape: (2,)) |
++------------+----------------------------------+------------+
+|   Index    | Name                             |   Shape    |
++------------+----------------------------------+------------+
+|     0      | gimbal_joint_pos                 |    (2,)    |
++------------+----------------------------------+------------+
+
+[INFO] <TerminationManager> contains 1 active terms.
++-----------------------------+
+|   Active Termination Terms  |
++-------+----------+----------+
+| Index | Name     | Time Out |
++-------+----------+----------+
+|   0   | time_out |   True   |
++-------+----------+----------+
+
+[INFO] <RewardManager> contains 6 active terms.
++------------------------------------+
+|        Active Reward Terms         |
++-------+-------------------+--------+
+| Index | Name              | Weight |
++-------+-------------------+--------+
+|   0   | align             |    5.0 |
+|   1   | center_bonus      |    3.0 |
+|   2   | precision_penalty |  -16.0 |
+|   3   | action_rate_l2    |  -0.05 |
+|   4   | limit_penalty     |   -0.5 |
+|   5   | time_penalty      |  -0.01 |
++-------+-------------------+--------+
+
+[INFO] <NullCurriculumManager> (inactive)
+[INFO] <NullMetricsManager> (inactive)
+[INFO] <NullRecorderManager> (inactive)
+[ridge] lam=0.1    cl comp=8.609 yaw=8.4046 pitch=1.1795 in_view=1.0 off_yaw_corr=0.8092
+
++---------------------------------+
+|         Base Environment        |
++------------------------+--------+
+| Property               | Value  |
++------------------------+--------+
+| Number of environments | 16     |
+| Environment device     | cuda:0 |
+| Environment seed       | None   |
+| Physics step-size      | 0.005  |
+| Environment step-size  | 0.05   |
++------------------------+--------+
+
+[INFO] <EventManager> contains 2 active terms.
++-------------------------------------+
+| Active Event Terms in Mode: 'reset' |
++----------+--------------------------+
+|  Index   | Name                     |
++----------+--------------------------+
+|    0     | reset_targets            |
+|    1     | reset_gimbal             |
++----------+--------------------------+
++------------------------------------+
+| Active Event Terms in Mode: 'step' |
++-----------+------------------------+
+|   Index   | Name                   |
++-----------+------------------------+
+|     0     | step_targets           |
++-----------+------------------------+
+
+[INFO] <NullCommandManager> (inactive)
+[INFO] <ActionManager> contains 1 active terms.
++--------------------------------+
+| Active Action Terms (shape: 2) |
++-------+------------+-----------+
+| Index | Name       | Dimension |
++-------+------------+-----------+
+|   0   | gimbal_pos |         2 |
++-------+------------+-----------+
+
+[INFO] <ObservationManager> contains 4 groups.
++-------------------------------------------------------------------+
+| Active Observation Terms in Group: 'actor' (shape: (3, 126, 224)) |
++----------+-----------------------------+--------------------------+
+|  Index   | Name                        |          Shape           |
++----------+-----------------------------+--------------------------+
+|    0     | front_camera_rgb            |      (3, 126, 224)       |
++----------+-----------------------------+--------------------------+
++-------------------------------------------------------------+
+| Active Observation Terms in Group: 'teacher' (shape: (10,)) |
++-------------+-------------------------------+---------------+
+|    Index    | Name                          |     Shape     |
++-------------+-------------------------------+---------------+
+|      0      | joint_pos                     |      (2,)     |
+|      1      | joint_vel                     |      (2,)     |
+|      2      | target_angles                 |      (2,)     |
+|      3      | target_error                  |      (2,)     |
+|      4      | actions                       |      (2,)     |
++-------------+-------------------------------+---------------+
++------------------------------------------------------------+
+| Active Observation Terms in Group: 'critic' (shape: (10,)) |
++-------------+-------------------------------+--------------+
+|    Index    | Name                          |    Shape     |
++-------------+-------------------------------+--------------+
+|      0      | joint_pos                     |     (2,)     |
+|      1      | joint_vel                     |     (2,)     |
+|      2      | target_angles                 |     (2,)     |
+|      3      | target_error                  |     (2,)     |
+|      4      | actions                       |     (2,)     |
++-------------+-------------------------------+--------------+
++------------------------------------------------------------+
+| Active Observation Terms in Group: 'proprio' (shape: (2,)) |
++------------+----------------------------------+------------+
+|   Index    | Name                             |   Shape    |
++------------+----------------------------------+------------+
+|     0      | gimbal_joint_pos                 |    (2,)    |
++------------+----------------------------------+------------+
+
+[INFO] <TerminationManager> contains 1 active terms.
++-----------------------------+
+|   Active Termination Terms  |
++-------+----------+----------+
+| Index | Name     | Time Out |
++-------+----------+----------+
+|   0   | time_out |   True   |
++-------+----------+----------+
+
+[INFO] <RewardManager> contains 6 active terms.
++------------------------------------+
+|        Active Reward Terms         |
++-------+-------------------+--------+
+| Index | Name              | Weight |
++-------+-------------------+--------+
+|   0   | align             |    5.0 |
+|   1   | center_bonus      |    3.0 |
+|   2   | precision_penalty |  -16.0 |
+|   3   | action_rate_l2    |  -0.05 |
+|   4   | limit_penalty     |   -0.5 |
+|   5   | time_penalty      |  -0.01 |
++-------+-------------------+--------+
+
+[INFO] <NullCurriculumManager> (inactive)
+[INFO] <NullMetricsManager> (inactive)
+[INFO] <NullRecorderManager> (inactive)
+[ridge] lam=1.0    cl comp=8.6045 yaw=8.3931 pitch=1.2102 in_view=1.0 off_yaw_corr=0.8092
+
++---------------------------------+
+|         Base Environment        |
++------------------------+--------+
+| Property               | Value  |
++------------------------+--------+
+| Number of environments | 16     |
+| Environment device     | cuda:0 |
+| Environment seed       | None   |
+| Physics step-size      | 0.005  |
+| Environment step-size  | 0.05   |
++------------------------+--------+
+
+[INFO] <EventManager> contains 2 active terms.
++-------------------------------------+
+| Active Event Terms in Mode: 'reset' |
++----------+--------------------------+
+|  Index   | Name                     |
++----------+--------------------------+
+|    0     | reset_targets            |
+|    1     | reset_gimbal             |
++----------+--------------------------+
++------------------------------------+
+| Active Event Terms in Mode: 'step' |
++-----------+------------------------+
+|   Index   | Name                   |
++-----------+------------------------+
+|     0     | step_targets           |
++-----------+------------------------+
+
+[INFO] <NullCommandManager> (inactive)
+[INFO] <ActionManager> contains 1 active terms.
++--------------------------------+
+| Active Action Terms (shape: 2) |
++-------+------------+-----------+
+| Index | Name       | Dimension |
++-------+------------+-----------+
+|   0   | gimbal_pos |         2 |
++-------+------------+-----------+
+
+[INFO] <ObservationManager> contains 4 groups.
++-------------------------------------------------------------------+
+| Active Observation Terms in Group: 'actor' (shape: (3, 126, 224)) |
++----------+-----------------------------+--------------------------+
+|  Index   | Name                        |          Shape           |
++----------+-----------------------------+--------------------------+
+|    0     | front_camera_rgb            |      (3, 126, 224)       |
++----------+-----------------------------+--------------------------+
++-------------------------------------------------------------+
+| Active Observation Terms in Group: 'teacher' (shape: (10,)) |
++-------------+-------------------------------+---------------+
+|    Index    | Name                          |     Shape     |
++-------------+-------------------------------+---------------+
+|      0      | joint_pos                     |      (2,)     |
+|      1      | joint_vel                     |      (2,)     |
+|      2      | target_angles                 |      (2,)     |
+|      3      | target_error                  |      (2,)     |
+|      4      | actions                       |      (2,)     |
++-------------+-------------------------------+---------------+
++------------------------------------------------------------+
+| Active Observation Terms in Group: 'critic' (shape: (10,)) |
++-------------+-------------------------------+--------------+
+|    Index    | Name                          |    Shape     |
++-------------+-------------------------------+--------------+
+|      0      | joint_pos                     |     (2,)     |
+|      1      | joint_vel                     |     (2,)     |
+|      2      | target_angles                 |     (2,)     |
+|      3      | target_error                  |     (2,)     |
+|      4      | actions                       |     (2,)     |
++-------------+-------------------------------+--------------+
++------------------------------------------------------------+
+| Active Observation Terms in Group: 'proprio' (shape: (2,)) |
++------------+----------------------------------+------------+
+|   Index    | Name                             |   Shape    |
++------------+----------------------------------+------------+
+|     0      | gimbal_joint_pos                 |    (2,)    |
++------------+----------------------------------+------------+
+
+[INFO] <TerminationManager> contains 1 active terms.
++-----------------------------+
+|   Active Termination Terms  |
++-------+----------+----------+
+| Index | Name     | Time Out |
++-------+----------+----------+
+|   0   | time_out |   True   |
++-------+----------+----------+
+
+[INFO] <RewardManager> contains 6 active terms.
++------------------------------------+
+|        Active Reward Terms         |
++-------+-------------------+--------+
+| Index | Name              | Weight |
++-------+-------------------+--------+
+|   0   | align             |    5.0 |
+|   1   | center_bonus      |    3.0 |
+|   2   | precision_penalty |  -16.0 |
+|   3   | action_rate_l2    |  -0.05 |
+|   4   | limit_penalty     |   -0.5 |
+|   5   | time_penalty      |  -0.01 |
++-------+-------------------+--------+
+
+[INFO] <NullCurriculumManager> (inactive)
+[INFO] <NullMetricsManager> (inactive)
+[INFO] <NullRecorderManager> (inactive)
+[ridge] lam=10.0   cl comp=8.5882 yaw=8.3064 pitch=1.4852 in_view=1.0 off_yaw_corr=0.8091
+[ridge] no ridge lambda met <=4.0 deg / in_view>=0.95 / over<0.01
+[ridge] wrote D:\robomaster project\exports\robomaster_gimbal_track\gain_calib\ridge_report.json

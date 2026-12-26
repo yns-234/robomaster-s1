@@ -1,0 +1,59 @@
+{
+  "schema": "robomaster_gimbal_track_eval/1",
+  "created": "2026-12-20T14:01:51+00:00",
+  "role": "teacher",
+  "checkpoint": "logs/robomaster_s1/robomaster.gimbal_track/teacher_best.pt",
+  "episodes": 64,
+  "steps_per_episode": 400,
+  "error_deg": {
+    "whole": {
+      "yaw": {
+        "mean": 2.0959722995758057,
+        "median": 1.8708007335662842,
+        "p95": 3.985591173171997
+      },
+      "pitch": {
+        "mean": 0.31519752740859985,
+        "median": 0.26248759031295776,
+        "p95": 0.6084545254707336
+      },
+      "composite": {
+        "mean": 2.1471099853515625,
+        "median": 1.8979613780975342,
+        "p95": 4.015815258026123
+      }
+    },
+    "tail": {
+      "yaw": {
+        "mean": 1.9177615642547607,
+        "median": 1.864949345588684,
+        "p95": 3.808943748474121
+      },
+      "pitch": {
+        "mean": 0.2616959512233734,
+        "median": 0.2511511743068695,
+        "p95": 0.5540659427642822
+      },
+      "composite": {
+        "mean": 1.9551680088043213,
+        "median": 1.887953281402588,
+        "p95": 3.8241143226623535
+      }
+    }
+  },
+  "in_view_ratio": 0.9985937476158142,
+  "gate_3deg_ratio": 0.8187890648841858,
+  "over_limit_rate": 0.0,
+  "joint_range_deg": {
+    "yaw": [
+      -68.43804931640625,
+      65.00743103027344
+    ],
+    "pitch": [
+      -13.055898666381836,
+      22.915159225463867
+    ]
+  },
+  "action_smoothness_mean_da": 0.01519389171153307,
+  "meets_target": true
+}

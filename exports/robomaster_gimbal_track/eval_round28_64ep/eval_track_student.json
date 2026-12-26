@@ -1,0 +1,60 @@
+{
+  "schema": "robomaster_gimbal_track_eval/1",
+  "created": "2026-12-21T11:15:20+00:00",
+  "role": "student",
+  "checkpoint": "d:\\robomaster project\\exports\\robomaster_gimbal_track\\distill_v4_vel_round28\\student_best.pt",
+  "episodes": 64,
+  "steps_per_episode": 400,
+  "error_deg": {
+    "whole": {
+      "yaw": {
+        "mean": 4.9258599281311035,
+        "median": 3.183734893798828,
+        "p95": 13.44120979309082
+      },
+      "pitch": {
+        "mean": 1.3372987508773804,
+        "median": 1.1676673889160156,
+        "p95": 3.1827306747436523
+      },
+      "composite": {
+        "mean": 5.410297393798828,
+        "median": 3.791964530944824,
+        "p95": 13.531975746154785
+      }
+    },
+    "tail": {
+      "yaw": {
+        "mean": 4.957174777984619,
+        "median": 3.200425148010254,
+        "p95": 13.408120155334473
+      },
+      "pitch": {
+        "mean": 1.3357197046279907,
+        "median": 1.176058053970337,
+        "p95": 3.224674940109253
+      },
+      "composite": {
+        "mean": 5.447551250457764,
+        "median": 3.8158187866210938,
+        "p95": 13.492545127868652
+      }
+    }
+  },
+  "in_view_ratio": 1.0,
+  "lost_ratio": 0.0,
+  "gate_3deg_ratio": 0.4420703053474426,
+  "over_limit_rate": 0.0,
+  "joint_range_deg": {
+    "yaw": [
+      -62.72575378417969,
+      54.32132339477539
+    ],
+    "pitch": [
+      -15.586257934570312,
+      3.3790512084960938
+    ]
+  },
+  "action_smoothness_mean_da": 0.024736028164625168,
+  "meets_target": false
+}

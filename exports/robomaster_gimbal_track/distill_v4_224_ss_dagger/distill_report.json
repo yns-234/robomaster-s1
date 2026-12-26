@@ -1,0 +1,157 @@
+{
+  "schema": "robomaster_gimbal_track_distill/2",
+  "created": "2026-12-20T17:56:17+00:00",
+  "task": "robomaster.gimbal_track",
+  "asset": "D:\\robomaster project\\jumper-main\\jumper-main\\assets\\robomaster\\robomaster_s1_v4_cad.xml",
+  "mode": "dagger",
+  "teacher_checkpoint": "logs\\robomaster_s1\\robomaster.gimbal_track\\teacher_best.pt",
+  "config": {
+    "image_width": 224,
+    "image_height": 126,
+    "proprio_dim": 2,
+    "residual_proprio": true,
+    "spatial_softmax": true,
+    "num_envs": 32,
+    "iterations": 300,
+    "rollout_steps": 24,
+    "batch_size": 256,
+    "epochs_per_iter": 4,
+    "lr": 0.0005,
+    "lr_min_frac": 0.05,
+    "buffer_size": 20000,
+    "seed": 42,
+    "explore_std": 0.0,
+    "dagger_noise": 0.08
+  },
+  "iterations": [
+    {
+      "iter": 1,
+      "loss": 0.038821241818368435,
+      "buffer_size": 768,
+      "elapsed_min": 0.04,
+      "lr": 0.0005
+    },
+    {
+      "iter": 2,
+      "loss": 0.06294712889939547,
+      "buffer_size": 1536,
+      "elapsed_min": 0.05,
+      "lr": 0.0004999869777243091
+    },
+    {
+      "iter": 3,
+      "loss": 0.05786977708339691,
+      "buffer_size": 2304,
+      "elapsed_min": 0.05,
+      "lr": 0.0004999479123252757
+    },
+    {
+      "iter": 4,
+      "loss": 0.05314935091882944,
+      "buffer_size": 3072,
+      "elapsed_min": 0.06,
+      "lr": 0.0004998828080868611
+    },
+    {
+      "iter": 5,
+      "loss": 0.05485529359430075,
+      "buffer_size": 3840,
+      "elapsed_min": 0.07,
+      "lr": 0.0004997916721484787
+    },
+    {
+      "iter": 6,
+      "loss": 0.05567673407495022,
+      "buffer_size": 4608,
+      "elapsed_min": 0.08,
+      "lr": 0.000499674514504211
+    },
+    {
+      "iter": 7,
+      "loss": 0.056673673912882805,
+      "buffer_size": 5376,
+      "elapsed_min": 0.09,
+      "lr": 0.0004995313480017142
+    },
+    {
+      "iter": 8,
+      "loss": 0.05549444165080786,
+      "buffer_size": 6144,
+      "elapsed_min": 0.1,
+      "lr": 0.0004993621883408085
+    },
+    {
+      "iter": 9,
+      "loss": 0.05255134217441082,
+      "buffer_size": 6912,
+      "elapsed_min": 0.11,
+      "lr": 0.000499167054071757
+    },
+    {
+      "iter": 10,
+      "loss": 0.047182051464915276,
+      "buffer_size": 7680,
+      "elapsed_min": 0.12,
+      "lr": 0.0004989459665932311
+    },
+    {
+      "iter": 11,
+      "loss": 0.04668238200247288,
+      "buffer_size": 8448,
+      "elapsed_min": 0.13,
+      "lr": 0.0004986989501499645
+    },
+    {
+      "iter": 12,
+      "loss": 0.044944727793335915,
+      "buffer_size": 9216,
+      "elapsed_min": 0.14,
+      "lr": 0.0004984260318300936
+    },
+    {
+      "iter": 13,
+      "loss": 0.04582120478153229,
+      "buffer_size": 9984,
+      "elapsed_min": 0.15,
+      "lr": 0.000498127241562188
+    },
+    {
+      "iter": 14,
+      "loss": 0.043153081089258194,
+      "buffer_size": 10752,
+      "elapsed_min": 0.16,
+      "lr": 0.0004978026121119673
+    },
+    {
+      "iter": 15,
+      "loss": 0.044123061932623386,
+      "buffer_size": 11520,
+      "elapsed_min": 0.17,
+      "lr": 0.0004974521790787092
+    }
+  ],
+  "last_eval": {
+    "episodes": 24,
+    "steps_per_episode": 400,
+    "mean_composite_deg": 39.1248779296875,
+    "median_composite_deg": 42.76067352294922,
+    "p95_composite_deg": 62.26183319091797,
+    "mean_yaw_deg": 38.32630920410156,
+    "mean_pitch_deg": 5.521502494812012,
+    "tail_mean_composite_deg": 39.047088623046875,
+    "in_view_ratio": 0.46510419249534607,
+    "gate_3deg_ratio": 0.0053125000558793545,
+    "over_limit_rate": 0.0,
+    "joint_range_deg": {
+      "yaw": [
+        0.0,
+        3.778815507888794
+      ],
+      "pitch": [
+        -5.659769535064697,
+        0.0
+      ]
+    }
+  },
+  "best_mean_composite_deg": 39.1248779296875
+}

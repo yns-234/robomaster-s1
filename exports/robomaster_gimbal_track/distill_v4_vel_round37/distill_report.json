@@ -1,0 +1,193 @@
+{
+  "schema": "robomaster_gimbal_track_distill/2",
+  "created": "2026-12-21T02:47:14+00:00",
+  "task": "robomaster.gimbal_track",
+  "asset": "D:\\robomaster project\\jumper-main\\jumper-main\\assets\\robomaster\\robomaster_s1_v4_cad.xml",
+  "mode": "dagger",
+  "teacher_checkpoint": "logs\\robomaster_s1\\robomaster.gimbal_track\\teacher_best.pt",
+  "config": {
+    "image_width": 224,
+    "image_height": 126,
+    "proprio_dim": 4,
+    "residual_proprio": true,
+    "spatial_softmax": true,
+    "num_envs": 32,
+    "iterations": 400,
+    "rollout_steps": 24,
+    "batch_size": 256,
+    "epochs_per_iter": 4,
+    "lr": 0.0001,
+    "lr_min_frac": 0.1,
+    "buffer_size": 20000,
+    "seed": 89,
+    "explore_std": 0.0,
+    "dagger_noise": 0.08,
+    "kp_weight": 1.0
+  },
+  "iterations": [
+    {
+      "iter": 1,
+      "loss": 0.0018476788245607167,
+      "buffer_size": 768,
+      "elapsed_min": 0.06,
+      "lr": 0.0001
+    },
+    {
+      "iter": 2,
+      "loss": 0.0032630698988214135,
+      "buffer_size": 1536,
+      "elapsed_min": 0.09,
+      "lr": 9.999861209401554e-05
+    },
+    {
+      "iter": 3,
+      "loss": 0.0031068864627741277,
+      "buffer_size": 2304,
+      "elapsed_min": 0.11,
+      "lr": 9.999444846167473e-05
+    },
+    {
+      "iter": 4,
+      "loss": 0.0025023502530530095,
+      "buffer_size": 3072,
+      "elapsed_min": 0.13,
+      "lr": 9.998750935981003e-05
+    },
+    {
+      "iter": 5,
+      "loss": 0.0028868397930637,
+      "buffer_size": 3840,
+      "elapsed_min": 0.15,
+      "lr": 9.997779521645793e-05
+    },
+    {
+      "iter": 6,
+      "loss": 0.0031347739277407527,
+      "buffer_size": 4608,
+      "elapsed_min": 0.17,
+      "lr": 9.996530663083254e-05
+    },
+    {
+      "iter": 7,
+      "loss": 0.003848702006507665,
+      "buffer_size": 5376,
+      "elapsed_min": 0.2,
+      "lr": 9.995004437328866e-05
+    },
+    {
+      "iter": 8,
+      "loss": 0.0034353722585365176,
+      "buffer_size": 6144,
+      "elapsed_min": 0.22,
+      "lr": 9.99320093852742e-05
+    },
+    {
+      "iter": 9,
+      "loss": 0.0033291587606072426,
+      "buffer_size": 6912,
+      "elapsed_min": 0.24,
+      "lr": 9.991120277927221e-05
+    },
+    {
+      "iter": 10,
+      "loss": 0.0030510080978274345,
+      "buffer_size": 7680,
+      "elapsed_min": 0.26,
+      "lr": 9.988762583873216e-05
+    },
+    {
+      "iter": 11,
+      "loss": 0.0034642728860490024,
+      "buffer_size": 8448,
+      "elapsed_min": 0.29,
+      "lr": 9.986128001799077e-05
+    },
+    {
+      "iter": 12,
+      "loss": 0.0030190919060260057,
+      "buffer_size": 9216,
+      "elapsed_min": 0.31,
+      "lr": 9.983216694218236e-05
+    },
+    {
+      "iter": 13,
+      "loss": 0.002344383450690657,
+      "buffer_size": 9984,
+      "elapsed_min": 0.33,
+      "lr": 9.98002884071386e-05
+    },
+    {
+      "iter": 14,
+      "loss": 0.0021985453786328435,
+      "buffer_size": 10752,
+      "elapsed_min": 0.35,
+      "lr": 9.976564637927769e-05
+    },
+    {
+      "iter": 15,
+      "loss": 0.0031277111265808344,
+      "buffer_size": 11520,
+      "elapsed_min": 0.38,
+      "lr": 9.972824299548309e-05
+    },
+    {
+      "iter": 16,
+      "loss": 0.004065411631017923,
+      "buffer_size": 12288,
+      "elapsed_min": 0.4,
+      "lr": 9.968808056297168e-05
+    },
+    {
+      "iter": 17,
+      "loss": 0.0031373935635201633,
+      "buffer_size": 13056,
+      "elapsed_min": 0.42,
+      "lr": 9.96451615591515e-05
+    },
+    {
+      "iter": 18,
+      "loss": 0.0033486608299426734,
+      "buffer_size": 13824,
+      "elapsed_min": 0.44,
+      "lr": 9.959948863146886e-05
+    },
+    {
+      "iter": 19,
+      "loss": 0.00259457592619583,
+      "buffer_size": 14592,
+      "elapsed_min": 0.47,
+      "lr": 9.955106459724508e-05
+    },
+    {
+      "iter": 20,
+      "loss": 0.002516787382774055,
+      "buffer_size": 15360,
+      "elapsed_min": 0.49,
+      "lr": 9.94998924435027e-05
+    }
+  ],
+  "last_eval": {
+    "episodes": 24,
+    "steps_per_episode": 400,
+    "mean_composite_deg": 5.977572441101074,
+    "median_composite_deg": 6.396399974822998,
+    "p95_composite_deg": 9.705394744873047,
+    "mean_yaw_deg": 5.8014631271362305,
+    "mean_pitch_deg": 0.9688518643379211,
+    "tail_mean_composite_deg": 5.933373928070068,
+    "in_view_ratio": 1.0,
+    "gate_3deg_ratio": 0.2058333456516266,
+    "over_limit_rate": 0.0,
+    "joint_range_deg": {
+      "yaw": [
+        -57.200042724609375,
+        56.123348236083984
+      ],
+      "pitch": [
+        -13.539660453796387,
+        0.5648153424263
+      ]
+    }
+  },
+  "best_mean_composite_deg": 5.977572441101074
+}
